@@ -32,8 +32,17 @@ book:
         - _secteur_public.qmd
         - _secteur_prive.qmd
         - _regard_banque_mondiale.qmd
+    - part: "Caisses"
+      chapters:
+        - _caisses_index.qmd
+        - _histoire.qmd
+        - _statut_cadre.qmd
+        - _comptes_regimes.qmd
+        - _etat_caisses.qmd
+        - _comptes_longue_periode.qmd
   appendices:
     - _tva_tableaux.qmd
+    - _chronologie.qmd
     - _glossaire.qmd
 
 bibliography:

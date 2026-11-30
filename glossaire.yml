@@ -1657,3 +1657,305 @@ entries:
       '
     synonymes:
     - Validation
+- id: accident-du-travail
+  acronyme: null
+  statut: valide
+  references:
+  - loi94-28
+  voir_aussi:
+  - rente-accident-travail
+  - indemnite-journaliere
+  - cnam
+  fr:
+    terme: Accident du travail
+    definition: 'Fait générateur de la branche de réparation régie par la loi n° 94-28 : soins servis
+      dès l''information de la caisse, indemnité journalière pendant l''incapacité temporaire, puis rente
+      ou capital en cas d''incapacité permanente.
+
+      '
+    synonymes: []
+- id: caisse-centrale-prestations-sociales
+  acronyme: null
+  statut: valide
+  references:
+  - loi60-30
+  voir_aussi:
+  - caisse-compensation-allocations-familiales
+  - cnss
+  fr:
+    terme: Caisse centrale des prestations sociales
+    definition: 'Caisse unique chargée du service des allocations familiales par la loi n° 58-130 du 22
+      novembre 1958, à compter du 15 décembre 1958, à la place des caisses de compensation dont l''agrément
+      est retiré (art. 1 et 9). La loi n° 60-30 abroge ce texte et maintient auprès de la CNSS les affiliations
+      et les immatriculations faites auprès d''elle (art. 125, 126 et 131).
+
+      '
+    synonymes: []
+- id: caisse-compensation-allocations-familiales
+  acronyme: null
+  statut: valide
+  references:
+  - bertrand-1953-securite-sociale-1
+  voir_aussi:
+  - allocation-familiale
+  - surcompensation
+  - caisse-centrale-prestations-sociales
+  fr:
+    terme: Caisse de compensation des allocations familiales
+    definition: 'Organisme agréé qui sert, sous le régime du décret du 8 juin 1944, les allocations familiales
+      des salariés de ses employeurs adhérents, sur leurs cotisations. Trois caisses existaient ; la loi
+      n° 58-130 leur retire l''agrément et leur substitue une caisse unique (art. 1 et 5).
+
+      '
+    synonymes:
+    - caisse d'allocations familiales
+- id: compte-de-compensation
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret2000-1902
+  voir_aussi:
+  - fonds-de-reserve
+  - taux-global
+  - cnss
+  fr:
+    terme: Compte de compensation
+    definition: 'Compte que la Caisse nationale de sécurité sociale établit pour chacun des régimes qu''elle
+      gère : il porte en recettes la quote-part des cotisations réservée au régime et la quote-part des
+      autres recettes qui lui revient, en dépenses les charges du régime, dont une quote-part des frais
+      de fonctionnement (loi n° 60-30, art. 22). Le décret n° 2000-1902 le maintient parmi les comptes
+      arrêtés chaque année (art. 9).
+
+      '
+    synonymes: []
+- id: compte-diversification-securite-sociale
+  acronyme: null
+  statut: valide
+  references:
+  - lf-2018
+  voir_aussi:
+  - css
+  - cnss
+  - cnrps
+  - cnam
+  fr:
+    terme: Compte de diversification des sources de sécurité sociale
+    definition: 'Compte spécial du Trésor ouvert par l''article 12 du décret-loi n° 2021-21 (loi de finances
+      pour 2022) pour financer les caisses de sécurité sociale. Il est alimenté par le produit de la contribution
+      sociale de solidarité, d''autres recettes pouvant lui être affectées ; le ministre chargé de la
+      sécurité sociale en est l''ordonnateur, et ses recettes sont réparties entre les caisses selon des
+      critères fixés par son arrêté.
+
+      '
+    synonymes: []
+- id: contrat-programme
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi89-9
+  - decret2000-1902
+  - decret2005-321
+  voir_aussi:
+  - controleur-d-etat
+  - epna
+  - entreprises-publiques
+  - cahier-des-charges
+  - contrat-de-performance
+  fr:
+    terme: Contrat-programme
+    definition: 'Convention pluriannuelle par laquelle l''État et une entreprise ou un établissement public
+      arrêtent les objectifs d''exploitation et d''investissement de l''organisme et les concours financiers
+      de l''État, dans le cadre du régime des participations et entreprises publiques (loi n° 89-9 du
+      1er février 1989) ; le ministère de tutelle et l''organisme la signent. Pour les caisses de sécurité
+      sociale, elle est arrêtée par le conseil d''administration et approuvée par la tutelle (décret n°
+      2000-1902 pour la CNSS ; décret n° 2005-321 pour la CNAM) ; pour les opérateurs de transport, elle
+      fixe objectifs, moyens et concours.
+
+      '
+    synonymes: []
+- id: controleur-d-etat
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret2005-321
+  voir_aussi:
+  - contrat-programme
+  - epna
+  fr:
+    terme: Contrôleur d'État
+    definition: 'Agent placé auprès d''une caisse de sécurité sociale pour le compte de l''État (décret
+      n° 2000-1902, art. 18, pour la CNSS ; décret n° 2005-321, pour la CNAM). La loi n° 60-30 prévoyait,
+      auprès de la CNSS, un contrôleur technique et un contrôleur financier (art. 29-33), et le décret
+      n° 76-3 un contrôleur financier auprès de la CNRPS.
+
+      '
+    synonymes: []
+- id: epna
+  acronyme: EPNA
+  statut: provisoire
+  references:
+  - loi89-9
+  voir_aussi:
+  - epa
+  - epic
+  - entreprises-publiques
+  fr:
+    terme: Établissement public à caractère non administratif
+    definition: 'Organisme public doté de la personnalité morale et de l''autonomie de gestion, exerçant
+      une activité technique, économique ou sociale ; certains EPNA sont, par décret, considérés comme
+      entreprises publiques.
+
+      '
+    synonymes:
+    - EPNA
+- id: fonds-de-reserve
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret76-3
+  - decret2005-321
+  voir_aussi:
+  - compte-de-compensation
+  - reserve-technique
+  - gestion-financiere-distincte
+  fr:
+    terme: Fonds de réserve
+    definition: 'Réserve propre à chaque régime d''une caisse de sécurité sociale, qui reçoit ses excédents
+      et supporte ses déficits ; lorsqu''elle tombe sous le minimum fixé, le conseil d''administration
+      est tenu de proposer une majoration du taux de cotisation ou toute autre mesure de nature à rétablir
+      l''équilibre (loi n° 60-30, art. 23, pour la CNSS). La règle est reprise pour la CNRPS (décret n°
+      76-3, art. 13) et pour la CNAM (décret n° 2005-321, art. 11).
+
+      '
+    synonymes:
+    - Fonds de réserve par régime
+- id: fonds-de-securite-sociale
+  acronyme: null
+  statut: provisoire
+  references:
+  - sna2008
+  - imfgfsm2014
+  voir_aussi:
+  - administrations-publiques
+  - cnss
+  - cnrps
+  - cnam
+  fr:
+    terme: Fonds de sécurité sociale
+    definition: 'Sous-secteur des administrations publiques (comptes nationaux, SNA 2008 / GFSM 2014)
+      regroupant les unités gérant des régimes de sécurité sociale obligatoires. En Tunisie, les caisses
+      sociales (CNSS, CNRPS, CNAM) y sont rattachées économiquement bien qu''elles soient juridiquement
+      des EPNA.
+
+      '
+    synonymes: []
+- id: gestion-financiere-distincte
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi81-6
+  - loi89-73
+  voir_aussi:
+  - reserve-technique
+  - compte-de-compensation
+  - fonds-de-reserve
+  fr:
+    terme: Gestion financière distincte
+    definition: 'Règle selon laquelle un régime géré par la Caisse nationale de sécurité sociale tient
+      ses recettes, ses dépenses et ses réserves à part, « dans le cadre de l''organisation financière
+      générale » de la caisse. Elle est posée pour les pensions du secteur non agricole (décret n° 74-499,
+      art. 7), puis pour les régimes agricoles (loi n° 81-6, art. 6) et le régime agricole amélioré (loi
+      n° 89-73).
+
+      '
+    synonymes: []
+- id: regime-de-prevoyance
+  acronyme: null
+  statut: valide
+  references:
+  - bertrand-1953-securite-sociale-2
+  voir_aussi:
+  - spfet
+  - cnrps
+  fr:
+    terme: Régime de prévoyance
+    definition: 'Régime obligatoire institué par un décret du 12 avril 1951 en faveur des personnels de
+      l''État et des collectivités publiques, qui couvre les interventions chirurgicales, la longue maladie
+      et le décès. Géré d''abord par la Société de prévoyance des fonctionnaires et employés tunisiens,
+      il est confié en 1959 à la Caisse de prévoyance sociale (loi n° 59-45, art. 1).
+
+      '
+    synonymes: []
+- id: reserve-technique
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi81-6
+  voir_aussi:
+  - fonds-de-reserve
+  - gestion-financiere-distincte
+  fr:
+    terme: Réserve technique
+    definition: 'Réserve d''un régime de pensions de la Caisse nationale de sécurité sociale, constituée
+      par l''excédent de ses recettes sur ses dépenses, placée à moyen ou long terme et comptabilisée
+      à part. Le régime des salariés non agricoles la reçoit en 1974, et le régime agricole en 1981, avec
+      une dotation initiale prélevée sur les excédents des autres régimes de la caisse (décret n° 74-499,
+      art. 10-12 ; loi n° 81-6, art. 7).
+
+      '
+    synonymes:
+    - Réserve technique initiale
+- id: spfet
+  acronyme: null
+  statut: valide
+  references:
+  - loi59-19
+  - bertrand-1953-securite-sociale-2
+  voir_aussi:
+  - cnrps
+  - regime-de-prevoyance
+  fr:
+    terme: Société de prévoyance des fonctionnaires et employés tunisiens
+    definition: 'Organisme qui sert, sous le Protectorat, les pensions de retraite des fonctionnaires
+      de l''État et des collectivités publiques et gère leur régime de prévoyance. La loi n° 59-18 du
+      5 février 1959 dispose qu''elle prend l''appellation de Caisse nationale de retraites (art. 1),
+      l''une des deux caisses réunies en 1976 dans la CNRPS.
+
+      '
+    synonymes: []
+- id: surcompensation
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - caisse-compensation-allocations-familiales
+  fr:
+    terme: Surcompensation
+    definition: 'Mécanisme de péréquation entre caisses d''allocations familiales organisé par le décret
+      du 8 novembre 1956 : les employeurs des caisses dont le rapport des prestations aux salaires est
+      inférieur à celui de l''ensemble des caisses acquittent une contribution spéciale, versée à un compte
+      du Trésor qui subventionne les caisses dont ce rapport est supérieur.
+
+      '
+    synonymes: []
+- id: taux-global
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi97-4
+  voir_aussi:
+  - cotisations-sociales
+  - cnss
+  - compte-de-compensation
+  fr:
+    terme: Taux global de cotisation
+    definition: 'Taux unique fixé par l''article 41 de la loi n° 60-30 pour l''ensemble des régimes que
+      cette loi institue, à la charge de l''employeur et du travailleur, et non par risque. Sa ventilation
+      par régime est proposée par le conseil d''administration de la Caisse nationale de sécurité sociale
+      et approuvée par l''autorité de tutelle (art. 10 et 27). Certaines branches y sont financées par
+      prélèvement, sans relèvement du prélèvement total : l''assurance maladie, la protection sociale
+      des travailleurs et un point transféré aux accidents du travail en 1995.
+
+      '
+    synonymes:
+    - Taux global

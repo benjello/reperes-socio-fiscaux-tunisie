@@ -19,8 +19,9 @@ RACINE = Path(__file__).resolve().parents[1]
 PRECIS_FR = Path("/home/benjello/projets/precis-socio-fiscal-tunisie/precis/fr")
 FISC = PRECIS_FR / "fiscalite"
 RETR = PRECIS_FR / "retraites"
+CAISSES = PRECIS_FR / "caisses"
 # Dossiers de sections du précis dont ce dépôt reprend des tables (un volume par dossier).
-SECTIONS = [FISC, RETR]
+SECTIONS = [FISC, RETR, CAISSES]
 
 pytestmark = pytest.mark.skipif(
     not PRECIS_FR.is_dir(), reason="précis de référence absent localement"
