@@ -250,3 +250,1410 @@ entries:
     synonymes:
     - tranche de revenu
     - tranche d'imposition
+- id: allocation-de-vieillesse
+  acronyme: null
+  statut: valide
+  references:
+  - loi97-74
+  - loi81-6
+  - decret74-499
+  voir_aussi:
+  - pension-proportionnelle
+  - pension-minimale-garantie
+  - smig
+  fr:
+    terme: Allocation de vieillesse
+    definition: 'Prestation servie à l''assuré dont la carrière est trop courte pour ouvrir droit à pension.
+      Dans le secteur public, l''agent qui compte au moins cinq années d''ancienneté sans atteindre la
+      durée de services requise choisit entre le remboursement de ses contributions et une allocation
+      égale à la moitié du SMIG du régime de 2 400 heures par an (loi n° 85-12, art. 42) ; depuis la loi
+      n° 97-74, cette allocation est réversible au profit du conjoint survivant et des orphelins, dans
+      les conditions applicables aux pensions. Dans le régime des salariés non agricoles, le décret n°
+      74-499 la servait en capital à l''assuré qui, ayant atteint l''âge et cessé son activité sans remplir
+      la condition de stage, comptait au moins 60 mois de cotisations : une mensualité de la pension qu''il
+      aurait perçue s''il avait accompli le stage, par période de six mois cotisée, convertible sur demande
+      en rente viagère (art. 39-43) ; le décret n° 82-1030 l''y a remplacée par la pension proportionnelle
+      ; le régime des salariés agricoles la conserve en capital à partir de 20 trimestres (loi n° 81-6,
+      art. 70-73).
+
+      '
+    synonymes: []
+- id: annuite-liquidable
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - taux-de-liquidation
+  - bonification
+  fr:
+    terme: Annuité liquidable
+    definition: 'Année de services prise en compte pour la liquidation de la pension, qui rapporte un
+      pourcentage de la rémunération de liquidation. Dans le régime des pensions civiles et militaires,
+      chacune rapporte 2 % pour les dix premières années, 3 % pour les dix suivantes et 2 % au-delà de
+      vingt, dans la limite de 90 % ; toute période inférieure à une année est comptée par trimestres
+      (loi n° 85-12, art. 35 et 38).
+
+      '
+    synonymes:
+    - Annuité
+- id: augmentation-optionnelle-age
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi85-12
+  - loi2009-20
+  voir_aussi:
+  - taux-de-liquidation
+  - pensions-civiles-militaires
+  fr:
+    terme: Augmentation optionnelle de l'âge de mise à la retraite
+    definition: 'Faculté ouverte à l''agent public, par le titre II bis que la loi n° 2019-37 insère dans
+      la loi n° 85-12, de rester en activité d''un à trois ans au-delà de l''âge légal, sur demande écrite
+      présentée six mois avant cet âge ; pour les enseignants du supérieur de l''article 29 bis, la prolongation
+      peut atteindre cinq ans et l''âge de 70 ans. L''option est définitive et irrévocable. Chaque année
+      supplémentaire rapporte 2 % au taux de liquidation, et chaque trimestre 0,50 %.
+
+      '
+    synonymes: []
+- id: avantage-en-nature
+  acronyme: null
+  statut: valide
+  references:
+  - decret85-980
+  - decret85-1176
+  voir_aussi:
+  - elements-permanents-remuneration
+  - emploi-fonctionnel
+  fr:
+    terme: Avantage en nature
+    definition: 'Élément de la rémunération servi autrement qu''en espèces. Dans le régime des pensions
+      civiles et militaires, la loi n° 85-12 le compte parmi les éléments permanents sur lesquels est
+      calculée la contribution, et dispose qu''il « est évalué par référence à son équivalent en espèces
+      en vertu des règlements administratifs » (art. 10). Les décrets n° 85-980 et 85-1176 y rangent le
+      logement de fonction et la voiture de fonction ; le premier évalue la voiture de fonction par référence
+      à la rémunération d''un emploi fonctionnel (art. 5). Cette définition ne vaut que pour ce régime
+      : l''impôt sur le revenu, notamment, évalue les avantages en nature selon ses propres règles.
+
+      '
+    synonymes:
+    - Avantages en nature
+- id: bonification
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi2019-37
+  - loi2009-39
+  voir_aussi:
+  - mise-a-la-retraite-avant-age-legal
+  - annuite-liquidable
+  - travaux-penibles-insalubres
+  - cadres-actifs
+  - fonctions-astreignantes
+  - mise-a-la-retraite-d-office
+  fr:
+    terme: Bonification
+    definition: 'Période ajoutée à la durée des services effectifs pour le calcul de la pension. La loi
+      n° 85-12 en accorde, selon la durée des services, aux ouvriers des travaux pénibles et insalubres,
+      aux agents des cadres actifs et à ceux qui exercent des fonctions astreignantes (art. 32), ainsi
+      qu''aux militaires et agents des forces de sécurité intérieure blessés en service, aux agents atteints
+      d''une invalidité de 80 % au moins et aux agents mis à la retraite pour suppression d''emplois (art.
+      33). Son effet reste borné par le plafond du taux de liquidation. La loi n° 2009-39 (art. 5) accorde
+      aux agents mis à la retraite avant l''âge légal une bonification égale à la période qui reste à
+      accomplir pour l''atteindre ; le texte ne dit pas si ce plafond la borne.
+
+      '
+    synonymes: []
+- id: cadres-actifs
+  acronyme: null
+  statut: valide
+  references:
+  - loi2019-37
+  - loi93-64
+  voir_aussi:
+  - bonification
+  - fonctions-astreignantes
+  - travaux-penibles-insalubres
+  - forces-de-securite-interieure
+  fr:
+    terme: Cadres actifs
+    definition: 'Agents publics classés en partie active par des décrets propres à chaque corps, qui bénéficient
+      d''un âge de mise à la retraite dérogatoire : 55 ans dans la loi n° 85-12, 57 ans depuis la loi
+      n° 2019-37 (art. 29). Ils bénéficient d''une bonification égale à la période restant à courir jusqu''à
+      60 ans dans la rédaction de 1985, puis 62 ans depuis le 5 mai 2019, dans la limite de deux à cinq
+      ans selon la durée des services (art. 32).
+
+      '
+    synonymes: []
+- id: capital-deces
+  acronyme: null
+  statut: valide
+  references:
+  - decret93-308
+  voir_aussi:
+  - indemnite-de-deces
+  - cnrps
+  - ayant-droit
+  fr:
+    terme: Capital-décès
+    definition: 'Équivalent du secteur public de l''indemnité de décès, servi par la Caisse nationale
+      de retraite et de prévoyance sociale. Il s''exprime en pourcentage de la rémunération annuelle de
+      référence, décroissant avec l''âge du retraité au décès.
+
+      '
+    synonymes: []
+- id: cavis
+  acronyme: CAVIS
+  statut: valide
+  references:
+  - decret94-1477
+  - decret74-499
+  - decret89-107
+  voir_aussi:
+  - cnss
+  - rsna
+  - regime-conventionnel-retraite
+  - rtte
+  fr:
+    terme: Caisse d'assurance vieillesse, invalidité et survivants
+    definition: 'Caisse autonome créée dans le cadre de la Caisse nationale de sécurité sociale par le
+      décret n° 76-981 du 19 novembre 1976 pour gérer le régime unique issu de la fusion du régime légal
+      de pensions de vieillesse, d''invalidité et de survie des salariés non agricoles, institué par le
+      décret n° 74-499, avec les régimes conventionnels du même ordre (art. 1). Seule chargée du régime
+      légal, elle peut aussi gérer des régimes conventionnels à titre principal ou complémentaire (art.
+      2) ; la CNSS assure pour son compte le recouvrement, le contrôle et le service des prestations (art.
+      24). Le décret n° 89-107 lui délègue la gestion des pensions du régime des travailleurs tunisiens
+      à l''étranger. Le décret n° 94-1477 abroge le décret n° 76-981 et transfère à la CNSS les régimes
+      légaux et conventionnels qu''elle gérait (art. 1-2).
+
+      '
+    synonymes:
+    - Caisse d'assurance vieillesse
+    - invalidité et survie
+- id: classe-de-revenus
+  acronyme: null
+  statut: valide
+  references:
+  - decret82-1359
+  - decret89-1611
+  - decret89-107
+  - decret2003-894
+  voir_aussi:
+  - revenu-forfaitaire
+  - rtns
+  - rtte
+  - regime-artistes
+  - smig
+  - smag
+  fr:
+    terme: Classe de revenus
+    definition: 'Dans les régimes de la CNSS dont l''assiette n''est pas un revenu déclaré, niveau de
+      revenu forfaitaire auquel l''assuré choisit d''adhérer, qui fixe ses cotisations et entre dans le
+      calcul de sa pension. Les travailleurs non salariés non agricoles cotisent en 1982 sur six classes
+      fixées en dinars (décret n° 82-1359, art. 7), puis, en 1989, sur neuf classes de 2/3 à 15 fois le
+      SMIG (décret n° 89-1611) ; depuis le décret n° 95-1166, les non-salariés des deux secteurs choisissent
+      entre dix classes, de 1 à 18 fois le SMIG ou le SMAG (art. 7). Les travailleurs tunisiens à l''étranger
+      disposent de quatre classes, de 2, 4, 6 et 9 fois le SMIG (décret n° 89-107, art. 6), et les artistes,
+      créateurs et intellectuels de dix classes, de 2 à 18 fois le SMIG (décret n° 2003-894, art. 5).
+      Depuis 1989, le revenu de référence de la pension est la moyenne pondérée des coefficients des classes
+      auxquelles l''assuré a adhéré, appliquée au salaire minimum. Ne se confond pas avec la tranche du
+      barème de l''impôt sur le revenu.
+
+      '
+    synonymes:
+    - Classe de revenu
+- id: cnam
+  acronyme: CNAM
+  statut: valide
+  references: []
+  voir_aussi:
+  - cnss
+  - cnrps
+  fr:
+    terme: Caisse nationale d'assurance maladie
+    definition: 'Organisme gérant le régime unifié d''assurance maladie (créé en 2004) ; établissement
+      public à caractère non administratif sous tutelle du ministère des Affaires sociales.
+
+      '
+    synonymes:
+    - CNAM
+- id: cnrps
+  acronyme: CNRPS
+  statut: valide
+  references:
+  - loi85-12
+  voir_aussi:
+  - cnss
+  - cnam
+  - cotisations-sociales
+  - regime-indiciaire
+  - pensions-civiles-militaires
+  fr:
+    terme: Caisse nationale de retraite et de prévoyance sociale
+    definition: 'Organisme gérant les régimes de retraite et de prévoyance du secteur public ; établissement
+      public à caractère non administratif sous tutelle du ministère des Affaires sociales.
+
+      '
+    synonymes:
+    - CNRPS
+- id: cnss
+  acronyme: CNSS
+  statut: valide
+  references: []
+  voir_aussi:
+  - cnrps
+  - cnam
+  - cotisations-sociales
+  fr:
+    terme: Caisse nationale de sécurité sociale
+    definition: 'Organisme gérant les régimes de sécurité sociale des travailleurs du secteur privé ;
+      établissement public à caractère non administratif sous tutelle du ministère des Affaires sociales.
+
+      '
+    synonymes:
+    - CNSS
+- id: coordination-des-regimes
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi2003-8
+  - decret2003-1128
+  - cnrps-manuel-liquidation-2013
+  voir_aussi:
+  - validation-des-services
+  - cnrps
+  - cnss
+  fr:
+    terme: Coordination des régimes
+    definition: 'Ensemble des règles qui fixent les droits à pension de la personne ayant relevé de plusieurs
+      régimes légaux d''assurance vieillesse, d''invalidité et de survivants. Elle fait l''objet de la
+      loi n° 88-84 du 16 juillet 1988, puis de la loi n° 2003-8 du 21 janvier 2003, portant liquidation
+      des droits des personnes bénéficiant de la couverture de plusieurs régimes légaux, et du décret
+      n° 2003-1128 du 19 mai 2003.
+
+      '
+    synonymes: []
+- id: cotisations-sociales
+  acronyme: null
+  statut: valide
+  references: []
+  voir_aussi:
+  - cnss
+  - cnrps
+  - cnam
+  fr:
+    terme: Cotisations sociales
+    definition: 'Prélèvements obligatoires assis sur les salaires, finançant les régimes de sécurité sociale
+      (retraite, maladie, prestations familiales).
+
+      '
+    synonymes: []
+- id: decote
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret2007-2148
+  voir_aussi:
+  - jouissance-differee
+  - taux-de-liquidation
+  fr:
+    terme: Décote
+    definition: 'Réduction appliquée à la pension en cas de départ anticipé, proportionnelle au temps
+      restant à courir jusqu''à l''âge de droit commun. Dans le régime des salariés non agricoles, le
+      départ pour convenance personnelle ouvert par le décret n° 82-1030 après 360 mois de cotisations
+      supporte une décote de 0,5 % par trimestre restant à courir jusqu''à 60 ans ; le décret n° 2007-2148
+      maintient ce taux, par trimestre restant à courir jusqu''à l''âge normal de la retraite, et porte
+      à 55 ans l''entrée en jouissance (art. 15 ter).
+
+      '
+    synonymes: []
+- id: elements-permanents-remuneration
+  acronyme: null
+  statut: valide
+  references:
+  - decret85-980
+  - decret85-1176
+  voir_aussi:
+  - perequation
+  - pensions-civiles-militaires
+  - traitement-de-base
+  - avantage-en-nature
+  fr:
+    terme: Éléments permanents de la rémunération
+    definition: 'Éléments de la rémunération, en espèces ou en nature, sur lesquels est calculée la contribution
+      au régime des pensions civiles et militaires (loi n° 85-12, art. 10), et qui forment aussi la rémunération
+      sur laquelle la pension est liquidée, l''article 36 rattachant celle-ci à la rémunération ayant
+      fait l''objet de retenues. La loi pose le critère de la permanence, n''énonce aucune exclusion et
+      renvoie la liste au décret : deux décrets l''énumèrent, le n° 85-980 pour les agents de l''État,
+      des collectivités publiques locales et des établissements publics à caractère administratif, le
+      n° 85-1176 pour ceux des établissements publics à caractère industriel et commercial et des sociétés
+      nationales. Ces deux listes nomment les éléments un à un ; quarante et un décrets les ont modifiées
+      de 1986 à 2024, presque tous pour y ajouter des éléments. D''autres indemnités sont déclarées soumises
+      à retenue pour pension par le décret même qui les institue, sans que les listes soient modifiées.
+      Toute augmentation de l''un de ces éléments entraîne la péréquation des pensions (art. 37).
+
+      '
+    synonymes: []
+- id: emoluments-de-base
+  acronyme: null
+  statut: valide
+  references:
+  - decretloi70-1
+  voir_aussi:
+  - emoluments-globaux-indiciaires
+  - pension-anciennete
+  - pension-proportionnelle-1959
+  - traitement-de-base
+  fr:
+    terme: Émoluments de base
+    definition: 'Assiette de la pension dans la rédaction initiale de la loi n° 59-18 : les derniers émoluments
+      soumis à retenue afférents à l''emploi et classe, ou au grade et échelon, occupés effectivement
+      depuis six mois au moins (art. 21). La pension d''ancienneté ou proportionnelle est fixée à 2 %
+      des émoluments de base par annuité liquidable (art. 22). Le décret-loi n° 70-1 leur substitue les
+      émoluments globaux indiciaires, avec une nouvelle liquidation des pensions à compter du 1er juillet
+      1970. La notion ne se confond pas avec le traitement de base des grilles de rémunération publique
+      actuelles.
+
+      '
+    synonymes: []
+- id: emoluments-globaux-indiciaires
+  acronyme: null
+  statut: valide
+  references:
+  - loi59-18
+  - loi73-71
+  voir_aussi:
+  - emoluments-de-base
+  - pension-anciennete
+  - rente-viagere-invalidite
+  fr:
+    terme: Émoluments globaux indiciaires
+    definition: 'Assiette de la pension que le décret-loi n° 70-1 substitue aux émoluments de base de
+      la loi n° 59-18, avec une nouvelle liquidation des pensions à compter du 1er juillet 1970 : les
+      derniers émoluments globaux indiciaires afférents à l''emploi et classe, ou au grade et échelon,
+      occupés effectivement depuis six mois au moins (art. 21 nouveau). La pension d''ancienneté ou proportionnelle
+      en est fixée à 2 % par annuité liquidable, dans la limite de 80 %, avec un plancher de 60 % des
+      émoluments globaux indiciaires afférents à l''indice 100 (art. 22 nouveau) ; ils bornent aussi le
+      total de la pension et de la rente d''invalidité (art. 26 § III nouveau). La loi n° 73-71 ajoute
+      à l''assiette les indemnités ayant le caractère d''un complément de salaire.
+
+      '
+    synonymes: []
+- id: emploi-fonctionnel
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret85-980
+  voir_aussi:
+  - elements-permanents-remuneration
+  - avantage-en-nature
+  fr:
+    terme: Emploi fonctionnel
+    definition: 'Emploi de l''administration centrale — secrétaire général de département, directeur général,
+      directeur, sous-directeur, chef de service — que le décret n° 85-980 prend pour référence dans le
+      régime des pensions civiles et militaires. La voiture de fonction y est évaluée, au titre de la
+      retraite, par référence à la rémunération de l''emploi fonctionnel que le décret fait correspondre
+      à chaque catégorie de bénéficiaires (art. 5), et les chefs de missions diplomatiques et consulaires
+      cotisent sur la rémunération de l''emploi fonctionnel qui leur correspond (art. 4). Le décret emploie
+      la notion sans la définir.
+
+      '
+    synonymes:
+    - Emplois fonctionnels
+- id: epa
+  acronyme: EPA
+  statut: provisoire
+  references:
+  - loi83-112
+  voir_aussi:
+  - epna
+  - epic
+  - fonction-publique
+  fr:
+    terme: Établissement public à caractère administratif
+    definition: 'Organisme public doté de la personnalité morale et de l''autonomie financière, exerçant
+      une mission administrative ; son personnel relève du statut général de la fonction publique, dont
+      l''article premier vise l''ensemble de ces établissements (loi n°83-112).
+
+      '
+    synonymes:
+    - EPA
+- id: epic
+  acronyme: EPIC
+  statut: provisoire
+  references:
+  - loi85-78
+  voir_aussi:
+  - epna
+  - entreprises-publiques
+  - regime-conventionnel-public
+  fr:
+    terme: Établissement public à caractère industriel et commercial
+    definition: 'Établissement public exerçant une activité industrielle ou commerciale, dont les agents
+      relèvent de la loi n°85-78 et non du statut général de la fonction publique.
+
+      '
+    synonymes:
+    - EPIC
+- id: fonctions-astreignantes
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret85-1178
+  - loi2019-37
+  - loi93-64
+  voir_aussi:
+  - bonification
+  - cadres-actifs
+  - travaux-penibles-insalubres
+  fr:
+    terme: Fonctions astreignantes
+    definition: 'Fonctions dont la liste est fixée par le décret n° 85-1178 du 24 septembre 1985 et dont
+      l''exercice ouvre un âge de mise à la retraite dérogatoire, cumulé avec une durée de 35 ans de services
+      : 55 ans dans la loi n° 85-12, 57 ans depuis la loi n° 2019-37 (art. 28). Les agents concernés bénéficient
+      d''une bonification égale à la période restant à courir jusqu''à 60 ans dans la rédaction de 1985,
+      puis 62 ans depuis le 5 mai 2019 (art. 32).
+
+      '
+    synonymes: []
+- id: forces-de-securite-interieure
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi82-70
+  voir_aussi:
+  - regime-statutaire-autonome
+  - statut-particulier
+  - pensions-civiles-militaires
+  - agents-des-douanes
+  fr:
+    terme: Forces de sécurité intérieure
+    definition: 'Corps chargés du maintien de l''ordre et de la sécurité publique, dotés d''un statut
+      spécial distinct du statut général de la fonction publique (loi n°82-70 du 6 août 1982). Ce statut
+      couvre les agents de la sûreté nationale, de la garde nationale, de la protection civile ainsi que
+      des services des prisons et de la rééducation.
+
+      '
+    synonymes: []
+- id: indemnite-caractere-familial
+  acronyme: null
+  statut: valide
+  references:
+  - loi88-39
+  - decret96-1906
+  - loi81-70
+  voir_aussi:
+  - indemnite-revenu-unique
+  - allocation-familiale
+  - pensions-civiles-militaires
+  fr:
+    terme: Indemnité à caractère familial
+    definition: 'Indemnité servie par rang d''enfant aux agents publics chargés de famille, selon des
+      taux mensuels fixés par décret, et qui s''ajoute dans les mêmes conditions à la pension de retraite
+      (loi n° 85-12, art. 40), comme elle s''ajoutait déjà depuis le 1^er^ mai 1981 (loi n° 81-70, art.
+      4). La loi n° 88-39 en limite le droit aux trois premiers enfants ; le décret n° 96-1906 en fixe
+      les taux depuis le 1^er^ novembre 1996.
+
+      '
+    synonymes:
+    - Indemnité familiale
+- id: indemnite-revenu-unique
+  acronyme: null
+  statut: valide
+  references:
+  - loi81-70
+  - cnrps-manuel-liquidation-2013
+  voir_aussi:
+  - indemnite-caractere-familial
+  - majoration-salaire-unique
+  fr:
+    terme: Indemnité de revenu unique
+    definition: 'Indemnité servie à l''agent public chargé de famille dont le ménage ne dispose que d''un
+      seul revenu, et qui s''ajoute à la pension de retraite dans les mêmes conditions que pour les agents
+      en activité (loi n° 85-12, art. 40) ; le droit des retraités date du 1^er^ mai 1981 (loi n° 81-70,
+      art. 4-5). Selon le manuel de liquidation de la CNRPS (2013), elle suppose au moins un enfant ouvrant
+      droit à l''indemnité familiale. Elle est distincte de la majoration pour salaire unique du secteur
+      privé.
+
+      '
+    synonymes:
+    - Indemnité pour revenu unique
+- id: jouissance-differee
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret82-1030
+  - decret2007-2148
+  voir_aussi:
+  - retraite-anticipee-volontaire
+  - decote
+  fr:
+    terme: Jouissance différée
+    definition: 'Report, jusqu''à un âge fixé par le texte, du service d''une pension dont le droit est
+      acquis. Dans le secteur public, la pension de l''agent mis à la retraite sur sa demande ou licencié
+      pour insuffisance professionnelle est différée jusqu''à 50 ans, celle de l''agent révoqué ou démissionnaire
+      jusqu''à l''âge légal (loi n° 85-12, art. 41). Dans le régime des salariés non agricoles, les départs
+      anticipés de l''article 15 bis ouvrent le droit sans condition d''âge, mais la pension n''est servie
+      qu''à 50 ans (décret n° 82-1030) ; depuis le décret n° 2007-2148, le départ pour convenance personnelle
+      n''est servi qu''à 55 ans.
+
+      '
+    synonymes: []
+- id: limite-calcul-prestations
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret90-1455
+  - decret94-1429
+  - loi89-73
+  - arrete-1978-11-18-retraite-complementaire
+  voir_aussi:
+  - salaire-moyen-reference
+  - salaire-differentiel
+  - smig
+  - smag
+  fr:
+    terme: Limite de calcul des prestations
+    definition: 'Montant au-delà duquel les salaires ne sont pas pris en compte pour le calcul du salaire
+      de référence et des prestations. Dans le régime des salariés non agricoles, elle est de six fois
+      le SMIG rapporté à 2 400 heures par an : fixée par le décret n° 74-499 (art. 18), reprise à l''identique
+      par le décret n° 90-1455, puis de nouveau par le décret n° 94-1429 (art. 1^er^), qui précise qu''il
+      s''agit du SMIG du régime de 48 heures ; le régime agricole amélioré la fixe à six fois le SMAG
+      rapporté à 300 jours. Ce n''est pas un plafond de cotisation : la fraction du salaire qui l''excède
+      forme l''assiette du régime complémentaire.
+
+      '
+    synonymes:
+    - Limite de prise en compte des salaires
+- id: mise-a-la-retraite-avant-age-legal
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret2009-2085
+  - lfc-2009
+  - avis-cc-27-2009
+  - decret2011-932
+  - loi2017-51
+  - lf-2025
+  voir_aussi:
+  - retraite-anticipee-volontaire
+  - bonification
+  - jouissance-differee
+  - fonds-special-tresor
+  fr:
+    terme: Mise à la retraite avant l'âge légal
+    definition: 'Mesure temporaire instituée par la loi n° 2009-39 du 8 juillet 2009 : les agents publics
+      affiliés à la CNRPS qui atteignent l''âge légal du 1er janvier 2010 au 31 décembre 2012 peuvent,
+      avec 15 ans d''activité ayant donné lieu à retenues, demander leur mise à la retraite avant cet
+      âge. Une commission spéciale du Premier ministère statue, dans la limite de 7 000 agents ; la pension
+      est immédiate, bonifiée de la période restant à courir jusqu''à l''âge légal, et les pensions et
+      contributions de cette période sont à la charge de l''employeur. Le terme désigne aussi les programmes
+      ultérieurs de même schéma : celui de la loi n° 2017-51 du 28 juin 2017 (âge légal atteint du 1er
+      janvier 2018 au 1er janvier 2021) et le programme de 2022 à 2028.
+
+      '
+    synonymes: []
+- id: mise-a-la-retraite-d-office
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi88-71
+  - loi90-6
+  - loi2019-37
+  voir_aussi:
+  - bonification
+  - solde-de-reforme
+  fr:
+    terme: Mise à la retraite d'office
+    definition: 'Mise à la retraite prononcée par l''administration, et non à la demande de l''agent.
+      Dans le secteur public, la loi n° 88-71 l''ajoute, à compter du 1^er^ janvier 1989, aux cas d''admission
+      à la retraite avant l''âge légal, après quinze ans de services effectifs ; hors militaires et agents
+      des forces de sécurité intérieure, elle est décidée par décret au vu d''un rapport de l''employeur
+      et des observations de l''agent. Elle ouvre une pension à jouissance immédiate. La même loi fait
+      bénéficier les agents mis à la retraite d''office de la bonification de l''article 33, égale à la
+      période restant à courir jusqu''à l''âge légal, à condition que son rendement ne dépasse pas 20
+      % de la rémunération de liquidation ; la loi n° 2019-37, qui réécrit l''article 33, maintient ce
+      plafond. Les militaires mis à la retraite d''office ou atteints par la limite d''âge de leur grade
+      bénéficient d''une bonification égale à la période restant à courir jusqu''à 60 ans (loi n° 85-12,
+      art. 67), repère porté à 62 ans par la loi n° 2019-37.
+
+      '
+    synonymes: []
+- id: pension-anciennete
+  acronyme: null
+  statut: valide
+  references:
+  - loi73-71
+  - loi79-66-lf1980
+  - decretloi74-9
+  voir_aussi:
+  - pension-proportionnelle-1959
+  - emoluments-de-base
+  - annuite-liquidable
+  - cadres-actifs
+  - pensions-civiles-militaires
+  fr:
+    terme: Pension d'ancienneté
+    definition: 'Pension du régime des pensions civiles et militaires institué par la loi n° 59-18. L''agent
+      civil y a droit à la double condition de soixante ans d''âge et de trente années accomplies de services
+      effectifs, civils ou militaires (art. 9 § I) ; l''âge peut être réduit de cinq ans au maximum pour
+      les emplois classés dans la partie active, désignés par décret (art. 10). Les militaires l''acquièrent
+      sans condition d''âge, après trente ans de services pour les officiers, vingt-cinq ans pour les
+      sous-officiers et vingt ans pour les caporaux et soldats (art. 12). Elle est fixée à 2 % des émoluments
+      de base par annuité liquidable (art. 22). La double condition d''âge et de durée est reprise mot
+      pour mot par la loi n° 73-71, puis par la loi de finances pour 1980.
+
+      '
+    synonymes: []
+- id: pension-de-reversion
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret74-499
+  - decret81-188
+  - loi81-6
+  - loi81-70
+  voir_aussi:
+  - pension-temporaire-orphelin
+  - capital-deces
+  fr:
+    terme: Pension de réversion
+    definition: 'Pension servie au conjoint survivant, calculée en pourcentage de la pension dont bénéficiait
+      ou aurait pu bénéficier l''assuré décédé. Elle est de 75 % dans le secteur public, réduite pendant
+      le service de pensions d''orphelins sans descendre au-dessous de 50 % (loi n° 85-12, art. 43) ;
+      de 50 % dans le régime des salariés non agricoles (décret n° 74-499, art. 31), majorable jusqu''à
+      75 % sous condition depuis le décret n° 81-188 ; et de 50 % dans le régime des salariés agricoles
+      (loi n° 81-6, art. 61-63).
+
+      '
+    synonymes:
+    - Pension de conjoint survivant
+    - Pension de veuve
+- id: pension-minimale-garantie
+  acronyme: null
+  statut: valide
+  references:
+  - loi81-70
+  - decret74-499
+  - decret82-1030
+  - loi89-73
+  voir_aussi:
+  - smig
+  - smag
+  - allocation-de-vieillesse
+  - pension-proportionnelle
+  - solde-de-reforme
+  fr:
+    terme: Pension minimale garantie
+    definition: 'Montant, exprimé en fraction du salaire minimum, auquel la pension est portée lorsque
+      son calcul donne un résultat inférieur. Il est des deux tiers du SMIG du régime de 2 400 heures
+      par an dans le secteur public (loi n° 85-12, art. 39 ; déjà dans la rédaction de 1981 de la loi
+      n° 59-18) et, pour les pensions de vieillesse et d''invalidité, dans le régime des salariés non
+      agricoles ; depuis 1982, la moitié du SMIG s''applique dans ce régime aux retraites anticipées des
+      tirets a) et b) de l''article 15 bis et aux pensions proportionnelles (décret n° 82-1030, art. 5).
+      Le régime agricole amélioré le fixe à la moitié du SMAG rapporté à 300 jours.
+
+      '
+    synonymes:
+    - Pension minimum garantie
+    - Minimum garanti
+- id: pension-proportionnelle
+  acronyme: null
+  statut: valide
+  references:
+  - decret74-499
+  - decret2007-2148
+  voir_aussi:
+  - allocation-de-vieillesse
+  - pension-minimale-garantie
+  - stage-cotisation
+  - pension-proportionnelle-1959
+  fr:
+    terme: Pension proportionnelle
+    definition: 'Pension servie, dans le régime des salariés non agricoles, à l''assuré qui atteint l''âge
+      requis sans remplir la condition de stage mais compte au moins 60 mois de cotisations. Instituée
+      par le décret n° 82-1030 en remplacement de l''allocation de vieillesse en capital, elle est calculée
+      sur la base de la pension à laquelle l''assuré aurait eu droit s''il avait accompli le stage, au
+      prorata des mois cotisés. Son minimum est la moitié du SMIG, et elle est réversible.
+
+      '
+    synonymes: []
+- id: pension-proportionnelle-1959
+  acronyme: null
+  statut: valide
+  references:
+  - loi73-71
+  - loi79-66-lf1980
+  voir_aussi:
+  - pension-anciennete
+  - emoluments-de-base
+  - pension-proportionnelle
+  - pensions-civiles-militaires
+  fr:
+    terme: Pension proportionnelle (loi n° 59-18)
+    definition: 'Pension que la loi n° 59-18, dans sa rédaction initiale, ouvre à l''agent public, hors
+      de la pension d''ancienneté, dans des cas qu''elle énumère (art. 9 § II) : sans condition d''âge
+      ni de durée en cas d''invalidité ; sans condition de durée pour l''agent qui atteint la limite d''âge
+      de son emploi, ou soixante ans, sans droit à la pension d''ancienneté ; après quinze ans de services
+      en cas de licenciement pour suppression d''emplois ou pour insuffisance professionnelle, et pour
+      les femmes mères de trois enfants vivants de moins de seize ans ; à cinquante ans et après vingt
+      ans de services, sur demande ou d''office, dans la limite d''un nombre de pensions fixé chaque année
+      par la loi de finances. Elle est calculée comme la pension d''ancienneté, à 2 % des émoluments de
+      base par annuité liquidable (art. 22). La loi n° 73-71 regroupe ensuite ces cas sous une même condition
+      de quinze ans, et la loi de finances pour 1980 ne mentionne plus le contingent. Elle ne se confond
+      pas avec la pension proportionnelle du régime des salariés non agricoles, instituée par le décret
+      n° 82-1030.
+
+      '
+    synonymes: []
+- id: pensions-civiles-militaires
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi85-12
+  - loi2019-37
+  voir_aussi:
+  - cnrps
+  - regime-statutaire-autonome
+  - solde-militaire
+  - cotisations-sociales
+  fr:
+    terme: Pensions civiles et militaires
+    definition: 'Régime de retraite commun aux agents civils et militaires du secteur public, géré par
+      la Caisse nationale de retraite et de prévoyance sociale (CNRPS) : il n''existe pas de caisse militaire
+      distincte. Ce régime est fixé par la loi n°85-12 du 5 mars 1985 portant régime des pensions civiles
+      et militaires de retraite et des survivants dans le secteur public, modifiée notamment par la loi
+      n°2019-37. Au sein de ce régime commun, le volet militaire connaît des paramètres dérogatoires (durées
+      de services et âges de jouissance différenciés selon le grade).
+
+      '
+    synonymes: []
+- id: pension-temporaire-orphelin
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi2007-43
+  - decret74-499
+  - decret81-188
+  - decret97-1927
+  - loi81-6
+  voir_aussi:
+  - pension-de-reversion
+  fr:
+    terme: Pension temporaire d'orphelin
+    definition: 'Pension servie à l''orphelin de l''assuré décédé jusqu''à un âge limite. Dans le secteur
+      public, elle est de 10 % de la pension de retraite par orphelin jusqu''à 21 ans, sans condition
+      d''âge en cas de maladie incurable ou d''invalidité permanente ; la loi n° 2007-43 la prolonge jusqu''à
+      25 ans pour les études supérieures sans bourse et l''ouvre sans condition d''âge à la fille sans
+      ressources (loi n° 85-12, art. 45-47). Dans le régime des salariés non agricoles, elle est collective
+      et fixée à 30 % depuis le décret n° 81-188 ; dans le régime des salariés agricoles, elle est de
+      20 %, ou de 30 % pour l''orphelin de père et de mère (loi n° 81-6, art. 64-65).
+
+      '
+    synonymes:
+    - Pension d'orphelin
+- id: perequation
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi2001-123-lf2002
+  - loi2007-43
+  - cnrps-manuel-liquidation-2013
+  voir_aussi:
+  - elements-permanents-remuneration
+  - revalorisation-pensions
+  - pensions-civiles-militaires
+  fr:
+    terme: Péréquation des pensions
+    definition: 'Mécanisme de revalorisation des pensions du secteur public : la pension est réajustée
+      lors de toute augmentation de l''un des éléments permanents de la rémunération du grade ou de la
+      fonction sur la base desquels elle a été liquidée, ainsi que lors de l''institution d''une indemnité
+      permanente attachée à ce grade ou à cette fonction (loi n° 85-12, art. 37). Depuis le 1^er^ janvier
+      2002, la péréquation donne lieu à contribution : la loi de finances pour 2002 (art. 86) rend la
+      contribution du retraité due pendant toute la période de service de la pension et de ses accessoires,
+      et celle de l''employeur sur une période de 36 mois ; la loi n° 2007-43 reformule la règle, en mettant
+      à la charge du retraité la totalité des contributions, à l''exception de la quote-part de l''employeur
+      pendant 36 mois. Elle se distingue de la révision de la pension, qui est une reliquidation (art.
+      54), et de la revalorisation par référence au salaire minimum du secteur privé.
+
+      '
+    synonymes:
+    - Péréquation
+- id: regime-artistes
+  acronyme: null
+  statut: valide
+  references:
+  - decret2003-894
+  - loi2007-43
+  voir_aussi:
+  - cnss
+  - rtns
+  fr:
+    terme: Régime des artistes, créateurs et intellectuels
+    definition: 'Régime de sécurité sociale des artistes, créateurs et intellectuels, créé par la loi
+      n° 2002-104 du 30 décembre 2002, exécutoire le 5 janvier 2003, et géré par la CNSS ; il comprend
+      notamment les pensions de vieillesse, d''invalidité et de survivants (art. 1). Le décret n° 2003-894
+      du 21 avril 2003, exécutoire le 5 mai 2003, en fixe les modalités d''application.
+
+      '
+    synonymes: []
+- id: regime-bas-revenus
+  acronyme: null
+  statut: valide
+  references:
+  - decret2002-916
+  - decret2019-379
+  voir_aussi:
+  - cnss
+  - rsna
+  - rsa
+  fr:
+    terme: Régime des travailleurs à faibles revenus
+    definition: 'Régime de sécurité sociale institué par la loi n° 2002-32 du 12 mars 2002, exécutoire
+      le 21 mars 2002, pour certaines catégories de travailleurs des secteurs agricole et non agricole
+      : les employés de maison ; les personnes employées par l''État, les collectivités locales et les
+      établissements publics administratifs qui ne sont couvertes par aucun autre régime ; les petits
+      pêcheurs et petits armateurs ; les agriculteurs exploitant au plus cinq hectares en sec ou un hectare
+      en irrigué ; les artisans travaillant à la pièce (art. 1). La loi ne lui donne pas de nom abrégé.
+      La pension de vieillesse y est ouverte à 65 ans après 120 mois de cotisations ; son montant minimum
+      est de 30 % du salaire minimum garanti du secteur, majoré, par trimestre supplémentaire, de 0,5
+      % du salaire ayant servi au calcul des cotisations — les deux tiers de ce salaire minimum —, dans
+      la limite de 80 % de ce salaire (art. 7, 13 et 14). Le décret n° 2002-916 du 22 avril 2002, exécutoire
+      le 7 mai 2002, en fixe les modalités d''application ; le décret gouvernemental n° 2019-379 du 22
+      avril 2019, exécutoire le 4 mai 2019, l''étend aux femmes récoltant les huîtres et aux ouvriers
+      saisonniers et mobiles du milieu rural travaillant dans le secteur agricole, y compris la femme
+      employée dans ce secteur.
+
+      '
+    synonymes:
+    - Régime des bas revenus
+- id: regime-complementaire
+  acronyme: null
+  statut: valide
+  references:
+  - arrete-1997-01-27-retraite-complementaire
+  - decret94-1477
+  voir_aussi:
+  - salaire-differentiel
+  - rsna
+  - cavis
+  - regime-conventionnel-retraite
+  fr:
+    terme: Régime complémentaire
+    definition: 'Régime facultatif de pension de vieillesse, d''invalidité et de survivants du secteur
+      privé, organisé par un règlement publié par arrêté du ministre des affaires sociales du 18 novembre
+      1978, applicable à compter du 1^er^ janvier 1974 (art. 2). Les employeurs y adhèrent par contrat
+      auprès de la CAVIS (règlement, art. 3-4), dont les régimes ont été transférés à la CNSS en 1994.
+      Il porte sur la fraction du salaire qui excède la limite de calcul des prestations du régime légal,
+      c''est-à-dire sur le salaire différentiel (règlement, art. 1 et 6). C''est un régime par points
+      : chaque période de cotisation acquiert des points égaux à la cotisation contractuelle divisée par
+      le salaire de référence de la période, et la pension est le nombre de points multiplié par la valeur
+      du point (règlement, art. 10 et 17). L''arrêté du 27 janvier 1997, exécutoire le 16 février 1997,
+      ouvre la pension de réversion au conjoint survivant et ne suspend plus la pension qu''en cas de
+      remariage avant 55 ans.
+
+      '
+    synonymes:
+    - Régime complémentaire de pension de vieillesse, d'invalidité et de survivants
+- id: regime-conventionnel-retraite
+  acronyme: null
+  statut: valide
+  references:
+  - loi60-30
+  - loi60-33
+  - decret76-981
+  - decret94-1477
+  voir_aussi:
+  - cavis
+  - rsna
+  - cnss
+  fr:
+    terme: Régime conventionnel de retraite
+    definition: 'Dans le secteur privé, régime de pensions de vieillesse, d''invalidité ou de survie institué
+      par convention hors du régime légal, notamment sous la forme d''un contrat groupe souscrit par des
+      employeurs. La loi n° 60-30 permet à la CNSS d''en gérer selon des conventions particulières (art.
+      5) et oblige les organismes qui couvrent la vieillesse à déclarer leurs régimes (art. 119) ; la
+      loi n° 60-33 renvoie à un décret le soin de dire s''ils subsistent hors du régime général ou fusionnent
+      avec lui (art. 5). À titre provisoire, le décret n° 74-499 maintient ceux qui sont gérés en contrat
+      groupe et dont les avantages sont au moins équivalents à ceux du régime légal, et ouvre aux employeurs
+      et aux salariés un droit d''option de trois mois pour y rester, avec dispense de la cotisation légale
+      (art. 59-62). Le décret n° 76-981 réalise la fusion : les régimes qui font double emploi avec le
+      régime légal sont transférés à la CAVIS, la fraction qui l''excède y devenant régime complémentaire,
+      et les droits acquis sont maintenus (art. 1 et 25) ; le décret n° 94-1477 les transfère à la CNSS
+      (art. 2). Ne se confond pas avec le régime conventionnel public de rémunération des entreprises
+      publiques.
+
+      '
+    synonymes: []
+- id: regime-travailleuses-agricoles
+  acronyme: null
+  statut: valide
+  references: []
+  voir_aussi:
+  - cnss
+  - rsa
+  - regime-bas-revenus
+  fr:
+    terme: Régime de sécurité sociale des travailleuses agricoles
+    definition: 'Régime spécifique de sécurité sociale des travailleuses agricoles, institué par le décret-loi
+      n° 2024-4 du 22 octobre 2024, relatif au régime de protection sociale des travailleuses agricoles,
+      exécutoire le 24 octobre 2024, et géré par la CNSS ; il comporte les prestations de l''assurance
+      maladie et les pensions de vieillesse, d''invalidité et de survivants (art. 1, 17 et 18). Il couvre
+      la travailleuse agricole non salariée, à titre principal et pour son propre compte, et la salariée
+      qui travaille au moins 15 jours par mois, en moyenne au moins 45 jours par trimestre ou 180 jours
+      par an, sauf si son employeur est affilié à un régime légal couvrant les mêmes risques pour tous
+      ses employés (art. 17). L''État prend en charge, pendant les trois premières années d''activité,
+      les cotisations de la non-salariée et la quote-part de la salariée (art. 20 et 23). La pension de
+      vieillesse est ouverte à 65 ans, ou dès 60 ans, après 120 mois de cotisations effectives et validées
+      (art. 26-27) ; ses taux et ses modalités sont renvoyés à un décret (art. 33).
+
+      '
+    synonymes:
+    - Régime spécifique de sécurité sociale des travailleuses agricoles
+- id: rente-compensatrice
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi95-56
+  voir_aussi:
+  - rente-viagere-invalidite
+  - rente-accident-travail
+  - accident-du-travail
+  fr:
+    terme: Rente compensatrice
+    definition: 'Rente servie par la CNRPS, à la charge de l''employeur, aux agents publics victimes d''un
+      accident du travail ou d''une maladie professionnelle, au titre de la loi n° 95-56 du 28 juin 1995,
+      dont les militaires et les agents des forces de sécurité intérieure sont exclus (art. 2). Selon
+      le manuel de liquidation de la caisse (2013), elle est servie depuis janvier 1996 avec une formule
+      et des bornes identiques à celles de la rente viagère d''invalidité.
+
+      '
+    synonymes: []
+- id: rente-viagere-invalidite
+  acronyme: null
+  statut: valide
+  references:
+  - loi59-18
+  - decretloi70-1
+  - loi85-12
+  - cnrps-manuel-liquidation-2013
+  voir_aussi:
+  - rente-compensatrice
+  - bonification
+  - pension-de-reversion
+  - emoluments-globaux-indiciaires
+  fr:
+    terme: Rente viagère d'invalidité
+    definition: 'Rente qui s''ajoute à la pension de l''agent public admis à la retraite pour invalidité.
+      L''invalidité des agents publics reste régie par la loi n° 59-18, maintenue sur ce point par l''article
+      76 de la loi n° 85-12 ; dans la rédaction de l''article 26 § II issue de la loi n° 81-70, le montant
+      de la rente est égal au produit de la rémunération soumise à retenue pour pension par le taux de
+      l''invalidité. L''article 26 § III de la loi n° 59-18 plafonne le total de la rente et de la pension
+      cumulable : aux émoluments de base de l''article 21 dans la rédaction de 1959, aux émoluments globaux
+      indiciaires visés à l''article 21 dans la rédaction issue du décret-loi n° 70-1. Le manuel de liquidation
+      de la CNRPS (2013) calcule la rente, lui, sur la pension de retraite, et plafonne le total de la
+      pension et de la rente à 100 % de la rémunération de base.
+
+      '
+    synonymes:
+    - Rente viagère pour invalidité
+- id: retraite-anticipee-volontaire
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi85-12
+  - loi2009-39
+  voir_aussi:
+  - jouissance-differee
+  - pensions-civiles-militaires
+  fr:
+    terme: Retraite anticipée volontaire
+    definition: 'Système de départ anticipé des agents publics institué, hors de la loi n° 85-12, par
+      la loi n° 87-7 du 6 mars 1987. Il est distinct du droit général au départ anticipé de l''article
+      30 de la loi n° 85-12 et de la mise à la retraite avant l''âge légal instituée par la loi n° 2009-39
+      du 8 juillet 2009. L''article 7 de la loi n° 2019-37 laisse régis par les textes en vigueur à leur
+      date, pour l''âge légal, les programmes de mise à la retraite avant l''âge légal et de départ volontaire
+      dont l''exécution a commencé avant son entrée en vigueur ; il ne nomme aucune de ces lois.
+
+      '
+    synonymes: []
+- id: revalorisation-pensions
+  acronyme: null
+  statut: valide
+  references:
+  - decret74-499
+  - decret2001-779
+  - loi81-6
+  - loi89-73
+  voir_aussi:
+  - perequation
+  - smig
+  - smag
+  fr:
+    terme: Revalorisation des pensions
+    definition: 'Ajustement du montant des pensions liquidées du secteur privé par référence au salaire
+      minimum. Dans le régime des salariés non agricoles, la révision discrétionnaire de 1974 (décret
+      n° 74-499, art. 53) devient automatique à chaque augmentation du SMIG, avec effet au 1^er^ mai 1980,
+      sous la forme d''une somme égale à la hausse du SMIG horaire rapportée à 200 heures par mois et
+      affectée du taux de la pension (décret n° 81-187), règle appliquée jusqu''au 31 décembre 2000 ;
+      depuis le 1^er^ janvier 2001, la majoration est un taux : la pension est augmentée du taux de variation
+      du SMIG horaire rapporté à 48 heures par semaine, soit le SMIG du régime de 48 heures (décret n°
+      2001-779). Les régimes agricoles la rattachent au SMAG (loi n° 81-6, art. 80). Son équivalent dans
+      le secteur public est la péréquation.
+
+      '
+    synonymes:
+    - Revalorisation
+- id: revenu-forfaitaire
+  acronyme: null
+  statut: valide
+  references:
+  - decret82-1359
+  - decret89-107
+  - decret77-546
+  - loi89-73
+  voir_aussi:
+  - classe-de-revenus
+  - rtns
+  - smig
+  - smag
+  fr:
+    terme: Revenu forfaitaire
+    definition: 'Revenu conventionnel, et non constaté, sur lequel reposent les cotisations, et par suite
+      la pension, des assurés dont le revenu réel n''est pas déclaré. Dans le régime des travailleurs
+      non salariés, c''est le revenu de la classe de revenus choisie par l''assuré : la pension de 1982
+      se calcule sur la moyenne pondérée des revenus forfaitaires de la carrière (décret n° 82-1359, art.
+      19), et, depuis 1995, les classes sont des multiples du SMIG ou du SMAG (décret n° 95-1166, art.
+      7). Les travailleurs tunisiens à l''étranger cotisent de même sur le revenu forfaitaire de leur
+      classe (décret n° 89-107, art. 7). Pour les pêcheurs à la part embarqués sur des bateaux de moins
+      de 30 tonneaux, les pêcheurs indépendants et les petits armateurs, l''assiette était égale au SMIG
+      mensuel affecté d''un coefficient de 1 à 3 selon la fonction à bord (décret n° 77-546, art. 3),
+      de 1977 à leur passage au régime agricole amélioré au 1^er^ octobre 1989 (loi n° 89-73).
+
+      '
+    synonymes: []
+- id: rsa
+  acronyme: RSA
+  statut: valide
+  references:
+  - loi96-66
+  - loi97-61
+  - loi2007-43
+  voir_aussi:
+  - rsaa
+  - smag
+  - cnss
+  fr:
+    terme: Régime des salariés agricoles
+    definition: 'Régime de sécurité sociale des salariés agricoles, organisé par les titres I et II de
+      la loi n° 81-6 du 12 février 1981, en vigueur au 1^er^ janvier 1981, et géré par la CNSS. Sa pension
+      repose sur un salaire de référence forfaitaire, multiple du SMAG, et elle est révisée à chaque paiement
+      proportionnellement à la variation du SMAG. En 1981, la pension de survivant va à la veuve et au
+      veuf invalide (art. 60) ; la loi n° 96-66, exécutoire le 4 août 1996, l''ouvre au conjoint survivant,
+      et la loi n° 97-61 réécrit les droits des orphelins avec effet au 1^er^ mai 1997 ; la loi n° 2007-43,
+      exécutoire le 2 juillet 2007, révise ceux de la fille.
+
+      '
+    synonymes: []
+- id: rsaa
+  acronyme: RSAA
+  statut: provisoire
+  references:
+  - loi81-6
+  voir_aussi:
+  - rsa
+  - smag
+  - limite-calcul-prestations
+  fr:
+    terme: Régime agricole amélioré
+    definition: 'Régime ajouté à la loi n° 81-6 sous la forme d''un titre III par la loi n° 89-73 du 2
+      septembre 1989, en vigueur au 1^er^ octobre 1989. Il s''applique aux coopérateurs salariés des sociétés
+      et coopératives agricoles, aux salariés des exploitants employant au moins trente salariés permanents
+      et à certains pêcheurs et petits armateurs. Il renvoie aux règles du régime des salariés agricoles
+      dans la mesure où il n''y déroge pas, mais retient des salaires réels, bornés à six fois le SMAG,
+      et fixe une pension minimale égale à la moitié du SMAG rapporté à 300 jours.
+
+      '
+    synonymes:
+    - Régime des salariés agricoles amélioré
+- id: rsna
+  acronyme: RSNA
+  statut: valide
+  references:
+  - decret74-499
+  - loi60-33
+  voir_aussi:
+  - cnss
+  - rsa
+  - rtns
+  - rtte
+  fr:
+    terme: Régime des salariés non agricoles
+    definition: 'Régime de sécurité sociale des salariés du secteur privé non agricole, institué par la
+      loi n° 60-30 du 14 décembre 1960 et géré par la CNSS. L''article 34 de cette loi en fixe le champ
+      par énumération : salariés des établissements industriels et commerciaux, des professions libérales,
+      des coopératives, des sociétés civiles, des syndicats et des associations, personnels des transports,
+      salariés du commerce et du bâtiment. Sa branche des pensions de vieillesse, d''invalidité et de
+      survivants est régie par le décret n° 74-499 du 27 avril 1974, en vigueur au 1^er^ janvier 1974,
+      auquel renvoient les régimes des travailleurs non salariés et des Tunisiens à l''étranger.
+
+      '
+    synonymes: []
+- id: rtns
+  acronyme: RTNS
+  statut: valide
+  references:
+  - decret82-1359
+  - decret82-1360
+  - decret89-1611
+  - decret74-499
+  voir_aussi:
+  - rsna
+  - rtte
+  - cnss
+  - classe-de-revenus
+  fr:
+    terme: Régime des travailleurs non salariés
+    definition: 'Régime de sécurité sociale des travailleurs non salariés des secteurs agricole et non
+      agricole, géré par la CNSS. Les non-salariés sont couverts depuis le 1^er^ juillet 1982 par deux
+      décrets du 21 octobre 1982 : le décret n° 82-1359, pour les travailleurs indépendants du secteur
+      non agricole, et le décret n° 82-1360, pour les exploitants et travailleurs indépendants de l''agriculture.
+      Le décret n° 95-1166 du 3 juillet 1995, exécutoire le 19 juillet 1995, les fusionne en un régime
+      unique et les abroge, en conservant leurs affiliés et en transférant leurs réserves (art. 34-39).
+      Le régime procède par extension : l''article premier de ce décret rend applicables aux non-salariés
+      des articles de la loi n° 60-30 et les articles du décret n° 74-499 relatifs à l''invalidité, aux
+      survivants et à la liquidation des pensions. Les cotisations et les pensions reposent sur un revenu
+      forfaitaire fixé par classes de revenus, dans le secteur non agricole depuis 1982 et dans les deux
+      secteurs depuis 1995.
+
+      '
+    synonymes: []
+- id: rtte
+  acronyme: RTTE
+  statut: valide
+  references:
+  - decret74-499
+  - decret82-1359
+  voir_aussi:
+  - rsna
+  - rtns
+  - cnss
+  - classe-de-revenus
+  fr:
+    terme: Régime des travailleurs tunisiens à l'étranger
+    definition: 'Régime de sécurité sociale des travailleurs tunisiens à l''étranger, salariés ou non,
+      qui ne sont pas couverts par une convention bilatérale, institué par le décret n° 89-107 du 10 janvier
+      1989, obligatoire le 19 janvier 1989. L''adhésion y est volontaire, mais couvre obligatoirement
+      les pensions en même temps que les assurances sociales. Il étend à ces travailleurs les articles
+      du décret n° 74-499 relatifs à l''invalidité, aux survivants et à la liquidation, et la gestion
+      des pensions en est déléguée à la Caisse d''assurance vieillesse, d''invalidité et de survivants
+      (CAVIS). Il fixe lui-même les règles de la pension de vieillesse, reprises du décret n° 82-1359
+      des non-salariés non agricoles, sur une assiette de classes de revenus exprimées en multiples du
+      SMIG.
+
+      '
+    synonymes: []
+- id: salaire-differentiel
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - limite-calcul-prestations
+  fr:
+    terme: Salaire différentiel
+    definition: 'Fraction du salaire qui excède la limite fixée par le régime légal pour le calcul des
+      prestations, et qui forme l''assiette du régime complémentaire de pension de vieillesse, d''invalidité
+      et de survivants organisé par l''arrêté du ministre des affaires sociales du 18 novembre 1978 (règlement,
+      art. 1 et 6). Il commence là où s''arrête la limite de six fois le SMIG et se déplace avec elle.
+
+      '
+    synonymes: []
+- id: salaire-moyen-reference
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret90-1455
+  - decret94-1429
+  - arrete-1994-11-17-bareme-actualisation
+  - loi81-6
+  - loi89-73
+  voir_aussi:
+  - limite-calcul-prestations
+  - taux-de-liquidation
+  - smag
+  fr:
+    terme: Salaire moyen de référence
+    definition: 'Assiette de la pension dans les régimes du secteur privé, calculée comme une moyenne
+      de salaires sur une période qui précède l''ouverture du droit. Dans le régime des salariés non agricoles,
+      il est établi, à compter du 1^er^ janvier 1974, sur les trois ou cinq dernières années, la période
+      la plus avantageuse étant retenue, et la moyenne porte sur 36 ou 60 mois (décret n° 74-499, art.
+      18-19). Le décret n° 90-1455 porte la période aux dix dernières années à compter du 23 septembre
+      1990, sans modifier l''article 19, qui maintient la moyenne sur 36 ou 60 mois ; il prévoit l''actualisation
+      des salaires selon un barème fixé par arrêté. Le décret n° 94-1429 abroge et remplace ces deux articles
+      : la période est de cinq, sept puis dix dernières années, et la moyenne porte sur 60, 84 puis 120
+      mois, à compter respectivement des 1^er^ juillet 1994, 1995 et 1996 ; le barème d''actualisation
+      est fixé chaque année par arrêté, le premier arrêté retrouvé datant du 17 novembre 1994. Le salaire
+      de référence est borné par la limite de calcul des prestations. Dans le régime des salariés agricoles,
+      il est forfaitaire : le SMAG rapporté à 300 jours, affecté du coefficient multiplicateur moyen ayant
+      servi de base au calcul des cotisations au cours des trois ou cinq dernières années précédant l''âge
+      d''ouverture du droit (loi n° 81-6, art. 50).
+
+      '
+    synonymes:
+    - Salaire de référence
+- id: securite-sociale-pecheurs
+  acronyme: null
+  statut: valide
+  references:
+  - decret80-103
+  - decret82-1028
+  - loi89-73
+  - loi2002-32
+  voir_aussi:
+  - rsna
+  - rsaa
+  - regime-bas-revenus
+  - revenu-forfaitaire
+  fr:
+    terme: Sécurité sociale des pêcheurs
+    definition: 'Extension aux pêcheurs, par le décret n° 77-546 du 15 juin 1977, obligatoire le 23 juin
+      1977, des régimes de sécurité sociale issus des lois n° 60-30 et 60-33 et du décret n° 74-499 :
+      elle vise les pêcheurs, les patrons pêcheurs même propriétaires de leur barque, les armateurs travaillant
+      sur un bateau de pêche dont ils assurent l''équipement, et les petits armateurs (art. 1). Ce n''est
+      pas un régime de pension distinct : la pension des pêcheurs est celle du régime des salariés non
+      agricoles. Sa particularité est l''assiette : pour les pêcheurs à la part embarqués sur des bateaux
+      de moins de 30 tonneaux, les pêcheurs indépendants et les petits armateurs, les cotisations reposent
+      sur un revenu forfaitaire égal au SMIG mensuel affecté d''un coefficient de 1 à 3 selon la fonction
+      à bord (art. 3) ; sur les bateaux de 30 tonneaux et plus, sur le salaire réel (art. 4). La loi n°
+      89-73 fait passer les premiers au régime agricole amélioré au 1^er^ octobre 1989 et, depuis la loi
+      n° 2002-32, les pêcheurs des bateaux de cinq tonneaux au plus relèvent du régime des travailleurs
+      à faibles revenus.
+
+      '
+    synonymes: []
+- id: smag
+  acronyme: SMAG
+  statut: valide
+  references: []
+  voir_aussi:
+  - smig
+  - rsa
+  - rsaa
+  fr:
+    terme: Salaire minimum agricole garanti
+    definition: 'Salaire minimum légal applicable aux salariés du secteur agricole, exprimé par journée
+      de travail. Il sert de référence aux régimes agricoles de sécurité sociale : le salaire de référence
+      du régime des salariés agricoles en est un multiple (loi n° 81-6, art. 18 et 50), et la pension
+      minimale, la limite de calcul et la revalorisation du régime agricole amélioré s''expriment par
+      rapport à lui.
+
+      '
+    synonymes:
+    - SMAG
+- id: solde-de-reforme
+  acronyme: null
+  statut: provisoire
+  references:
+  - cnrps-manuel-liquidation-2013
+  voir_aussi:
+  - pension-minimale-garantie
+  - solde-militaire
+  - pensions-civiles-militaires
+  fr:
+    terme: Solde de réforme
+    definition: 'Prestation propre au volet militaire du régime des pensions civiles et militaires, organisée
+      par les articles 69 à 71 de la loi n° 85-12, dont le montant ne peut jamais être inférieur à la
+      pension minimale garantie (art. 70). Selon le manuel de liquidation de la CNRPS (2013), le titulaire
+      d''une seule solde de réforme est exclu des indemnités à caractère familial et de l''indemnité de
+      revenu unique.
+
+      '
+    synonymes: []
+- id: stage-cotisation
+  acronyme: null
+  statut: valide
+  references:
+  - loi60-30
+  - decret95-1166
+  voir_aussi:
+  - indemnite-journaliere
+  - cotisations-sociales
+  - carence
+  fr:
+    terme: Stage de cotisation
+    definition: 'Durée minimale d''affiliation et de cotisation exigée avant qu''une prestation puisse
+      être servie. C''est le maillon qui distingue une prestation contributive d''une prestation d''assistance
+      : le droit s''achète par un passé de cotisations, non par un niveau de ressources.
+
+      '
+    synonymes: []
+- id: taux-de-liquidation
+  acronyme: null
+  statut: valide
+  references:
+  - decret74-499
+  - loi81-6
+  - loi2002-32
+  voir_aussi:
+  - annuite-liquidable
+  - bonification
+  - salaire-moyen-reference
+  - decote
+  fr:
+    terme: Taux de liquidation
+    definition: 'Pourcentage appliqué à la rémunération de liquidation ou au salaire de référence pour
+      obtenir le montant de la pension, acquis en fonction de la durée de services ou de cotisation et
+      borné par un plafond. Dans le secteur public, il s''acquiert par annuités jusqu''à 90 % (loi n°
+      85-12, art. 38) ; dans le régime des salariés non agricoles, il est de 40 % pour 120 mois de cotisations,
+      majoré de 2 % par année supplémentaire jusqu''à 80 % (décret n° 74-499, art. 17) ; le régime des
+      salariés agricoles applique le même barème exprimé en trimestres (loi n° 81-6, art. 49).
+
+      '
+    synonymes: []
+- id: travaux-penibles-insalubres
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret85-1177
+  - loi2019-37
+  - decret74-499
+  voir_aussi:
+  - bonification
+  - fonctions-astreignantes
+  - cadres-actifs
+  fr:
+    terme: Travaux pénibles et insalubres
+    definition: 'Tâches dont l''accomplissement ouvre un âge de mise à la retraite abaissé. Dans le secteur
+      public, les ouvriers qui les accomplissent, désignés par le décret n° 85-1177 du 24 septembre 1985
+      en dix-sept catégories, partent à 55 ans, puis à 57 ans depuis la loi n° 2019-37 (loi n° 85-12,
+      art. 27), et bénéficient d''une bonification de deux à cinq ans selon la durée des services (art.
+      32). Dans le régime des salariés non agricoles, les travaux pénibles ou insalubres dont les catégories
+      sont fixées par arrêté ouvrent la retraite à 55 ans, moyennant une majoration du stage (décret n°
+      74-499, art. 15-16).
+
+      '
+    synonymes:
+    - Tâches pénibles et insalubres
+- id: validation-des-services
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi95-105
+  - loi89-73
+  voir_aussi:
+  - coordination-des-regimes
+  - pensions-civiles-militaires
+  - rsaa
+  fr:
+    terme: Validation des services
+    definition: 'Prise en compte, pour le droit à pension et son calcul, de périodes qui n''ont pas donné
+      lieu à cotisation, moyennant le versement des contributions correspondantes. Dans le secteur public,
+      l''agent la demande par écrit dans un délai maximum d''un an à partir de l''âge légal ; les contributions,
+      à sa charge, sont assises sur la moyenne entre sa rémunération à la date d''adhésion et celle à
+      la date de la demande, et payables par tranches n''excédant pas 20 % de sa rémunération (loi n°
+      85-12, art. 14-21). La loi n° 95-105 du 14 décembre 1995 institue un système unique de validation
+      commun aux régimes légaux. Le régime agricole amélioré admet la validation des périodes d''emploi
+      agricole accomplies depuis le 1^er^ janvier 1981, moyennant cotisations arriérées.
+
+      '
+    synonymes:
+    - Validation

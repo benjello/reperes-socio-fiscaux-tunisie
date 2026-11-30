@@ -18,6 +18,9 @@ import pytest
 RACINE = Path(__file__).resolve().parents[1]
 PRECIS_FR = Path("/home/benjello/projets/precis-socio-fiscal-tunisie/precis/fr")
 FISC = PRECIS_FR / "fiscalite"
+RETR = PRECIS_FR / "retraites"
+# Dossiers de sections du précis dont ce dépôt reprend des tables (un volume par dossier).
+SECTIONS = [FISC, RETR]
 
 pytestmark = pytest.mark.skipif(
     not PRECIS_FR.is_dir(), reason="précis de référence absent localement"
@@ -31,9 +34,12 @@ def _csl(chemin: Path) -> dict[str, dict]:
 
 
 def _bibliographie_precis() -> dict[str, dict]:
-    """Bibliographie de référence : maître + section fiscalité (la section surcharge)."""
+    """Bibliographie de référence : maître + sections basculées (les sections surchargent)."""
     ref = _csl(PRECIS_FR / "references.json")
-    ref.update(_csl(FISC / "references.json"))
+    for section in SECTIONS:
+        rj = section / "references.json"
+        if rj.is_file():
+            ref.update(_csl(rj))
     return ref
 
 
@@ -52,11 +58,16 @@ def test_tables_bareme_recopiees_verbatim():
     """Les instantanés de barème sont octet pour octet ceux du précis."""
     tables = sorted((RACINE / "site" / "tables").glob("*.md"))
     assert tables, "aucun instantané de table"
-    ecarts = [
-        t.name for t in tables
-        if not (FISC / "tables" / t.name).is_file()
-        or (FISC / "tables" / t.name).read_bytes() != t.read_bytes()
-    ]
+
+    def identique(t: Path) -> bool:
+        """Vrai si la table est octet pour octet celle d'une des sections basculées."""
+        for section in SECTIONS:
+            src = section / "tables" / t.name
+            if src.is_file() and src.read_bytes() == t.read_bytes():
+                return True
+        return False
+
+    ecarts = [t.name for t in tables if not identique(t)]
     assert not ecarts, f"tables divergentes du précis : {ecarts}"
 
 

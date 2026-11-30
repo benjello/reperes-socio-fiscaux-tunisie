@@ -17,5 +17,5 @@ site/_site/
 .quarto/
 **/.quarto/
 
-# figures générées au rendu
-site/figures/
+# images de figures générées au rendu (les modules .py de site/figures/ sont, eux, du source suivi)
+site/_fig/

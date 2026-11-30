@@ -1,21 +1,67 @@
-# Présentation {.unnumbered}
+# Présentation
 
-Ces **repères socio-fiscaux de la Tunisie** reprennent, sur le cœur réutilisable
-[`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal), la matière du précis
-socio-fiscal tunisien. Ce volume en porte un premier chapitre : l'**impôt sur le revenu des
-personnes physiques** (IRPP), de l'héritage cédulaire et de la contribution personnelle d'État à
-l'impôt synthétique institué en 1990 et à ses barèmes successifs.
+Ce précis présente les impôts en Tunisie, principalement depuis l'indépendance (1956), après un rappel des antécédents beylicaux et coloniaux dont le système fiscal a hérité.
 
-## Périmètre {.unnumbered}
+## La carte des impôts
 
-Le barème progressif est **lu dans la loi** — code de l'IRPP et de l'IS, lois de finances — et sa
-chronologie (continuités et ruptures) est engendrée depuis un dispositif daté
-(`dispositifs/irpp.yml`, `socle.dispositif`). Les valeurs de barème affichées sont celles des textes,
-datées en **années de revenus** selon la convention du législateur tunisien.
+Les sept impôts de ce livre relèvent de deux familles, l'[imposition directe](#g-impots-directs) et l'[imposition indirecte](#g-impots-indirects). Sghaïer Zakraoui les distingue par la matière qu'elles frappent : l'impôt direct atteint, avec une certaine périodicité, une matière stable ou régulièrement renouvelée — un revenu, un bénéfice — ; l'impôt indirect frappe des opérations, à l'occasion de la production, de l'échange ou de la consommation d'un bien [@zakraoui-ena-droit-fiscal, p. 14-16]. Le droit budgétaire tunisien a longtemps repris ce partage sans le définir. La loi organique du budget de 1967 rangeait, parmi les recettes ordinaires de l'État, des « impôts directs » et des « impôts indirects » [@loi-67-53-lob, art. 7] ; à partir de 1996, elle les nommait « impôts directs ordinaires » et « impôts et taxes indirects ordinaires » [@loi-org-96-103-lob, art. 7 nouveau]. Les tableaux des recettes de l'État annexés aux lois de finances plaçaient d'un côté l'impôt sur le revenu et l'impôt sur les sociétés, de l'autre les droits de douane, la taxe sur la valeur ajoutée, les droits de consommation, les droits d'enregistrement et le timbre [@lf-2014, tableau A]. La loi organique du budget de 2019 ne classe plus les recettes que comme recettes fiscales, recettes non fiscales et dons [@loi-org-2019-15-lob, art. 14], et les tableaux des lois de finances suivantes ventilent les recettes fiscales par assiette — revenus et bénéfices, mutations, biens et services, commerce extérieur [@lf-2021, tableau A]. La série des recettes fiscales publiée par le ministère des Finances conserve en revanche le partage entre impôts directs et impôts indirects [@minfin-recettes-fiscales].
 
-::: {.callout-note title="Comment c'est construit"}
-Le site est produit par les commandes du socle (`socle-volume`, `socle-rendre`) et ses modules
-(`socle.bareme`, `socle.dispositif`, `socle.glossaire`, `socle.references`). Les tableaux de barème
-sont des **instantanés versionnés** repris du précis ; les figures de taux marginal et moyen sont
-tracées par le socle à partir des barèmes légaux.
-:::
+Le livre suit ce partage : l'imposition directe d'abord, avec l'impôt sur le revenu des personnes physiques (@sec-irpp), l'impôt sur les sociétés (@sec-impot-societes) et l'impôt sur la fortune (@sec-impot-fortune), puis l'imposition indirecte, avec la taxe sur la valeur ajoutée (@sec-tva), les droits de consommation (@sec-droits-consommation) et les droits de douane (@sec-dd). Un chapitre réunit les deux impôts dus quand un immeuble change de mains — les droits d'enregistrement sur l'acte et l'impôt sur le revenu dû sur la plus-value — avec leurs antécédents fonciers (@sec-pi). Un autre présente les droits d'enregistrement dus sur les autres actes — sociétés, marchés, fonds de commerce, baux — et le droit de timbre, réunis en 1993 dans un même code, avec la taxe unique sur les assurances que ce code porte depuis 1997 (@sec-te). Deux chapitres présentent des prélèvements qui s'ajoutent aux impôts ou s'en distinguent par leur destination : les contributions conjoncturelles, assises certaines années sur l'impôt direct et versées au budget de l'État (@sec-contributions-conjoncturelles), et les taxes dont le produit va à un fonds spécial du Trésor, au premier rang desquelles la taxe au profit du fonds de développement de la compétitivité (@sec-taxes-fonds-speciaux). Quatre de ces impôts ont en commun d'avoir été refondus à la fin des années 1980, en deux temps : l'imposition indirecte en 1988, l'imposition directe en 1989. Les droits d'enregistrement et de timbre le sont en 1993, par un code qui remplace deux décrets du protectorat. Le tarif national des droits de douane date de 1959, et le tarif en vigueur, à l'importation seule, de 1990. Le plus récent est l'impôt sur la fortune immobilière, institué en 2023, est devenu en 2026 un impôt sur la fortune ; il frappe chaque année un patrimoine, et non un revenu ou une opération. Deux chapitres transversaux traitent de ce qui déroge à ces impôts : les régimes d'incitation à l'investissement, suivis un par un de 1969 à 2026 avec les sommes que le budget verse à leur titre (@sec-regimes-incitation), puis les [dépenses fiscales](#g-depense-fiscale), mesure d'ensemble du ministère des Finances, tous impôts confondus (@sec-depenses-fiscales).
+
+: Les sept impôts traités dans ce livre, et leurs textes fondateurs {#tbl-fisc-carte}
+
+| Catégorie | Impôt | Texte fondateur | Application |
+|---|---|---|---|
+| Imposition directe | [impôt sur le revenu des personnes physiques](#g-irpp) | loi n° 89-114 du 30 décembre 1989, portant promulgation du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés | revenus réalisés à compter du 1^er^ janvier 1990 |
+| | [impôt sur les sociétés](#g-impot-societes) | même loi, même code | bénéfices réalisés à compter du 1^er^ janvier 1990 |
+| | [impôt sur la fortune](#g-impot-fortune) | décret-loi n° 2022-79 du 22 décembre 2022, portant loi de finances pour l'année 2023, art. 23 (impôt sur la fortune immobilière), abrogé et remplacé par la loi n° 2025-17 du 12 décembre 2025, portant loi de finances pour l'année 2026, art. 88 | exigible au 1^er^ janvier de chaque année à compter de 2023 ; sous sa forme actuelle, à compter du 1^er^ janvier 2026 |
+| Imposition indirecte | [taxe sur la valeur ajoutée](#g-tva) | loi n° 88-61 du 2 juin 1988, portant promulgation du code de la taxe sur la valeur ajoutée | à compter du 1^er^ juillet 1988, par décret ; le commerce de gros n'y entre qu'en 1989, le commerce de détail en 1996 |
+| | [droit de consommation](#g-droit-de-consommation) | loi n° 88-62 du 2 juin 1988, portant refonte de la réglementation relative aux droits de consommation | à compter du 1^er^ juillet 1988, par le même décret, d'un seul coup |
+| | [droits d'enregistrement](#g-droits-enregistrement) et [droit de timbre](#g-droit-timbre) | loi n° 93-53 du 17 mai 1993, portant promulgation du code des droits d'enregistrement et de timbre | jugements, actes, contrats et mutations établis ou intervenus à compter du 17 mai 1993 |
+| | [droits de douane](#g-droits-de-douane) | loi n° 59-95 du 20 août 1959, portant mise en vigueur d'un nouveau tarif des douanes à l'importation et à l'exportation ; tarif en vigueur : loi n° 89-113 du 30 décembre 1989, relative à l'application d'un nouveau tarif des droits de douanes à l'importation, modifiée | à compter du 1^er^ octobre 1959 ; le tarif en vigueur, à compter du 1^er^ janvier 1990 |
+
+Sources : @loi-irpp-is-1989 ; @code-irpp-is-1990 ; @lf-2023, art. 23 et 76 ; @lf-2026, art. 88 et 110 ; @loi-88-61-tva ; @loi-88-62-droit-consommation ; @decret-88-1109-calendrier-tva, art. 1 et 2 ; @decret-89-1222-calendrier-tva-gros, art. 1 ; @lf-1996, art. 43 et 46 ; @loi-93-53-cdet, art. 2 ; @loi-59-95-tarif-douanes, art. 2 ; @loi-89-113-tarif-douanes, art. 2.
+
+L'impôt sur le revenu et l'impôt sur les sociétés partagent un même code, et la frontière entre eux est l'objet d'une section du chapitre consacré à l'impôt sur les sociétés ; les textes qui instituent l'impôt sur la fortune ne l'inscrivent, eux, dans aucun code. Les deux impôts indirects sont nés le même jour, dans le même fascicule du *Journal officiel*, et se cumulent : le droit de consommation entre dans l'assiette de la taxe sur la valeur ajoutée, la réciproque étant exclue (@tbl-dc-cascade) [@loi-88-62-droit-consommation, art. 4 ; @dgi-nc-29-2007]. Chaque chapitre part de ce qui précédait l'impôt, et se clôt sur ce qu'il rapporte, ou, pour l'impôt sur la fortune, sur ce qu'on en sait (@sec-fortune-rendement). Le chapitre des régimes d'incitation suit le même plan — mise en place, grandes réformes, état du droit — et donne à part les études extérieures sur leur coût (@sec-df-etudes) ; celui des dépenses fiscales dit comment le ministère des Finances mesure les dérogations (@sec-df-rapport), ce qu'elles coûtent et ceux qui en bénéficient (@sec-df-cout).
+
+## Ce que pèse chaque impôt
+
+Avant d'entrer dans chaque impôt, une vue d'ensemble situe ce que chacun pèse et comment ces poids se sont déplacés.
+
+```{python}
+#| label: fig-recettes-composition
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import irpp as fig_irpp
+import figtools
+figtools.figure_tabs(
+    fig_irpp.fig_composition(), fig_irpp.table_composition(), "recettes-fiscales-composition",
+    slug="fig_recettes_composition",
+    caption="Composition des recettes fiscales de l'État, 1986-2025",
+    note_lecture=(
+        "Chaque bande donne la part d'un impôt dans le total des recettes fiscales, et "
+        "l'ensemble fait 100 % chaque année. Les **droits de douanes**, en rouge, redevance de "
+        "prestations douanières comprise, sont le poste à lire en premier : ils fondent de près d'un quart du prélèvement au début "
+        "des années 1990 à environ un vingtième aujourd'hui. La bande grise « autres impôts "
+        "indirects » regroupe les fonds spéciaux du trésor, les fonds de concours et un "
+        "reliquat : c'est la distinction du classeur du ministère, conservée telle quelle "
+        "plutôt qu'une ventilation inventée. La sous-ligne des fonds spéciaux est donnée "
+        "à part, de 1991 à 2025 (@sec-fst-serie) ; les contributions conjoncturelles n'ont "
+        "pas de ligne propre et se fondent dans les impôts directs (@sec-ccj-longue-periode)."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+Le mouvement d'ensemble tient en deux mouvements inverses. Les **droits de douanes**, redevance de prestations douanières comprise, passent de 22,9 % des recettes fiscales en 1990 à 5,1 % en 2025 (@fig-dd-parts) ; ce que les rapports extérieurs disent des causes de ce recul est exposé au chapitre des droits de douane (@sec-dd-etudes). L'**impôt sur le revenu** suit la trajectoire opposée, de 9,3 % à 28,9 %. La TVA, elle, reste remarquablement stable autour de 26 à 30 % sur toute la période : le prélèvement s'est déplacé de la frontière vers le revenu, non vers la consommation.
+
+L'**impôt sur les sociétés** trace une quatrième trajectoire, et elle ne ressemble à aucune des trois autres. Il pèse 9,7 % des recettes fiscales en 1986, descend à 6,8 % en 1988, puis remonte lentement jusqu'à 14,6 % en 2025 : ni l'effondrement des douanes, ni la montée continue de l'impôt sur le revenu, ni la stabilité de la TVA. Sa part a donc grossi de moitié en quarante ans, mais par une pente bien plus faible que celle de son jumeau sur les personnes physiques — alors que les deux impôts sont régis par un même code.
+
+Le rendement de cinq de ces impôts, pris isolément et sur toute la période, est donné à la fin de leur chapitre, à partir de la même série de recettes publiée par le ministère des Finances depuis 1986 : l'impôt sur le revenu (@fig-irpp-rendement), l'impôt sur les sociétés (@fig-impot-societes-rendement), la taxe sur la valeur ajoutée (@fig-tva-rendement), les droits de consommation (@fig-droits-consommation-rendement) et les droits de douane (@fig-dd-parts).
+
+## Ce que ce livre ne traite pas : les cotisations sociales
+
+Les cotisations sociales ne sont pas traitées ici. Le prélèvement qui finance la sécurité sociale — ses taux, ses assiettes, leur histoire, régime par régime — fait l'objet du [livre « Cotisations sociales »](../cotisations_sociales/index.html#sec-cot-perimetre), qui distingue la cotisation de l'impôt par sa contrepartie : elle ouvre des droits à l'assuré pour lequel elle est versée.
+
+La règle de partage a une exception, dans chaque sens. La [contribution sociale de solidarité](#g-css), bien qu'affectée au financement des régimes de sécurité sociale, est exposée dans ce livre, au chapitre de l'impôt sur le revenu, pour son assiette et son calcul : elle est assise sur la même assiette que lui et liquidée avec lui [@lf-2018, art. 53], et le livre des Cotisations sociales y renvoie. L'histoire de son taux et son affectation aux caisses sont exposées dans le livre [« Les caisses de sécurité sociale »](../caisses/_etat_caisses.html#sec-caisses-financeur). À l'inverse, les cotisations sociales n'apparaissent ici qu'en tant qu'elles réduisent l'assiette de l'impôt sur le revenu : les retenues obligatoires de sécurité sociale sont déduites du salaire avant les frais professionnels [@code-irpp-is-1990, art. 26], et les cotisations des travailleurs non salariés figurent parmi les charges déductibles du revenu global [@lf-2010, art. 44].
