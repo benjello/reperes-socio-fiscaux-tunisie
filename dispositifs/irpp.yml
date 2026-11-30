@@ -1,0 +1,76 @@
+# Dispositif « impôt sur le revenu des personnes physiques » (IRPP) de la Tunisie.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IRPP.
+# Dates = années de revenus (convention du législateur tunisien : « revenus réalisés à compter
+# du 1er janvier … »). statut : verifie | annonce | a_reconstituer.
+
+id: irpp
+titre: Impôt sur le revenu des personnes physiques
+etapes:
+  - periode: avant 1956 (Régence, protectorat)
+    nature: >
+      Fiscalité beylicale et coloniale : impôts affermés et contributions traditionnelles
+      (la mejba, capitation abolie après la révolte de 1864 puis réintroduite). Les impôts
+      directs modernes sur le revenu ne se développent qu'après la Seconde Guerre mondiale.
+      Textes et tarifs précis à reconstituer dans les Journaux officiels.
+    statut: a_reconstituer
+    textes:
+      - loi: Décret du 29 mars 1945 (impôt sur les traitements et salaires)
+      - loi: Décret organique du 23 décembre 1918 (taxe sur le revenu des valeurs mobilières)
+
+  - periode: revenus 1962-1989
+    nature: >
+      Système d'impôts cédulaires (un impôt par catégorie de revenu) surmonté d'un impôt
+      progressif sur le revenu global, la contribution personnelle d'État (CPE), issue du
+      décret du 31 mars 1932. Dernier tarif de la CPE : 18 tranches, taux marginal supérieur
+      de 68 % au-delà de 80 000 dinars (revenus 1986).
+    date_effet: "1986-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 62-73 du 31 décembre 1962 portant modification du décret organique du 31 mars 1932
+        article: art. 2
+        jo: JORT n° 64 des 28-31 décembre 1962, p. 1647
+        url: https://www.pist.tn/jort/1962/1962F/Jo06462.pdf
+      - loi: Loi n° 85-109 du 31 décembre 1985 portant loi de finances pour la gestion 1986
+        article: art. 8
+        jo: JORT n° 91 du 31 décembre 1985, p. 1731
+        url: https://www.pist.tn/jort/1985/1985F/Jo09185.pdf
+
+  - periode: revenus 1990
+    nature: >
+      Institution de l'IRPP, impôt synthétique sur le revenu net global, par le code de l'IRPP
+      et de l'IS. Barème de l'article 44 § I : 6 tranches, taux marginal supérieur de 35 %
+      au-delà de 50 000 dinars. Abrogation de la CPE et des impôts cédulaires.
+    date_effet: "1990-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP et de l'IS
+        article: art. 44 § I
+        jo: JORT n° 1 des 2-5 janvier 1990, p. 3-21 (art. 44 p. 9)
+        url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+
+  - periode: revenus 2017
+    nature: >
+      Refonte du barème : 5 tranches, relèvement du seuil d'entrée dans l'impôt à 5 000 dinars
+      et taux marginal supérieur de 35 % au-delà de 50 000 dinars.
+    date_effet: "2017-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017
+        article: art. 14-1
+        jo: JORT n° 105 du 27 décembre 2016, p. 3831
+        url: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
+
+  - periode: revenus 2025
+    nature: >
+      Nouveau barème à 8 tranches, taux marginal supérieur porté à 40 % au-delà de 70 000 dinars ;
+      réaménagement des tranches basses (taux de 15 % jusqu'à 10 000 dinars).
+    date_effet: "2025-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025
+        article: art. 36
+        jo: JORT n° 149 du 10 décembre 2024, p. 6429
+        url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf

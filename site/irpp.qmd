@@ -1,0 +1,274 @@
+# L'impôt sur le revenu des personnes physiques (IRPP) {#sec-irpp}
+
+```{python}
+#| echo: false
+#| output: false
+import sys; sys.path.insert(0, ".")
+from _helpers import table, tableau_onglets  # branchement socle : tables + figures
+```
+
+
+L'[impôt sur le revenu des personnes physiques](#g-irpp) est régi par le code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés, promulgué par la loi n° 89-114 du 30 décembre 1989 [@loi-irpp-is-1989] et applicable aux revenus réalisés à compter du 1^er^ janvier 1990. Le barème progressif de cet impôt figure au paragraphe I de son article 44.
+
+La section se lit en deux temps. Elle décrit d'abord l'état du droit **avant** l'IRPP — le système des impôts cédulaires surmontés de la contribution personnelle d'État, en vigueur jusqu'aux revenus de 1989 —, puis l'impôt synthétique institué par le code de 1989 et ses évolutions jusqu'aux revenus de 2026. Dans ce second temps, l'institution de 1989-1990 est présentée d'abord ; la mécanique générale du calcul est ensuite exposée et mise en formule, puis chacun de ses maillons fait l'objet d'un développement historique propre, avant un tableau qui reprend les réformes texte par texte.
+
+::: {.callout-note title="Deux conventions de lecture, retenues dans tout ce qui suit"}
+**1. Les barèmes sont datés en années de revenus.** C'est la convention du législateur lui-même, qui énonce ses barèmes sous la forme « applicable aux revenus réalisés à compter du 1^er^ janvier … » — formule que l'on trouve aussi bien dans l'article 3 de la loi n° 89-114 [@loi-irpp-is-1989, art. 3] que dans l'article 36 de la loi de finances pour 2025 [@lf-2025, art. 36]. Il faut donc distinguer soigneusement trois dates qui ne coïncident pas : l'année des revenus imposés, l'année de publication du texte au *Journal officiel de la République tunisienne* (JORT), et le millésime de la loi de finances. Ainsi le barème « 2025 » s'applique aux revenus de l'année 2025, déclarés et liquidés en 2026, mais il a été publié au JORT en décembre 2024 par la loi de finances portant le millésime 2025.
+
+**1 bis. Cette convention dit le droit, non la pratique.** La datation en années de revenus décrit le rattachement juridique d'un revenu à un exercice ; elle ne décrit pas le moment où l'impôt est effectivement acquitté. Or l'essentiel de l'imposition des personnes physiques est prélevé **à la source**, au fil des paiements, et la régularisation *a posteriori* par voie de déclaration annuelle reste peu fréquente pour les contribuables dont le salaire ou la pension constitue la seule source de revenu. Pour eux, la date qui commande n'est pas l'année de rattachement du revenu mais celle où le barème de retenue change, laquelle suit le **flux de paiement**. Le législateur emploie d'ailleurs les deux formulations : l'article 36 de la loi de finances pour 2025 vise « les revenus réalisés à compter du 1^er^ janvier 2025 » [@lf-2025, art. 36], quand son article 20 vise « les pensions **payées** à partir du 1^er^ janvier 2025 » [@lf-2025, art. 20]. Les séries de ce chapitre retiennent le rattachement juridique, parce que c'est lui qu'énoncent les textes ; le lecteur ne doit pas en conclure que la charge a été supportée exactement ces années-là.
+
+**2. Le décompte des tranches inclut la tranche à taux nul.** Sauf mention contraire, le nombre de tranches annoncé correspond à toutes les lignes du tableau légal, y compris celle qui est imposée à 0 %. Sous cette convention : 18 tranches pour le dernier barème de la contribution personnelle d'État (revenus 1986), 6 pour le barème d'origine de l'IRPP (revenus 1990 à 2016), 5 à compter des revenus 2017 et 8 à compter des revenus 2025.
+:::
+
+## Avant l'IRPP : impôts cédulaires et contribution personnelle d'État (jusqu'aux revenus de 1989)
+
+### L'héritage beylical et colonial (avant 1956)
+
+Sous la Régence, la fiscalité reposait sur des impôts affermés et des contributions traditionnelles (la mejba, capitation abolie après la révolte de 1864, puis réintroduite sous d'autres formes). Sous le protectorat, la doctrine française assumée était celle de Maurice Boulard (1901) : « notre mission se résumait dans la perception des impôts existants, l'économie politique enseignant que les meilleurs impôts sont les plus anciens » [@bastier1997]. Ce n'est qu'après la Seconde Guerre mondiale que des outils fiscaux plus modernes tels que les impôts directs sur le revenu ont été développés [@mesple-somps2022], dans le but d'accélérer les investissements publics.
+La référence incontournable sur cette période est @bastier1997.
+
+### Le système cédulaire et la contribution personnelle d'État après l'indépendance
+
+Entre l'indépendance et l'entrée en vigueur du code de 1989, la Tunisie a conservé et fait évoluer un système d'impôts **cédulaires** — un impôt distinct par catégorie de revenu — surmonté d'un impôt progressif sur le revenu global. Contrairement à une présentation répandue, cet impôt progressif ne s'appelait pas « impôt général sur le revenu » : il portait le nom de **[contribution personnelle d'État](#g-contribution-personnelle-etat)** (CPE) et procédait du décret du 31 mars 1932.
+
+Les impôts cédulaires eux-mêmes procédaient de textes échelonnés sur plusieurs décennies, que l'article 2 de la loi n° 89-114 recense nommément au moment de les abroger (voir *infra*) : décret organique du 23 décembre 1918 pour les valeurs mobilières, décret organique du 20 décembre 1919 pour le revenu des créances, décret du 29 mars 1945 pour les traitements et salaires, arrêté du 30 mars 1954 pour les professions non commerciales, et, pour les bénéfices industriels et commerciaux, l'article 9 de la loi n° 85-109 du 31 décembre 1985 [@loi-irpp-is-1989, art. 2]. Une contribution de solidarité, instituée par la loi n° 73-72 du 19 novembre 1973, s'y ajoutait.
+
+### Les tarifs successifs de la contribution personnelle d'État
+
+Le plus ancien tarif connu ici est celui de l'article 2 de la loi n° 62-73 du 31 décembre 1962, qui abroge et remplace l'article 8 du décret du 31 mars 1932 pour l'imposition « au titre de l'année 1963 (Revenus de l'année 1962) et des années postérieures » [@loi-62-73-cpe, art. 2].
+
+L'article 10 de la loi n° 65-46 du 31 décembre 1965, portant loi de finances pour la gestion 1966, remplace à nouveau cet article 8 pour l'imposition « au titre de l'année 1966 (revenus de l'année 1965) et des années postérieures », par un tarif fixé « compte-tenu du décime prévu par la loi de Finances n° 64-59 du 31 décembre 1964 », et exempte les contribuables dont les revenus nets imposables ne dépassent pas 100 dinars [@loi65-46-lf1966, art. 10].
+
+Les tarifs qui auraient pu être fixés pour les revenus de 1966 à 1979 ne sont pas connus ici ; le suivant qui le soit est celui de l'article 8 de la loi n° 79-66 du 31 décembre 1979, portant loi de finances pour la gestion 1980, qui abroge et remplace à son tour l'article 8 du décret de 1932 [@loi79-66-lf1980, art. 8].
+
+L'article 9 de la loi n° 82-91 du 31 décembre 1982, portant loi de finances pour la gestion 1983, remplace l'article 8 du décret de 1932 « tel que modifié par l'article 8 de la loi de finances pour la gestion 1980 », pour les revenus à réaliser à partir du 1^er^ janvier 1983 [@lf-1983, art. 9].
+
+Le dernier barème de la contribution personnelle d'État avant la réforme résulte de l'article 8 de la loi n° 85-109 du 31 décembre 1985 portant loi de finances pour la gestion 1986, qui abroge et remplace l'article 8 du décret du 31 mars 1932 [@loi85-109-lf1986, art. 8]. Il comportait **dix-huit tranches** et un [taux marginal](#g-taux-marginal) supérieur de **68 % au-delà de 80 000 dinars**. Le texte légal publiait, à côté du taux de chaque tranche, le taux d'imposition du revenu global atteint à la limite supérieure de celle-ci — une présentation rare, qui permet de lire directement la charge effective.
+
+```{python}
+#| echo: false
+#| output: asis
+tableau_onglets([
+    ("Revenus de 1962", "bareme_cpe_1962",
+     "Source : @loi-62-73-cpe, art. 2 (JORT n° 64 des 28-31 décembre 1962, p. 1647). Le texte ne publie que le taux de chaque tranche : la dernière colonne en est déduite. Au-delà de 10 200 dinars, il distingue une tranche allant jusqu'à 10 600 dinars et une tranche au-dessus, toutes deux à 80 %, réunies ici en une seule."),
+    ("Revenus de 1965", "bareme_cpe_1965",
+     "Source : @loi65-46-lf1966, art. 10 (JORT n° 66 du 31 décembre 1965, p. 1716-1717). Le texte ne publie que le taux de chaque tranche : la dernière colonne en est déduite, sans tenir compte de l'exemption des revenus nets imposables qui ne dépassent pas 100 dinars. Au-delà de 9 800 dinars, il distingue une tranche allant jusqu'à 10 200 dinars et une tranche au-dessus, toutes deux à 88 %, réunies ici en une seule."),
+    ("Revenus de 1980", "bareme_cpe_1980",
+     'Source : @loi79-66-lf1980, art. 8 (JORT n° 76 des 28-31 décembre 1979, p. 3540).'),
+    ("Revenus de 1983", "bareme_cpe_1983",
+     'Source : @lf-1983, art. 9 (JORT n° 84 du 31 décembre 1982, p. 2877-2878).'),
+    ("Revenus de 1986", "bareme_cpe_1986",
+     'Source : @loi85-109-lf1986, art. 8 (JORT n° 91 du 31 décembre 1985, p. 1731).'),
+], "Barèmes successifs de la contribution personnelle d'État, par année de revenus", "tbl-bareme-cpe")
+```
+
+Dans le barème des revenus de 1986, la lecture de la troisième colonne invite à ne pas confondre le taux marginal affiché et la charge réellement supportée : à 80 000 dinars de revenu, le taux d'imposition du revenu global ressortait à 59,98 %, et non à 68 %.
+
+@fig-cpe-taux place, pour les cinq barèmes, le [taux marginal](#g-taux-marginal), celui de la tranche où tombe le revenu, et le [taux moyen](#g-taux-moyen), le droit du barème rapporté au revenu net imposable. Le taux moyen y est celui du barème avant plafonnement de la cotisation effective (@tbl-plafond-cpe).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from _helpers import baremes_cpe
+from socle import bareme as bar
+from socle.quarto import figure_tabs
+from IPython.display import Markdown
+_bar_cpe = baremes_cpe()
+Markdown(figure_tabs(
+    bar.figure(_bar_cpe, assiette_max=100_000, unite="D"),
+    bar.tranches_markdown(_bar_cpe["Revenus 1986"], unite="D"),
+    slug="cpe-taux",
+    caption=("Contribution personnelle d'État : taux marginal et taux moyen du barème selon le "
+             "revenu net imposable, revenus de 1962, 1965, 1980, 1983 et 1986"),
+    note_lecture=(
+        "Les revenus et les seuils sont en dinars courants de l'année de chaque barème ; les "
+        "deux cadres n'ont pas la même échelle horizontale. Le trait fin en escalier est le "
+        "taux que le texte fixe pour la tranche où tombe le revenu, ou taux marginal ; la "
+        "courbe épaisse est le taux moyen, droit rapporté au revenu, calculé barème appliqué "
+        "par tranche : chaque fraction du revenu supporte le taux de sa tranche. Sources : "
+        "@loi-62-73-cpe, art. 2 ; @loi65-46-lf1966, art. 10 ; @loi79-66-lf1980, art. 8 ; @lf-1983, "
+        "art. 9 ; @loi85-109-lf1986, art. 8. Le taux moyen ne tient pas compte du plafond de la "
+        "cotisation effective, ni de l'exemption des revenus qui ne dépassent pas 100 dinars "
+        "dans le tarif de 1965, ni de l'exemption des revenus qui ne dépassent pas le SMIG "
+        "dans celui de 1986. À 80 000 dinars, le taux moyen du barème de 1986 est de "
+        "59,98 %, valeur que le texte imprime. L'onglet « Données » donne, pour chaque "
+        "barème, le taux marginal et le taux moyen à des revenus choisis ; à un seuil, le "
+        "taux marginal est celui de la tranche qui s'y achève."),
+))
+```
+
+<!-- TODO (documentaliste) : la série des tarifs de la contribution personnelle d'État compte
+désormais cinq tarifs lus au Journal officiel — revenus de 1962 (loi n° 62-73, art. 2), 1965
+(loi n° 65-46, art. 10), 1980 (loi n° 79-66, art. 8), 1983 (loi n° 82-91, art. 9) et 1986
+(loi n° 85-109, art. 8). Restent inconnus : les tarifs antérieurs aux revenus de 1962, depuis
+l'article 8 du décret du 31 mars 1932 ; ceux qu'auraient fixés les lois de finances pour 1967
+à 1979, non dépouillées ; et un éventuel texte modifiant le tarif de 1983 avant celui de 1986.
+Pour chaque tarif retrouvé : texte modificatif, article, référence JORT (n°, date, page) et
+tableau tranches/taux. Sources : corpus JORT local ~/projets/PDFs-legislation-tunisie
+(fascicules sans couche texte → OCR requis) et pist.tn ; cf. Q18 de
+docs/notes/fiscalite-irpp-besoins-documentation.md. -->
+
+### Le plafonnement de la cotisation effective
+
+Le même article assortissait le barème de plusieurs correctifs, qui en bornaient la charge par le bas comme par le haut : les contribuables dont les revenus annuels ne dépassaient pas le [SMIG](#g-smig) en étaient exonérés, l'impôt ne pouvait excéder l'excédent des revenus par rapport au SMIG, et la cotisation effective ne pouvait dépasser **60 % du revenu global imposable** [@loi85-109-lf1986, art. 8]. Ce plafond avait des précédents : les tarifs de 1962, 1965 et 1980 en fixaient chacun un, porté de 40 % à 55 % (@tbl-plafond-cpe). L'article 8 récrit pour les revenus de 1983, en revanche, n'en comporte aucun [@lf-1983, art. 9] — son barème affiche d'ailleurs des taux d'imposition du revenu global supérieurs à 60 % au-delà de 80 000 dinars (@tbl-bareme-cpe, revenus de 1983) —, et c'est cette rédaction que la loi de 1985 abroge : le plafond à 60 % y est donc rétabli, non maintenu. Un décret devait par ailleurs publier le barème par tranches de 20 dinars à partir de 900 dinars, sous forme de table de cotes d'impôt : c'est l'objet du décret n° 86-1188 du 12 novembre 1986.
+
+```{python}
+#| echo: false
+#| output: asis
+table("plafond_cpe",
+      "Plafond de la cotisation effective de la contribution personnelle d'État, en part du revenu global imposable",
+      "tbl-plafond-cpe")
+```
+
+Source : @loi-62-73-cpe, art. 2 (JORT n° 64 des 28-31 décembre 1962, p. 1647) ; @loi65-46-lf1966, art. 10 (JORT n° 66 du 31 décembre 1965, p. 1716) ; @loi79-66-lf1980, art. 8 (JORT n° 76 des 28-31 décembre 1979, p. 3540). Le tarif de 1983 ne fixe pas de plafond [@lf-1983, art. 9] (JORT n° 84 du 31 décembre 1982, p. 2877-2878) ; celui de 60 % est rétabli pour les revenus de 1986 [@loi85-109-lf1986, art. 8] (JORT n° 91 du 31 décembre 1985, p. 1731). Les plafonds qu'auraient pu fixer d'éventuels tarifs intermédiaires, entre 1966 et 1979, ne sont pas connus ici.
+
+
+### La suppression de 1990 {#sec-irpp-suppression-1990}
+
+L'inventaire le plus sûr de ce système est donné par le texte qui l'abroge. L'article 2 de la loi n° 89-114 du 30 décembre 1989 énumère nommément, avec leurs textes fondateurs, les prélèvements supprimés pour les revenus et bénéfices réalisés à compter du 1^er^ janvier 1990 [@loi-irpp-is-1989, art. 2] :
+
+- l'impôt sur les **bénéfices industriels et commerciaux** (article 9 de la loi n° 85-109 du 31 décembre 1985) ;
+- l'impôt sur les **bénéfices des professions non commerciales** (arrêté du 30 mars 1954) ;
+- l'impôt sur les **traitements et salaires**, indemnités et émoluments, pensions et rentes viagères (décret du 29 mars 1945) ;
+- la **taxe sur le revenu des valeurs mobilières** et sur les intérêts des créances hypothécaires ou privilégiées (décret organique du 23 décembre 1918) ;
+- l'**impôt sur le revenu des créances** (décret organique du 20 décembre 1919) ;
+- la **contribution personnelle d'État** (décret du 31 mars 1932) ;
+- la **contribution de solidarité** (loi n° 73-72 du 19 novembre 1973) ;
+- et, pour les personnes morales, l'**impôt sur les bénéfices des sociétés** (article 9 de la loi n° 85-109 du 31 décembre 1985).
+
+Une conséquence de cette abrogation mérite d'être signalée dès l'abord, parce qu'elle est à l'origine d'une confusion fréquente : le seuil de 80 000 dinars parfois présenté comme l'ancien plafond du taux marginal de l'IRPP n'a jamais été un seuil de cet impôt. C'est le seuil d'entrée dans la tranche à 68 % de la contribution personnelle d'État (@tbl-bareme-cpe, revenus de 1986), supprimée pour les revenus réalisés à compter du 1^er^ janvier 1990.
+
+## L'institution de 1989-1990 {#sec-irpp-institution}
+
+Dans le cadre du programme d'ajustement structurel engagé à la fin des années 1980, la Tunisie a entrepris un vaste programme de réformes économiques et administratives, dont la refonte de la fiscalité directe [@touaiti2026]. La loi n° 89-114 du 30 décembre 1989 promulgue le code de l'IRPP et de l'IS [@loi-irpp-is-1989] ; le texte du code, annexé à la loi, est publié séparément au JORT n° 1 des 2-5 janvier 1990 [@code-irpp-is-1990]. Le nouvel impôt est **synthétique** : il frappe le revenu net global du contribuable, les catégories de revenus étant maintenues pour la seule détermination de l'[assiette](#g-assiette-fiscale).
+
+Le barème d'origine de l'article 44 § I comporte **six tranches** et un taux marginal supérieur de **35 % au-delà de 50 000 dinars** [@code-irpp-is-1990, art. 44]. Comme celui de la contribution personnelle d'État, il est publié avec la colonne des taux d'imposition à la limite supérieure de chaque tranche.
+
+```{python}
+#| echo: false
+#| output: asis
+table("bareme_1990",
+      "Barème de l'IRPP applicable aux revenus réalisés à compter du 1^er^ janvier 1990 (art. 44 § I du code)",
+      "tbl-bareme-irpp-1990")
+```
+
+Source : @code-irpp-is-1990, art. 44 § I (JORT n° 1 des 2-5 janvier 1990, p. 9).
+
+La comparaison des deux tableaux donne la mesure de la rupture. Le nombre de tranches passe de dix-huit à six et le taux marginal supérieur de 68 % à 35 %, **en une seule fois et par le code lui-même**. La simplification du barème est donc l'œuvre de la réforme de 1989-1990, et non d'un texte ultérieur : le récit d'une « simplification de 1991 », que l'on rencontre parfois, ne correspond à aucun véhicule législatif — la loi de finances pour la gestion 1991 ne comporte pas une seule occurrence du mot « barème » et ses dispositions relatives au code de l'IRPP et de l'IS visent les articles 45, 52, 54 et 63 [@loi90-111-lf1991]. Le terme de « simplification » a bien un référent dans la décennie, mais il porte sur d'autres objets : le **régime forfaitaire** du § IV de l'article 44, refondu par les articles 100 à 103 de la loi de finances pour 1993 sous l'intitulé « Unification et simplification du régime forfaitaire » [@lf-1993, art. 100 à 103], et les **procédures fiscales**, avec la loi n° 98-73 du 4 août 1998 portant simplification des procédures fiscales et réduction des taux de l'impôt, dont le dispositif concerne la plus-value immobilière et les droits d'enregistrement [@loi-98-73].
+
+## L'évolution du barème {#sec-irpp-bareme}
+
+### Revenus 1990 à 2016
+
+Le barème de l'article 44 § I (@tbl-bareme-irpp-1990) n'a pas été modifié entre son entrée en vigueur et la loi de finances pour 2017, soit **vingt-sept années de revenus**. Ce constat repose sur trois éléments convergents.
+
+1. **La chaîne d'annotation du code consolidé.** Le code de l'IRPP et de l'IS annote le § I de l'article 44 de deux modifications seulement (art. 14-1 de la loi de finances pour 2017 et art. 36-1 de la loi de finances pour 2025), alors que le § II du même article porte une chaîne d'annotations remontant à 1997 et que le document conserve ailleurs des mentions de textes de 1991 et 1993. Le silence sur le § I est donc significatif.
+2. **L'identité des barèmes aux deux extrémités de la période.** Le barème de 1990 et le barème « en vigueur jusqu'au 31 décembre 2016 » reproduit par la doctrine administrative sont identiques ligne pour ligne, taux d'imposition à la limite supérieure compris [@dgi-nc-3-2017].
+3. **Les textes de la décennie 1990-1999** — les dix lois de finances annuelles, la loi de finances complémentaire pour 1991 et la loi n° 98-73 — dont aucun ne modifie le § I. Les dispositions de ces lois qui visent l'article 44 portent sur le minimum d'impôt (§ II), la plus-value immobilière (§ III) ou le régime forfaitaire (§ IV).
+
+Une conséquence mécanique de cette stabilité mérite d'être relevée : les seuils du barème étant fixés en dinars courants et n'ayant jamais été indexés, la hausse des prix et des salaires nominaux a déplacé les contribuables vers le haut du barème à revenu réel inchangé. La limite de la tranche à taux nul est ainsi restée à 1 500 dinars pendant vingt-sept ans.
+
+<!-- TODO (documentaliste) : rapporter aussi le seuil de la tranche à 0 % au SMIG (série à construire, tunisia-data). -->
+
+### Revenus 2017 à 2024
+
+L'article 14 § 1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour 2017 modifie le § I de l'article 44, sous l'intitulé officiel « Allégement de la charge fiscale des personnes physiques à faible revenu et renforcement de l'équité fiscale » ; les nouvelles dispositions s'appliquent aux revenus réalisés à partir du 1^er^ janvier 2017 [@lf-2017, art. 14].
+
+```{python}
+#| echo: false
+#| output: asis
+table("bareme_2017",
+      "Barème de l'IRPP applicable aux revenus réalisés de 2017 à 2024 (art. 14 § 1 de la loi n° 2016-78)",
+      "tbl-bareme-irpp-2017")
+```
+
+Source : @lf-2017, art. 14 § 1 (JORT n° 105 du 27 décembre 2016, p. 3831).
+
+La réforme relève la limite de la tranche exonérée de 1 500 à 5 000 dinars, supprime les tranches à 15 % et 20 %, et rehausse les taux intermédiaires. Elle ne déplace pas le seuil du taux marginal supérieur, qui reste fixé à 50 000 dinars comme depuis 1990.
+
+### Revenus 2025 et 2026
+
+L'article 36 § 1 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour 2025 modifie de nouveau le § I de l'article 44, pour les revenus réalisés à compter du 1^er^ janvier 2025, sous l'intitulé officiel « Allégement de la charge fiscale des individus et renforcement de l'équité fiscale » [@lf-2025, art. 36]. Le nombre de tranches passe de cinq à huit et le taux marginal supérieur de 35 % à **40 %, applicable au-delà de 70 000 dinars** — et non au-delà de 50 000 dinars, seuil qui correspond désormais à la tranche imposée à 38 %.
+
+```{python}
+#| echo: false
+#| output: asis
+table("bareme_2025",
+      "Barème de l'IRPP applicable aux revenus réalisés à compter du 1^er^ janvier 2025 (art. 36 § 1 de la loi n° 2024-48)",
+      "tbl-bareme-irpp-2025")
+```
+
+Source : @lf-2025, art. 36 § 1 (JORT n° 149 du 10 décembre 2024, tome 167, p. 3429-3430 de l'édition française, p. 6429 de l'édition arabe).
+
+La loi n° 2025-17 du 12 décembre 2025 portant loi de finances pour 2026 ne modifie pas ce barème : aucune de ses dispositions ne vise le § I de l'article 44 [@lf-2026]. Le barème du tableau @tbl-bareme-irpp-2025 demeure donc applicable aux revenus de 2026.
+
+### Vue d'ensemble des générations de barème
+
+```{python}
+#| echo: false
+#| output: asis
+table("bareme_generations",
+      "Générations successives du barème progressif sur le revenu global — contribution personnelle d'État jusqu'aux revenus de 1989, puis IRPP à partir des revenus de 1990",
+      "tbl-bareme-irpp-generations")
+```
+
+Sources : @loi85-109-lf1986 ; @code-irpp-is-1990 ; @lf-2017 ; @lf-2025 ; @lf-2026.
+
+Le tableau @tbl-bareme-irpp-generations fait apparaître deux rythmes très différents : une rupture unique et de grande ampleur en 1989-1990, suivie d'une immobilité de vingt-sept exercices, puis deux modifications en huit ans (2017 et 2025).
+
+@fig-irpp-taux-bareme place, pour les barèmes de 1990, de 2017 et de 2025, le [taux marginal](#g-taux-marginal) et le [taux moyen](#g-taux-moyen), le droit du barème rapporté au revenu net imposable. Le barème de 1990 imprime lui-même ce dernier à la limite supérieure de chaque tranche : 10,50 %, 15,25 %, 20,12 % et 26,05 % à 5 000, 10 000, 20 000 et 50 000 dinars [@code-irpp-is-1990, art. 44, § I]. Les seuils sont en dinars courants : les trois courbes ne comparent pas des revenus de même pouvoir d'achat.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from _helpers import baremes_irpp
+from socle import bareme as bar
+from socle.quarto import figure_tabs
+from IPython.display import Markdown
+_bar_irpp = baremes_irpp()
+Markdown(figure_tabs(
+    bar.figure(_bar_irpp, assiette_max=100_000, unite="D"),
+    bar.tranches_markdown(_bar_irpp["Revenus 2025 → 2026"], unite="D"),
+    slug="irpp-taux-bareme",
+    caption=("Impôt sur le revenu des personnes physiques : taux marginal et taux moyen du "
+             "barème selon le revenu net imposable, revenus de 1990 à 2016, de 2017 à 2024 et "
+             "à compter de 2025"),
+    note_lecture=(
+        "Les revenus et les seuils sont en dinars courants de l'année de chaque barème. Le "
+        "trait fin en escalier est le taux que le texte fixe pour la tranche où tombe le "
+        "revenu, ou taux marginal ; la courbe épaisse est le taux moyen, droit rapporté au "
+        "revenu, calculé barème appliqué par tranche : chaque fraction du revenu supporte le "
+        "taux de sa tranche. Il s'applique au revenu net global, avant déductions pour "
+        "charges de famille, minimum d'impôt et régimes dérogatoires. Sources : "
+        "@code-irpp-is-1990, art. 44, § I ; @lf-2017, art. 14 ; @lf-2025, art. 36. L'onglet "
+        "« Données » donne le taux marginal et le taux moyen aux seuils des trois barèmes et "
+        "à 80 000 dinars ; à un seuil, le taux marginal est celui de la tranche qui s'y "
+        "achève."),
+))
+```
+
+## Continuités et ruptures du barème {#sec-irpp-chronologie}
+
+On remonte aussi loin que les textes le permettent. Les périodes sont des **années de revenus**, et non les dates de publication des lois. La lignée du dispositif, rattachée à chaque texte :
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+_disp = dispositif.charger(racine() / "dispositifs" / "irpp.yml")
+Markdown(dispositif.chronologie_md(_disp))
+```
+
+## Base législative {.unnumbered}
+
+Les textes qui régissent le dispositif, du plus ancien au plus récent :
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.base_legislative_md(_disp))
+```

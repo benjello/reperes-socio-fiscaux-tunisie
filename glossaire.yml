@@ -1,0 +1,252 @@
+# Glossaire du dépôt (français). Validé et rendu par socle.glossaire.
+# Entrées recopiées verbatim de precis/glossaire.yml (précis socio-fiscal tunisien),
+# restreintes au français et aux notions citées par la page IRPP.
+
+entries:
+- id: abattement-pensions
+  acronyme: null
+  statut: valide
+  references:
+  - code-irpp-is-1990
+  - lf-2026
+  voir_aussi:
+  - frais-professionnels
+  - assiette-fiscale
+  - irpp
+  fr:
+    terme: Abattement sur les pensions et rentes viagères
+    definition: 'Réduction appliquée au montant brut des pensions et rentes viagères pour leur imposition,
+      fixée à 25 % par le paragraphe II de l''article 26 du code. L''article 56 de la loi de finances
+      pour 2026 le porte progressivement à 30 % pour les revenus de 2027, 40 % pour 2028 et 50 % pour
+      2029.
+
+      '
+    synonymes: []
+- id: assiette-fiscale
+  acronyme: null
+  statut: valide
+  references: []
+  voir_aussi:
+  - irpp
+  - taux-marginal
+  fr:
+    terme: Assiette fiscale
+    definition: 'Base de calcul de l''impôt, c''est-à-dire le montant sur lequel s''applique le taux d''imposition
+      après déductions et abattements.
+
+      '
+    synonymes: []
+- id: bareme-irpp
+  acronyme: null
+  statut: valide
+  references:
+  - code-irpp-is-1990
+  - lf-2017
+  - lf-2025
+  voir_aussi:
+  - irpp
+  - tranche-de-revenu
+  - taux-marginal
+  fr:
+    terme: Barème de l'impôt sur le revenu
+    definition: 'Tableau qui associe à chaque tranche de revenu annuel net un taux d''imposition et selon
+      lequel est liquidé l''impôt sur le revenu des personnes physiques. Il figure au paragraphe I de
+      l''article 44 du code de l''IRPP et de l''IS et publie, à côté du taux de chaque tranche, le taux
+      effectif à la limite supérieure de celle-ci.
+
+      '
+    synonymes:
+    - barème progressif
+- id: contribution-personnelle-etat
+  acronyme: CPE
+  statut: valide
+  references:
+  - loi85-109-lf1986
+  - loi-irpp-is-1989
+  voir_aussi:
+  - irpp
+  - bareme-irpp
+  - taux-marginal
+  fr:
+    terme: Contribution personnelle d'État
+    definition: 'Impôt progressif sur le revenu global des personnes physiques, qui surmontait les impôts
+      distincts frappant chaque catégorie de revenu, dits cédulaires. Elle procédait du décret du 31 mars
+      1932 ; son dernier barème, fixé par l''article 8 de la loi de finances pour 1986, a été détaillé
+      en table de cotes d''impôt par le décret n° 86-1188 du 12 novembre 1986. L''article 2 de la loi
+      n° 89-114 du 30 décembre 1989 la supprime, avec les impôts cédulaires, pour les revenus réalisés
+      à compter du 1^er^ janvier 1990, que frappe désormais l''impôt sur le revenu des personnes physiques.
+
+      '
+    synonymes:
+    - CPE
+- id: css
+  acronyme: CSS
+  statut: valide
+  references:
+  - lf-2018
+  voir_aussi:
+  - irpp
+  - retenue-a-la-source
+  fr:
+    terme: Contribution sociale de solidarité
+    definition: 'Contribution instituée « au profit des caisses sociales » par la loi de finances pour
+      2018 (art. 53), due par les personnes physiques soumises au barème de l''impôt sur le revenu et
+      par les entreprises soumises à l''impôt sur les sociétés, y compris celles qui en sont exonérées.
+      Depuis 2022, son produit alimente le compte de diversification des sources de sécurité sociale.
+
+      '
+    synonymes:
+    - CSS
+- id: frais-professionnels
+  acronyme: null
+  statut: provisoire
+  references:
+  - code-irpp-is-1990
+  - lf-2017
+  voir_aussi:
+  - assiette-fiscale
+  - abattement-pensions
+  fr:
+    terme: Frais professionnels
+    definition: 'Déduction forfaitaire opérée sur les traitements et salaires pour la détermination du
+      revenu net, fixée à 10 % du reliquat après déduction des retenues sociales obligatoires. L''article
+      14 § 2 de la loi de finances pour 2017 en a plafonné le montant à 2 000 dinars par an.
+
+      '
+    synonymes:
+    - abattement de 10 % pour frais professionnels
+- id: irpp
+  acronyme: IRPP
+  statut: valide
+  references:
+  - loi-irpp-is-1989
+  voir_aussi:
+  - bareme-irpp
+  - taux-marginal
+  - assiette-fiscale
+  - css
+  - retenue-a-la-source
+  fr:
+    terme: Impôt sur le revenu des personnes physiques
+    definition: 'Impôt direct et progressif frappant le revenu net global des personnes physiques, retenu
+      à la source sur les salaires (code de l''IRPP et de l''IS, loi n°89-114).
+
+      '
+    synonymes:
+    - IRPP
+- id: minimum-impot
+  acronyme: null
+  statut: valide
+  references:
+  - code-irpp-is-1990
+  - lf-2014
+  voir_aussi:
+  - irpp
+  - bareme-irpp
+  fr:
+    terme: Minimum d'impôt
+    definition: 'Montant plancher d''impôt annuel, calculé en pourcentage du chiffre d''affaires ou des
+      recettes brutes, en deçà duquel l''impôt liquidé selon le barème ne peut descendre pour les activités
+      commerciales et non commerciales (article 44 § II du code de l''IRPP et de l''IS). Il ne se confond
+      pas avec le minimum de l''article 12 bis de la loi n° 89-114, qui borne l''effet de certaines déductions
+      et s''assied sur l''impôt dû sans elles.
+
+      '
+    synonymes: []
+- id: retenue-a-la-source
+  acronyme: null
+  statut: valide
+  references:
+  - loi-irpp-is-1989
+  - code-irpp-is-1990
+  voir_aussi:
+  - irpp
+  - css
+  fr:
+    terme: Retenue à la source
+    definition: 'Prélèvement de l''impôt opéré par celui qui paie une somme, pour le compte de celui qui
+      la reçoit ; le montant retenu est reversé au Trésor et imputé sur l''impôt dû par ce dernier, sauf
+      quand la loi la rend libératoire ou définitive et non restituable (code, art. 52 et 54). En matière
+      d''impôt sur le revenu des personnes physiques, l''employeur l''opère lors du paiement du traitement
+      et des indemnités imposables (code de l''IRPP et de l''IS, loi n°89-114). En matière de taxe sur
+      la valeur ajoutée, l''État, les collectivités locales, les entreprises et les établissements publics
+      retiennent une part de la taxe facturée par leurs fournisseurs : 50 % à compter de 1998, 25 % à
+      compter de 2016.
+
+      '
+    synonymes: []
+- id: smig
+  acronyme: SMIG
+  statut: valide
+  references: []
+  voir_aussi: []
+  fr:
+    terme: Salaire minimum interprofessionnel garanti
+    definition: 'Rémunération horaire ou mensuelle minimale légale applicable aux salariés des secteurs
+      non agricoles régis par le code du travail. L''État le fixe par décret depuis le 1er janvier 1974.
+      Il est fixé à l''heure et au mois, pour deux régimes de durée du travail : 48 heures et 40 heures
+      par semaine.
+
+      '
+    synonymes:
+    - SMIG
+- id: taux-marginal
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - taux-moyen
+  - irpp
+  - assiette-fiscale
+  - bareme-irpp
+  - tranche-de-revenu
+  fr:
+    terme: Taux marginal
+    definition: 'Taux d''un barème appliqué par tranche, pour la tranche où tombe la dernière unité de
+      l''assiette (revenu, part successorale) : c''est le taux qui frappe un dinar de plus. Il se distingue
+      du taux moyen, qui rapporte l''impôt total à l''assiette, et du taux de la tranche atteinte appliqué
+      à toute la valeur, comme le droit complémentaire de 2017 ou l''impôt sur la fortune : là, le taux
+      de la tranche atteinte frappe la valeur entière, et non la seule fraction comprise dans la tranche.
+      (*marginal rate*)
+
+      '
+    synonymes:
+    - Taux de la dernière tranche
+- id: taux-moyen
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - taux-marginal
+  - bareme-irpp
+  - tranche-de-revenu
+  - assiette-fiscale
+  fr:
+    terme: Taux moyen
+    definition: 'Impôt total dû rapporté à l''assiette (revenu net imposable, part recueillie) : la part
+      de l''assiette que prélève le barème. Dans un barème par tranche, il est inférieur au taux marginal
+      dès que l''assiette dépasse la première tranche, et tend vers lui quand l''assiette croît. Il n''est
+      pas défini pour une assiette nulle. (*average rate*)
+
+      '
+    synonymes:
+    - Taux d'imposition moyen
+- id: tranche-de-revenu
+  acronyme: null
+  statut: valide
+  references:
+  - code-irpp-is-1990
+  - lf-2017
+  voir_aussi:
+  - bareme-irpp
+  - taux-marginal
+  fr:
+    terme: Tranche
+    definition: 'Segment du revenu annuel net délimité par deux seuils exprimés en dinars, auquel le barème
+      applique un taux d''imposition propre. Le barème étant progressif, chaque tranche n''est imposée
+      qu''à hauteur de la fraction de revenu qu''elle contient.
+
+      '
+    synonymes:
+    - tranche de revenu
+    - tranche d'imposition

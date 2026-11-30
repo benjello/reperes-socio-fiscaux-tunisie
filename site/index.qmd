@@ -1,0 +1,21 @@
+# Présentation {.unnumbered}
+
+Ces **repères socio-fiscaux de la Tunisie** reprennent, sur le cœur réutilisable
+[`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal), la matière du précis
+socio-fiscal tunisien. Ce volume en porte un premier chapitre : l'**impôt sur le revenu des
+personnes physiques** (IRPP), de l'héritage cédulaire et de la contribution personnelle d'État à
+l'impôt synthétique institué en 1990 et à ses barèmes successifs.
+
+## Périmètre {.unnumbered}
+
+Le barème progressif est **lu dans la loi** — code de l'IRPP et de l'IS, lois de finances — et sa
+chronologie (continuités et ruptures) est engendrée depuis un dispositif daté
+(`dispositifs/irpp.yml`, `socle.dispositif`). Les valeurs de barème affichées sont celles des textes,
+datées en **années de revenus** selon la convention du législateur tunisien.
+
+::: {.callout-note title="Comment c'est construit"}
+Le site est produit par les commandes du socle (`socle-volume`, `socle-rendre`) et ses modules
+(`socle.bareme`, `socle.dispositif`, `socle.glossaire`, `socle.references`). Les tableaux de barème
+sont des **instantanés versionnés** repris du précis ; les figures de taux marginal et moyen sont
+tracées par le socle à partir des barèmes légaux.
+:::
