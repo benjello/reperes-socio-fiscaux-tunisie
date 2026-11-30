@@ -23,8 +23,9 @@ build-backend = "hatchling.build"
 bypass-selection = true
 
 [tool.uv.sources]
-# Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
-# { path = "../socle-socio-fiscal", editable = true }.
+# Le cœur est un dépôt privé : on le tire par git (SSH) en temps normal.
+# BASCULE TEMPORAIRE (portage figtools riche) : socle local en path editable. À REBASCULER
+# sur la source git après que l'humain aura relu et poussé le socle.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 # Modèle OpenFisca de la Tunisie (dépôt local) — pour lire le barème de la page IRPP.
 openfisca-tunisia = { path = "../openfisca-tunisia", editable = true }

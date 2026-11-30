@@ -1,61 +1,32 @@
-"""Branchement des blocs « tables » et « figures » de la page IRPP sur le socle.
+"""Shim mince : rendu des tables délégué au socle (`socle.vues`) ; reste l'irréductible IRPP.
 
-Ce module ne contient AUCUN contenu propre : il reproduit le rendu des tableaux du précis
-(instantanés Markdown copiés verbatim dans `tables/`) et branche les figures sur `socle.bareme`
-et `socle.openfisca_params`, qui lisent le barème dans le modèle OpenFisca de la Tunisie.
-
-Deux écarts assumés avec le précis, tous deux pour respecter la règle « aucune mention du modèle
-dans le publié » :
-- on ne lit PAS les `tables/<nom>.liens.yml` (onglet « Base législative » du précis renvoyant à
-  l'explorateur de paramètres du modèle) ; la base législative vient de `socle.dispositif` ;
-- l'en-tête de commentaire des instantanés (qui cite le fichier de paramètre) est retiré.
-
-Les fonctions `table()` / `tableau_onglets()` sont génériques (candidates au socle) ; seule la
-liste des barèmes datés lus dans le modèle est propre à la Tunisie.
+`table()` / `tableau_onglets()` sont génériques : ils vivent au socle (`socle.vues`), qui lit les
+instantanés Markdown versionnés d'un dossier passé en argument. Ici on ne garde qu'un **effet de
+bord `print`** (usage `#| output: asis`) autour d'eux, et la seule chose propre à la Tunisie : la
+liste des barèmes datés lus dans le modèle OpenFisca de la Tunisie (page IRPP).
 """
-
 from __future__ import annotations
 
-import re
 from pathlib import Path
 
-from socle import bareme as bar
+from socle import bareme as bar  # noqa: F401 — annotation de type des barèmes
 from socle import openfisca_params as ofp
+from socle import vues
 
 TABLES = Path(__file__).resolve().parent / "tables"
 
-# Chemins des barèmes dans le modèle OpenFisca de la Tunisie (non publiés : usage interne).
 _CHEMIN_IRPP = "impot_revenu.bareme"
 _CHEMIN_CPE = "impot_revenu.contribution_personnelle_etat.bareme"
 
 
-def _corps(nom: str) -> str:
-    """Corps d'un instantané `tables/<nom>.md`, en retirant l'en-tête de commentaire."""
-    txt = (TABLES / f"{nom}.md").read_text(encoding="utf-8")
-    txt = re.sub(r"<!--.*?-->\s*", "", txt, flags=re.S)
-    return txt.strip()
-
-
 def table(nom: str, legende: str, label: str) -> None:
-    """Reproduit `markdown_avec_legende` : table Markdown + légende Pandoc référençable `{#label}`.
-
-    Le Markdown (et non un DataFrame stylé) laisse Pandoc résoudre les citations `[@clé]` que
-    contient le tableau.
-    """
-    print(f"{_corps(nom)}\n\n: {legende} {{#{label}}}\n")
+    """Table Markdown d'un instantané + légende Pandoc `{#label}` (imprime, `output: asis`)."""
+    print(vues.table(nom, legende, label, dossier=TABLES))
 
 
 def tableau_onglets(panneaux: list[tuple[str, str, str]], legende: str, label: str) -> None:
-    """Reproduit `markdown_un_tableau_en_onglets` : une grandeur, plusieurs états datés en onglets.
-
-    `panneaux` : (titre de l'onglet, nom d'instantané, note de source). Une seule ancre `{#label}`.
-    """
-    onglets = []
-    for titre, nom, note in panneaux:
-        corps = _corps(nom)
-        onglets.append(f"### {titre}\n\n{corps}\n\n{note}\n" if note else f"### {titre}\n\n{corps}\n")
-    print(f"::: {{#{label}}}\n\n::: {{.panel-tabset}}\n\n" + "\n".join(onglets)
-          + f"\n:::\n\n{legende}\n\n:::\n")
+    """Une grandeur, plusieurs états datés en onglets (imprime, `output: asis`)."""
+    print(vues.tableau_onglets(panneaux, legende, label, dossier=TABLES))
 
 
 def _tbs():
