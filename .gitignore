@@ -14,8 +14,10 @@ build/
 
 # Quarto
 site/_site/
+site-ar/_site/
 .quarto/
 **/.quarto/
 
 # images de figures générées au rendu (les modules .py de site/figures/ sont, eux, du source suivi)
 site/_fig/
+site-ar/_fig/

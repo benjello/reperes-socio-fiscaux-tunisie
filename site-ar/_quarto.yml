@@ -1,0 +1,80 @@
+project:
+  type: book
+  output-dir: _site
+
+lang: ar
+dir: rtl
+
+# Surcharge des libellés d'interface Quarto en arabe (lang: ar ne les traduit pas tous).
+language:
+  section-title-appendices: "ملاحق"
+
+book:
+  title: "معالم اجتماعية وجبائية — تونس"
+  subtitle: "الجباية والتقاعد"
+  author: "Mahdi Ben Jelloul"
+  chapters:
+    - index.qmd
+    - _impot_revenu.qmd
+    - _impot_societes.qmd
+    - _impot_fortune.qmd
+    - _contributions_conjoncturelles.qmd
+    - _patrimoine_immobilier.qmd
+    - _timbre_enregistrement.qmd
+    - _tva.qmd
+    - _droits_consommation.qmd
+    - _droits_douane.qmd
+    - _taxes_fonds_speciaux.qmd
+    - _regimes_incitation.qmd
+    - _depenses_fiscales.qmd
+    - part: "التقاعد"
+      chapters:
+        - _retraites_index.qmd
+        - _secteur_public.qmd
+        - _secteur_prive.qmd
+        - _regard_banque_mondiale.qmd
+    - part: "صناديق الضمان الاجتماعي"
+      chapters:
+        - _caisses_index.qmd
+        - _histoire.qmd
+        - _statut_cadre.qmd
+        - _comptes_regimes.qmd
+        - _etat_caisses.qmd
+        - _comptes_longue_periode.qmd
+  appendices:
+    - _tva_tableaux.qmd
+    - _chronologie.qmd
+    - _glossaire.qmd
+
+bibliography:
+  - references.json
+
+# CSL arabe (locale ar, termes déclinés) ; écrite par socle-rendre --lang ar.
+# Clés CSL identiques à l'édition française (references.json réutilisé).
+csl: precis-ar.csl
+
+format:
+  html:
+    theme: [cosmo, legendes.scss]
+    # Les données des infobulles du glossaire précèdent le script qui les lit.
+    include-after-body:
+      - _glossaire.infobulles.html
+      - legendes.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+
+# Libellés des légendes et renvois en arabe (sinon Quarto écrit « Table 2.3 » en anglais).
+crossref:
+  tbl-title: "جدول"
+  fig-title: "شكل"
+  tbl-prefix: "الجدول"
+  fig-prefix: "الشكل"
+  title-delim: "\u00a0—"
+
+execute:
+  echo: false
+  warning: false
+  freeze: false
