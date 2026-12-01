@@ -1,0 +1,24 @@
+- libelle: التقاعد — مساهمة الأجراء
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_salarie/retraite.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_salarie.retraite/table/
+- libelle: التقاعد — مساهمة الأعراف
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_employeur/retraite.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_employeur.retraite/table/
+- libelle: المرض — مساهمة الأجراء
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_salarie/assurances_sociales/maladie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_salarie.assurances_sociales.maladie/table/
+- libelle: المرض — مساهمة الأعراف
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_employeur/assurances_sociales/maladie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_employeur.assurances_sociales.maladie/table/
+- libelle: الولادة — مساهمة الأجراء
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_salarie/assurances_sociales/maternite.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_salarie.assurances_sociales.maternite/table/
+- libelle: الولادة — مساهمة الأعراف
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_employeur/assurances_sociales/maternite.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_employeur.assurances_sociales.maternite/table/
+- libelle: الوفاة — مساهمة الأجراء
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_salarie/assurances_sociales/deces.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_salarie.assurances_sociales.deces/table/
+- libelle: الوفاة — مساهمة الأعراف
+  parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsa/cotisations_employeur/assurances_sociales/deces.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsa.cotisations_employeur.assurances_sociales.deces/table/

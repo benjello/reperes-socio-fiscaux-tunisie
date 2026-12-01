@@ -1,0 +1,49 @@
+# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: ar
+book:
+  title: المالية المحلية
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)'
+  chapters:
+  - index.qmd
+  - _notions.qmd
+  - _histoire.qmd
+  - _competences.qmd
+  - _budgets.qmd
+  - _impots_immeubles.qmd
+  - _impots_activite.qmd
+  - _taxes_redevances.qmd
+  - _transferts.qmd
+  appendices:
+  - _glossaire.qmd
+bibliography:
+- references.json
+- ../references.json
+- ../references.bib
+csl: precis-ar.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - rtl.scss
+    - legendes.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - legendes.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: شكل
+  tbl-title: جدول
+  fig-prefix: شكل
+  tbl-prefix: جدول
+  title-delim:  —
+execute:
+  freeze: auto

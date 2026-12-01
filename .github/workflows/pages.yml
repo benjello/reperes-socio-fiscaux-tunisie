@@ -38,7 +38,9 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site
 
-      - name: Assembler le multi-book
+      - name: Assembler le multi-book (structure-ar.yml)
+        run: uv run socle-assembler --manifeste structure-ar.yml --racine site --sortie site/_site
+      - name: Assembler le multi-book (structure-fr.yml)
         run: uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site
 
       - name: Assembler le site public

@@ -1,0 +1,48 @@
+# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: ar
+book:
+  title: المنافع الاجتماعية
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)'
+  chapters:
+  - index.qmd
+  - _matrice.qmd
+  - _prestations_familiales.qmd
+  - _autres_risques.qmd
+  - _soins.qmd
+  - _non_contributives.qmd
+  - _logement_social.qmd
+  appendices:
+  - _annexe_circulaire_42.qmd
+  - _glossaire.qmd
+bibliography:
+- references.json
+- ../references.json
+- ../references.bib
+csl: precis-ar.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - rtl.scss
+    - legendes.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - legendes.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: شكل
+  tbl-title: جدول
+  fig-prefix: شكل
+  tbl-prefix: جدول
+  title-delim:  —
+execute:
+  freeze: auto
