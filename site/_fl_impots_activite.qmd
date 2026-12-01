@@ -1,0 +1,505 @@
+# Les impôts sur l'activité {#sec-fl-activite .domicile-unique}
+
+Le [code de la fiscalité locale](#g-code-fiscalite-locale) frappe l'activité économique par deux prélèvements : la [taxe sur les établissements à caractère industriel, commercial ou professionnel](#g-taxe-etablissements), dite ici TCL, et la [taxe hôtelière](#g-taxe-hoteliere). Comme les taxes sur les immeubles, ce sont des impôts au sens du chapitre des notions (@sec-fl-impot-taxe-redevance). Ils en éclairent une autre distinction, entre l'impôt exclusif, l'impôt partagé et la part aux recettes (@sec-fl-impot-partage) : leur produit revient aux collectivités, mais leur base est le chiffre d'affaires, que l'État connaît par ses propres impôts, et ils sont déclarés et recouvrés auprès de ses services. Les collectivités n'ont de pouvoir ni sur leur assiette ni sur leur taux (@sec-fl-autonomie).
+
+Pour chacun des deux impôts, le chapitre donne qui paie, sur quelle assiette, à quel taux, à qui va le produit et ce que l'impôt rapporte aux communes. Pour les notions communes à l'impôt sur le revenu et à l'impôt sur les sociétés, il renvoie au volume « La fiscalité », aux chapitres de [l'impôt sur le revenu des personnes physiques](../fiscalite/_impot_revenu.html#sec-irpp) et de [l'impôt sur les sociétés](../fiscalite/_impot_societes.html#sec-impot-societes).
+
+## Vue d'ensemble {#sec-fl-activite-vue-ensemble}
+
+La taxe sur les établissements est due par les entreprises soumises à l'impôt sur le revenu ou à l'impôt sur les sociétés. Elle est assise sur leur chiffre d'affaires, déclarée et payée aux recettes des finances de l'État, et son produit revient aux collectivités locales ; la taxe hôtelière en tient lieu pour les établissements touristiques. Les deux impôts datent de [1975](#r-fl-act-1975-tcl) ; le code de la fiscalité locale les reprend en [1997](#r-fl-act-1997-loi). Deux réformes changent ensuite la taxe sur les établissements : la première son montant maximal et le destinataire d'une part de son produit, la seconde son assiette, ses taux et son champ (@tbl-fl-activite-reformes).
+
+| Réforme | Ce que la loi cherche | Avant → après | Mise en œuvre |
+|---|---|---|---|
+| [**1975 — deux lois**](#r-fl-act-1975-tcl) | « institution » de chacune des deux taxes, au profit des communes et des conseils de gouvernorat | taxes foncières sur les locaux, taxe de séjour → 0,20 % du chiffre d'affaires, sous un plafond ; 1 % des recettes des hôtels | taxe sur les établissements : effet au [1^er^ janvier 1976]{.insecable} |
+| [**1997 — le code de la fiscalité locale**](#r-fl-act-1997-loi) | « promulgation du code de la fiscalité locale » | chiffre d'affaires soumis à la patente → chiffre d'affaires brut local ; minimum par mètre carré ; taxe hôtelière de 1 % → 2 % | effet au [1^er^ janvier 1997]{.insecable} ; maximum relevé en 2003 et 2007, minimum en 2008 et 2017 |
+| [**2012-2013 — la fin du maximum, l'excédent à un fonds**](#r-fl-act-plafond-2012) | « Suppression de la limite maximale » de la taxe ; « Création d'un fonds de coopération entre les collectivités locales » | maximum de 100 000 D par année → aucun maximum ; produit au-delà de 100 000 D par an pour chaque établissement affecté au fonds | [1^er^ janvier 2012]{.insecable} ; [1^er^ janvier 2013]{.insecable} ; autre fonds au [1^er^ janvier 2021]{.insecable} |
+| [**2013-2014 — un taux réduit, l'exportation, les entreprises exonérées**](#r-fl-act-assiette-2014) | « Réduction du taux » pour les produits à prix homologués ; « Soumission du chiffre d'affaires provenant de l'exportation à la TCL » | 0,2 % du chiffre d'affaires brut « local » → 0,2 % du chiffre d'affaires brut, 0,1 % sur l'exportation et les produits à prix homologués ; taxe retirée de quatre régimes d'exonération | [1^er^ janvier 2013]{.insecable} ; [1^er^ janvier 2014]{.insecable} |
+
+: La taxe sur les établissements : la mise en place, en 1975 puis en 1997, et les deux grandes réformes ; entre guillemets, les intitulés et les rubriques des lois {#tbl-fl-activite-reformes}
+
+<!-- TODO (rédacteur) : frise de la mise en place, des deux réformes et des relèvements du minimum et du maximum ; plan de l'architecte, § 0.4. D'ici là, le tableau `tbl-fl-activite-reformes` en tient lieu. -->
+
+- **0,2 % du chiffre d'affaires, jamais moins qu'un minimum.** Le taux date de 1975 ; le minimum par mètre carré de locaux date de 1997 et a été relevé en 2008 et en 2017 (@sec-fl-activite-origines, @sec-fl-tcl-minimum).
+- **Le maximum annuel disparaît en 2012.** De 50 000 D en 1997, il passe à 60 000 D en 2003 et à 100 000 D en 2007 ; depuis 2013, le produit au-delà de 100 000 D par an pour chaque établissement va à un fonds (@sec-fl-tcl-2012-2013).
+- **Depuis 2014, l'exportation est dans l'assiette**, au taux de 0,1 %, et quatre régimes d'exonération ne dispensent plus de la taxe (@sec-fl-tcl-2013-2014).
+- **Le premier des quatre impôts locaux des communes par son produit.** La taxe sur les établissements fournit 19 % de leurs recettes de fonctionnement en 2008, 28 % en 2017 et de 26 à 28 % en 2022-2023 ; la taxe hôtelière, 4,6 % en 2008 et de 1,5 à 2,7 % depuis 2011 (@fig-fl-activite-rendement).
+
+Les petits contribuables acquittent la taxe dans un forfait ou une contribution unique de l'impôt sur le revenu (@sec-fl-tcl-forfaits). []{#sec-fl-activite-autres}D'autres prélèvements du code frappent une activité — la taxe sur les spectacles, le droit de licence sur les débits de boissons, plusieurs des droits perçus dans les marchés ; ils sont exposés au chapitre suivant (@sec-fl-taxes-code).
+
+Les articles cités sans autre précision sont ceux du code. Les montants sont en dinars (D) et en millions de dinars (MD). Un texte qui ne fixe pas lui-même sa date d'effet est daté du jour où il devient exécutoire, [cinq jours après le dépôt du *Journal officiel*](#r-fl-act-dates-regle) au siège du gouvernorat de Tunis, jour du dépôt non compté, et, depuis le 14 avril 2020, le lendemain de sa publication électronique.
+
+:::: {.chronologie-repliable titre="Dates d'application des textes des impôts sur l'activité : la règle générale et les clauses propres, 1975-2026"}
+
+| Date d'effet | Texte et article | Ce que le texte dit de sa date d'application |
+|---|---|---|
+| []{#r-fl-act-dates-1976}[1^er^ janvier 1976]{.insecable} | loi n° 75-39 du 14 mai 1975 [@loi75-39, art. 6, p. 1069] | clause propre : « La présente loi prendra effet à compter du 1^er^ janvier 1976 » |
+| []{#r-fl-act-dates-regle}règle générale, depuis 1993 | loi n° 93-64 [@loi93-64, art. 2] | un texte sans clause d'effet devient exécutoire cinq jours après le dépôt du *Journal officiel* au siège du gouvernorat de Tunis, jour du dépôt non compté ; depuis le 14 avril 2020, il devient exécutoire le lendemain de sa publication électronique (décret-loi n° 2020-1 du 14 avril 2020, art. 2) |
+| []{#r-fl-act-dates-1997}[1^er^ janvier 1997]{.insecable} | loi n° 97-11 [@loi97-11, art. 3 de la loi, p. 173] | clause propre : le code entre en vigueur au 1^er^ janvier 1997, alors que la loi paraît au *Journal officiel* du 7 février 1997 |
+| []{#r-fl-act-dates-decrets}[13 mars 1997]{.insecable}, [26 juin 2003]{.insecable}, [23 janvier 2006]{.insecable} | décrets n° 97-433 et 97-435 du 3 mars 1997, n° 2003-1345 du 16 juin 2003 et n° 2006-49 du 9 janvier 2006 [@decret97-433 ; @decret97-435 ; @decret2003-1345 ; @decret2006-49] | aucune clause d'effet : le *Journal officiel* est déposé le 8 mars 1997, le 21 juin 2003 et le 18 janvier 2006, et chaque décret est exécutoire cinq jours plus tard |
+| []{#r-fl-act-dates-lois-finances}1^er^ janvier de l'année | lois de finances pour 1997, 2002, 2003, 2005, 2011, 2013, 2014, 2016, 2019, 2021, 2023, 2024, 2025 et 2026 [@lf-1997, art. 54 ; @loi2001-123-lf2002, art. 97 ; @lf-2003, art. 87 ; @lf-2005, art. 89 ; @lf-2011, art. 50 ; @lf-2013, art. 79 ; @lf-2014, art. 95 ; @lf-2016, art. 92 ; @loi2018-56-lf2019, art. 90 ; @lf-2021, art. 42 ; @lf-2023, art. 76 ; @lf-2024, art. 70 ; @lf-2025, art. 84 ; @lf-2026, art. 110] | clause générale : la loi s'applique au 1^er^ janvier de l'année, pour l'ensemble de ses dispositions, sauf mention contraire |
+| []{#r-fl-act-dates-2012}[1^er^ janvier 2012]{.insecable} | loi de finances complémentaire pour 2012 [@lfc-2012, art. 50, p. 930] | clause propre de l'article : la fin du maximum remonte au 1^er^ janvier 2012 ; la loi, déposée le 19 mai 2012, n'a pas de clause générale et ses autres articles sont exécutoires le 24 mai 2012 |
+
+: Dates d'application des textes des impôts sur l'activité {#tbl-fl-activite-dates}
+
+::::
+
+## La mise en place, 1975 puis 1997 {#sec-fl-activite-code}
+
+Le code de la fiscalité locale, en vigueur au 1^er^ janvier 1997, est présenté au chapitre des impôts sur les immeubles (@sec-fl-code-1997) ; la taxe hôtelière a sa section (@sec-fl-taxe-hoteliere-1997). Cette partie donne ce que le code reprend des lois de 1975, puis les règles de la taxe sur les établissements dans le code.
+
+### Ce que le code reprend {#sec-fl-activite-origines}
+
+Les deux impôts sont créés par deux lois du 14 mai 1975, au profit des communes et des conseils de gouvernorat. Le code de 1997 en garde le taux de la taxe sur les établissements, le plafond fixé par décret et le quart de l'impôt des forfaitaires ; il change l'assiette de référence et le minimum, et double le taux de la taxe hôtelière (@tbl-fl-activite-1975-1997).
+
+| Élément | [Lois de 1975](#r-fl-act-1975-tcl) | [Code de 1997](#r-fl-act-1997-loi) |
+|---|---|---|
+| Redevable | personnes soumises à la patente ou à l'impôt sur les bénéfices des professions non commerciales | personnes soumises à l'impôt sur le revenu ou à l'impôt sur les sociétés ; sociétés de personnes |
+| Assiette | chiffre d'affaires soumis au droit d'exercice de la patente | chiffre d'affaires brut local |
+| Taux<br>(% de l'assiette) | 0,20 | 0,2 |
+| Forfaitaires | le quart des droits d'exercice dus | 25 % de l'impôt ; aussi pour les marges réglementées d'au plus 4 % et les déficitaires |
+| Maximum | plafond fixé par décret | maximum fixé par décret |
+| Minimum | montant des anciennes taxes dues pour 1975, quand il dépasse le plafond | taxe par mètre carré de référence, due même sans chiffre d'affaires |
+| Taxe hôtelière | 1 % des recettes brutes de l'hôtel, spectacles exceptés | 2 % du chiffre d'affaires brut global |
+
+: Les deux impôts sur l'activité dans les lois de 1975 et dans le code de 1997 {#tbl-fl-activite-1975-1997}
+
+- **Une taxe à la place des taxes foncières.** [La loi de 1975](#r-fl-act-1975-tcl), qui prend effet au 1^er^ janvier 1976, soustrait les immeubles des établissements à trois taxes foncières ; [celle de la taxe hôtelière](#r-fl-act-1975-hoteliere) fait de même pour les établissements de tourisme, et supprime la taxe de séjour.
+- **Une abrogation en 1997.** [La loi qui promulgue le code](#r-fl-act-1997-loi) abroge les deux lois de 1975.
+
+<!-- TODO (documentaliste) : confirmer sur l'édition arabe l'année de la date d'effet de la loi n° 75-34 (art. 9 : « 1er janvier 1975 » à l'image, chiffre peu net, alors que la loi n° 75-39 du même jour prend effet au 1er janvier 1976) — la date n'est pas écrite au chapitre d'ici là ; lire le décret qui fixe le plafond de 1975 (décrets n° 75-485, 75-782 ou 76-2, à vérifier) et les modificatifs signalés par jort_cache (lois de finances pour 1976, 1980 et 1992), pour la série du plafond et des règles de 1976 à 1996 (note du 9 octobre 2026, § B). -->
+
+### La taxe sur les établissements {#sec-fl-tcl-1997}
+
+Dans le code de 1997, la taxe sur les établissements est le plus grand de deux montants — une fraction du chiffre d'affaires brut local, ou un minimum calculé sur la superficie des locaux —, dans la limite d'un maximum que le code renvoie à un décret. Le code ne définit pas le mot « local ». Dans le cas général, la taxe s'écrit :
+
+$$
+T = \max\left(\tau\,A,\; \mu\,s\right)
+$$
+
+où $T$ est la taxe annuelle, $\tau$ son taux, $A$ le chiffre d'affaires brut local, $\mu$ la taxe par mètre carré de référence, fonction de la catégorie de l'immeuble et du taux de la taxe sur les immeubles bâtis applicable au local, et $s$ la superficie couverte des locaux exploités. Depuis le 1^er^ janvier 1997, $\tau = 0{,}2\,\%$ dans le cas général (@tbl-fl-tcl-taux) ; les valeurs de $\mu$ sont au @tbl-fl-tcl-minimum.
+
+- **Qui paie.** Les personnes physiques soumises à l'impôt sur le revenu au titre des bénéfices industriels et commerciaux ou des bénéfices non commerciaux, les personnes morales soumises à l'impôt sur les sociétés, les sociétés de personnes et les associations en participation, même exonérées de ces impôts ([article 35](#r-fl-act-1997-redevables)). Les établissements touristiques soumis à la taxe hôtelière sont exonérés ([article 36](#r-fl-act-1997-exonerations)).
+- **Sur quelle assiette, à quel taux.** 0,2 % du chiffre d'affaires brut local ; ou 25 % de l'impôt sur le revenu ou sur les sociétés, dans trois cas : les contribuables au forfait, les établissements dont la marge brute réglementée ne dépasse pas 4 %, et les établissements déficitaires qui justifient d'une comptabilité régulière ([articles 37 et 38 § I](#r-fl-act-1997-assiette)).
+- **Le minimum.** La taxe ne peut être inférieure à la taxe sur les immeubles bâtis des locaux exploités, calculée sur 5 % du prix de référence du mètre carré, et non sur 2 %, multipliée par la superficie couverte ; ce minimum est dû même sans chiffre d'affaires ([article 38 § II](#r-fl-act-1997-minimum), @sec-fl-tcl-minimum).
+- **Le maximum.** La taxe ne peut excéder « un maximum qui sera fixé par décret » ; le code ne dit pas à quelle période ce maximum se rapporte, et ce sont les décrets qui le fixent par année. Si le minimum le dépasse, c'est le minimum qui est dû ([article 38 § III](#r-fl-act-1997-maximum), @sec-fl-tcl-2012-2013).
+- **À qui va le produit.** Quand l'activité s'exerce dans plusieurs collectivités, la taxe se répartit entre elles selon la superficie couverte de chaque centre ou agence (@sec-fl-tcl-partage).
+
+Les établissements agricoles et de pêche soumis à l'impôt sur les sociétés acquittent une taxe égale à la taxe sur les immeubles bâtis de chacun de leurs locaux ([article 38 § IV](#r-fl-act-1997-agricoles)). La taxe est déclarée et payée à la recette des finances, chaque mois ; les redevables taxés sur leur impôt la paient avec celui-ci (@sec-fl-tcl-declaration).
+
+:::: {.chronologie-repliable titre="Taxe sur les établissements : déclaration, délais, contrôle et contentieux, rédaction de 1997 (art. 39 et 40)"}
+
+- **Déclaration.** La taxe est déclarée à la recette des finances, avec le siège, le matricule, les filiales et leurs superficies, le chiffre d'affaires brut local et la catégorie d'immeuble.
+- **Délais.** La déclaration est déposée dans les quinze premiers jours du mois suivant pour les personnes physiques, et dans les vingt-huit premiers jours pour les personnes morales ; les redevables taxés sur leur impôt paient la taxe avec celui-ci.
+- **Contrôle et contentieux.** Ils suivent les règles du code de l'impôt sur le revenu et de l'impôt sur les sociétés, et, pour le minimum, celles de la taxe sur les immeubles bâtis.
+- **Filiale non déclarée.** Elle est imposée par la collectivité à la taxe sur les immeubles bâtis, sans restitution.
+
+Source : code de la fiscalité locale, rédaction de 1997 [@loi97-11, art. 39 ; @loi97-11, art. 40].
+
+::::
+
+:::: {.chronologie-repliable titre="Impôts sur l'activité : les lois de 1975 et le code de 1997, articles et pages"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-fl-act-1975-tcl}Taxe sur les établissements, 1975 | loi n° 75-39 du 14 mai 1975 [@loi75-39, art. 1-6, p. 1069] | taxe au profit des communes et des conseils de gouvernorat, établissements de tourisme exceptés ; 0,20 % du chiffre d'affaires soumis au droit d'exercice de la patente, « dans la limite d'un plafond qui sera déterminé par décret » ; quart des droits pour les forfaitaires ; anciennes taxes de 1975 pour minimum ; immeubles soustraits aux taxes des décrets de 1902, 1947 et 1948 ; effet au 1^er^ janvier 1976 |
+| []{#r-fl-act-1975-hoteliere}Taxe hôtelière, 1975 | loi n° 75-34 du 14 mai 1975 [@loi75-34, art. 1-8, p. 1065] | taxe au profit des communes et des conseils de gouvernorat ; recettes brutes de l'exploitation de l'hôtel et de ses activités annexes, spectacles exceptés ; 1 % ; taxes des décrets de 1902 et 1948 écartées ; taxe de séjour du décret du 6 octobre 1949 supprimée |
+| []{#r-fl-act-1997-loi}Abrogations et entrée en vigueur | loi n° 97-11 du 3 février 1997 [@loi97-11, art. 3 de la loi, p. 173] | abrogation des lois n° 75-39 et n° 75-34 du 14 mai 1975 ; entrée en vigueur au 1^er^ janvier 1997 |
+| []{#r-fl-act-1997-redevables}Établissements : redevables | code, art. 35 [@loi97-11, art. 35] | personnes physiques soumises à l'impôt sur le revenu au titre des bénéfices industriels et commerciaux ou non commerciaux ; personnes morales soumises à l'impôt sur les sociétés ; sociétés de personnes et associations en participation ; même en cas d'exonération de ces impôts |
+| []{#r-fl-act-1997-exonerations}Établissements : exonérations | code, art. 36 [@loi97-11, art. 36] | personnes que le code de l'impôt sur le revenu et de l'impôt sur les sociétés exonère à ses art. 3 § 6 et 45 § 2 ; établissements touristiques soumis à la taxe hôtelière ; régimes spéciaux, légaux ou conventionnels, maintenus |
+| []{#r-fl-act-1997-assiette}Établissements : assiette et taux | code, art. 37 et 38 § I [@loi97-11, art. 37 et 38 § I] | 0,2 % du chiffre d'affaires brut local ; 25 % de l'impôt pour les forfaitaires de l'art. 44 § IV du code de l'impôt sur le revenu et de l'impôt sur les sociétés, les marges brutes réglementées d'au plus 4 % et les déficitaires |
+| []{#r-fl-act-1997-minimum}Établissements : minimum | code, art. 38 § II [@loi97-11, art. 38 § II] | taxe sur les immeubles bâtis des locaux, calculée sur 5 % du prix de référence ; quatre catégories d'immeubles — à usage administratif ou d'activité commerciale ou non commerciale, construction légère industrielle, béton industriel, immeubles industriels de plus de 5 000 m² ; « taxe par mètre carré de référence » fixée par décret tous les trois ans |
+| []{#r-fl-act-1997-maximum}Établissements : maximum | code, art. 38 § III [@loi97-11, art. 38 § III] | « un maximum qui sera fixé par décret », sans mention de la période à laquelle il se rapporte : ce sont les décrets qui le disent annuel ; le minimum est dû s'il le dépasse |
+| []{#r-fl-act-1997-agricoles}Établissements agricoles et de pêche | code, art. 38 § IV [@loi97-11, art. 38 § IV] | taxe égale à la taxe sur les immeubles bâtis de chaque local, pour ceux qui sont soumis à l'impôt sur les sociétés |
+| []{#r-fl-act-1997-declaration}Établissements : déclaration, contrôle | code, art. 39 et 40 [@loi97-11, art. 39 ; @loi97-11, art. 40] | déclaration mensuelle à la recette des finances ; règles du code de l'impôt sur le revenu et de l'impôt sur les sociétés pour le contrôle et le contentieux |
+
+: Les impôts sur l'activité dans les lois de 1975 et dans le code de 1997 : articles et pages {#tbl-fl-activite-code-1997}
+
+Les deux lois de 1975 sont au *Journal officiel* n° 34 du 20 mai 1975. Le chapitre III du code, sur la taxe sur les établissements, occupe les pages 176 et 177 du *Journal officiel* n° 11 du 7 février 1997 ; le chapitre IV, sur la taxe hôtelière, les pages 177 et 178. Les articles de la taxe hôtelière et celui du partage du produit sont aux registres de leurs sections.
+
+::::
+
+## Les grandes réformes {#sec-fl-activite-reformes}
+
+Depuis 1997, deux réformes changent la taxe sur les établissements : en 2012-2013, son montant maximal et le destinataire d'une part de son produit ; en 2013-2014, son assiette, ses taux et son champ. Les lois de finances qui les portent les rangent sous quatre rubriques distinctes. La série du produit commence en 2008 et couvre les deux réformes (@sec-fl-activite-longue-periode).
+
+### 2012-2013 : la fin du plafond, et l'excédent versé à un fonds {#sec-fl-tcl-2012-2013}
+
+Les fonds qui reçoivent l'excédent sont présentés au chapitre des transferts (@sec-fl-fccl-2018).
+
+[]{#sec-fl-tcl-2011-2014}[]{#sec-fl-tcl-maximum}Au 1^er^ janvier 2012, la taxe sur les établissements perd son maximum annuel ; au 1^er^ janvier 2013, son produit au-delà de 100 000 D par an pour chaque établissement est affecté à un fonds (@tbl-fl-tcl-maximum).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parents[2] / "scripts"))
+import openfisca_tables as ot
+print(ot.markdown_avec_legende(Path.cwd() / "tables" / "tcl_maximum.md",
+                               "Maximum de la taxe sur les établissements, en dinars par an, à compter du 13 mars 1997, du 26 juin 2003 et du 1^er^ janvier 2007, et sa suppression au 1^er^ janvier 2012",
+                               "tbl-fl-tcl-maximum"))
+```
+
+```{python}
+#| label: fig-fl-tcl-maximum
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import baremes
+baremes.figure_maximum_tcl(
+    caption=("Maximum de la taxe sur les établissements, en dinars courants et en dinars de "
+             "2025 par an, de 1997 à sa suppression au 1^er^ janvier 2012 (valeurs exactes au "
+             "@tbl-fl-tcl-maximum)"))
+```
+
+- **Un maximum relevé deux fois.** Trois décrets le fixent, chacun abrogeant le précédent : il double en dix ans.
+- **En dinars de 2025**, le maximum vaut 176 007 D par an en 1998 et 158 876 D en 2002 ; le relèvement de 2003 le porte à 179 120 D en 2004, celui de 2007 de 168 541 D en 2006 à 271 570 D en 2007 ; il vaut 231 291 D en 2011, dernière année où il s'applique (@fig-fl-tcl-maximum).
+- **Sa suppression.** [La loi de finances complémentaire pour 2012](#r-fl-act-plafond-2012) abroge le paragraphe du code qui prévoyait le maximum, sous la rubrique « Suppression de la limite maximale » de la taxe, et fixe elle-même la date du 1^er^ janvier 2012.
+- **L'excédent versé à un fonds.** [La loi de finances pour 2013](#r-fl-act-fonds-2013) crée un « fonds de coopération entre les collectivités locales », « destiné au développement des ressources financières des collectivités locales dont notamment les petites communes à ressources limitées », et le finance par le produit de la taxe qui dépasse 100 000 D par an « pour chaque établissement ». [Au 1^er^ janvier 2021](#r-fl-act-fonds-2021), ce même excédent figure parmi les ressources d'un fonds d'appui à la décentralisation, « destiné à financer les budgets des collectivités locales ».
+- **Un même montant, deux objets.** Le seuil de 2013 est égal au dernier maximum, 100 000 D. Le maximum plafonnait la taxe due : le code ne disait pas à quelle période il se rapportait, et ce sont les décrets qui le disent — « 50.000 dinars par année » [en 1997](#r-fl-act-plafond-1997), « montant maximum annuel » [en 2003](#r-fl-act-plafond-2003) et [en 2007](#r-fl-act-plafond-2007) ; aucun des trois ne dit s'il s'entend par redevable ou par établissement. Le seuil de 2013 répartit le produit d'une taxe qui n'est plus plafonnée, et la loi le compte « pour chaque établissement ».
+
+### 2013-2014 : un taux réduit, puis la taxe étendue à l'exportation et aux entreprises exonérées {#sec-fl-tcl-2013-2014}
+
+Au 1^er^ janvier 2013, la taxe reçoit un taux réduit de 0,1 % ; au 1^er^ janvier 2014, le chiffre d'affaires à l'exportation entre dans l'assiette, à ce taux réduit, et quatre régimes d'exonération cessent de dispenser de la taxe. Les assiettes et les taux successifs sont au @tbl-fl-tcl-taux.
+
+- **Le taux réduit des produits à prix homologués.** [Au 1^er^ janvier 2013](#r-fl-act-taux-2013), un taux de 0,1 % s'applique aux établissements qui commercialisent exclusivement, ou pour 80 % au moins, des produits à prix homologués dont la marge brute ne dépasse pas 6 % ; ils peuvent opter, en janvier, pour 25 % de leur impôt.
+- **La fin du cas des marges réglementées.** [À la même date](#r-fl-act-assiette-2013), l'assiette sur l'impôt ne vise plus que les forfaitaires et les établissements en perte.
+- **L'exportation à 0,1 %.** [Au 1^er^ janvier 2014](#r-fl-act-assiette-2014), le mot « local », que le code ne définissait pas, disparaît de l'assiette ; la rubrique de la loi en donne le sens : « Soumission du chiffre d'affaires provenant de l'exportation à la TCL ». Le taux de 0,1 % s'applique à ce chiffre d'affaires et à celui que trois catégories d'établissements réalisent avec les non-résidents : établissements de santé, prestataires de services financiers, sociétés d'investissement à capital variable à règles d'investissement allégées.
+- **Quatre régimes d'exonération.** [À la même date](#r-fl-act-champ-2014), la taxe est retirée des exonérations accordées par le code d'incitation aux investissements, par la loi n° 2001-94 sur les établissements de santé prêtant la totalité de leurs services aux non-résidents, par la loi n° 92-81 sur les parcs d'activités économiques et par le code de prestations de services financiers aux non-résidents.
+
+<!-- TODO (documentaliste) : chercher la doctrine administrative de 1997 à 2013 sur le chiffre d'affaires brut « local » (notes communes de la Direction générale des impôts), que la note du 9 octobre 2026 ne couvre pas (§ C et 11). -->
+
+### Entre les réformes, et depuis 2014 {#sec-fl-tcl-entre-temps}
+
+[]{#sec-fl-tcl-2002-2007}[]{#sec-fl-tcl-2016-2024}Les autres textes règlent une grandeur, le champ, le partage ou la déclaration, sans changer le calcul de la taxe.
+
+- **Les redevables.** Les groupements d'intérêt économique deviennent redevables [au 1^er^ janvier 2002](#r-fl-act-redevables-2002) ; les personnes non établies et non domiciliées en Tunisie sont exonérées [au 1^er^ janvier 2005](#r-fl-act-redevables-2005).
+- **Le minimum par mètre carré** est relevé au 1^er^ janvier 2008 et au 1^er^ janvier 2017 (@sec-fl-tcl-minimum).
+- **Le partage du produit** entre collectivités reçoit des critères en 2005 et 2006, repris dans la loi en 2021 ; les lots non bâtis sont déclarés depuis 2016 (@sec-fl-tcl-partage).
+- **Trois régimes de l'impôt sur le revenu** comprennent la taxe dans un montant unique, en 2011, 2019 et 2023 (@sec-fl-tcl-forfaits).
+- **La déclaration et ses délais** sont retouchés en 2003, 2016, 2023 et 2024 (@sec-fl-tcl-declaration).
+- **Cinq lois d'amnistie** s'étendent aux deux impôts, en 2012, 2019, 2024, 2025 et 2026 (@sec-fl-tcl-amnisties).
+- **Le code des collectivités locales de 2018** ne change aucune règle des deux impôts (@sec-fl-ccl-categories, @sec-fl-moduler).
+
+[]{#sec-fl-activite-textes}
+
+:::: {.chronologie-repliable titre="Taxe sur les établissements — assiette, taux, maximum et excédent versé à un fonds : textes, date par date, 1997-2021"}
+
+| Date d'effet | Portée | Texte et article | Avant → après |
+|---|---|---|---|
+| [1^er^ janvier 1997]{.insecable} | point de départ | code, art. 38 § I [@loi97-11, art. 38 § I] | — → 0,2 % du chiffre d'affaires brut local ; 25 % de l'impôt dans trois cas |
+| []{#r-fl-act-plafond-1997}[13 mars 1997]{.insecable} | point de départ | décret n° 97-435 du 3 mars 1997, p. 390 [@decret97-435] | art. 38 § III : — → maximum de 50 000 D ; art. 1^er^ : « 50.000 dinars par année », sans dire s'il s'entend par redevable ou par établissement ; sans clause d'effet |
+| []{#r-fl-act-plafond-2003}[26 juin 2003]{.insecable} | étape — de 1997 | décret n° 2003-1345 du 16 juin 2003, p. 1992 [@decret2003-1345] | art. 38 § III : maximum 50 000 D → 60 000 D ; « montant maximum annuel », dans l'intitulé et à l'art. 1^er^, sans dire s'il s'entend par redevable ou par établissement ; abroge le décret de 1997 ; sans clause d'effet |
+| []{#r-fl-act-plafond-2007}[1^er^ janvier 2007]{.insecable} | étape — de 1997 | décret n° 2006-3360 du 25 décembre 2006 ; effet, art. 2 [@decret2006-3360, art. 2, p. 29] | art. 38 § III : maximum 60 000 D → 100 000 D ; « montant maximum annuel », dans l'intitulé et à l'art. 1^er^, sans dire s'il s'entend par redevable ou par établissement ; abroge le décret de 2003 |
+| []{#r-fl-act-plafond-2012}[1^er^ janvier 2012]{.insecable} | **rupture** — la fin du maximum | loi de finances complémentaire pour 2012 [@lfc-2012, art. 50, p. 930] | art. 38 § III abrogé : maximum de 100 000 D → aucun maximum ; l'article fixe lui-même cette date ; rubrique « Suppression de la limite maximale de la taxe sur les établissements à caractère industriel, commercial ou professionnel » |
+| []{#r-fl-act-fonds-2013}[1^er^ janvier 2013]{.insecable} | **rupture** — l'excédent à un fonds | loi de finances pour 2013 [@lf-2013, art. 14, p. 5 ; @lf-2013, art. 13, p. 5] | hors code, rubrique « Création d'un fonds de coopération entre les collectivités locales » : fonds spécial du Trésor (art. 13), financé par le produit de la taxe « qui dépasse au titre d'une année 100 000 dinars pour chaque établissement » (art. 14) |
+| []{#r-fl-act-assiette-2013}[1^er^ janvier 2013]{.insecable} | **rupture** — l'assiette et les taux | loi de finances pour 2013 [@lf-2013, art. 23, p. 8] | art. 37 al. 2 : assiette sur l'impôt pour les forfaitaires de l'art. 44 § IV, les marges réglementées ≤ 4 % et les déficitaires → pour les forfaitaires de l'art. 44 bis et les établissements en perte |
+| []{#r-fl-act-taux-2013}[1^er^ janvier 2013]{.insecable} | **rupture** — l'assiette et les taux | loi de finances pour 2013 [@lf-2013, art. 24, p. 8] | art. 38 § I : — → taux réduit de 0,1 % pour les produits à prix homologués à marge brute ≤ 6 % ; option pour 25 % de l'impôt, exercée en janvier ; rubrique des art. 23 et 24, « Réduction du taux de la taxe sur les établissements due par les entreprises qui commercialisent des produits soumis au régime de l'homologation administrative des prix » |
+| []{#r-fl-act-assiette-2014}[1^er^ janvier 2014]{.insecable} | **rupture** — l'assiette et les taux | loi de finances pour 2014 [@lf-2014, art. 49, p. 3680-3681] | rubrique des art. 49 et 50, « Soumission du chiffre d'affaires provenant de l'exportation à la TCL » ; art. 37 et 39 § I : chiffre d'affaires brut « local » → chiffre d'affaires brut ; art. 38 § I : 0,1 % pour le chiffre d'affaires provenant de l'exportation et, pour leur activité avec les non-résidents, celui des établissements de santé prêtant la totalité de leurs services aux non-résidents, des prestataires de services financiers non résidents et des sociétés d'investissement à capital variable à règles d'investissement allégées |
+| []{#r-fl-act-fonds-2021}[1^er^ janvier 2021]{.insecable} | étape — de 2012-2013 | loi de finances pour 2021 [@lf-2021, art. 13, p. 3125-3127] | hors code, rubrique « Institution d'un fonds d'appui à la décentralisation, de péréquation, de régularisation et de solidarité entre les collectivités locales » : alimenté par le produit de la taxe « qui dépasse au cours de l'année 100.000 dinars pour chaque établissement » ; le § 6, p. 3127, supprime le fonds de coopération de 2013 |
+
+: Les textes qui ont modifié l'assiette, les taux et le maximum de la taxe sur les établissements depuis 1997 {#tbl-fl-activite-textes}
+
+Les dates d'effet sont celles que fixe chaque loi de finances pour l'ensemble de ses dispositions, sauf mention contraire. Les textes des autres dispositions sont réunis, chacun dans sa section, aux registres du minimum, de la taxe hôtelière, des forfaits, du partage, de la déclaration et des amnisties.
+
+::::
+
+:::: {.chronologie-repliable titre="Taxe sur les établissements — redevables et exonérations : textes, date par date, 1997-2014"}
+
+| Date d'effet | Portée | Texte et article | Avant → après |
+|---|---|---|---|
+| [1^er^ janvier 1997]{.insecable} | point de départ | code, art. 35 et 36 [@loi97-11, art. 35 ; @loi97-11, art. 36] | — → redevables et exonérations d'origine |
+| []{#r-fl-act-redevables-2002}[1^er^ janvier 2002]{.insecable} | ajustement | loi de finances pour 2002 [@loi2001-123-lf2002, art. 65, p. 4258] | art. 35 : groupements d'intérêt économique redevables |
+| []{#r-fl-act-redevables-2005}[1^er^ janvier 2005]{.insecable} | ajustement | loi de finances pour 2005 [@lf-2005, art. 80, p. 3445] | art. 36 : exonération des non-établis et non-domiciliés ; rubrique « Harmonisation des dispositions du code de la fiscalité locale avec les dispositions du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés » |
+| []{#r-fl-act-champ-2014}[1^er^ janvier 2014]{.insecable} | **rupture** — le champ | loi de finances pour 2014 [@lf-2014, art. 50, p. 3680-3681] | hors code : taxe retirée de quatre régimes d'exonération — code d'incitation aux investissements (art. 12), loi n° 2001-94 (art. 4), loi n° 92-81 (art. 8), code de prestations de services financiers aux non-résidents (art. 143 et 144) |
+
+: Les redevables et les exonérations de la taxe sur les établissements : textes, 1997-2014 {#tbl-fl-tcl-redevables}
+
+::::
+
+## L'état du droit en 2026 {#sec-fl-activite-etat-du-droit}
+
+[]{#sec-fl-activite-baremes}En 2026, la taxe sur les établissements se calcule selon les règles issues des réformes de 2012 à 2014, avec le minimum en vigueur depuis le 1^er^ janvier 2017 ; [la loi de finances pour 2026](#r-fl-act-etat-2026) ne modifie aucun article du code de la fiscalité locale. Le code prévoit une révision de ce minimum tous les trois ans ; aucun décret n'est identifié entre celui de 1997 et celui de 2007, ni depuis celui de 2017. Le minimum de 2017 est donc tenu ici pour celui de 2026.
+
+<!-- RECHERCHE r-cfl-minimum-tcl-apres-2017 : décret fixant la taxe par m² de référence du minimum de la TCL après le décret gouvernemental n° 2017-395 (voir docs/recherches.yml) -->
+
+<!-- RECHERCHE r-cfl-prix-reference-1998-2006 : décret fixant le prix de référence de la TIB, le tarif de la TNB ou le minimum de la TCL entre 1997 et 2007 (voir docs/recherches.yml) -->
+
+:::: {.chronologie-repliable titre="Loi de finances pour 2026 et code de la fiscalité locale : ce que la loi modifie, article et pages"}
+
+| Date d'effet | Texte et article | Ce que dit la loi |
+|---|---|---|
+| []{#r-fl-act-etat-2026}[1^er^ janvier 2026]{.insecable} | loi de finances pour 2026, édition arabe, p. 4231-4258 [@lf-2026, p. 4231-4258] | aucun de ses 110 articles ne cite le code de la fiscalité locale ni n'en modifie un article ; hors code, son article 69 étend une amnistie aux deux impôts (@sec-fl-tcl-amnisties) |
+
+: La loi de finances pour 2026 et les impôts sur l'activité {#tbl-fl-activite-etat-2026}
+
+::::
+
+### Assiettes et taux {#sec-fl-tcl-etat}
+
+En 2026, la taxe est de 0,2 % du chiffre d'affaires brut ; de 0,1 % pour le chiffre d'affaires à l'exportation, certains services aux non-résidents et les produits à prix homologués à faible marge ; de 25 % de l'impôt pour les forfaitaires et les établissements en perte. Le tableau donne le taux de chaque assiette aux trois dates où l'un d'eux change ; sa dernière colonne est l'état du droit en 2026 (@tbl-fl-tcl-taux).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parents[2] / "scripts"))
+import openfisca_tables as ot
+print(ot.markdown_avec_legende(Path.cwd() / "tables" / "tcl_taux.md",
+                               "Taux de la taxe sur les établissements selon l'assiette, au 1^er^ janvier 1997, au 1^er^ janvier 2013 et au 1^er^ janvier 2014 ; « — » : l'assiette n'existe pas à cette date",
+                               "tbl-fl-tcl-taux"))
+```
+
+- **Deux assiettes changent sans que leur taux change**, et ont chacune deux lignes : le chiffre d'affaires brut, « local » jusqu'au 31 décembre 2013 ; l'impôt, dont les redevables ne sont plus les mêmes [depuis le 1^er^ janvier 2013](#r-fl-act-assiette-2013). Les établissements au taux réduit des produits à prix homologués peuvent opter, en janvier, pour 25 % de leur impôt.
+
+- **Qui la doit.** Les redevables de 1997 et, depuis 2002, les groupements d'intérêt économique ; depuis 2014, les entreprises de quatre régimes jusque-là exonérés (@tbl-fl-tcl-redevables).
+- **Entre quelles bornes.** Aucun maximum depuis 2012 ; un minimum par mètre carré, dû même sans chiffre d'affaires (@sec-fl-tcl-minimum).
+- **Qui encaisse.** Les collectivités locales, entre lesquelles la taxe se répartit quand le redevable exerce dans plusieurs (@sec-fl-tcl-partage) ; au-delà de 100 000 D par an pour chaque établissement, un fonds (@sec-fl-tcl-2012-2013).
+
+### Le minimum par mètre carré {#sec-fl-tcl-minimum}
+
+La taxe ne peut être inférieure à un montant par mètre carré de superficie couverte, la « taxe par mètre carré de référence », qui dépend de la catégorie de l'immeuble et du taux de la taxe sur les immeubles bâtis applicable au local. Le tableau donne les seize montants aux trois dates d'effet ; le barème en vigueur, dans sa dernière colonne, date [du 1^er^ janvier 2017](#r-fl-act-minimum-2017) (@tbl-fl-tcl-minimum).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parents[2] / "scripts"))
+import openfisca_tables as ot
+print(ot.markdown_avec_legende(Path.cwd() / "tables" / "tcl_minimum.md",
+                               "Minimum de la taxe sur les établissements : taxe par mètre carré de référence, selon la catégorie d'immeuble et le taux de la taxe sur les immeubles bâtis applicable au local, à compter du 13 mars 1997, du 1^er^ janvier 2008 et du 1^er^ janvier 2017",
+                               "tbl-fl-tcl-minimum"))
+```
+
+```{python}
+#| label: fig-fl-tcl-minimum
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import baremes
+baremes.figure_minimum_tcl(
+    caption=("Minimum de la taxe sur les établissements : taxe par mètre carré de référence des "
+             "quatre catégories d'immeuble, au taux de 8 % de la taxe sur les immeubles bâtis, en "
+             "dinars courants et en dinars de 2025 par mètre carré, 1997-2026 (valeurs exactes et "
+             "autres taux au @tbl-fl-tcl-minimum)"))
+```
+
+- **Deux relèvements.** Les seize montants de [1997](#r-fl-act-minimum-1997) sont relevés de 7 à 8 % [au 1^er^ janvier 2008](#r-fl-act-minimum-2008), puis de 10 à 11 % au 1^er^ janvier 2017 : pour un local administratif ou commercial au taux de 8 %, 0,760 D, puis 0,815 D, puis 0,900 D par mètre carré.
+- **En dinars de 2025, aucun relèvement ne ramène le minimum au niveau du décret précédent.** Pour ce même local, le montant vaut 2,675 D de 2025 par mètre carré en 1998, 2,110 D en 2008, 1,540 D en 2017 et 0,900 D en 2025 ; le relèvement de 2017 le porte de 1,469 D en 2016 à 1,540 D. Les prix ont augmenté de 40 % de 1997 à 2008, de 51 % de 2008 à 2017, puis de 71 % de 2017 à 2025 (@fig-fl-tcl-minimum).
+
+:::: {.chronologie-repliable titre="Minimum de la taxe sur les établissements : les trois décrets, dates d'effet et pages, 1997-2017"}
+
+| Date d'effet | Portée | Texte et article | Ce que fait le décret |
+|---|---|---|---|
+| []{#r-fl-act-minimum-1997}[13 mars 1997]{.insecable} | point de départ | décret n° 97-433 du 3 mars 1997, p. 389-390 [@decret97-433] | premier barème ; sans clause d'effet, exécutoire le 13 mars 1997 |
+| []{#r-fl-act-minimum-2008}[1^er^ janvier 2008]{.insecable} | étape — de 1997 | décret n° 2007-1187 du 14 mai 2007 ; effet, art. 3, p. 1648 [@decret2007-1187] | seize montants relevés ; abroge le décret de 1997 |
+| []{#r-fl-act-minimum-2017}[1^er^ janvier 2017]{.insecable} | étape — de 1997 | décret gouvernemental n° 2017-395 du 28 mars 2017 ; effet, art. 3, p. 1189-1190 [@decret2017-395] | seize montants relevés ; abroge le décret de 2007 |
+
+: Les trois décrets du minimum de la taxe sur les établissements {#tbl-fl-tcl-minimum-decrets}
+
+L'obligation de réviser le minimum tous les trois ans vient du code [@loi97-11, art. 38 § II].
+
+::::
+
+## La taxe hôtelière, les forfaits et le partage du produit {#sec-fl-activite-dispositifs}
+
+Cette partie réunit la taxe hôtelière, impôt distinct que le code construit par renvoi à la taxe sur les établissements, et quatre dispositions qui aménagent cette dernière : les forfaits, le partage du produit, la déclaration et les amnisties.
+
+### La taxe hôtelière {#sec-fl-taxe-hoteliere-1997}
+
+[]{#sec-fl-taxe-hoteliere-reformes}La taxe hôtelière est due par les exploitants des établissements touristiques, à la place de la taxe sur les établissements et de la taxe sur les immeubles bâtis : 2 % de leur chiffre d'affaires brut global. La moitié de la taxe acquittée par les hôtels des zones touristiques municipales va à un fonds du Trésor (@tbl-fl-taxe-hoteliere).
+
+| Objet | Règle | Depuis le |
+|---|---|---|
+| Assiette et taux | 2 % du chiffre d'affaires brut global des établissements touristiques | [[1^er^ janvier 1997]{.insecable}](#r-fl-act-hoteliere-1997) |
+| Affectation du produit | la moitié de la taxe acquittée par les hôtels situés dans les zones touristiques municipales, au Fonds de protection des zones touristiques, fonds spécial du Trésor | [[1^er^ janvier 1997]{.insecable}](#r-fl-act-hoteliere-fonds) |
+
+: La taxe hôtelière : assiette, taux et affectation du produit {#tbl-fl-taxe-hoteliere}
+
+<!-- TODO (rédacteur) : tableau gardé fait main le 11 octobre 2026, alors que ses deux valeurs sont datées et sourcées dans la base de paramètres (base de paramètres interne 0.134, `fiscalite_locale/taxe_hoteliere/taux` et `…/part_affectee_fonds`, comparées et identiques : 2 % du chiffre d'affaires, et 50 % de la taxe acquittée par les hôtels des zones touristiques municipales, au 1er janvier 1997). La forme commune des tableaux engendrés a une ancre de registre et une unité par colonne de date ; les deux lignes ont chacune leur ligne de registre (`r-fl-act-hoteliere-1997`, `r-fl-act-hoteliere-fonds`) et leur base (le chiffre d'affaires, le produit de la taxe). À engendrer quand une date d'effet s'ajoutera à l'une des deux séries. -->
+
+- **Qui paie.** Les exploitants des établissements touristiques au sens de la législation en vigueur ; ils sont exonérés de la taxe sur les établissements et de la taxe sur les immeubles bâtis ([articles 36 et 1^er^](#r-fl-act-hoteliere-exonerations)). Le recouvrement, le contrôle et le contentieux suivent les règles de la taxe sur les établissements ([articles 44 et 45](#r-fl-act-hoteliere-regles)).
+- **La moitié de la taxe des hôtels des zones touristiques à un fonds du Trésor.** [La loi de finances pour 1993](#r-fl-act-hoteliere-fonds-1993) ouvre le « Fonds de Protection des zones touristiques », fonds spécial du Trésor, et lui affecte 50 % du produit de la taxe hôtelière « acquittée par les exploitants des hôtels situés dans les zones touristiques municipales », dont un décret fixe la liste. [La loi de finances pour 1997](#r-fl-act-hoteliere-fonds) n'en récrit que le début, pour viser la taxe hôtelière du code à la place de celle de 1975, et laisse « le reste sans changement » : la part ne porte pas sur tout le produit de la taxe, mais sur celle des hôtels de ces zones.
+- **Un taux doublé en 1997, inchangé depuis.** [La loi du 14 mai 1975](#r-fl-act-hoteliere-1975) fixait la taxe à 1 % des recettes brutes de l'hôtel, spectacles exceptés. Aucune modification des articles 41 à 45 du code n'est identifiée ici depuis 1997 : en l'état des textes identifiés, la taxe hôtelière garde son assiette et son taux de 1997. Son produit est lu avec celui de la taxe sur les établissements (@fig-fl-activite-rendement).
+
+<!-- RECHERCHE r-cfl-taxe-hoteliere-modificatifs : texte modifiant les art. 41 à 45 du code de la fiscalité locale (voir docs/recherches.yml) -->
+
+<!-- TODO (documentaliste) : les art. 38 et 39 de la loi n° 92-122 (LF 1993) sont lus dans leur rédaction initiale (édition française, JORT n° 88 du 31 décembre 1992, p. 1670, à l'image) : la part de 50 % existe dès cette loi. Restent à établir : la date d'effet de ces deux articles ; l'art. 40 de la même loi (emploi du fonds : aides aux communes où ces zones sont situées, pour la propreté et l'assainissement), à lire avant de le porter au texte ; l'édition arabe, non relue ; les décrets fixant les zones touristiques municipales (décret n° 94-822 et ses compléments), pour le périmètre des zones. -->
+
+:::: {.chronologie-repliable titre="Taxe hôtelière : loi de 1975, loi de finances pour 1993, articles du code de 1997 et loi de finances pour 1997, articles et pages"}
+
+| Date d'effet | Portée | Texte et article | Ce que dit l'article |
+|---|---|---|---|
+| []{#r-fl-act-hoteliere-1975}— | point de départ | loi n° 75-34 du 14 mai 1975 [@loi75-34, art. 3 et 4, p. 1065] | recettes brutes de l'exploitation de l'hôtel et de ses activités annexes, spectacles exceptés ; 1 % |
+| []{#r-fl-act-hoteliere-fonds-1993}— | point de départ | loi de finances pour 1993 [@lf-1993, art. 38 et 39, p. 1670] | hors code, rubrique « Institution d'un fonds spécial du trésor pour la protection des zones touristiques » : ouverture du « Fonds de Protection des zones touristiques », fonds spécial du Trésor (art. 38) ; lui revient 50 % du produit de la taxe hôtelière de la loi n° 75-34 « acquittée par les exploitants des hôtels situés dans les zones touristiques municipales », dont la liste est fixée par décret (art. 39, premier tiret) |
+| []{#r-fl-act-hoteliere-1997}[1^er^ janvier 1997]{.insecable} | **rupture** — le taux doublé | code, art. 41 à 43 [@loi97-11, art. 41-43 ; @loi97-11, art. 42 et 43] | exploitants des établissements touristiques ; chiffre d'affaires brut global ; 2 % |
+| []{#r-fl-act-hoteliere-regles}[1^er^ janvier 1997]{.insecable} | point de départ | code, art. 44 et 45 [@loi97-11, art. 44-45] | recouvrement, contrôle, contentieux, sanctions et prescription : règles de la taxe sur les établissements |
+| []{#r-fl-act-hoteliere-exonerations}[1^er^ janvier 1997]{.insecable} | point de départ | code, art. 36 et 1^er^ [@loi97-11, art. 36 ; @loi97-11, art. 1] | établissements soumis à la taxe hôtelière exonérés de la taxe sur les établissements et de la taxe sur les immeubles bâtis |
+| []{#r-fl-act-hoteliere-fonds}[1^er^ janvier 1997]{.insecable} | ajustement | loi de finances pour 1997 [@lf-1997, art. 53, p. 2583] | hors code : début du premier tiret de l'art. 39 de la loi de finances pour 1993 récrit — la taxe hôtelière « instituée au profit des collectivités locales en vertu de la législation en vigueur » à la place de celle de la loi n° 75-34 —, « le reste sans changement » : la part de 50 % reste celle de la taxe acquittée par les hôtels des zones touristiques municipales ; la loi entre en vigueur en même temps que le code |
+
+: La taxe hôtelière : textes de 1975, de 1992 et de 1997 {#tbl-fl-taxe-hoteliere-textes}
+
+::::
+
+### Les forfaits et contributions uniques qui comprennent la taxe {#sec-fl-tcl-forfaits}
+
+Ces régimes relèvent de l'impôt sur le revenu, exposé dans le volume « La fiscalité » ([chapitre de l'impôt sur le revenu des personnes physiques](../fiscalite/_impot_revenu.html#sec-irpp)).
+
+Depuis 1997, quatre régimes dispensent de petits contribuables de calculer la taxe sur leur chiffre d'affaires : elle est une fraction de leur impôt, ou comprise dans un montant unique ; celui de 2019 est abrogé au 1^er^ janvier 2023 (@tbl-fl-tcl-forfaits).
+
+| En vigueur | Contribuables | Ce que devient la taxe |
+|---|---|---|
+| depuis le [[1^er^ janvier 1997]{.insecable}](#r-fl-act-forfait-1997) | forfaitaires de l'article 44 § IV du code de l'impôt sur le revenu et de l'impôt sur les sociétés, puis de l'article 44 bis depuis 2013 | 25 % de l'impôt, payée avec lui |
+| depuis le [[1^er^ janvier 2011]{.insecable}](#r-fl-act-forfait-2011) | contribuables du régime forfaitaire de l'article 44 quater du même code | comprise dans l'impôt forfaitaire |
+| du [[1^er^ janvier 2019]{.insecable}](#r-fl-act-forfait-2019) au [[31 décembre 2022]{.insecable}](#r-fl-act-forfait-2023) | petits exploitants à revenu irrégulier qui se déclarent spontanément | comprise dans leur contribution unique |
+| depuis le [[1^er^ janvier 2023]{.insecable}](#r-fl-act-forfait-2023) | auto-entrepreneurs | comprise dans leur contribution unique, à raison de 20 % de l'impôt sur le revenu, sans minimum |
+
+: Les forfaits et contributions uniques qui comprennent la taxe sur les établissements, 1997-2023 {#tbl-fl-tcl-forfaits}
+
+Les trois régimes de 2011, 2019 et 2023 sont créés dans la législation de l'impôt sur le revenu ; chacun dit que son impôt ou sa contribution « comprend » la taxe.
+
+- **L'auto-entrepreneur, d'abord dispensé.** [Le décret-loi du 10 juin 2020](#r-fl-act-forfait-2023) qui crée son régime ne comprend pas la taxe dans la contribution unique et le dispense de la payer. [La loi de finances pour 2023](#r-fl-act-forfait-2023) supprime cette dispense : 20 % de l'impôt sur le revenu compris dans la contribution unique tiennent lieu de taxe, sans égard à son minimum.
+- **La contribution unique de 2019, abrogée.** La même loi abroge la contribution unique des petits exploitants [instituée en 2019](#r-fl-act-forfait-2019).
+
+<!-- TODO (rédacteur) : tableau gardé fait main le 11 octobre 2026. La base de paramètres ne chiffre qu'une de ses lignes (base de paramètres interne 0.134, `fiscalite_locale/taxe_etablissements/part_impot_auto_entrepreneur` : 20 % au 1er janvier 2023, comparé et identique) ; la part de 25 % des forfaitaires et les deux régimes qui « comprennent » la taxe sans en chiffrer la part n'y sont pas. À remplacer par un tableau engendré si ces lignes y entrent. -->
+
+<!-- TODO (documentaliste) : relire à l'image l'art. 54 § 2 et 3 du décret-loi n° 2022-79 (édition arabe, p. 4073), lu sur la couche texte le 11 octobre 2026 ; relever la date d'effet du décret-loi n° 2020-33 du 10 juin 2020 (JORT n° 54, édition arabe, p. 1417-1420), désormais cité par sa clé du fonds commun (`decretloi2020-33`). -->
+
+:::: {.chronologie-repliable titre="Forfaits et contributions uniques qui comprennent la taxe sur les établissements : textes, date par date, 1997-2023"}
+
+| Date d'effet | Portée | Texte et article | Avant → après |
+|---|---|---|---|
+| []{#r-fl-act-forfait-1997}[1^er^ janvier 1997]{.insecable} | point de départ | code, art. 37, 38 § I et 39 [@loi97-11, art. 37 et 38 § I ; @loi97-11, art. 39] | — → forfaitaires taxés à 25 % de leur impôt, payée avec lui |
+| []{#r-fl-act-forfait-2011}[1^er^ janvier 2011]{.insecable} | **rupture** — la taxe dans un forfait | loi de finances pour 2011 [@lf-2011, art. 32, p. 3470-3471] | hors code, rubrique « Révision du régime forfaitaire de l'impôt sur le revenu » : l'impôt forfaitaire de l'art. 44 quater « comprend la taxe sur les établissements » |
+| []{#r-fl-act-forfait-2019}[1^er^ janvier 2019]{.insecable} | étape — de 2011 | loi de finances pour 2019 [@loi2018-56-lf2019, art. 42, p. 4541] | hors code : contribution unique des petits exploitants, taxe comprise |
+| []{#r-fl-act-forfait-2023}[1^er^ janvier 2023]{.insecable} | étape — de 2011 | loi de finances pour 2023 [@lf-2023, art. 52 § 3, p. 3567 ; @lf-2023, art. 54 § 2 et 3] ; décret-loi n° 2020-33 [@decretloi2020-33, art. 7] | hors code : art. 7 du décret-loi n° 2020-33 du 10 juin 2020, relatif au régime de l'auto-entrepreneur, remplacé — dans sa rédaction initiale, la contribution unique ne comprend pas la taxe (art. 7) et l'auto-entrepreneur est dispensé de la payer (art. 9) → la contribution unique comprend la taxe, à raison de 20 % de l'impôt sur le revenu, nonobstant son minimum (art. 52 § 3 ; édition arabe, p. 4072) ; art. 9 du décret-loi abrogé (art. 54 § 2) ; contribution unique de l'art. 42 de la loi de finances pour 2019 abrogée (art. 54 § 3 ; édition arabe, p. 4073) |
+
+: Les forfaits et contributions uniques qui comprennent la taxe sur les établissements : textes, 1997-2023 {#tbl-fl-tcl-forfaits-textes}
+
+::::
+
+### Le partage du produit entre collectivités {#sec-fl-tcl-partage}
+
+Quand un redevable exerce dans plusieurs collectivités, la taxe se répartit entre elles, d'abord selon la superficie de ses locaux, puis, à défaut, selon des critères fixés en 2006 (@tbl-fl-tcl-partage). Depuis 2013, le produit au-delà de 100 000 D par an pour chaque établissement va à un fonds (@sec-fl-tcl-2012-2013).
+
+| Depuis le | Règle de répartition entre les collectivités |
+|---|---|
+| [[1^er^ janvier 1997]{.insecable}](#r-fl-act-partage-1997) | selon la superficie couverte de chaque centre ou agence |
+| [[1^er^ janvier 2005]{.insecable}](#r-fl-act-partage-2005) | la même ; à défaut de superficie couverte, selon des critères renvoyés à un décret |
+| [[23 janvier 2006]{.insecable}](#r-fl-act-partage-2006) | critères du décret : la moitié de la taxe d'une carrière à la collectivité qui l'abrite ; 30 % de la taxe à parts égales entre les collectivités où se trouvent des immeubles non bâtis ou non couverts ; à défaut d'immeubles, selon le chiffre d'affaires |
+| [[1^er^ janvier 2021]{.insecable}](#r-fl-act-partage-2021) | selon la superficie bâtie ou couverte, « nonobstant l'usage destiné » ; à défaut, les critères de 2006, repris dans la loi |
+
+: La répartition de la taxe sur les établissements entre collectivités, 1997-2021 {#tbl-fl-tcl-partage}
+
+La déclaration des lots non couverts ou non bâtis, exigée depuis 2016, sert ce partage : les lois de finances pour 2016 et pour 2024 rangent cette obligation et son amende sous des rubriques consacrées à la répartition de la taxe entre les collectivités (@sec-fl-tcl-declaration).
+
+:::: {.chronologie-repliable titre="Partage du produit de la taxe sur les établissements entre collectivités : textes, date par date, 1997-2024"}
+
+| Date d'effet | Portée | Texte et article | Avant → après |
+|---|---|---|---|
+| []{#r-fl-act-partage-1997}[1^er^ janvier 1997]{.insecable} | point de départ | code, art. 38 § V [@loi97-11, art. 38 § V] | — → répartition selon la superficie couverte de chaque centre ou agence |
+| []{#r-fl-act-partage-2005}[1^er^ janvier 2005]{.insecable} | **rupture** — des critères | loi de finances pour 2005 [@lf-2005, art. 81, p. 3445] | art. 38 § V : à défaut de superficie, critères de répartition fixés par décret ; rubrique « Rationalisation de la répartition de la taxe sur les établissements à caractère industriel, commercial ou professionnel entre les collectivités locales » |
+| []{#r-fl-act-partage-2006}[23 janvier 2006]{.insecable} | étape — de 2005 | décret n° 2006-49 du 9 janvier 2006, p. 181-182 [@decret2006-49] | critères : carrière 50 %, immeubles non bâtis ou non couverts 30 %, chiffre d'affaires ; sans clause d'effet |
+| [1^er^ janvier 2013]{.insecable} | **rupture** — l'excédent à un fonds | loi de finances pour 2013 [@lf-2013, art. 14, p. 5] | hors code : produit au-delà de 100 000 D par an pour chaque établissement affecté au fonds de coopération entre les collectivités locales |
+| [1^er^ janvier 2021]{.insecable} | étape — de 2012-2013 | loi de finances pour 2021 [@lf-2021, art. 13, p. 3125-3127] | hors code : le même excédent alimente le fonds d'appui à la décentralisation |
+| [1^er^ janvier 2016]{.insecable} | ajustement | loi de finances pour 2016 [@lf-2016, art. 37, p. 3149] | art. 39 § I et 40 § III : les lots non couverts ou non bâtis sont déclarés, sous peine d'amende ; la rubrique de l'article, en arabe, porte sur la répartition de la taxe entre les collectivités |
+| []{#r-fl-act-partage-2021}[1^er^ janvier 2021]{.insecable} | étape — de 2005 | loi de finances pour 2021 [@lf-2021, art. 37, p. 3136] | art. 38 § V : répartition à la superficie bâtie ou couverte ; critères de 2006 repris dans la loi ; rubrique « Rationalisation de la répartition de la taxe à caractère industriel commercial ou professionnel » |
+| [1^er^ janvier 2024]{.insecable} | ajustement | loi de finances pour 2024 [@lf-2024, art. 67, p. 3489] | art. 40 § III : l'amende des lots non déclarés suit les règles de la taxe sur les terrains non bâtis ; la rubrique de l'article, en arabe, porte sur la répartition de la taxe |
+
+: Le partage du produit de la taxe sur les établissements : textes, 1997-2024 {#tbl-fl-tcl-partage-textes}
+
+::::
+
+### Déclaration, délais et amendes {#sec-fl-tcl-declaration}
+
+La taxe est déclarée et payée à la recette des finances, chaque mois : dans les quinze premiers jours du mois suivant pour les personnes physiques, dans les vingt-huit premiers jours pour les personnes morales ([depuis 1997](#r-fl-act-declaration-1997)), ramenés à vingt pour celles qui déclarent par voie électronique ([depuis 2024](#r-fl-act-declaration-2024-delai)) ; les personnes visées à l'article 62 § III ter du code de l'impôt sur le revenu et de l'impôt sur les sociétés déclarent chaque trimestre ([depuis 2023](#r-fl-act-declaration-2023)). [Depuis le 1^er^ janvier 2016](#r-fl-act-declaration-2016), la déclaration mentionne aussi la superficie et l'adresse des lots non couverts ou non bâtis, sous peine d'une amende de 1 000 D par lot non déclaré, qui suit [depuis 2024](#r-fl-act-declaration-2024-amende) les règles de la taxe sur les terrains non bâtis. Le contentieux du minimum est retouché [en 2003](#r-fl-act-declaration-2003).
+
+:::: {.chronologie-repliable titre="Taxe sur les établissements — déclaration, délais, contrôle et amendes : textes, date par date, 1997-2024"}
+
+| Date d'effet | Portée | Texte et article | Avant → après |
+|---|---|---|---|
+| []{#r-fl-act-declaration-1997}[1^er^ janvier 1997]{.insecable} | point de départ | code, art. 39 et 40 [@loi97-11, art. 39 ; @loi97-11, art. 40] | — → déclaration à la recette des finances, quinze jours pour les personnes physiques, vingt-huit pour les personnes morales ; pour le minimum, règles des art. 10 à 29 |
+| []{#r-fl-act-declaration-2003}[1^er^ janvier 2003]{.insecable} | ajustement | loi de finances pour 2003 [@lf-2003, art. 80, p. 2887] | art. 40 § II : renvoi aux art. 10 à 29 → aux art. 10 à 26, 28 et 29, sans l'art. 27, qui fixe la prescription ; rubrique « Harmonisation des dispositions relatives à la prescription en matière du minimum de la taxe sur les établissements à caractère industriel, commercial ou professionnel avec la législation fiscale en vigueur » |
+| []{#r-fl-act-declaration-2016}[1^er^ janvier 2016]{.insecable} | ajustement | loi de finances pour 2016 [@lf-2016, art. 37, p. 3149] | art. 39 § I et 40 § III : déclaration de la superficie et de l'adresse des lots non couverts ou non bâtis, amende de 1 000 D par lot non déclaré |
+| []{#r-fl-act-declaration-2023}[1^er^ janvier 2023]{.insecable} | ajustement | loi de finances pour 2023 [@lf-2023, art. 57, p. 3569] | art. 39 § II : délai trimestriel, dans les quinze premiers jours du mois qui suit chaque trimestre civil, pour les personnes visées à l'art. 62 § III ter du code de l'impôt sur le revenu et de l'impôt sur les sociétés |
+| []{#r-fl-act-declaration-2024-amende}[1^er^ janvier 2024]{.insecable} | ajustement | loi de finances pour 2024 [@lf-2024, art. 67, p. 3489] | art. 40 § III : amende selon les règles de la taxe sur les terrains non bâtis |
+| []{#r-fl-act-declaration-2024-delai}[1^er^ janvier 2024]{.insecable} | ajustement | loi de finances pour 2024 [@lf-2024, art. 69] | art. 39 § II : vingt-huit jours → vingt jours pour les personnes morales qui télédéclarent |
+
+: La déclaration de la taxe sur les établissements : textes, 1997-2024 {#tbl-fl-tcl-declaration}
+
+<!-- TODO (documentaliste) : pages de l'art. 54 du décret-loi de finances pour 2023 (édition française) et de l'art. 69 de la loi de finances pour 2024 (p. 3491), qui ne sont pas au registre ; les autres pages de l'édition française sont portées au registre depuis le 31 octobre 2026. -->
+
+::::
+
+### Les amnisties {#sec-fl-tcl-amnisties}
+
+Cinq lois étendent à la taxe sur les établissements, à la taxe hôtelière et au droit de licence sur les débits de boissons les mesures d'amnistie qu'elles accordent pour les impôts d'État : [la loi de finances complémentaire pour 2012](#r-fl-act-amnistie-2012) et les lois de finances [pour 2019](#r-fl-act-amnistie-2019), [pour 2024](#r-fl-act-amnistie-2024), [pour 2025](#r-fl-act-amnistie-2025) et [pour 2026](#r-fl-act-amnistie-2026). Une amnistie est ici l'abandon, sous condition, de pénalités ou d'impôts d'années passées ; ces lois ne modifient pas le code.
+
+La loi de finances pour 2026 abandonne les pénalités de contrôle, les pénalités de retard de recouvrement et les frais de poursuite, à la condition que le contribuable paie en une fois ou souscrive un calendrier dont la première échéance est réglée au plus tard le 30 juin 2026.
+
+<!-- TODO (documentaliste) : relever, pour les lois de 2012, 2019, 2024 et 2025, ce qui est abandonné, les années couvertes et la condition, pour en faire un tableau de premier plan sur le modèle de `tbl-fl-immeubles-abandons` ; lire les articles de la loi n° 2006-25 (art. 4-5) et du décret-loi n° 2006-1 (art. 3), repérés au plein texte, qui étendent aussi des amnisties à ces taxes ; relever l'intitulé et la page de l'arrêté de calendrier de l'amnistie de 2026 (JORT n° 155 de 2025). -->
+
+:::: {.chronologie-repliable titre="Amnisties étendues à la taxe sur les établissements, à la taxe hôtelière et au droit de licence : les cinq lois, articles et pages, 2012-2026"}
+
+| Date d'effet | Portée | Texte et article | Ce que fait l'article |
+|---|---|---|---|
+| []{#r-fl-act-amnistie-2012}[24 mai 2012]{.insecable} | hors code | loi de finances complémentaire pour 2012 [@lfc-2012, art. 15, p. 924] | étend l'amnistie des impôts d'État à la taxe sur les établissements, à la taxe hôtelière et au droit de licence ; rubrique des art. 14 à 19, « Dispositions visant la réconciliation avec les contribuables et l'assouplissement du paiement des dettes constatées à leur charge » |
+| []{#r-fl-act-amnistie-2019}[1^er^ janvier 2019]{.insecable} | hors code | loi de finances pour 2019 [@loi2018-56-lf2019, art. 73] | la même extension |
+| []{#r-fl-act-amnistie-2024}[1^er^ janvier 2024]{.insecable} | hors code | loi de finances pour 2024 [@lf-2024, art. 58] | la même extension |
+| []{#r-fl-act-amnistie-2025}[1^er^ janvier 2025]{.insecable} | hors code | loi de finances pour 2025 [@lf-2025, art. 74] | la même extension |
+| []{#r-fl-act-amnistie-2026}[1^er^ janvier 2026]{.insecable} | hors code | loi de finances pour 2026, édition arabe [@lf-2026, art. 69, p. 4248-4249] | abandon des pénalités de contrôle, des pénalités de retard de recouvrement et des frais de poursuite, contre un paiement en une fois ou un calendrier dont la première échéance est réglée au plus tard le 30 juin 2026 ; mesure appliquée aux trois prélèvements locaux « بنفس الشروط المذكورة », aux mêmes conditions |
+
+: Les amnisties étendues aux impôts sur l'activité : textes, 2012-2026 {#tbl-fl-tcl-amnisties}
+
+::::
+
+## La longue période : ce que rapportent les deux impôts {#sec-fl-activite-longue-periode}
+
+Le produit des deux impôts est connu pour les communes de 2008 à 2023, par deux sources budgétaires : les agrégats que publie la Direction générale des collectivités locales, de 2008 à 2019, et les budgets par commune, sommés ici, pour 2022 et 2023 (articles 1201 et 1202) [@dgct-donnees-ouvertes]. Trois réserves valent pour la figure : le périmètre communal change en 2016 ; les années 2020 et 2021 restent vides, les budgets par commune n'y détaillant pas les impôts ; 2023 est une situation provisoire au 10 janvier 2024 (@sec-fl-lp-sources).
+
+La taxe sur les établissements fournit 19 % des recettes de fonctionnement des communes en 2008, 24 % en 2014, 28 % en 2017 et 27,5 % en 2023 ; la taxe hôtelière, 4,6 % en 2008, 2,1 % en 2011 et 2,7 % en 2023 (@fig-fl-activite-rendement).
+
+```{python}
+#| label: fig-fl-activite-rendement
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import finances_locales as fl
+import figtools
+figtools.figure_tabs(
+    fl.vues_activite_rendement(), fl.table_activite_rendement(),
+    "finances-locales-communes-agregats", "cnat-pib-nominal",
+    slug="fig_fl_activite_rendement",
+    caption=("Produit de la taxe sur les établissements et de la taxe hôtelière des communes, "
+             "en millions de dinars courants, en part des recettes de fonctionnement et en % "
+             "du PIB, 2008-2023"),
+    note_lecture=(
+        "Chaque source a sa marque : rond pour les agrégats de la Direction générale des "
+        "collectivités locales (2008-2019), losange pour la somme des budgets par commune "
+        "(2022-2023). Les courbes s'interrompent en 2020 et 2021 : les budgets par commune de "
+        "ces années ne détaillent pas les impôts, et rien n'est interpolé. Le point creux de "
+        "2023 est une situation provisoire au 10 janvier 2024. Le trait pointillé gris marque "
+        "les décrets du 26 mai 2016, qui créent des communes et en étendent d'autres : la "
+        "série n'est pas à périmètre constant. Les traits rouges placent deux textes à leur "
+        "date d'effet — la fin du maximum annuel de la taxe sur les établissements au "
+        "1^er^ janvier 2012, l'assiette étendue au 1^er^ janvier 2014 ; ils situent ces textes "
+        "dans la série et n'établissent aucun lien de cause : les sources ne disent pas ce "
+        "que chacun a rapporté. Dans la vue au PIB, le dénominateur est le PIB des comptes de "
+        "la nation de l'Institut national de la statistique, pris pour chaque année dans la "
+        "dernière édition qui la porte : base 1997 de 2008 à 2014, base 2015 depuis 2015. "
+        "Aucune valeur rétropolée n'est employée et les deux bases ne sont pas raccordées ; "
+        "le passage de l'une à l'autre, marqué d'un trait, est une rupture de série qui tient "
+        "au seul dénominateur (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures))."),
+)
+```
+
+- **La taxe sur les établissements** rapporte 89 MD en 2008, 138 MD en 2012, 179 MD en 2014, 314 MD en 2019 et 400 MD en 2023. Rapportée au PIB, elle passe de 0,16 % en 2008 à 0,22 % en 2014, en base 1997 des comptes nationaux ; puis, en base 2015, de 0,25 % en 2015 à 0,27 % en 2023. Les deux bases ne sont pas raccordées : le passage de l'une à l'autre est une rupture de série (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)).
+- **La taxe hôtelière** rapporte de 20 à 22 MD de 2008 à 2010, de 12 à 19 MD de 2011 à 2017, 29 MD en 2019 et 40 MD en 2023 ; depuis 2011, sa part des recettes de fonctionnement reste comprise entre 1,5 % et 2,7 %.
+- **2011 s'écarte de la tendance.** La taxe sur les établissements passe de 111 à 93 MD, et sa part de 20,7 % à 16,6 % ; la taxe hôtelière, de 22 à 12 MD.
+- **Les deux réformes tombent dans la série.** La figure les situe, en 2012 et en 2014, sans en mesurer l'effet ; les sources lues ici ne disent pas si le produit des communes comprend, depuis 2013, la part affectée au fonds.
+
+<!-- TODO (documentaliste) : établir si l'article 1201 des budgets communaux et l'agrégat de la Direction générale des collectivités locales comptent, depuis 2013, le produit de la taxe sur les établissements avant ou après l'affectation de l'excédent au fonds de coopération (loi de finances pour 2013, art. 14), et chercher une série du montant écrêté. -->
+
+Les deux taxes sur les immeubles fournissent ensemble 9,6 % des recettes de fonctionnement des communes en 2008 et 5,4 % en 2023 (@fig-fl-immeubles-rendement) ; les quatre impôts locaux sont réunis sur une même figure au chapitre des budgets (@fig-fl-lp-impots).

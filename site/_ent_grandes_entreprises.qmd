@@ -1,0 +1,130 @@
+# Les grandes entreprises {#sec-ep-lp-entreprises .domicile-unique}
+
+Ce chapitre ouvre la partie sur les entreprises : il donne les transferts du budget et les résultats nets d'une douzaine des entreprises publiques qui pèsent le plus dans les comptes de l'État. La STEG, l'ETAP, la STIR, la SNDP, la SOTRAPIL et la CTF sont présentées une à une au chapitre « L'énergie » (@sec-ep-energie), les entreprises de transport au chapitre « Les transports » (@sec-ep-transports), les offices et les monopoles au chapitre « Les offices et les monopoles » (@sec-ep-offices), l'eau et les communications au chapitre « L'eau et les communications » (@sec-ep-eau-communications), les banques publiques et la CPSCL au chapitre « Le secteur financier public » (@sec-ep-secteur-financier), les entreprises de l'habitat et de l'équipement au chapitre « L'habitat et l'équipement » (@sec-ep-habitat), les entreprises de l'industrie au chapitre « L'industrie » (@sec-ep-industrie), Tunisie Trade Net au chapitre « Tunisie Trade Net » (@sec-ep-autres-entreprises).
+
+## La source {#sec-ep-ge-source}
+
+La source est le rapport sur les entreprises publiques que le ministère des Finances joint au projet de loi de finances : les transferts et les classements des résultats de chaque édition. Le dernier exercice de chaque édition y est provisoire, estimé ou probable, et l'édition suivante le révise souvent.
+
+## La valeur ajoutée et la valeur ajoutée par agent {#sec-ep-ge-va}
+
+La section de chaque grande entreprise, dans les chapitres qui suivent, porte une figure de sa **valeur ajoutée brute** et de sa **valeur ajoutée par agent**, lues de ses états financiers — ceux que l'entreprise dépose à la Bourse de Tunis ou publie elle-même (par exemple la STEG, @sec-ep-steg, ou l'ETAP, @sec-ep-etap). La valeur ajoutée mesure ce que l'entreprise produit au-delà de ce qu'elle achète ; rapportée à l'effectif, elle donne une mesure de productivité comparable d'une année à l'autre. Trois conventions valent pour toutes ces figures :
+
+- **La valeur ajoutée est celle du schéma des soldes intermédiaires de gestion, aux prix de base** : elle comprend la subvention d'exploitation attachée aux produits vendus à prix administré (STEG, SONEDE). Pour les entreprises dont la subvention compense une charge de service public (SNCFT, TRANSTU), la figure donne aussi la valeur ajoutée hors subvention, seule mesure de leur production marchande propre.
+- **Les entreprises de négoce pour le compte de l'État se lisent avec précaution** : l'ETAP et, à moindre degré, Tunisair commercialisent des produits qui gonflent à la fois leurs revenus et leurs achats ; leur valeur ajoutée par agent n'est pas comparable à celle d'une entreprise industrielle.
+- **Chaque valeur porte sa source** : l'onglet « Données » de chaque figure donne, ligne à ligne, le document et la page d'où la valeur est lue. Les effectifs viennent des rapports du ministère des Finances et, à défaut, des rapports d'activité des entreprises. Les années couvertes varient selon ce que chaque entreprise publie ; une année sans état financier disponible reste vide.
+
+## Transferts et résultats, 2017-2022 {#sec-ep-ge-ensemble}
+
+Trois entreprises reçoivent l'essentiel des transferts de l'échantillon : la STIR, l'Office des céréales et la STEG, soit 10,9 milliards de dinars sur 14,6 en 2022, valeur provisoire. Toutes trois portent la compensation — carburants, céréales, électricité et gaz.
+
+```{python}
+#| label: fig-ep-transferts-entreprises
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.figure(
+    "transferts",
+    caption=("Transferts du budget reçus par onze entreprises de l'échantillon du rapport sur les "
+             "entreprises publiques, 2017-2022, en millions de dinars courants : pour chaque "
+             "année, la dernière édition qui la donne. Source : ministère des Finances "
+             "[@minfin-ep, p. 149-150 ; @minfin-ep-2022, p. 105 ; @minfin-ep-2023, p. 200 ; "
+             "@minfin-ep-2024, p. 154]"),
+    note_lecture=(
+        "Chaque barre empile les transferts des onze entreprises ; le trait noir est le total "
+        "que l'édition imprime pour tout son échantillon (33 à 50 entreprises, nombre écrit sous "
+        "l'année), d'où l'écart entre le haut de la barre et le trait. L'édition retenue est "
+        "nommée sous l'année ; deux années voisines ne viennent pas forcément de la même "
+        "édition. 2022 est provisoire (hachures). La CNSS ne reçoit rien de 2017 à 2019 ni "
+        "Tunisie Autoroutes en 2017 et en 2018 : la source imprime un zéro. Les montants "
+        "d'une même année dans les éditions successives sont à la @fig-ep-transferts-revisions."),
+)
+```
+
+Le résultat net de ces entreprises n'est publié que lorsqu'elles figurent parmi les dix premiers bénéfices ou les dix premières pertes de l'exercice : une case vide n'est pas un résultat nul.
+
+```{python}
+#| label: fig-ep-resultats-entreprises
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.figure(
+    "resultats",
+    caption=("Résultat net de douze entreprises publiques, exercices 2017-2022, en millions de "
+             "dinars courants, d'après les classements des dix premiers résultats positifs et "
+             "des dix premiers résultats négatifs de chaque édition. Source : ministère des "
+             "Finances [@minfin-ep, p. 28-29 ; @minfin-ep-2022, p. 17-18 ; @minfin-ep-2023, "
+             "p. 27-28 ; @minfin-ep-2024, p. 30 ; @minfin-ep-2025, p. 20-21]"),
+    note_lecture=(
+        "Une marque par valeur publiée, à la couleur de l'édition qui la donne ; quand deux "
+        "éditions donnent deux valeurs pour le même exercice, les deux marques sont côte à "
+        "côte. Une même valeur donnée par deux éditions est à la couleur de la plus récente. "
+        "« n. c. » : l'entreprise n'est dans aucun des deux classements de l'exercice ; ce "
+        "n'est pas un résultat nul. Les classements ne disent pas si le chiffre est "
+        "provisoire. Chaque panneau a sa propre échelle."),
+)
+```
+
+- **Des pertes chaque année.** La Société des transports de Tunis (Transtu) et la SNCFT sont en perte à chacun des six exercices ; l'Office des céréales, à chacun des cinq où il est classé.
+- **Des résultats révisés.** Le résultat de 2020 du Groupe chimique tunisien vaut −205,0 MD dans l'édition LF 2023 et −593,3 MD dans l'édition LF 2024.
+- **Des transferts révisés à la hausse.** Les transferts de 2019 à la STIR valent 1 296,0 MD dans l'édition LF 2021 et 1 905,3 MD dans l'édition LF 2023 : la subvention d'une année est soldée les années suivantes (@fig-ep-transferts-revisions).
+- **Le résultat retenu par les classements** est le résultat net avant modifications comptables : −42,7 MD pour la STEG en 2021, quand sa fiche donne aussi 3 469,6 MD après ces modifications (@sec-ep-steg).
+
+:::: {.chronologie-repliable titre="Transferts du budget par entreprise : montants d'une même année dans les éditions successives du rapport, 2017-2022"}
+
+```{python}
+#| label: fig-ep-transferts-revisions
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.figure(
+    "revisions",
+    caption=("Transferts du budget reçus par onze entreprises, 2017-2022 : toutes les valeurs "
+             "imprimées par les éditions successives du rapport sur les entreprises publiques, "
+             "en millions de dinars courants. Source : mêmes rapports que la "
+             "@fig-ep-transferts-entreprises"),
+    note_lecture=(
+        "Pour chaque année, une marque par édition qui la donne, de la plus ancienne à gauche "
+        "à la plus récente à droite ; le trait gris vertical relie la plus petite et la plus "
+        "grande valeur. Une marque creuse est une valeur provisoire : les premières valeurs "
+        "de 2020 et de 2021, et la seule valeur de 2022. Chaque panneau a sa propre échelle."),
+)
+```
+
+::::
+
+## Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État {#sec-ep-ge-rapprochement}
+
+Pour une même entreprise, trois chiffres circulent sous des noms proches sans mesurer la même chose, et il ne faut pas les additionner ni les confondre : **les transferts du budget** sont ce que l'État verse dans l'année, vus du budget ; **la subvention d'exploitation** est une ligne du compte de résultat de la fiche, vue des comptes de l'entreprise ; **la dette envers l'État** est la part de la dette totale due à l'État au bilan de fin d'année. Deux flux annuels et un encours, de périmètres différents : ils ne se recouvrent pas. Le rapprochement ci-dessous les met côte à côte pour l'exercice 2019, le dernier où les trois sont imprimées par entreprise, et pour les vingt-deux entreprises où les trois existent (@tbl-ep-rapprochement).
+
+- **Quand le transfert *est* la subvention d'exploitation.** Pour les entreprises qui portent la compensation, le transfert du budget et la subvention d'exploitation de la fiche coïncident : la STEG reçoit 1 242,0 MD en 2019 et inscrit 1 242,0 MD de subvention d'exploitation ; l'Office du commerce, 24,0 et 24,0 MD ; l'Office des terres domaniales, 0,4 et 0,4 MD ; la société régionale de transport de Sfax, 48,0 et 48,0 MD.
+- **Quand le transfert dépasse la subvention d'exploitation.** Le transfert comprend alors des subventions d'investissement que la ligne d'exploitation ne porte pas : la SONEDE reçoit 169,9 MD de transferts pour 0,2 MD de subvention d'exploitation, Tunisie Autoroutes 180,0 MD pour aucune, la CPSCL 179,8 MD pour aucune, l'ONAS 210,7 MD pour 105,3 MD.
+- **Quand la dette envers l'État est sans rapport avec les flux de l'année.** L'encours dû à l'État ne suit ni l'un ni l'autre flux : la Régie nationale des tabacs doit 264,5 MD à l'État fin 2019 sans recevoir ni transfert ni subvention d'exploitation, la Pharmacie centrale 74,0 MD et Tunisair 48,8 MD dans le même cas ; la Transtu doit 723,0 MD tout en recevant 138,6 MD de transferts.
+- **Même la STIR ne fait pas coïncider les deux flux.** Ses transferts de 2019 valent 1 905,3 MD dans la dernière édition qui les donne, quand sa fiche porte 1 296,0 MD de subvention d'exploitation : les deux chiffres sont lus dans des éditions et des périmètres différents, et une subvention d'une année est soldée les années suivantes (@fig-ep-transferts-revisions).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.tableau_rapprochement(
+    caption=("Rapprochement par entreprise de trois grandeurs de natures différentes, exercice "
+             "2019, en millions de dinars courants : transferts du budget reçus dans l'année "
+             "(flux), subvention d'exploitation inscrite au compte de résultat de la fiche "
+             "(flux) et part de la dette due à l'État en fin d'année (encours). Une entreprise "
+             "ne figure que lorsque les trois sont imprimées ; le tableau ne les additionne pas, "
+             "car elles ne se recouvrent pas. Sources : ministère des Finances, rapport sur les "
+             "entreprises publiques. Transferts du budget par entreprise, dernière édition qui "
+             "donne 2019 [@minfin-ep, p. 149-150 ; @minfin-ep-2022, p. 105 ; @minfin-ep-2023, "
+             "p. 200] ; subvention d'exploitation et part de la dette due à l'État, fiches par "
+             "entreprise de l'édition LF 2022 [@minfin-ep-2022]"))
+```
+
+**Ce que l'État doit à l'entreprise n'a pas de série par entreprise.** Symétrique de la dette envers l'État, la créance d'une entreprise *sur* l'État ne figure pas dans les fiches : au niveau de l'entreprise, elle n'est imprimée que dans le tableau des dettes et créances croisées, et seulement pour les premiers rangs de fin 2023 — la STEG, l'Office des céréales, la SONEDE, la STIR, la Pharmacie centrale, l'Office de l'huile, la Transtu (@tbl-ep-croisees-entreprises, @sec-ep-croisees). Pour les autres entreprises et pour les années antérieures, aucune série des créances sur l'État par entreprise n'existe : lacune consignée.
+
+**Un retard de paiement non chiffré.** Les créances des entreprises sur l'État comprennent des subventions non réglées — 6 956,8 MD fin 2023 (@sec-ep-croisees) —, c'est-à-dire des arriérés ; mais aucune source identifiée n'imprime de délai de paiement. On ne peut donc pas dire de combien de temps l'État paie en retard : lacune consignée, sans supposition.
+
+Les tarifs réduits que ces entreprises compensent sont exposés au volume [« La compensation »](../compensation/index.html) : les tranches sociales de l'électricité et du gaz pour la STEG ([les grandes réformes du tarif](../compensation/_electricite_gaz.html#sec-compensation-eg-reformes)), les tarifs réduits et les gratuités du transport public pour la Transtu, la SNCFT et les sociétés régionales ([ce que l'État paie, et à qui](../compensation/_transport.html#sec-compensation-transport-vue)), les carburants pour la STIR ([la décomposition par poste](../compensation/_depense.html#sec-compensation-par-poste)).

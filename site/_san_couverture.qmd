@@ -1,0 +1,742 @@
+# L'étendue de la couverture et la dépense de soins {#sec-sante-couverture .domicile-unique}
+
+Ce chapitre dit ce que la couverture des soins représente en personnes et en dépense : la carte des chiffres, la dépense publique et privée, les bénéficiaires et les indicateurs internationaux. Le droit aux soins — qui est couvert, par quelle voie, à quel prix, et ce qu'ouvre l'assistance — est exposé dans [« Le droit aux soins »](../prestations_sociales/_soins.html#sec-prest-soins), avec les prestations sociales ; les couvertures complémentaires y figurent aussi.
+
+## Carte des chiffres : de quelle dépense parle-t-on ? {#sec-sante-perimetres}
+
+Une même consultation peut être vue **du côté du soin reçu**, **du financeur** ou **de l'établissement qui facture**. Les chiffres de ces trois points de vue ne forment pas des morceaux d'un total que l'on pourrait additionner. Pour lire un montant, il faut d'abord demander : *qui tient le compte, pour quels soins ou prestations, et à quelle date la dépense est-elle inscrite ?*
+
+::: {#fig-sante-perimetres}
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div class="sante-carte" role="group" aria-label="Dépense courante de santé et ses trois sources de financement selon l'OMS">
+  <p class="sante-carte-titre">1 · Dépense courante de santé — comptes OMS</p>
+  <div class="sante-carte-noeud">Soins et biens consommés dans l'année<small>Hors bâtiments et équipements</small></div>
+  <div class="sante-carte-flux">↓ Se répartit selon le financeur ↓</div>
+  <div class="sante-carte-grille">
+    <div class="sante-carte-noeud"><a href="#tbl-soins-comptes-publics">Public intérieur</a><small>Dont assurance maladie obligatoire</small></div>
+    <div class="sante-carte-noeud"><a href="#tbl-soins-comptes-prives">Privé intérieur</a><div class="sante-carte-sous-noeud">↓ Dont <a href="#tbl-soins-paiements-directs">paiements directs des ménages</a></div></div>
+    <div class="sante-carte-noeud"><a href="#tbl-soins-comptes-prives">Ressources extérieures</a><small>Transferts venus de l'étranger</small></div>
+  </div>
+</div>
+```
+
+:::
+
+::: {.content-hidden when-format="html"}
+
+La **dépense courante de santé** est répartie entre financement public intérieur, financement privé intérieur et ressources extérieures. Les paiements directs des ménages sont **inclus** dans le financement privé intérieur. Les bâtiments et équipements ne font pas partie de la dépense courante.
+
+:::
+
+Financement de la dépense courante de santé selon l'OMS : les paiements directs font partie du financement privé intérieur.
+
+:::
+
+::: {#fig-sante-comptes-institutions}
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div class="sante-carte" role="group" aria-label="Budget du département Santé, charges et trésorerie de la CNAM, postes partiels de soins facturés">
+  <p class="sante-carte-titre">2 · Comptes tunisiens — champs distincts</p>
+  <div class="sante-carte-grille deux">
+    <div>
+      <div class="sante-carte-noeud budget"><a href="#fig-sante-budget">Budget Santé</a><small>Gestion et développement, investissements compris</small></div>
+      <div class="sante-carte-flux">↓ Subventionne notamment ↓</div>
+      <div class="sante-carte-noeud prestataire">Hôpital public<small>Une de ses ressources, pas son budget entier</small></div>
+    </div>
+    <div>
+      <div class="sante-carte-noeud caisse"><a href="#fig-sante-cnam-comptes">CNAM : charges techniques</a><small>Maladie, prestations en espèces et accidents du travail</small></div>
+      <div class="sante-carte-flux">⇢ Quelques postes de soins publiés ⇢</div>
+      <div class="sante-carte-noeud prestataire"><a href="./_hopital.html#tbl-hopital-facturation-cnam">Hôpital public : facturation CNAM</a><small>Hospitalisations et consultations externes</small></div>
+      <div class="sante-carte-noeud prestataire espace"><a href="./_hopital.html#tbl-hopital-facturation-cnam">Cliniques privées</a><small>Chirurgie et accouchements seulement</small></div>
+    </div>
+  </div>
+  <div class="sante-carte-note">Même type d'hôpital vu depuis deux financeurs : une charge pour l'un peut être une recette pour l'établissement.</div>
+  <div class="sante-carte-separation">↔ Autre mesure du même organisme, non additionnable aux charges techniques</div>
+  <div class="sante-carte-noeud caisse"><a href="#fig-sante-cnam-comptes">CNAM : prestations décaissées</a><small>Sorties de trésorerie, pas charges du compte de résultat</small></div>
+</div>
+```
+
+:::
+
+::: {.content-hidden when-format="html"}
+
+Le **département Santé** finance notamment les hôpitaux publics. La **CNAM** enregistre les [charges techniques](#g-charges-techniques) de trois régimes et publie séparément quelques postes de soins facturés dans les hôpitaux publics et les cliniques privées. Les **prestations décaissées** sont une mesure de trésorerie, distincte des charges du compte de résultat. Ces périmètres ne s'additionnent pas.
+
+:::
+
+Budget du ministère, comptes de la CNAM et postes partiels de soins facturés : des périmètres qui se recoupent sans se sommer.
+
+:::
+
+**Deux regards, pas deux moitiés d'un total.** Le premier suit les **financeurs** de la dépense courante du pays ; le second, les **écritures et les postes publiés** par des institutions tunisiennes. Ils se recoupent sans être égaux : le budget du département inclut des investissements que la dépense *courante* de l'OMS exclut ; les charges techniques de la CNAM comprennent assurance maladie, indemnités en espèces et accidents du travail. Ses charges administratives forment une autre ligne du compte de résultat (@fig-sante-cnam-comptes). Les flèches du second schéma désignent des circuits et **postes partiels**, pas une décomposition exhaustive de la CNAM. Voir les [comptes OMS](#tbl-soins-comptes-publics), le [budget du ministère](#fig-sante-budget), les [états financiers de la CNAM](#fig-sante-cnam-comptes) et les [soins facturés](./_hopital.html#tbl-hopital-facturation-cnam).
+
+::: {.callout-note appearance="simple" collapse="true" title="Détail : les trois niveaux de lecture"}
+
+1. **Le système de santé entier — comptes OMS.** La **[dépense courante de santé](#g-depense-courante-de-sante)** porte sur les biens et soins consommés dans le pays, hors bâtiments et équipements. Elle se répartit entre **financement public intérieur**, **financement privé intérieur** et **ressources extérieures** (@tbl-soins-comptes-publics, @tbl-soins-comptes-prives). Les [paiements directs des ménages](#tbl-soins-paiements-directs) sont **compris dans le privé intérieur** : ils ne sont pas un quatrième financeur à ajouter. Le public intérieur comprend notamment le financement obligatoire de l'assurance maladie, pas seulement le ministère de la Santé.
+2. **Deux comptes tunisiens, de portée différente.** Le [département de la Santé](#fig-sante-budget) retrace la gestion **et** le développement du ministère, y compris des dépenses en capital que la dépense *courante* de l'OMS exclut. Les [états financiers de la CNAM](#fig-sante-cnam-comptes) portent sur trois régimes : assurance maladie, assurances sociales en espèces et accidents du travail et maladies professionnelles. Ses **charges techniques** ne sont donc pas la seule dépense de soins ; ses **charges administratives** sont une autre ligne du compte de résultat.
+3. **Des soins repérés à l'intérieur des circuits, sans total exhaustif.** La [facturation des hospitalisations et consultations externes des structures publiques, ainsi que deux postes des cliniques privées](./_hopital.html#tbl-hopital-facturation-cnam), décrit certaines prestations suivies par la CNAM. Ce n'est ni le budget entier des hôpitaux ni une ventilation complète des charges techniques de la caisse. Lorsque la CNAM règle un soin à un hôpital, le même flux est une **dépense pour la caisse et une recette pour l'établissement** : additionner ces deux écritures comme deux dépenses compterait ce flux deux fois (@tbl-hopital-circuits).
+
+:::
+
+**Exemple, en 2021.** Le [département de la Santé](#fig-sante-budget) porte **3 213,2 MD** de gestion et de développement ; la [CNAM](#fig-sante-cnam-comptes) inscrit **2 452,8 MD** de charges techniques pour ses trois régimes ; elle publie **640,6 MD** de [dépenses correspondant à la facturation des soins publics](./_hopital.html#tbl-hopital-facturation-cnam). Les comptes de l'OMS donnent **37,22 %** de [paiements directs des ménages](#tbl-soins-paiements-directs) *dans la dépense courante de santé du pays*. Ces quatre nombres ne forment ni une somme ni les parts d'un même total : leurs séries complètes et leurs définitions se trouvent dans les figures et tableaux liés.
+
+**Pour retrouver les comptes tunisiens** : les dépenses du [département de la Santé](#fig-sante-budget), les [charges et décaissements de la CNAM](#fig-sante-cnam-comptes), puis la [facturation de certains soins publics et privés](./_hopital.html#tbl-hopital-facturation-cnam). On va du budget d'un ministère au compte d'une caisse, puis à des postes de prestation : aucune de ces séries ne donne à elle seule la dépense totale de santé.
+
+**Pour une ventilation par régime rapportée par une étude** : le [CRES](#fig-sante-cnam-parts-regimes) distingue maladie, assurances sociales et AT/MP en pourcentage de la dépense CNAM de 2009 à 2019. La provenance est donnée dans l'onglet « Sources ».
+
+**Pour retrouver les comptes internationaux** : la [dépense courante de santé et ses financeurs selon l'OMS](#tbl-soins-comptes-publics), puis la [part et le montant moyen des paiements directs des ménages](#tbl-soins-paiements-directs). Le montant moyen par habitant ne décrit pas la facture d'un ménage particulier ou son seul [ticket modérateur](#g-ticket-moderateur).
+
+**Une dernière distinction tient au temps du paiement.** Dans les comptes de la CNAM, les [prestations décaissées](#fig-sante-cnam-comptes) sont des **sorties de trésorerie** ; les charges techniques sont inscrites au **compte de résultat**. Les deux courbes ne s'ajoutent pas et leur différence ne chiffre pas un « reste à charge » des ménages. Ce dernier relève des [paiements directs](#tbl-soins-paiements-directs), avec une autre définition et une autre source.
+
+## De la couverture à la dépense {#sec-sante-transferts}
+
+Pour retracer les transferts non monétaires de santé, il faut suivre **ensemble** l'évolution des publics couverts, des soins effectivement financés, de la dépense des organismes et de la part payée par les ménages. La [carte des périmètres](#sec-sante-perimetres) permet de situer chaque série qui suit.
+
+### Les dépenses du département de la Santé {#sec-sante-budget}
+
+Le ministère des Finances publie, dans les annuaires de l'Institut national de la statistique (INS), les dépenses du département « Santé publique » par titre : gestion et développement. En millions de dinars courants (MD), leur somme passe de **1 948,9 MD en 2018 à 3 407,5 MD en 2023**, soit de **6,81 % à 7,60 %** des dépenses de gestion et de développement de l'État. Rapportée au PIB nominal **en base 2015**, elle passe de **1,73 % à 2,28 %**. Le développement varie davantage que la gestion : il ne faut pas prolonger une seule année comme si elle représentait une tendance de chaque poste.
+
+```{python}
+#| label: fig-sante-budget
+#| fig-cap: "Dépenses du département Santé : gestion et développement, en millions de dinars courants et en parts du budget et du PIB, 2018-2023."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import depenses_sante as ds
+import figtools
+figtools.figure_tabs(
+    ds.vues_budget(), ds.table_budget(), ds.BUDGET,
+    slug="fig_sante_budget",
+    caption="Dépenses du département Santé, 2018-2023 : gestion et développement en millions de dinars courants, puis en parts du budget et du PIB",
+    note_lecture=(
+        "La première vue suit les **montants** ; la seconde, la part dans les "
+        "dépenses comparables de l'État et dans le PIB nominal en **base 2015**, "
+        "sans rétropolation pour ces années. Les années et montants précis "
+        "apparaissent au survol ; les dénominateurs et ratios se trouvent dans "
+        "l'onglet « Données ». La ligne du ministère ne représente pas la "
+        "dépense totale de santé : elle inclut le développement et ne "
+        "comprend pas les comptes de la CNAM. Les tableaux de l'INS ne "
+        "précisent pas à ces pages le stade comptable de la dépense."
+    ),
+    nominal=False,
+)
+```
+
+Cette ligne **n'est pas la dépense totale de santé** : elle ne comprend ni toutes les dépenses de la CNAM, ni celles des ménages. Les tableaux cités ne précisent pas, à ces pages, si « dépenses » désigne des crédits ouverts ou des paiements exécutés ; la [lecture des rapports de clôture](#sec-sante-transferts) doit encore qualifier ce stade comptable. Les ressources et charges d'un [établissement public de santé](./_hopital.html#sec-hopital-financement) ont elles aussi un périmètre propre.
+
+### Ce que disent les comptes de la CNAM {#sec-sante-cnam-comptes}
+
+Les états financiers de la Caisse nationale d'assurance maladie (CNAM) séparent les **charges techniques** de ses trois régimes, les **charges administratives** et, dans l'état des flux de trésorerie, les **prestations effectivement décaissées**. Les charges techniques passent de **1 510,6 millions de dinars (MD) en 2011 à 2 452,8 MD en 2021**. Ce total couvre l'assurance maladie, les assurances sociales en espèces et les accidents du travail et maladies professionnelles : ce n'est ni la seule dépense de soins ni une ligne du budget du ministère de la Santé. Le compte de résultat en tire le [résultat technique](#g-resultat-technique) de la caisse, qu'il imprime sous le nom de « marge brute » : la différence entre ses produits techniques et ses charges techniques [@cnam-etats-financiers-2011-2015, p. 3].
+
+```{python}
+#| label: fig-sante-cnam-comptes
+#| fig-cap: "CNAM : charges techniques et administratives du compte de résultat, puis prestations décaissées de la trésorerie, 2011-2021."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import depenses_sante as ds
+import figtools
+figtools.figure_tabs(
+    ds.vues_cnam(), ds.table_cnam(), ds.CNAM,
+    slug="fig_sante_cnam_comptes",
+    caption="CNAM : charges techniques et administratives, puis prestations décaissées, tous régimes, 2011-2021",
+    note_lecture=(
+        "La vue « Compte de résultat » montre les **charges techniques** des "
+        "trois régimes et les **charges administratives** sur deux axes séparés. "
+        "La vue « Trésorerie » montre les **prestations décaissées** : ce sont "
+        "des sorties de caisse et non un poste à additionner aux charges. "
+        "Chaque point porte sa valeur au survol ; les états financiers et "
+        "les montants en milliers de dinars sont dans les autres onglets. "
+        "Ces séries ne ventilent pas les soins par prestataire ou nature. "
+        "Les exercices 2011 à 2015 viennent d'une édition antérieure des "
+        "états financiers, sans année commune avec les suivantes."
+    ),
+)
+```
+
+Ces charges incluent d'autres régimes que les seuls soins ; elles ne doivent pas être additionnées au budget ministériel pour produire une « dépense publique de santé ». Pour comprendre **ce que recouvrent certains postes de soins**, la CNAM publie séparément la [facturation des soins publics et deux postes des cliniques privées](./_hopital.html#sec-hopital-facturation-cnam). La part de la dépense publique dans **l'ensemble des [comptes de la santé](#g-comptes-de-la-sante)**, avec un périmètre plus large, est donnée au [chapitre de la couverture](#sec-soins-paiements-directs).
+
+### Ce que rapporte une étude du CRES sur les trois régimes {#sec-sante-cnam-etude}
+
+Le Centre de recherches et d'études sociales (CRES) répartit les **dépenses de la CNAM** entre assurance maladie, assurances sociales et accidents du travail et maladies professionnelles (AT/MP), de **2009 à 2019** [@belloussaief2023-atmp, p. 1, fig. 1]. **L'assurance maladie reste proche de neuf dixièmes du total** ; les assurances sociales, qui servent notamment des indemnités en espèces, pèsent peu ; la part des AT/MP augmente en fin de période. C'est la composition **par risque couvert**, pas la destination des soins : on ne peut pas en déduire la dépense de médicaments, de consultations ou d'hospitalisation.
+
+```{python}
+#| label: fig-sante-cnam-parts-regimes
+#| fig-cap: "Part des trois régimes dans les dépenses de la CNAM selon l'étude du CRES, 2009-2019."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import depenses_sante as ds
+import figtools
+figtools.figure_tabs(
+    ds.fig_cres(), ds.table_cres(), ds.CRES,
+    slug="fig_sante_cnam_parts_regimes",
+    caption="Part des trois régimes dans les dépenses de la CNAM selon l'étude du CRES, 2009-2019",
+    note_lecture=(
+        "La courbe du haut porte la part de **l'assurance maladie** ; celles "
+        "du bas, les **assurances sociales** et les **AT/MP**. L'axe du haut "
+        "est resserré de 85 à 95 %, celui du bas va de 0 à 12 %. Les points donnent les pourcentages publiés au "
+        "survol. Il s'agit d'une étude à partir de données de la CNAM, non "
+        "de montants ventilés dans les états financiers. Les trois risques "
+        "ne distinguent pas médicaments, médecins et hospitalisations."
+    ),
+    nominal=False,
+)
+```
+
+**Une autre note du CRES, de décembre 2014, sépare les soins payés par la caisse aux structures publiques et privées.** Rédigée par deux économistes du centre, elle reprend, sans méthode déclarée, les rapports d'activité de la CNAM et le rapport du Conseil national de l'assurance maladie [@blel-chahed2014-depenses-cnam, p. 1]. Les dépenses de la CNAM auprès des structures publiques passent de **452 MD en 2007 à 826 MD en 2012** ; auprès des structures privées, de **175 MD à 708 MD**. La part du privé qu'elle imprime passe de 27,6 % à 45,76 % [@blel-chahed2014-depenses-cnam, p. 4]. La note n'imprime pas les montants des années intermédiaires.
+
+Les montants de 2012 s'accordent avec les comptes de la caisse. Avec une part privée de 45,76 %, les 708 MD du privé impliquent une dépense totale d'environ 1 547 MD, soins à l'étranger compris. La même année, l'étude du CRES de 2023 attribue 89,0 % des dépenses de la CNAM à l'assurance maladie (@fig-sante-cnam-parts-regimes) ; appliqués aux 1 738,8 MD de charges techniques des états financiers de 2012 [@cnam-etats-financiers-2011-2015, p. 3], ils donnent aussi environ 1 547 MD. Ce recoupement, sur une seule année, rend plausible que l'étude de 2023, qui ne publie pas sa méthode, rapporte ses parts aux charges techniques de la caisse ; il ne donne la ventilation par secteur d'aucune autre année.
+
+Les rapports d'activité de la CNAM de 2007 à 2014, d'où viennent ces montants par secteur, ne sont pas identifiés ici : la série par secteur se limite donc à ces deux années.
+
+<!-- RECHERCHE r-sante-cnam-rapports-activite : rapports d'activité et annuaires statistiques de la CNAM, 2007-2014 (voir docs/recherches.yml) -->
+
+### Les paiements des ménages dans les comptes de santé {#sec-sante-menages}
+
+La [série des paiements directs](#sec-soins-paiements-directs) donne une autre vue de la dépense : la part de la dépense courante de santé réglée directement par les ménages, ainsi qu'un montant moyen par habitant. Elle ne s'ajoute pas au tableau budgétaire ci-dessus : les deux sources ne couvrent ni les mêmes financeurs ni les mêmes opérations. Pour rapprocher les budgets, les comptes de la CNAM et les paiements des ménages, chaque série doit garder sa définition et ses changements de méthode.
+
+<!-- TODO (documentaliste) : confronter les dépenses du département Santé aux lois de règlement et aux rapports de clôture de la Cour des comptes pour établir leur stade comptable ; lire les PAP/RAP Santé, obtenir la ventilation détaillée des charges techniques de la CNAM (soins par prestataire, médicaments, espèces, AT/MP) et les dépenses exécutées des établissements, puis les comptes CNSS, assistance médicale, mutualité et enquêtes d'accès aux soins. Identifier les financeurs, bénéficiaires, années, méthodes et ruptures. Voir docs/notes/sante-depenses-sources-2026-10-12.md et sante-cnam-comptes-2026-10-12.md. Pas encore de graphique d'incidence par niveau de vie. -->
+
+## La longue période : bénéficiaires et dépense de soins {#sec-soins-longue-periode}
+
+Les comptes de la CNSS de 1990 à 2004 distinguent les soins dans ses polycliniques, des versements aux hôpitaux publics et les indemnités en espèces. La [figure des assurances sociales](../caisses/_comptes_longue_periode.html#fig-cnss-assurances-sociales) suit les emplois de cette branche avant la mise en œuvre du régime de base en 2007 ; elle ne mesure pas la dépense totale de soins des ménages ni celle de la CNAM. Pour comparer les voies de prise en charge dans le temps, il faut des séries de personnes couvertes, de soins pris en charge et de dépenses laissées aux ménages dont le périmètre soit explicité, en distinguant les comptes des organismes des études d'incidence. <!-- TODO (documentaliste) : réunir des séries comparables de la CNAM, de l'assistance médicale, des mutuelles et des dépenses des ménages ; documenter leurs périmètres et les méthodes des études avant toute figure commune. -->
+
+## Les personnes protégées par l'assurance maladie selon une note du CRES, 2008-2013 {#sec-soins-beneficiaires-cnam}
+
+La CNAM compte deux grandeurs différentes : les **affiliés**, assurés sociaux qui ouvrent le droit aux soins, et les **[bénéficiaires](#g-beneficiaire)**, c'est-à-dire les affiliés et leurs [ayants droit](#g-ayant-droit). Le nombre de bénéficiaires de 2008 à 2013 est publié par une note du Centre de recherches et d'études sociales (CRES) de décembre 2014, d'après le rapport du Conseil national de l'assurance maladie de mai 2014 [@blel-chahed2014-depenses-cnam, p. 3, graphe 4]. Il passe de **6,23 millions en 2008 à 7,02 millions en 2011**, puis revient à **6,94 millions en 2013** : 6 940 135 personnes, « soit 64 % de la population », selon la note. Les affiliés que dénombre la CNAM, salariés à faibles revenus et étudiants compris, passent, eux, de 2,85 à 3,45 millions sur la même période (@tbl-soins-effectifs-filieres, onglet « Données ») ; le changement de décompte des étudiants en 2010 en ajoute à lui seul environ 320 000, soit plus de la moitié de cette hausse. Ce n'est pas la même unité, et les deux séries ne s'additionnent ni ne se superposent : la @fig-soins-beneficiaires-cnam les montre sur deux panneaux, chacun avec son axe.
+
+```{python}
+#| label: fig-soins-beneficiaires-cnam
+#| fig-cap: "Bénéficiaires de l'assurance maladie selon une note du CRES, 2008-2013, et affiliés de la CNAM, 2008-2021."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import depenses_sante as ds
+import figtools
+figtools.figure_tabs(
+    ds.fig_effectifs(), ds.table_effectifs(), ds.BENEFICIAIRES, ds.AFFILIES,
+    slug="fig_soins_beneficiaires_cnam",
+    caption="Bénéficiaires de l'assurance maladie selon une note du CRES, 2008-2013, et affiliés de la CNAM, 2008-2021",
+    note_lecture=(
+        "Les deux panneaux ne comptent pas les mêmes personnes. Un **bénéficiaire**, "
+        "en haut, est un affilié ou l'un de ses ayants droit, dans les trois filières, "
+        "parmi les salariés à faibles revenus et parmi les étudiants. Un **affilié**, "
+        "en bas, est l'assuré social qui ouvre le droit aux soins, sans ses ayants "
+        "droit. Chaque panneau a son propre axe, partant de zéro : on lit l'évolution "
+        "de chaque série, pas l'écart entre elles. Les pointillés du bas marquent deux "
+        "changements de décompte de la CNAM : les étudiants inscrits dans "
+        "l'enseignement supérieur à partir de 2010, au lieu des porteurs d'une carte "
+        "de soins valide ; les affiliés ouvrant droit aux soins pendant l'année à "
+        "partir de 2019. Les bénéficiaires viennent du graphe 4 de la note du CRES, "
+        "qui imprime chaque année en millions ; son texte donne 6 940 135 "
+        "bénéficiaires en 2013. La note ne décrit pas sa méthode : elle reprend le "
+        "rapport du Conseil national de l'assurance maladie de mai 2014, qui porte "
+        "sur l'exercice 2013. Chaque point porte sa valeur au survol."
+    ),
+    nominal=False,
+)
+```
+
+**Deux répartitions des filières pour 2013.** La même note répartit les assurés entre [filière publique](#g-filiere-publique), [filière privée](#g-filiere-privee) et [système de remboursement](#g-systeme-de-remboursement) : **75,7 %, 10,41 % et 13,89 % en 2008**, puis **66,4 %, 14,31 % et 19,34 % en 2013**, d'après le rapport du Conseil national [@blel-chahed2014-depenses-cnam, p. 2]. Calculées ici sur les effectifs que publie la CNAM [@cnam-indicateurs-globaux-2021, p. 4], les mêmes parts sont de **76,1 %, 10,2 % et 13,6 % en 2008**, puis de **62,1 %, 17,0 % et 20,9 % en 2013**. Les deux sources concordent en 2008 à quelques dixièmes près ; en 2013, elles s'écartent de plus de quatre points pour la filière publique. Ni l'une ni l'autre n'explique cet écart.
+
+Le rapport du Conseil national de l'assurance maladie de mai 2014, et ceux des autres années, ne sont pas identifiés ici : la série des bénéficiaires s'arrête donc en 2013, et l'écart sur les filières ne peut être confronté à sa source.
+
+<!-- RECHERCHE r-sante-conseil-national-am-rapports : rapports annuels du Conseil national de l'assurance maladie, dont celui de mai 2014 (voir docs/recherches.yml) -->
+
+## Les comptes de la santé et les paiements directs {#sec-soins-paiements-directs}
+
+La [carte des périmètres](#sec-sante-perimetres) distingue ces comptes du budget du ministère et des charges de la CNAM. La base mondiale des dépenses de santé de l'Organisation mondiale de la santé (OMS) suit la **dépense courante de santé de l'ensemble du pays** : soins et biens médicaux consommés dans l'année, **hors dépenses en capital** telles que les bâtiments et équipements. Elle distingue le financement public intérieur — budget public **et** cotisations obligatoires d'assurance maladie —, le financement privé intérieur et les ressources extérieures. La part publique intérieure passe de 52,10 % des dépenses courantes en 2018 à 54,09 % en 2023 ; ces chiffres ne mesurent donc pas le seul budget du ministère de la Santé.
+
+::: {#tbl-soins-comptes-publics}
+
+::: {.panel-tabset}
+
+### Tableau
+
+| Année | Dépense courante de santé (% du PIB) | Financement public intérieur (% de la dépense courante) |
+|---|---:|---:|
+| 2018 | 5,94 | 52,10 |
+| 2019 | 6,02 | 59,21 |
+| 2020 | 7,06 | 61,11 |
+| 2021 | 7,34 | 56,02 |
+| 2022 | 7,51 | 52,65 |
+| 2023 | 7,99 | 54,09 |
+
+::: {.figure-source}
+Source : OMS, *Global Health Expenditure Database* [@oms-ghed-comptes-sante-tunisie].
+:::
+
+::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
+La dépense courante exclut les bâtiments et équipements. Le financement public intérieur inclut les cotisations obligatoires d'assurance maladie : ce n'est pas le seul budget du ministère. La base du PIB de l'indicateur OMS n'est pas précisée ; voir « Sources ».
+:::
+
+### Données
+
+| Année | Dépense courante / PIB (%) | Financement public / dépense courante (%) | Financement public / PIB (%) | Financement public / dépenses des administrations (%) |
+|---|---:|---:|---:|---:|
+| 2018 | 5,94 | 52,10 | 3,09 | 10,78 |
+| 2019 | 6,02 | 59,21 | 3,57 | 12,08 |
+| 2020 | 7,06 | 61,11 | 4,31 | 12,49 |
+| 2021 | 7,34 | 56,02 | 4,11 | 12,39 |
+| 2022 | 7,51 | 52,65 | 3,96 | 10,84 |
+| 2023 | 7,99 | 54,09 | 4,32 | 12,10 |
+
+Ces quatre ratios sont **publiés par l'OMS**, non calculés à partir du budget ministériel ou du PIB de l'INS.
+
+### Sources
+
+::: {.figure-sources-detail}
+- OMS, *Global Health Expenditure Database* [@oms-ghed-comptes-sante-tunisie], indicateurs GHED_CHEGDP_SHA2011, GHED_GGHE-DCHE_SHA2011, GHED_GGHE-DGDP_SHA2011 et GHED_GGHE-DGGE_SHA2011, Tunisie, 2018-2023.
+- L'indicateur ne précise ni la base du PIB employée ni si les années passées sont rétropolées ; voir [l'annexe des bases du PIB tunisien](../annexe-pib.html#sec-pib-bases). La « dépense publique » au dénominateur de la dernière colonne désigne toutes les administrations selon l'OMS, et non les seules dépenses de gestion et de développement de l'État de la [figure budgétaire](#fig-sante-budget).
+:::
+
+:::
+
+Dépense courante et financement public intérieur de la santé en Tunisie, 2018-2023, comptes de l'OMS.
+
+:::
+
+Dans cette dépense courante, la part **privée intérieure** est de 47,42 % en 2018 et 42,78 % en 2023 ; les ressources **extérieures** passent de 0,48 % à 3,14 %, avec un point à 6,01 % en 2022. Ce sont des **transferts financiers venus de l'étranger**, directement ou par l'intermédiaire de l'État, d'organisations non gouvernementales ou d'autres circuits. Les trois parts — publique, privée et extérieure — font ensemble 100 %, aux arrondis près. Cette série ne précise ni les bailleurs ni les programmes à l'origine du point haut de 2022.
+
+::: {#tbl-soins-comptes-prives}
+
+::: {.panel-tabset}
+
+### Tableau
+
+| Année | Financement privé intérieur (% de la dépense courante) | Ressources extérieures (% de la dépense courante) |
+|---|---:|---:|
+| 2018 | 47,42 | 0,48 |
+| 2019 | 40,76 | 0,03 |
+| 2020 | 38,41 | 0,47 |
+| 2021 | 42,05 | 1,93 |
+| 2022 | 41,33 | 6,01 |
+| 2023 | 42,78 | 3,14 |
+
+::: {.figure-source}
+Source : OMS, *Global Health Expenditure Database* [@oms-ghed-comptes-sante-tunisie].
+:::
+
+::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
+Les parts publique intérieure, privée intérieure et extérieure font ensemble 100 % de la dépense courante de santé, aux arrondis près. Les paiements directs des ménages sont **compris** dans le financement privé intérieur.
+:::
+
+### Données
+
+| Année | Financement public intérieur (%) | Financement privé intérieur (%) | Ressources extérieures (%) | Paiements directs des ménages, inclus dans le privé (%) |
+|---|---:|---:|---:|---:|
+| 2018 | 52,10 | 47,42 | 0,48 | 41,92 |
+| 2019 | 59,21 | 40,76 | 0,03 | 35,58 |
+| 2020 | 61,11 | 38,41 | 0,47 | 33,44 |
+| 2021 | 56,02 | 42,05 | 1,93 | 37,22 |
+| 2022 | 52,65 | 41,33 | 6,01 | 36,29 |
+| 2023 | 54,09 | 42,78 | 3,14 | 37,94 |
+
+### Sources
+
+::: {.figure-sources-detail}
+- OMS, *Global Health Expenditure Database* [@oms-ghed-comptes-sante-tunisie ; @oms-ghed-paiements-directs-tunisie], séries GHED_GGHE-DCHE_SHA2011, GHED_PVT-DCHE_SHA2011, GHED_EXTCHE_SHA2011 et GHED_OOPSCHE_SHA2011, Tunisie, 2018-2023.
+- Les **ressources extérieures** regroupent les transferts financiers étrangers affectés à la santé, versés directement ou distribués par les administrations, des organisations non gouvernementales ou d'autres circuits (définition de la [fiche de l'indicateur](https://api.worldbank.org/v2/indicator/SH.XPD.EHEX.CH.ZS?format=json), dont la source est la base de l'OMS). Ce n'est pas une ventilation par bailleur, programme ou type de prêt et de don ; aucun de ces indicateurs n'explique le point haut de 2022. Les pourcentages sont ceux de la dépense **courante**, hors dépenses en capital.
+:::
+
+:::
+
+Financement privé intérieur et ressources extérieures dans la dépense courante de santé, Tunisie, 2018-2023.
+
+:::
+
+Les **paiements directs** sont les dépenses de santé réglées directement par les ménages. Ils représentent une part de la dépense courante de santé, et non un taux légal de ticket modérateur ou la somme due pour une consultation particulière. Cette part passe de 41,92 % en 2018 à 37,94 % en 2023 ; le montant moyen par habitant passe de 239,0 à 374,4 D courants, mais de **380,6 à 422,2 D de 2025** une fois l'évolution des prix prise en compte.
+
+::: {#tbl-soins-paiements-directs}
+
+::: {.panel-tabset}
+
+### Tableau
+
+| Année | Paiements directs / dépense courante de santé (%) | D courants / habitant | D de 2025 / habitant |
+|---|---:|---:|---:|
+| 2018 | 41,92 | 239,0 | 380,6 |
+| 2019 | 35,58 | 222,0 | 331,0 |
+| 2020 | 33,44 | 235,5 | 332,4 |
+| 2021 | 37,22 | 296,7 | 396,1 |
+| 2022 | 36,29 | 311,4 | 383,9 |
+| 2023 | 37,94 | 374,4 | 422,2 |
+
+::: {.figure-source}
+Source : comptes de santé de l'OMS [@oms-ghed-paiements-directs-tunisie], taux de change Banque mondiale/FMI [@bm-taux-change-officiel-tunisie] et indice des prix commun du précis (INS, prolongé par la BCT [@bct-ra-ipc-sante]) ; montants en dinars calculés ici.
+:::
+
+::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
+Ce sont des **moyennes par habitant**, pas les factures d'un ménage. Les dinars courants résultent d'une conversion au taux de change annuel ; les dinars de 2025 corrigent ensuite la variation de l'IPC, sans mesurer le nombre de soins reçus. Il n'y a **pas de dépense observée en 2025** dans cette série, qui s'arrête en 2023.
+:::
+
+### Données
+
+| Année | Part des paiements directs (%) | Dollars courants / habitant | Taux de change moyen (D/USD) | Indice des prix (1970 = 100) | D courants / habitant | D de 2025 / habitant |
+|---|---:|---:|---:|---:|---:|---:|
+| 2018 | 41,92 | 90,29 | 2,6469 | 1 314,2 | 239,0 | 380,6 |
+| 2019 | 35,58 | 75,64 | 2,9344 | 1 403,5 | 222,0 | 331,0 |
+| 2020 | 33,44 | 83,74 | 2,8124 | 1 482,6 | 235,5 | 332,4 |
+| 2021 | 37,22 | 106,16 | 2,7945 | 1 567,2 | 296,7 | 396,1 |
+| 2022 | 36,29 | 100,33 | 3,1036 | 1 697,4 | 311,4 | 383,9 |
+| 2023 | 37,94 | 120,54 | 3,1062 | 1 855,7 | 374,4 | 422,2 |
+
+Calcul sur les valeurs **non arrondies** des séries : `D courants = USD × D/USD` ; `D de 2025 = D courants × 2 092,7 / indice de l'année`. L'indice est celui de tous les dinars constants du précis : l'indice général des prix à la consommation familiale de l'INS, base 100 en 1970, prolongé en 2024 et 2025 par la variation de l'indice de base 2015 que relaie la Banque centrale.
+
+### Sources
+
+::: {.figure-sources-detail}
+- OMS, *Global Health Expenditure Database*, indicateurs GHED_OOPSCHE_SHA2011 et GHED_OOP_pc_US_SHA2011 [@oms-ghed-paiements-directs-tunisie] : paiements directs en part de la dépense courante de santé et en dollars courants par habitant, 2018-2023.
+- Banque mondiale, série PA.NUS.FCRF, issue des *International Financial Statistics* du FMI [@bm-taux-change-officiel-tunisie] : moyenne annuelle du taux officiel en dinars par dollar.
+- Indice des prix commun aux dinars constants du précis : INS, indice général des prix à la consommation familiale, base 100 en 1970, jusqu'en 2023 ; prolongé par la variation de l'indice de base 2015 relayé par la BCT [@bct-ra-ipc-sante, rapport 2025, tabl. 2-1, p. 57] ; **2 092,7 en 2025**.
+:::
+
+:::
+
+Paiements directs des ménages par habitant, en dinars courants et en dinars de 2025, et part dans la dépense courante de santé, Tunisie, 2018-2023.
+
+:::
+
+Le montant par habitant est une **moyenne**, non la facture d'un assuré ou d'un ménage. La conversion en dinars est un calcul, pas un relevé direct ; la colonne en dinars de 2025 mesure le pouvoir d'achat par l'IPC moyen annuel, et non les soins réellement obtenus. La série n'établit pas comment la dépense se répartit entre ménages modestes et aisés. Elle ne se confond pas avec les [dépenses du département de la Santé](#sec-sante-budget), qui ne couvrent que le périmètre du ministère. <!-- TODO (documentaliste) : lire les méthodes de calcul des comptes OMS, les enquêtes INS sur les dépenses médicales et leur traitement des remboursements ; ne pas assimiler sans vérification leur agrégat de dépenses médicales au paiement direct net de l'OMS. -->
+
+## Les comptes de la santé du ministère : 2004 et 2012-2014 {#sec-soins-comptes-nationaux}
+
+Les tableaux de l'OMS de ce chapitre commencent en 2018. Pour les années antérieures, la répartition du financement de la santé entre l'État, l'assurance maladie et les ménages se lit aussi dans les comptes de la santé qu'établit le ministère de la Santé. Ces comptes portent sur les **[dépenses totales de santé](#g-depenses-totales-de-sante)** (DTS) : la dépense courante **plus** l'investissement en bâtiments et équipements. La [série de l'OMS](#sec-soins-paiements-directs), elle, ne retient que la dépense courante. Les deux ne se raccordent donc pas : un écart entre 2014 et 2018 peut tenir au dénominateur autant qu'au financement.
+
+**En 2012-2014**, les comptes de la santé sont calculés par un groupe multisectoriel du pôle d'économie de la santé du ministère, selon la méthode des comptes de la santé de l'OMS, à partir des données des ministères, de la CNAM, des assurances et mutuelles et des enquêtes de l'INS auprès des ménages. Six auteurs, dont deux membres du comité des comptes de la santé et de la CNAM, en publient la synthèse en 2018 [@benabdelaziz2018-financement, p. 789-792]. Les DTS passent de **4 985,2 MD en 2012 à 5 715,5 MD en 2014**, soit de 10 923 à 11 189 MD de 2025. Dans les dépenses courantes, la part financée par les ménages passe de **41,0 % à 38,0 %** ; celle de la CNAM est de 33,9 % en 2012, 36,4 % en 2013 et 33,4 % en 2014 ; celle du ministère de la Santé, de 23,9 % à 25,2 % [@benabdelaziz2018-financement, p. 794, tabl. 2]. Rapportés cette fois aux DTS, les paiements directs des ménages passent de 38,2 % à 36,6 % (@tbl-soins-comptes-nationaux). Selon les auteurs, les DTS représentent « 7,1 % » du PIB chacune des trois années, et les dépenses publiques de santé « 3,87 % », « 4,13 % » et « 4,04 % » [@benabdelaziz2018-financement, p. 794, tabl. 1]. Une note du CRES de décembre 2015 donne pour 2013 la même part des ménages que les paiements directs de ce tableau, 37,5 % [@cres2015-lettre7-socles, p. 3].
+
+::: {#tbl-soins-comptes-nationaux}
+
+::: {.panel-tabset}
+
+### Tableau
+
+| Année | DTS<br>(MD courants) | DTS<br>(MD de 2025) | DTS par habitant<br>(D courants) | DTS par habitant<br>(D de 2025) | Dépenses publiques<br>(% des DTS) | Paiements directs<br>(% des DTS) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2012 | 4 985,2 | 10 923 | 463 | 1 015 | 54,6 | 38,2 |
+| 2013 | 5 362,7 | 11 073 | 493 | 1 018 | 58,2 | 37,5 |
+| 2014 | 5 715,5 | 11 189 | 519 | 1 016 | 57,0 | 36,6 |
+
+::: {.figure-source}
+Source : comptes de la santé 2012-2014 du ministère de la Santé, selon la synthèse de Ben Abdelaziz et al. [@benabdelaziz2018-financement, p. 794, tabl. 1] ; dinars de 2025 calculés ici avec l'indice des prix à la consommation [@ins-annuaire ; @bct-ra-ipc-sante].
+:::
+
+::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
+Les **DTS** comprennent l'investissement : elles ne se comparent pas à la dépense **courante** du [tableau de l'OMS](#tbl-soins-comptes-publics). Les deux dernières colonnes sont des parts des DTS ; la répartition par financeur de l'onglet « Données » porte, elle, sur les dépenses courantes.
+:::
+
+### Données
+
+| Année | Ménages<br>(% des dépenses courantes) | CNAM<br>(% des dépenses courantes) | Ministère de la Santé<br>(% des dépenses courantes) | Autres ministères et assurances privées<br>(% des dépenses courantes) | Sécurité sociale<br>(% des dépenses publiques de santé) | Formation de capital<br>(% des DTS) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2012 | 41,0 | 33,9 | 23,9 | 1,2 | 57,8 | 6 |
+| 2013 | 39,1 | 36,4 | 23,3 | 1,2 | 60,1 | 4 |
+| 2014 | 38,0 | 33,4 | 25,2 | 1,4 | 56,9 | 3,7 |
+
+Dinars de 2025 : montant × IPC(2025) / IPC(année), avec l'indice général des prix à la consommation familiale de l'INS en base 100 en 1970 (955,1 en 2012, 1 013,5 en 2013, 1 069,0 en 2014), prolongé en 2024 et 2025 par la variation de l'indice de base 2015 que relaie la Banque centrale (2 092,7 en 2025).
+
+### Sources
+
+::: {.figure-sources-detail}
+- Ahmed Ben Abdelaziz et al., « Le financement des soins de santé en Tunisie », *La Tunisie médicale*, 2018 [@benabdelaziz2018-financement] : tableau 1 (indicateurs globaux) et tableau 2 (sources de financement des dépenses courantes), p. 794 ; méthode et définitions, p. 791-792. Les auteurs synthétisent les comptes de la santé de 2012 à 2014 calculés par le ministère selon la méthode de l'OMS et validés par sa commission de pilotage.
+- Les deux ratios au PIB du tableau 1 sont cités dans le texte, entre guillemets, et ne sont pas repris dans ce tableau.
+- Le tableau 3 du même article (dépenses courantes par secteur et par fonction, p. 794) ne boucle pas avec le tableau 1 en 2014 : la somme de ses secteurs, rapportée aux DTS, implique une part d'investissement de 0,2 %, contre 3,7 % imprimés.
+- Indice des prix : INS, *Annuaire statistique de la Tunisie* [@ins-annuaire] ; Banque centrale de Tunisie, rapport annuel 2025 [@bct-ra-ipc-sante, rapport 2025, tabl. 2-1, p. 57].
+:::
+
+:::
+
+Dépenses totales de santé et leur financement selon les comptes de la santé du ministère, 2012-2014.
+
+:::
+
+Le même article ventile les dépenses de la CNAM par secteur de soins et par fonction [@benabdelaziz2018-financement, p. 795, tabl. 4]. Les deux moitiés de ce tableau ne donnent pas le même total : 1 736,1 MD par secteur et 1 875,6 MD par fonction en 2012, 1 957,0 et 2 256,4 MD en 2013, 1 835,9 et 2 185,8 MD en 2014, soit un écart de 140 à 350 MD. Ses montants ne sont donc pas repris ici. La part du secteur privé qu'il imprime — 45,95 %, 45,45 % et 46,90 % — se rapporte à la moitié par secteur ; elle ne prolonge pas la série de 2007-2012 de la [note du CRES](#sec-sante-cnam-etude), dont le classement des structures est différent.
+
+Les rapports des comptes de la santé de 2012, 2013 et 2014 ne sont pas identifiés ici : leurs résultats sont ceux que publie la synthèse de 2018.
+
+<!-- RECHERCHE r-sante-comptes-sante-2012-2014 : rapports des comptes de la santé de la Tunisie pour 2012, 2013 et 2014 (voir docs/recherches.yml) -->
+
+**En 2004**, deux agents de la direction des études et de la planification du ministère de la Santé publique décrivent le financement de la santé dans un article de 2006, sans en exposer la méthode, d'après des publications du ministère [@bencheikh-achour2006-indicateurs, p. 12]. Selon eux, le budget de l'État couvre 21,8 % des dépenses de santé en 2004, l'assurance maladie environ 23,3 %, la médecine d'entreprise et du travail environ 1,3 %, et les ménages près de 53,6 % — « sur ces 53.6 %, près de 9 % sont pris en charge par des assurances groupe et des mutuelles ». La part des ménages comprend donc, en 2004, ce que règlent pour eux les assurances de groupe et les mutuelles : elle n'a pas la définition des 41,0 % de 2012 et ne permet pas de mesurer une baisse entre les deux dates. Les auteurs donnent aussi la part de la santé dans le PIB, « 4.2 % en 1985 » et « 5.6 % en 2003 », et une dépense de santé par habitant de 39 D en 1985 et de 197,7 D en 2004, soit environ 283 et 590 D de 2025.
+
+**Sur longue période, une même source suit ces parts dans une définition unique.** La base mondiale des dépenses de santé de l'OMS couvre les années 2000 à 2023 (@fig-soins-financement-ghed). Les paiements directs des ménages y représentent **38,6 % de la dépense courante de santé en 2000, 41,5 % en 2004, 41,0 % en 2012 et 38,0 % en 2014, puis 37,9 % en 2023** [@oms-ghed-paiements-directs-tunisie] ; le financement public intérieur — budget public et cotisations obligatoires d'assurance maladie réunis — va de **52,7 % de la dépense courante en 2000 à 54,1 % en 2023**, et la dépense courante de santé de **4,8 % à 8,0 % du PIB** [@oms-ghed-comptes-sante-tunisie].
+
+```{python}
+#| label: fig-soins-financement-ghed
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import figtools
+
+_SERIE_GHED = "oms-ghed-financement-sante-tunisie-2000-2023"
+_GL = {
+    "annee": {"fr": "Année", "ar": "السنة"},
+    "axe_che": {"fr": "Part de la dépense courante de santé (%)",
+                "ar": "الحصة من النفقات الجارية للصحة (%)"},
+    "axe_pib": {"fr": "Part du PIB (%)", "ar": "الحصة من الناتج المحلي الإجمالي (%)"},
+    "vue_oop": {"fr": "Paiements directs des ménages", "ar": "الدفع المباشر للأسر"},
+    "vue_public": {"fr": "Financement public intérieur", "ar": "التمويل العمومي الداخلي"},
+    "vue_pib": {"fr": "Dépense courante en part du PIB", "ar": "النفقات الجارية كحصة من الناتج"},
+}
+_COLS = {
+    "che_pib": {"fr": "Dépense courante de santé (% du PIB)",
+                "ar": "النفقات الجارية للصحة (% من الناتج)"},
+    "che_hab_usd": {"fr": "Dépense courante par habitant (USD courants)",
+                    "ar": "النفقات الجارية للفرد (دولار جاري)"},
+    "public_che": {"fr": "Financement public intérieur (% de la dépense courante)",
+                   "ar": "التمويل العمومي الداخلي (% من النفقات الجارية)"},
+    "public_pib": {"fr": "Financement public intérieur (% du PIB)",
+                   "ar": "التمويل العمومي الداخلي (% من الناتج)"},
+    "public_dep_adm": {"fr": "Financement public intérieur (% des dépenses des administrations)",
+                       "ar": "التمويل العمومي الداخلي (% من نفقات الإدارات)"},
+    "prive_che": {"fr": "Financement privé intérieur (% de la dépense courante)",
+                  "ar": "التمويل الخاص الداخلي (% من النفقات الجارية)"},
+    "exterieur_che": {"fr": "Ressources extérieures (% de la dépense courante)",
+                      "ar": "الموارد الخارجية (% من النفقات الجارية)"},
+    "oop_che": {"fr": "Paiements directs des ménages (% de la dépense courante)",
+                "ar": "الدفع المباشر للأسر (% من النفقات الجارية)"},
+    "oop_hab_usd": {"fr": "Paiements directs par habitant (USD courants)",
+                    "ar": "الدفع المباشر للفرد (دولار جاري)"},
+}
+
+def _l(k):
+    return _GL[k][figtools.lang()]
+
+def _ghed():
+    return figtools.series(_SERIE_GHED).sort_values("annee")
+
+def _fig(grandeur, axe, couleur, ymax):
+    figtools.apply_lang_font()
+    d = _ghed()
+    d = d[d.grandeur == grandeur]
+    fig, ax = plt.subplots(figsize=(9.4, 4.2))
+    ax.plot(d.annee, d.valeur, color=couleur, lw=2, marker="o", ms=4)
+    for r in d.itertuples():
+        (pt,) = ax.plot([int(r.annee)], [r.valeur], marker="o", ls="none",
+                        ms=14, color=couleur, alpha=0.01, zorder=5)
+        figtools.infobulle(pt, f"{int(r.annee)} · {r.valeur:.1f} %")
+    ax.set_xlim(1999.5, 2023.5)
+    ax.set_ylim(0, ymax)
+    ax.set_xticks([2000, 2004, 2008, 2012, 2016, 2020, 2023])
+    ax.set_xlabel(figtools.fig_text(_l("annee")))
+    ax.set_ylabel(figtools.fig_text(_l(axe)))
+    ax.grid(axis="y", color="#d7dce2", lw=0.8)
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+def _table():
+    d = _ghed()
+    w = d.pivot(index="annee", columns="grandeur", values="valeur").reset_index()
+    w.columns.name = None
+    ren = {"annee": _l("annee")}
+    for g, lab in _COLS.items():
+        if g in w.columns:
+            ren[g] = lab[figtools.lang()]
+    return w.rename(columns=ren)
+
+figtools.figure_tabs(
+    [(_l("vue_oop"), _fig("oop_che", "axe_che", "#b2182b", 50)),
+     (_l("vue_public"), _fig("public_che", "axe_che", "#08519c", 70)),
+     (_l("vue_pib"), _fig("che_pib", "axe_pib", "#238b45", 10))],
+    _table(), _SERIE_GHED,
+    slug="fig_soins_financement_ghed",
+    caption=("Financement de la dépense courante de santé en Tunisie selon la base GHED "
+             "de l'OMS : paiements directs des ménages et financement public intérieur en "
+             "part de la dépense courante, et dépense courante en part du PIB, 2000-2023"),
+    note_lecture=(
+        "Chaque onglet trace une part sur longue période ; les points donnent la "
+        "valeur au survol. Les **paiements directs** sont un sous-ensemble du "
+        "financement privé intérieur, non un quatrième financeur : ils ne s'ajoutent "
+        "pas au financement public. La **dépense courante** exclut l'investissement, "
+        "et ne se raccorde donc pas aux dépenses totales des comptes du ministère. "
+        "L'onglet « Données » donne les neuf indicateurs de la base, parts et montants "
+        "par habitant."
+    ),
+    nominal=False,
+)
+```
+
+Ces parts gardent la définition de l'OMS, qui ne recouvre pas celle des comptes du ministère. Les paiements directs sont un sous-ensemble du financement privé intérieur, et non un quatrième financeur : ils excluent les assurances de groupe et les mutuelles. Les 53,6 % attribués aux ménages en 2004, qui incluent ces assurances, n'ont donc pas cette définition et ne se comparent pas aux 41,5 % de la même année. La dépense courante exclut l'investissement : rapportée au PIB, elle reste sous les « 7,1 % » de dépenses totales des comptes de 2012-2014, dont le dénominateur comprend la formation de capital. Pour ces mêmes années, la part des ménages dans la dépense courante (41,0 % puis 38,0 %) coïncide avec ces paiements directs, tandis que la part rapportée aux dépenses totales (38,2 % puis 36,6 %) relève d'un autre dénominateur. Le financement public intérieur de cette source réunit le budget de l'État et les cotisations obligatoires d'assurance maladie, qu'elle ne sépare pas : la part propre de la sécurité sociale ne s'en déduit pas.
+
+<!-- TODO (documentaliste) : confronter les parts de 2004 aux comptes nationaux de la santé 2004-2005 de l'INSP (Arfa, Souiden, Achour, 2007) et à l'étude de la Banque mondiale de 2006. Voir docs/notes/sante-series-etudes-2026-10-15.md, § 6.1. -->
+
+## Les personnes inscrites dans chaque filière {#sec-soins-effectifs-filieres}
+
+La CNAM dénombre séparément les personnes relevant de la filière publique, de la filière privée et du système de remboursement. Avant le changement de définition du décompte en 2019, la filière publique passe de **2,04 millions en 2008 à 1,82 million en 2018**, tandis que les deux autres modalités progressent. Cette répartition porte sur les droits ouverts et le choix de filière, **pas sur les consultations effectivement réalisées**.
+
+::: {#tbl-soins-effectifs-filieres}
+
+::: {.panel-tabset}
+
+### Tableau
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import depenses_sante as ds
+print(ds.tableau_filieres(annees=(2008, 2012, 2018, 2019, 2021)))
+```
+
+::: {.figure-source}
+Source : CNAM, indicateurs globaux d'activité [@cnam-indicateurs-globaux-2021, p. 4].
+:::
+
+::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
+**Rupture en 2019 :** la CNAM compte désormais les affiliés ouvrant droit aux soins pendant l'année. La hausse de la filière publique entre 2018 et 2019 ne mesure donc pas une hausse de fréquentation des hôpitaux. Les salariés à faibles revenus et les étudiants figurent dans des lignes distinctes, hors des trois modalités du tableau.
+:::
+
+### Données
+
+```{python}
+#| echo: false
+#| output: asis
+print(ds.tableau_filieres(detail=True))
+```
+
+### Sources
+
+::: {.figure-sources-detail}
+- CNAM, *Indicateurs globaux*, tableau « Évolution du nombre d'assurés sociaux par filière de soins : 2008-2021 » [@cnam-indicateurs-globaux-2021, p. 4]. La note du tableau change la définition en 2019 : affiliés ouvrant droit aux soins durant l'année en cours.
+- Le décompte des **étudiants** change aussi en 2010 : cartes de soins valides en 2008-2009, étudiants inscrits dans l'enseignement supérieur ensuite. Les salariés à faibles revenus sont comptés à part des trois modalités de la loi de 2004 ; voir [la frontière des régimes](../prestations_sociales/_soins.html#sec-soins-frontiere).
+:::
+
+:::
+
+Personnes comptées par la CNAM dans les trois modalités de soins, 2008-2021 ; rupture de définition en 2019.
+
+:::
+
+## Indicateurs internationaux : services et protection financière {#sec-soins-indicateurs-oms}
+
+Les comptes de dépense et les inscriptions à une filière ne disent pas, à eux seuls, si les services essentiels sont accessibles ni si le coût des soins pèse lourd sur le budget des ménages. L'Organisation mondiale de la santé (OMS) publie deux indicateurs distincts : un **indice composite de couverture de services**, annuel, et une **mesure de difficulté financière**, tirée d'enquêtes espacées. Ils décrivent des résultats, sans attribuer leur évolution à une seule réforme de l'assurance maladie.
+
+### Couverture des services essentiels {#sec-soins-couverture-essentielle}
+
+L'indice OMS de couverture des services essentiels passe de **61 en 2000 à 76 en 2023** sur une échelle de 0 à 100 (@fig-soins-couverture-essentielle). Il est construit comme la moyenne géométrique pondérée de **quatorze indicateurs traceurs** : santé reproductive et materno-infantile, maladies infectieuses, maladies non transmissibles, capacité des services et accès. Il ne mesure ni la seule affiliation à la CNAM ni la qualité de chaque soin dispensé. La [loi de 2004](../prestations_sociales/_soins.html#r-soins-base) et la mise en œuvre de 2007 surviennent au cours de cette série ; celle-ci ne suffit pas à leur attribuer la progression.
+
+```{python}
+#| label: fig-soins-couverture-essentielle
+#| fig-cap: "Couverture des services de santé essentiels en Tunisie, indice OMS de 0 à 100, 2000-2023."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import couverture_services as cs
+import figtools
+figtools.figure_tabs(
+    cs.fig_indice(), cs.table(), cs.SERIE,
+    slug="fig_couverture_services_essentiels",
+    caption="Couverture des services de santé essentiels en Tunisie, indice OMS de 0 à 100, 2000-2023",
+    note_lecture=(
+        "Survolez les points pour lire **l'indice de chaque année**. L'échelle va de "
+        "0 à 100 : 76 en 2023 ne signifie pas que 76 % des Tunisiens ont été soignés. "
+        "L'OMS le construit comme la moyenne géométrique pondérée de **quatorze "
+        "indicateurs traceurs** de services essentiels ; il ne mesure ni la qualité "
+        "clinique de chaque soin ni l'effet propre d'une réforme."
+    ),
+    nominal=False,
+)
+```
+
+### Dépenses de santé qui pèsent sur le budget des ménages {#sec-soins-difficulte-financiere}
+
+Selon la définition révisée de l'OMS en **2025**, une personne est comptée dans la population confrontée à une difficulté financière liée aux soins lorsqu'elle vit dans un ménage dont les **paiements directs de santé, positifs, dépassent 40 % du budget discrétionnaire**. Cette part vaut **21,16 % en 2015 et 31,18 % en 2021**. Elle n'est connue qu'aux années d'enquête : elle ne décrit pas une évolution annuelle ni la seule part de la dépense de santé payée par les ménages.
+
+::: {#tbl-soins-difficulte-financiere}
+
+::: {.panel-tabset}
+
+#### Tableau
+
+| Année d'enquête | Population vivant dans un ménage en difficulté financière liée aux soins (%) |
+|---|---:|
+| 1995 | 25,04 |
+| 2000 | 25,08 |
+| 2005 | 26,95 |
+| 2010 | 24,46 |
+| 2015 | 21,16 |
+| 2021 | 31,18 |
+
+::: {.figure-source}
+Source : OMS, indicateur ODD 3.8.2 selon sa définition de 2025 [@oms-difficultes-financieres-soins-tunisie].
+:::
+
+::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
+Le **budget discrétionnaire** est le budget du ménage après besoins essentiels. Cette série ne se raccorde pas à l'ancien indicateur fondé sur des paiements directs supérieurs à **10 % de la dépense totale** du ménage : seuil et dénominateur différents. L'absence d'année entre deux enquêtes n'est pas une valeur nulle.
+:::
+
+#### Données
+
+| Année d'enquête | Population concernée (%) | Champ du résultat | Seuil appliqué aux paiements directs |
+|---|---:|---|---|
+| 1995 | 25,04 | population totale | plus de 40 % du budget discrétionnaire |
+| 2000 | 25,08 | population totale | plus de 40 % du budget discrétionnaire |
+| 2005 | 26,95 | population totale | plus de 40 % du budget discrétionnaire |
+| 2010 | 24,46 | population totale | plus de 40 % du budget discrétionnaire |
+| 2015 | 21,16 | population totale | plus de 40 % du budget discrétionnaire |
+| 2021 | 31,18 | population totale | plus de 40 % du budget discrétionnaire |
+
+#### Sources
+
+::: {.figure-sources-detail}
+- OMS, observatoire mondial de la santé, indicateur `FINANCIALHARDSHIP_PROPORTIONOFPOP`, Tunisie, catégorie nationale `RESIDENCEAREATYPE_TOTL`, années d'enquête 1995-2021 [@oms-difficultes-financieres-soins-tunisie]. Méthode ODD 3.8.2 **révisée en 2025** : dépense directe positive supérieure à 40 % du budget discrétionnaire du ménage.
+- Il s'agit de la **part de la population** vivant dans ces ménages, non de la part des ménages ni du montant de leurs soins. Les dates sont celles des enquêtes, et non celles de publication des résultats. Les anciennes séries au seuil de 10 % du budget total ont une autre définition.
+:::
+
+:::
+
+Population exposée à une difficulté financière liée aux dépenses directes de santé, enquêtes 1995-2021, définition OMS de 2025.
+
+:::
+
+## Ce que disent les études sur les effets de la réforme de 2004 {#sec-soins-etudes-reforme}
+
+Deux travaux de la même économiste évaluent la réforme de l'assurance maladie instituée par la [loi du 2 août 2004](../prestations_sociales/_soins.html#r-soins-base) et mise en œuvre à partir de 2007 : une thèse qui mesure ses effets sur l'accès aux soins et sur le reste à charge des ménages, puis un article qui en fait le bilan qualitatif. Ce sont des études ; leurs chiffres ne se mêlent pas aux comptes et aux effectifs des sections précédentes.
+
+**La thèse de Safa Ismail (université Paris-Dauphine, 2015)** mesure l'effet de la réforme sur l'accès aux soins et sur le **reste à charge**, c'est-à-dire la dépense de santé que le ménage paie lui-même. Elle compare 2005, avant la réforme, et 2010, après, en rapprochant deux enquêtes aux questions différentes : l'enquête nationale de santé de 2005 de l'Institut national de santé publique et l'enquête de l'INS sur le budget, la consommation et le niveau de vie des ménages de 2010 [@ismail-2015-these, p. 113-120]. Le champ est celui des hommes chefs de ménage de 35 à 70 ans affiliés à la CNSS ou à la CNRPS en 2005, à la CNAM en 2010, ou non assurés : 6 214 observations, dont 1 169 malades chroniques ; les bénéficiaires de l'assistance médicale gratuite sont exclus [@ismail-2015-these, p. 116-117, tabl. 3.1]. L'estimation est en **différences de différences** : elle compare l'évolution des assurés entre 2005 et 2010 à celle des non-assurés, à âge, maladie chronique, taille du ménage, milieu, région et dépenses totales donnés ; la filière de 2005, antérieure à la réforme, est imputée d'après celle de 2010 [@ismail-2015-these, p. 118-122].
+
+Pour l'ensemble des assurés, l'effet sur la probabilité d'engager une dépense de santé n'est plus significatif une fois ces caractéristiques prises en compte [@ismail-2015-these, p. 137-142]. Il l'est pour les affiliés de la CNSS : cette probabilité, que l'auteure retient comme mesure de l'accès, augmente de **6,8 points** [@ismail-2015-these, p. 146, tabl. 3.9]. Pour les malades chroniques affiliés à l'une ou l'autre caisse, le reste à charge de ceux qui en ont un baisse d'environ **47 %** (écart de −0,644 sur son logarithme), et la probabilité d'une [dépense **catastrophique**](#g-depense-catastrophique) — supérieure à 10 % des dépenses totales du ménage — de **23,9 points**, au seuil de significativité de 10 % [@ismail-2015-these, p. 147, tabl. 3.10]. L'auteure appelle à confirmer ces résultats en tenant compte des changements de composition du groupe des non-assurés, qui sert de comparaison, par un appariement ; elle relève aussi que son analyse du choix de filière ne corrige pas les biais tenant à ce que ce choix n'est pas indépendant des caractéristiques du ménage [@ismail-2015-these, p. 151-152].
+
+**Un article de 2022**, de la même auteure et de Nejia Zaouali, propose une « évaluation qualitative » de la réforme, sans données propres : il confronte les objectifs de la réforme aux mesures prises, à partir de chiffres de la CNAM, de l'INS et de la Banque mondiale [@ismail-zaouali2022-reforme, p. 444]. Les auteures relèvent que 17 % de la population reste sans couverture en 2015, et que les paiements directs représentent 39,8 % de la dépense courante de santé en 2015, contre 42,9 % en 2005, selon l'indicateur de la Banque mondiale qu'elles citent [@ismail-zaouali2022-reforme, p. 444 et p. 448, tabl. 1]. Elles concluent que « les mesures prises par la réforme de l'assurance maladie ne semblent pas être efficaces pour atteindre ses objectifs » [@ismail-zaouali2022-reforme, p. 444].
+
+::: {.callout-note appearance="simple" collapse="true" title="Effets estimés de la réforme de 2004 sur l'accès aux soins et le reste à charge : coefficients significatifs de la thèse de 2015, par caisse et par filière, 2005-2010"}
+
+Coefficient du terme croisé « assuré × 2010 », estimation avec variables de contrôle ; groupe de comparaison : les non-assurés. Seuls les coefficients significatifs sont repris ; * : au seuil de 10 %, ** : au seuil de 5 % [@ismail-2015-these, p. 146, tabl. 3.9, et p. 147, tabl. 3.10].
+
+| Population<br>(hommes chefs de ménage) | Grandeur estimée | Coefficient | Lecture |
+|---|---|---:|---|
+| Affiliés de la CNSS | probabilité d'une dépense de santé | +0,068** | +6,8 points |
+| Affiliés de la CNSS | logarithme du reste à charge, dépense nulle comprise | +0,294* | hausse |
+| Filière publique, CNSS et CNRPS | probabilité d'une dépense de santé | +0,058* | +5,8 points |
+| Filière publique, CNSS | probabilité d'une dépense de santé | +0,066* | +6,6 points |
+| Filière publique, CNRPS | reste à charge rapporté aux dépenses non alimentaires | −0,054** | baisse de la part |
+| Filière privée et remboursement, CNSS | logarithme du reste à charge, dépense nulle comprise | +0,393* | hausse |
+| Malades chroniques, CNSS et CNRPS | logarithme du reste à charge, dépense nulle comprise | −0,670* | baisse |
+| Malades chroniques, CNSS et CNRPS | logarithme du reste à charge, dépense positive | −0,644** | baisse d'environ 47 % |
+| Malades chroniques, CNSS et CNRPS | reste à charge rapporté aux dépenses hors santé | −0,088* | baisse de la part |
+| Malades chroniques, CNSS et CNRPS | reste à charge rapporté aux dépenses totales | −0,056** | baisse de la part |
+| Malades chroniques, CNSS et CNRPS | probabilité d'une dépense catastrophique (plus de 10 % des dépenses totales) | −0,239* | −23,9 points |
+| Malades chroniques, CNSS | logarithme du reste à charge, dépense positive | −0,621** | baisse d'environ 46 % |
+| Malades chroniques, CNSS | reste à charge rapporté aux dépenses hors santé | −0,096* | baisse de la part |
+| Malades chroniques, CNSS | reste à charge rapporté aux dépenses totales | −0,059** | baisse de la part |
+| Malades chroniques, CNSS | probabilité d'une dépense catastrophique (plus de 10 % des dépenses totales) | −0,296** | −29,6 points |
+| Malades chroniques, CNRPS | logarithme du reste à charge, dépense nulle comprise | −0,904** | baisse |
+| Malades chroniques, CNRPS | logarithme du reste à charge, dépense positive | −0,731** | baisse d'environ 52 % |
+| Malades chroniques, CNRPS | reste à charge rapporté aux dépenses totales | −0,053* | baisse de la part |
+
+**Lecture.** Une probabilité se lit en points : +0,068 est une hausse de 6,8 points. Pour le reste à charge des seuls ménages qui en ont un, un écart de logarithme *c* correspond à une variation de exp(*c*) − 1 : −0,644 est une baisse d'environ 47 %. Quand les dépenses nulles sont comprises, cette conversion en pourcentage ne vaut pas : seul le sens est donné. L'auteure ne précise pas si les parts du reste à charge sont exprimées en fraction ou en pourcentage ; seul leur sens est donc donné. Le reste à charge est mesuré en dinars constants de 2010.
+
+**Champ et données.** Enquête nationale de santé de 2005 (Institut national de santé publique, 6 491 adultes de 35 à 70 ans) et enquête de l'INS sur le budget, la consommation et le niveau de vie des ménages de 2010 (11 281 ménages) ; 2 590 hommes chefs de ménage en 2005 et 3 624 en 2010 [@ismail-2015-these, p. 113-117]. Pour les malades chroniques, l'auteure ne distingue pas les filières, faute d'effectifs suffisants [@ismail-2015-these, p. 145].
+
+**Autres résultats de l'auteure.** Le choix de la filière privée ou du système de remboursement est plus fréquent chez les ménages plus aisés, plus instruits et urbains ; à caractéristiques données, ce sont les ménages les plus aisés qui supportent le plus de dépenses catastrophiques, à l'inverse d'une étude antérieure qu'elle cite [@ismail-2015-these, p. 148-150].
+
+:::

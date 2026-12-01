@@ -1,0 +1,312 @@
+# Le régime conventionnel public {#sec-regime-conventionnel}
+
+## Vue d'ensemble {#sec-conventionnel-vue-ensemble}
+
+Le [« régime conventionnel public »](#g-regime-conventionnel-public) est la catégorie retenue dans ce livre pour les [entreprises publiques](#g-entreprises-publiques) non financières : offices, [établissements publics à caractère industriel et commercial (EPIC)](#g-epic) et sociétés à capital public. Les entreprises publiques **financières** (banques, assurances) ont leur propre chapitre (@sec-regime-marche-controle). La catégorie regroupe des situations juridiques distinctes.
+
+- **Qui il couvre.** La loi n° 85-78 vise les agents permanents des offices, des EPIC et des sociétés dont le capital appartient directement et entièrement à l'État ou aux collectivités publiques locales [@loi85-78, art. 1] ; la loi n° 89-9 délimite un ensemble plus large d'entreprises publiques [@loi89-9, art. 8]. Le statut général de la fonction publique ne régit pas les personnels des EPIC [@loi83-112, art. 1].
+- **Comment la rémunération s'y fixe.** Par le [statut particulier](#g-statut-particulier) de chaque organisme ou par décret ; pour certaines sociétés, par une convention collective sectorielle ; pour les [dirigeants](#g-remuneration-dirigeants-entreprises-publiques), par un décret gouvernemental qui classe l'entreprise en six catégories (@sec-conventionnel-dirigeants). Les [augmentations générales](#g-augmentation-generale-des-salaires) suivent un circuit distinct de celui de la fonction publique : l'État les approuve par décret de 1991 à 2013, puis les fixe lui-même en 2026.
+- **À quelle caisse cotisent les agents.** En principe à la [Caisse nationale de sécurité sociale](#g-cnss) (CNSS) ; par exception à la [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps) (CNRPS), pour les organismes inscrits sur une liste fixée par décret ou issus d'un régime spécial qu'elle a absorbé.
+- **Ce que l'on en mesure.** Le ministère des Finances consacre au secteur un *Rapport sur les entreprises publiques* annexé à la loi de finances [@minfin-ep] ; le Livre blanc de la Présidence du gouvernement donne, pour 2013 et 2014, les subventions que l'État lui verse [@pm-livre-blanc-ep-2018, p. 12].
+
+Le chapitre présente le champ du régime (@sec-conventionnel-champ), la construction de la rémunération (@sec-conventionnel-remuneration), le régime de rémunération des dirigeants (@sec-conventionnel-dirigeants), les augmentations générales (@sec-augmentations-ep), les prélèvements (@sec-conventionnel-prelevements), puis les dates (@sec-conventionnel-historique) et les sources budgétaires (@sec-conventionnel-budget) propres au régime. Sa dernière section porte sur le personnel des caisses de sécurité sociale, que la comptabilité nationale classe parmi les administrations publiques [@sna2008] (@sec-caisses-sociales).
+
+## Champ d'application {#sec-conventionnel-champ}
+
+Les entreprises publiques **financières** sont traitées au chapitre du régime de marché contrôlé (@sec-regime-marche-controle) : les banques y sont couvertes par une convention collective sectorielle commune aux établissements publics et privés, et la convention des assurances y vise, en 1989 et en 1990, des sociétés qui ont servi les hausses de salaires des entreprises publiques (@sec-marche-controle-assurances). Ce chapitre-ci porte sur les entreprises publiques **non financières** : offices, EPIC et sociétés à capital public hors banques et assurances. Deux lois en dessinent le champ, et leurs périmètres ne coïncident pas.
+
+- **Le périmètre des entreprises publiques.** La loi n° 89-9 y range certains [établissements publics à caractère non administratif (EPNA)](#g-epna) désignés par décret, les sociétés à capital entièrement public et celles à participation publique d'au moins 50 % [@loi89-9, art. 8]. Ce périmètre est plus large que celui du statut des agents de 1985.
+- **Le statut des agents.** La loi n° 85-78 régit les agents permanents des offices, des EPIC et des sociétés à capital directement et entièrement public par des statuts particuliers approuvés par décret [@loi85-78, art. 1].
+- **Une option transitoire.** Pour certaines sociétés à capital partiellement public, la même loi prévoyait à titre transitoire un **choix entre statut et convention collective sectorielle** [@loi85-78, art. 2]. Le texte applicable dépend donc de l'organisme, et non de sa seule appartenance au secteur public.
+
+## La construction de la rémunération {#sec-conventionnel-remuneration}
+
+Pour les agents relevant de la loi n° 85-78, la rémunération, les indemnités et les allocations sont fixées **par les statuts particuliers ou par décret** [@loi85-78, art. 75]. Les dispositions du Code du travail s'appliquent lorsqu'elles ne sont pas contraires à cette loi [@loi85-78, art. 3].
+
+Le recours à une [convention collective sectorielle](#g-convention-collective-sectorielle) n'est donc pas, dans cette loi, un complément général au statut particulier : l'article 2 prévoit expressément **un choix entre les deux voies** pour les sociétés transitoirement visées. Les règles de classification et les grilles sont celles du texte applicable à chaque organisme.
+
+<!-- TODO (documentaliste) : lire plusieurs statuts particuliers d'offices, d'EPIC et de sociétés et les conventions effectivement applicables pour établir les grilles et le devenir de l'option transitoire de l'article 2 de la loi n° 85-78 ; identifier le décret fixant la liste des éléments permanents de rémunération (piste : le décret n° 2026-64 vise le décret n° 85-1176 du 24 septembre 1985, clé decret85-1176, pour les EPIC et sociétés nationales affiliés à la CNRPS). -->
+<!-- TODO: chronologie des conventions sectorielles (années 1970-1980) : non sourcée, retirée du texte pour ne pas affirmer sans source -->
+
+## Les dirigeants {#sec-conventionnel-dirigeants .domicile-unique}
+
+Les directeurs généraux des banques publiques ont leur propre régime (@sec-marche-controle-dirigeants). Cette sous-section porte sur les autres [dirigeants d'entreprises publiques](#g-remuneration-dirigeants-entreprises-publiques) : [le décret gouvernemental n° 2015-2217](#r-conventionnel-dirigeants-2015) les classe en six catégories d'entreprises et leur offre deux modalités de rémunération.
+
+- **Le champ.** Le régime vise les chefs des entreprises et des établissements publics au sens des articles 8 et 33-7 de la loi n° 89-9, et ceux des sociétés à majorité publique, c'est-à-dire des sociétés dont des participants publics et des entreprises publiques détiennent, ensemble ou séparément, 50 % du capital ou plus. L'État peut l'étendre par décret gouvernemental à d'autres catégories d'entreprises. Il excepte les seuls directeurs généraux des banques publiques ; les chefs des autres sociétés financières à majorité publique n'en sont pas exceptés.
+- **Les six catégories.** Une entreprise est classée dans la [catégorie](#g-categorie-entreprise-publique) exceptionnelle, G, M, A, B ou C, par arrêté du chef du gouvernement, après avis d'une commission de classement. Un décret gouvernemental fixe la liste des entreprises de la catégorie exceptionnelle.
+- **Les deux modalités.** Le dirigeant choisit entre garder son salaire d'origine, majoré d'une indemnité complémentaire de responsabilité (première modalité), et recevoir les éléments liés à la catégorie de l'entreprise (deuxième modalité).
+
+### La grille de 2014 à 2015 {#sec-conventionnel-dirigeants-grille}
+
+Le décret gouvernemental n° 2015-2217 laisse inchangés, dans chaque catégorie, les montants de la grille que fixait [le décret n° 2014-12](#r-conventionnel-dirigeants-2014) ; il fond en une seule indemnité quatre indemnités distinctes (@tbl-conventionnel-dirigeants-modalites). Le dirigeant choisit entre deux modalités.
+
+- **Deuxième modalité.** Il reçoit chaque mois un traitement de base (900 D), une indemnité de logement (200 D) et une [indemnité de responsabilité](#g-indemnite-de-responsabilite), qui réunit, dans chaque catégorie, la représentation, la gestion, les frais liés à la responsabilité et l'indemnité spéciale ou complémentaire de 2014. Son montant est la somme des quatre.
+- **Première modalité.** Il garde le salaire qui lui était alloué légalement immédiatement avant sa nomination et reçoit une [indemnité complémentaire de responsabilité](#g-indemnite-complementaire-de-responsabilite). Cette modalité est fermée à qui était, juste avant sa nomination, ministre, secrétaire d'État, gouverneur, membre d'une mission diplomatique à l'étranger ou chef d'une entreprise. Le dirigeant qui la choisit bénéficie des augmentations accordées à ses homologues de son cadre d'origine.
+
+| Catégorie | Deuxième modalité : indemnité de responsabilité<br>(D par mois, 2014 et 2015) | Première modalité : indemnité complémentaire de responsabilité<br>(D par mois, 2014 et 2015) |
+|---|---:|---:|
+| Exceptionnelle | 4 600 | — |
+| G | 3 795 | 745 |
+| M | 3 010 | 610 |
+| A | 2 410 | 560 |
+| B | 1 985 | 515 |
+| C | 1 690 | 445 |
+
+: Indemnités de responsabilité des dirigeants d'entreprises publiques selon la modalité choisie, par catégorie, en dinars par mois : grille du décret n° 2014-12 et décret gouvernemental n° 2015-2217, identiques. Le traitement de base et l'indemnité de logement sont les mêmes dans les deux décrets et dans chaque catégorie. {#tbl-conventionnel-dirigeants-modalites}
+
+Pour la catégorie exceptionnelle, le décret de 2015 ne donne aucun montant dans la première modalité ; le décret de 2014 prévoit l'indemnité spéciale pour les catégories G à C seulement. [Le décret de 2014](#r-conventionnel-dirigeants-2014) est exécutoire le [25 janvier 2014]{.insecable}, celui de 2015 le [24 décembre 2015]{.insecable} : la grille de 2014 s'applique pendant près de deux ans.
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+<!-- TODO (rédacteur) : montants de 2015 à 2026 en dinars constants de 2015 : ils restent identiques en dinars courants (aucune revalorisation trouvée), la colonne se prolonge dans le tableau engendré -->
+
+- **Le montant brut de la deuxième modalité ne change pas.** Le décret de 2015 fond quatre indemnités en une seule, et laisse inchangés le traitement de base et l'indemnité de logement.
+- **La première modalité reprend les montants de l'ancienne indemnité spéciale.** Le décret de 2014 ne prévoit pas le maintien du salaire d'origine.
+- **L'assiette des retenues s'étend.** En 2014, l'indemnité complémentaire de 1 550 D par mois de la catégorie exceptionnelle n'est pas soumise aux retenues de sécurité sociale. En 2015, tous les éléments de la deuxième modalité sont soumis à l'impôt sur le revenu et aux retenues de sécurité sociale.
+
+Un article de presse du 22 décembre 2015 présente le décret comme un réaménagement « à la hausse » de la grille de rémunération des dirigeants [@kapitalis-2015-pdg-entreprises-publiques] ; il ne donne pas la grille antérieure.
+
+:::: {.chronologie-repliable titre="Indemnités de 2014 et indemnité de responsabilité de 2015 : décomposition par catégorie, décret n° 2014-12 (articles 4 à 8) et décret n° 2015-2217 (article 4), en dinars par mois"}
+
+| Catégorie | Représentation<br>(art. 4) | Gestion<br>(art. 5) | Frais liés à la responsabilité<br>(art. 6) | Indemnité spéciale (art. 8) ou complémentaire (art. 7) | Somme<br>(2014) | Somme de 2014<br>(D de 2015) | Indemnité de responsabilité<br>(2015, art. 4) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Exceptionnelle | 1 580 | 350 | 1 120 | 1 550 (art. 7) | 4 600 | 4 817 | 4 600 |
+| G | 1 580 | 350 | 1 120 | 745 | 3 795 | 3 974 | 3 795 |
+| M | 1 120 | 350 | 930 | 610 | 3 010 | 3 152 | 3 010 |
+| A | 795 | 350 | 705 | 560 | 2 410 | 2 524 | 2 410 |
+| B | 625 | 350 | 495 | 515 | 1 985 | 2 079 | 1 985 |
+| C | 525 | 350 | 370 | 445 | 1 690 | 1 770 | 1 690 |
+
+: Les quatre indemnités du décret n° 2014-12 et l'indemnité de responsabilité du décret gouvernemental n° 2015-2217, par catégorie, en dinars par mois. Sources : [@decret2014-12, arts 4 à 8] ; [@decret2015-2217, art. 4]. La somme de 2014 est calculée. Dinars de 2015 : montant × indice des prix de 2015 / indice de 2014 (1,0472), indices annuels moyens de l'INS en base 1970 [@ins-annuaire], arrondis au dinar. {#tbl-conventionnel-dirigeants-decomposition}
+
+::::
+
+### Les règles autres que le montant {#sec-conventionnel-dirigeants-regles}
+
+Le régime de 2015 règle aussi les avantages, les congés et le cumul de directions du dirigeant ; le décret de 2014 ne contient pas de disposition sur ces points.
+
+- **Exclusivité.** La rémunération exclut tout autre avantage, indemnité ou prime, notamment les jetons de présence de l'entreprise dirigée, les tantièmes, la prime de rendement et la prime du treizième mois, sauf dans la première modalité ; les indemnités à caractère familial restent dues.
+- **Avantages en nature.** Voiture de fonction, carburant, logement de fonction, prestations téléphoniques et adhésion à l'assurance groupe de l'entreprise. L'indemnité de logement n'est pas due si l'entreprise possède un logement attribué à son chef, et la location d'un logement au profit du chef est interdite.
+- **Cumul de directions.** L'indemnité de responsabilité est majorée pour le dirigeant de plusieurs entreprises, et la charge se répartit entre les entreprises autres que l'entreprise principale.
+- **Congés.** Congé annuel payé sur autorisation du ministre de tutelle, et congé de fin de fonctions plafonné ; aucune indemnité ni avantage ne compense les congés non pris.
+- **Option.** Les dirigeants en fonction à l'entrée en vigueur du décret choisissent entre les deux modalités dans un délai d'un an à compter de la publication, soit jusqu'au [18 décembre 2016]{.insecable} ; passé ce délai, ils conservent leur rémunération en vigueur.
+
+:::: {.chronologie-repliable titre="Avantages en nature, cumul de directions, exclusivité, congés et option : règles et montants de 2015 comparés au décret n° 2014-12, articles 5 à 9 du décret n° 2015-2217"}
+
+| Règle | Décret n° 2014-12 | Décret gouvernemental n° 2015-2217 |
+|---|---|---|
+| Exclusivité | — | Rémunération exclusive de tout autre avantage, indemnité ou prime, notamment les jetons de présence de l'entreprise dirigée, les tantièmes, la prime de rendement, la prime du treizième mois, sous réserve de l'article 3, alinéa 1 ; indemnités à caractère familial maintenues [@decret2015-2217, art. 7, p. 3019] |
+| Voiture de fonction | — | Une voiture de 9 chevaux au plus ; achat soumis à l'accord du conseil et à l'autorisation du ministère de tutelle ; entretien, réparations, assurance et taxe de circulation à la charge de l'entreprise [@decret2015-2217, art. 5, p. 3018] |
+| Carburant | — | 500 litres par mois ; quotas supplémentaires par arrêté du ministre de tutelle en cas de dispersion géographique de l'entreprise [@decret2015-2217, art. 5, p. 3018] |
+| Logement | — | Logement de fonction si l'entreprise en possède un, eau, électricité, gaz et téléphone à la charge du dirigeant [@decret2015-2217, art. 5, pp. 3018-3019] ; indemnité de logement non due si un logement est attribué, location interdite [@decret2015-2217, art. 4, p. 3018] |
+| Téléphone | — | 120 D par trimestre, en cartes de recharge ; unités supplémentaires possibles par arrêté du ministère de tutelle [@decret2015-2217, art. 5, p. 3019] |
+| Assurance groupe | — | Adhésion à l'assurance groupe de l'entreprise si ses agents en bénéficient [@decret2015-2217, art. 5, p. 3019] |
+| Cumul de directions | — | Indemnité de responsabilité majorée de 150 D par mois pour le dirigeant de deux entreprises ou plus ; charge répartie entre les entreprises autres que l'entreprise principale [@decret2015-2217, art. 6, p. 3019] |
+| Congés | — | Un mois de congé payé par an, sur autorisation du ministre de tutelle ; à la cessation des fonctions, congé égal à la durée passée à la tête de l'entreprise, plafonné à trois mois, avec rémunération et avantages sauf le téléphone et le chauffeur ; une nomination à un autre emploi fonctionnel y met fin ; aucune compensation des congés non pris [@decret2015-2217, art. 8, p. 3019] |
+| Option | — | Délai d'un an à compter de la publication pour choisir entre les deux modalités ; passé ce délai, le dirigeant conserve sa rémunération en vigueur [@decret2015-2217, art. 9, p. 3019] |
+
+: Les règles de 2015 autres que le montant, comparées au décret n° 2014-12 (— : aucune disposition sur ce point) {#tbl-conventionnel-dirigeants-regles}
+
+::::
+
+<!-- TODO (documentaliste) : circulaire n° 45 du 27 novembre 1978 (JORT n° 2 de 1979, pp. 89-91) lue à l'image le 2 novembre 2026 : elle vise un « décret n° 78-588 du 11 octobre 1978 » pour le champ (10 % du capital), numéro que seul le décret n° 78-885 de cette date peut porter, sans doute une coquille d'impression ; relever la rémunération et le régime du décret n° 75-524 du 1er août 1975, abrogé par le décret n° 78-885 ; le décret n° 2014-12 abroge l'article 6 (nouveau) du décret n° 90-1855 et le décret n° 2009-187, et le décret de 2015 abroge ensuite le décret n° 90-1855 en entier : reste à établir si les autres articles de 1990 (indemnité de logement, voiture, carburant) étaient encore appliqués entre 2014 et 2015 -->
+
+### Le régime de 1978 à 2006 {#sec-conventionnel-dirigeants-1984-2006}
+
+De 1984 à 2006, un dirigeant reçoit un traitement de base, une indemnité de logement, une indemnité de représentation selon la catégorie de l'entreprise, puis, depuis 1990, une indemnité de gestion mensuelle ; l'indemnité de représentation des catégories A, B et C, de 150, 120 et 100 dinars depuis le [décret de 1978](#r-conventionnel-dirigeants-1978), est relevée en 1982, en 1983 (deux fois), en 1984 et en 1991, et les catégories G et M s'ajoutent en 1990.
+
+| Date d'effet | G | M | A | B | C |
+|:---|---:|---:|---:|---:|---:|
+| [1^er^ avril 1978](#r-conventionnel-dirigeants-1978) | — | — | 150 | 120 | 100 |
+| [1^er^ février 1982](#r-conventionnel-dirigeants-1982) | — | — | 165 | 135 | 115 |
+| [1^er^ janvier 1983](#r-conventionnel-dirigeants-1983) | — | — | 185 | 155 | 135 |
+| [1^er^ mai 1983](#r-conventionnel-dirigeants-1983) | — | — | 195 | 165 | 145 |
+| [9 août 1984](#r-conventionnel-dirigeants-1984) au plus tôt | — | — | 300 | 250 | 200 |
+| [22 novembre 1990](#r-conventionnel-dirigeants-1990) | 850 | 570 | 300 | 250 | 200 |
+| [1^er^ janvier 1991](#r-conventionnel-dirigeants-1992) | 850 | 570 | 400 | 320 | 240 |
+| [2014](#r-conventionnel-dirigeants-2014) | 1 580 | 1 120 | 795 | 625 | 525 |
+
+: Indemnité de représentation mensuelle des chefs d'entreprises publiques, par catégorie de classement de l'entreprise, 1978-2014, en dinars par mois (— : catégorie non prévue) {#tbl-conventionnel-dirigeants-representation}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+
+- **La composition.** En 1984, quatre éléments : un traitement de base de 500 D, une indemnité de logement de 200 D, l'indemnité de représentation et une indemnité de résultat annuelle, fixée par décision du Premier ministre ; la représentation et le résultat ne sont pas imposables. En 1990, l'indemnité de résultat laisse la place à une indemnité de gestion de 350 D par mois, et les quatre éléments sont soumis aux retenues fiscales et sociales. Le traitement de base, de 500 D en 1984 et en 1990, est de 900 D dans le décret de 2014 ; l'indemnité de logement et l'indemnité de gestion, de 200 D et de 350 D en 1990, ont les mêmes montants en 2014.
+- **Le champ.** En 1984, les établissements publics à caractère industriel et commercial, les sociétés nationales et les sociétés d'économie mixte dont l'État, une collectivité ou un établissement public détient 34 % du capital au moins. En 1990, toutes les entreprises publiques et les sociétés dont des participants publics et des entreprises publiques détiennent 50 % du capital ou plus. En 1992, les directeurs généraux des groupements d'utilité publique s'y ajoutent. En 2006, les établissements et entreprises publics au sens des articles 8 et 33 (7°) de la loi n° 89-9 et les sociétés à majorité publique.
+- **Les avantages en nature.** La voiture de fonction passe de 11 chevaux au plus en 1984 à 9 en 1990 ; un quota mensuel de 500 litres de carburant et un plafond de 2 000 unités de téléphone par trimestre sont fixés en 1990. L'exclusivité de la rémunération, la majoration de 150 D pour la direction de plusieurs entreprises, la voiture de neuf chevaux et le quota de 500 litres se retrouvent dans le décret de 2015.
+- **Le décret de 2006.** Il renvoie à des décrets les montants des éléments de rémunération et l'indemnité complémentaire de la catégorie exceptionnelle, ajoute une indemnité provisoire pour remboursement des frais liés à la responsabilité, non soumise aux retenues de sécurité sociale, et supprime la majoration pour la direction de plusieurs entreprises, que le décret de 2015 rétablit.
+
+### Les textes qui précèdent le décret de 2015 {#sec-conventionnel-dirigeants-chaine}
+
+Le régime remonte au [décret n° 78-885](#r-conventionnel-dirigeants-1978) du 11 octobre 1978, « fixant le régime de la rémunération des chefs d'entreprise publique », avec effet au 1^er^ avril 1978 ; son indemnité de représentation est relevée en [1982](#r-conventionnel-dirigeants-1982) et en [1983](#r-conventionnel-dirigeants-1983) ; [le décret n° 84-865](#r-conventionnel-dirigeants-1984) le remplace en 1984, et [le décret n° 90-1855](#r-conventionnel-dirigeants-1990) remplace celui de 1984 en 1990, avant deux modificatifs, en [1992](#r-conventionnel-dirigeants-1992) et en [2006](#r-conventionnel-dirigeants-2006) (@sec-conventionnel-dirigeants-1984-2006). Le décret de 2015 abroge le décret de 1990 et ceux qui l'ont modifié, ainsi que le décret n° 2014-12.
+
+Avant 2014, la liste des entreprises de la catégorie exceptionnelle et l'indemnité complémentaire de leurs dirigeants relevaient du décret n° 2006-242 et de ses modificatifs ; ces décrets ne sont pas identifiés ici.
+
+<!-- RECHERCHE r-dirigeants-ep-categorie-exceptionnelle-2006-2010 : décret n° 2006-242, liste de la catégorie exceptionnelle et indemnité complémentaire, 2006-2010 (voir docs/recherches.yml) -->
+
+### Dérogations et extensions {#sec-conventionnel-dirigeants-derogations}
+
+Quatre textes particuliers écartent le régime, l'étendent à une fonction qu'il ne vise pas ou renvoient la rémunération à un décret propre.
+
+- **La société nationale des télécommunications.** L'État la soustrait au décret n° 2015-2217 par [le décret gouvernemental n° 2020-422](#r-conventionnel-dirigeants-2020) : son conseil d'administration approuve le régime de rémunération de ses dirigeants.
+- **L'instance nationale des télécommunications.** L'État aligne par [le décret gouvernemental n° 2017-1387](#r-conventionnel-dirigeants-2017) les indemnités et avantages de son président sur ceux d'un chef d'entreprise publique de la catégorie exceptionnelle.
+- **L'agence technique des télécommunications.** [Le décret gouvernemental n° 2017-985](#r-conventionnel-dirigeants-2017-985) prévoit que son directeur général est nommé, et son régime de rémunération fixé, par décret gouvernemental, sur proposition du ministre chargé des technologies de la communication.
+- **L'hôpital militaire universitaire de Sfax.** [Le décret n° 2023-294](#r-conventionnel-dirigeants-2023) applique à son directeur général le régime de rémunération des chefs d'établissements et d'entreprises publiques et de sociétés à majorité publique, selon la réglementation en vigueur.
+
+### État du droit {#sec-conventionnel-dirigeants-etat}
+
+Au 2 octobre 2026, la grille de 2015 est celle en vigueur. Le décret gouvernemental qui fixe la liste des entreprises de la catégorie exceptionnelle et les arrêtés de classement des entreprises ne sont pas identifiés ici.
+
+<!-- RECHERCHE r-decret-2015-2217-application : textes d'application, modificatifs ou dérogations du décret gouvernemental n° 2015-2217, liste de la catégorie exceptionnelle, arrêtés de classement (voir docs/recherches.yml) -->
+<!-- TODO (documentaliste) : arrêtés de classement et arrêté sur la commission de classement, probablement non publiés (à obtenir auprès de la Présidence du gouvernement ou de la direction générale de la tutelle des entreprises publiques) ; décret n° 2006-242 et ses modificatifs : date du décret différente selon les visas (2 ou 12 octobre 2006) ; circulaire n° 04 du 10 mars 2021 ; effectifs de dirigeants par catégorie et coût budgétaire, non sourcés -->
+
+:::: {.chronologie-repliable titre="Rémunération des dirigeants d'entreprises publiques : décrets, articles et règles, 1978-2023"}
+
+| Date d'effet | Texte | *JORT* | Portée | Ce que le texte dispose |
+|---|---|---|---|---|
+| [1^er^ avril 1978]{.insecable} | []{#r-conventionnel-dirigeants-1978}décret n° 78-885 du [11 octobre 1978]{.insecable} | n° 68, [13 octobre 1978]{.insecable}, pp. 2844-2845 | point de départ | Champ : les chefs des entreprises publiques régies par la loi du 3 juin 1968 sur le statut du personnel des offices, des sociétés nationales et des sociétés à participation publique (art. 1 ; la loi est numérotée 68-13 à l'article 1^er^ et 68-12 dans les visas) [@decret-78-885, art. 1 à 14] ; quatre éléments imposables, auxquels s'ajoute l'indemnité de représentation : traitement mensuel du grade d'origine, de la catégorie d'emploi ou rémunération forfaitaire fixée par arrêté du Premier ministre, indemnité de frais de logement, prime de rendement, treizième mois ou prime de bilan, exclusifs l'un de l'autre (art. 2 à 5) ; indemnité de frais de logement, à défaut de logement en nature appartenant à l'entreprise, de 150 D (catégorie A), 120 D (B) et 100 D (C) ; l'entreprise ne peut louer un logement pour son chef (art. 6) ; indemnité de représentation de 150 D, 120 D et 100 D (art. 7) ; voiture de fonction de 11 chevaux au plus (art. 8) ; prestations téléphoniques (art. 9) ; indemnité forfaitaire imposable de 75 D pour la présidence d'un ou de plusieurs conseils d'administration d'entreprises ou de filiales (art. 10) ; classement des entreprises en catégories A, B et C par arrêté du Premier ministre (art. 11) ; rémunération exclusive de tout autre avantage, dérogation par décret seul (art. 12) ; abroge le décret n° 75-524 du 1^er^ août 1975 (art. 13) ; effet au 1^er^ avril 1978 (art. 14) |
+| publiée le [5 janvier 1979]{.insecable} | []{#r-conventionnel-dirigeants-1978-circulaire}circulaire n° 45 du Premier ministre du [27 novembre 1978]{.insecable} | n° 2, [5 janvier 1979]{.insecable}, pp. 89-91 | précision | Explicite le décret n° 78-885, qui abroge et remplace le décret n° 75-524 du 1^er^ août 1975 sur la rémunération des présidents-directeurs généraux des offices, sociétés nationales et sociétés où l'État détient une participation au capital [@circulaire-pm-45-1978, pp. 89-91]. Champ : le premier responsable de l'entreprise, quelle que soit sa dénomination, dans les offices, sociétés nationales et sociétés où l'État ou les collectivités publiques locales détiennent, directement ou indirectement, une participation d'au moins 10 % du capital. Éléments imposables : traitement de base (traitement de l'échelon de son grade d'origine pour le fonctionnaire ; salaire de l'échelon et de la catégorie de la grille de l'entreprise pour le cadre d'une entreprise publique ; rémunération mensuelle forfaitaire fixée par arrêté du Premier ministre, sur proposition du ministre de tutelle, pour les autres), prime de rendement du grade ou de l'emploi d'origine, treizième mois ou prime de bilan égal au traitement de base, non cumulables, et indemnité de logement de 150 D (catégorie A), 120 D (B) et 100 D (C), à défaut de logement en nature, que l'entreprise ne peut posséder que si elle en était propriétaire au [1^er^ avril 1978]{.insecable} ; la location d'un logement pour le dirigeant est interdite, les contrats en cours valant jusqu'à leur terme, sans reconduction. Indemnité forfaitaire imposable de 75 D par mois pour la présidence du conseil d'administration d'une ou de plusieurs filiales ou entreprises. Éléments non imposables : indemnité de représentation de 150 D, 120 D et 100 D, voiture de fonction de onze chevaux au plus (acquisition et renouvellement autorisés par le ministre de tutelle ; carburant, entretien, assurance et taxes à la charge de l'entreprise), prestations téléphoniques. Rémunération exclusive de toute autre indemnité ou de tout autre avantage. La rémunération est fixée par décision du ministre de tutelle, visée au préalable par le Premier ministre. Les entreprises sont classées en catégories A, B ou C par arrêté du Premier ministre, après avis d'une commission de classement ; à défaut, elles sont réputées de catégorie C. Les ordonnateurs répondent des dépenses non conformes |
+| [1^er^ février 1982]{.insecable} | []{#r-conventionnel-dirigeants-1982}décret n° 82-509 du [16 mars 1982]{.insecable} | n° 20, [23 mars 1982]{.insecable}, p. 695 | ajustement | Art. 7 (nouveau) du décret n° 78-885 : indemnité mensuelle de représentation de 165 D (catégorie A), 135 D (B) et 115 D (C) [@decret82-509, art. 1er] ; effet au 1er février 1982 (art. 2) |
+| [1^er^ janvier 1983]{.insecable} et [1^er^ mai 1983]{.insecable} | []{#r-conventionnel-dirigeants-1983}décret n° 83-577 du [17 juin 1983]{.insecable} | n° 48, [1^er^ juillet 1983]{.insecable}, p. 1874 | ajustement | Art. 7 (nouveau) : indemnité de représentation de 185 D (A), 155 D (B) et 135 D (C) à compter du 1er janvier 1983, puis de 195 D, 165 D et 145 D à compter du 1er mai 1983 [@decret83-577, art. 1er] |
+| [9 août 1984]{.insecable} au plus tôt | []{#r-conventionnel-dirigeants-1984}décret n° 84-865 du [1^er^ août 1984]{.insecable} | n° 46, [7-10 août 1984]{.insecable}, pp. 1708-1709 | étape | Champ : établissements publics à caractère industriel et commercial, sociétés nationales, sociétés d'économie mixte à 34 % au moins de capital public (art. 1er) ; traitement de base de 500 D (art. 3) ; indemnité de logement de 200 D, non due si l'entreprise loge son chef, location interdite (art. 4) ; indemnité de représentation de 300 D (A), 250 D (B) et 200 D (C), non imposable (art. 5) ; indemnité de résultat annuelle fixée par décision du Premier ministre, non imposable ni soumise aux retenues pour pension (art. 6) ; voiture de fonction de 11 chevaux au plus (art. 7) ; prestations téléphoniques (art. 8) ; représentation majorée de 150 D pour la direction de plusieurs entreprises (art. 9) ; exclusivité de la rémunération, dérogation par décret seulement (art. 10) ; indemnité différentielle des agents publics (art. 11) ; abrogation du décret n° 78-885 (art. 12) [@decret84-865, art. 1-12, pp. 1708-1709] |
+| [22 novembre 1990]{.insecable} | []{#r-conventionnel-dirigeants-1990}décret n° 90-1855 du [10 novembre 1990]{.insecable} | n° 75, [20 novembre 1990]{.insecable}, pp. 1752-1753 | étape | Champ : entreprises publiques et sociétés à 50 % ou plus de capital public (art. 1er) ; quatre éléments mensuels soumis aux retenues fiscales et sociales (art. 2) ; traitement de base de 500 D (art. 3) ; indemnité de logement de 200 D (art. 4) ; indemnité de représentation de 850 D (G), 570 D (M), 300 D (A), 250 D (B) et 200 D (C), classement par arrêté du Premier ministre après avis d'une commission, aucun classement à titre personnel (art. 5) ; indemnité de gestion de 350 D (art. 6) ; voiture de 9 chevaux au plus (art. 7) ; 500 litres de carburant par mois (art. 8) ; 2 000 unités de téléphone par trimestre (art. 9) ; indemnité différentielle, exclue pour les anciens ministres, secrétaires d'État, gouverneurs, chefs d'entreprise et membres d'une mission diplomatique (art. 10) ; majoration de 150 D pour cumul de directions (art. 11) ; exclusivité, jetons de présence, tantièmes, prime de rendement et treizième mois exclus, indemnités familiales maintenues (art. 12) ; congé de fin de fonctions (art. 13) ; maintien du classement personnel acquis avant la publication (art. 15) ; abrogation du décret n° 84-865 (art. 16) [@decret90-1855, art. 1-16, pp. 1752-1753] |
+| [1^er^ janvier 1991]{.insecable} | []{#r-conventionnel-dirigeants-1992}décret n° 92-1 du [6 janvier 1992]{.insecable} | n° 4, [17-21 janvier 1992]{.insecable}, p. 67 | ajustement | Art. 1er (nouveau) : le régime s'applique aussi aux directeurs généraux des groupements d'utilité publique ; art. 5 (nouveau) : indemnité de représentation de 400 D (A), 320 D (B) et 240 D (C), contre 300 D, 250 D et 200 D ; G à 850 D et M à 570 D inchangés [@decret92-1, art. 1er] ; effet au 1er janvier 1991 (art. 2) |
+| [12 octobre 2006]{.insecable} | []{#r-conventionnel-dirigeants-2006}décret n° 2006-2564 du [2 octobre 2006]{.insecable} | n° 80, [6 octobre 2006]{.insecable}, pp. 3460-3461 | étape | Art. 1er (nouveau) : champ étendu aux chefs des établissements et entreprises publics des articles 8 et 33 (7°) de la loi n° 89-9 et des sociétés à 50 % ou plus de capital public ; art. 3 : liste de la catégorie exceptionnelle fixée par décret ; art. 4 : quatre éléments mensuels soumis aux retenues de sécurité sociale, et une indemnité provisoire pour remboursement des frais liés à la responsabilité, non soumise à ces retenues ; art. 5 : montants fixés par décret ; art. 6 : catégorie exceptionnelle, indemnité complémentaire fixée par décret, en plus des éléments de la catégorie G ; art. 2 du décret : abrogation de l'art. 11 (majoration de 150 D pour cumul) [@decret2006-2564, art. 1er-2] |
+| [25 janvier 2014]{.insecable} | []{#r-conventionnel-dirigeants-2014}décret n° 2014-12 du [10 janvier 2014]{.insecable} | n° 5, [17 janvier 2014]{.insecable}, pp. 118-119 | étape | Six éléments de rémunération des chefs d'établissements et d'entreprises publiques et de sociétés à majorité publique : traitement de base de 900 D [@decret2014-12, art. 2], indemnité de logement de 200 D (art. 3), indemnité de représentation (art. 4), indemnité de gestion de 350 D (art. 5), indemnité provisoire pour remboursement des frais liés à la responsabilité (art. 6), indemnité spéciale des catégories G à C (art. 8) ; pour la catégorie exceptionnelle, indemnité complémentaire de 1 550 D, non soumise aux retenues de sécurité sociale (art. 7) ; abrogation du décret n° 2009-187, de l'article 6 (nouveau) du décret n° 90-1855 et de l'article 2 du décret n° 2006-242 (art. 9) ; exécutoire cinq jours après le dépôt du fascicule du 20 janvier 2014 |
+| [24 décembre 2015]{.insecable} | []{#r-conventionnel-dirigeants-2015}décret gouvernemental n° 2015-2217 du [11 décembre 2015]{.insecable} | n° 101, [18 décembre 2015]{.insecable}, pp. 3017-3019 | **rupture** | Champ : entreprises et établissements publics de la loi n° 89-9 (arts 8 et 33-7), sociétés détenues à 50 % ou plus par des participants publics, directeurs généraux des banques publiques exceptés [@decret2015-2217, art. 1] ; six catégories, classées par arrêté du chef du gouvernement [@decret2015-2217, art. 2] ; deux modalités [@decret2015-2217, art. 3] ; éléments de la deuxième modalité, soumis à l'impôt sur le revenu et aux retenues de sécurité sociale [@decret2015-2217, art. 4] ; avantages en nature, majoration de 150 D pour cumul, exclusivité, congés et option d'un an [@decret2015-2217, arts 5 à 9] ; abrogation du décret n° 90-1855 du 10 novembre 1990 [@decret90-1855] et du décret n° 2014-12 [@decret2015-2217, art. 10] |
+| [12 septembre 2017]{.insecable} | []{#r-conventionnel-dirigeants-2017-985}décret gouvernemental n° 2017-985 du [15 août 2017]{.insecable} | n° 70-71, [1^er^ et 5 septembre 2017]{.insecable}, pp. 2928-2935 | ajustement | Art. 4 (nouveau) du décret n° 2013-4506 : le directeur général de l'agence technique des télécommunications est nommé, et son régime de rémunération établi, par décret gouvernemental sur proposition du ministre chargé des technologies de la communication [@decret2017-985, art. 1er, p. 2930] ; exécutoire cinq jours après le dépôt du fascicule du 7 septembre 2017 |
+| [4 janvier 2018]{.insecable} | []{#r-conventionnel-dirigeants-2017}décret gouvernemental n° 2017-1387 du [19 décembre 2017]{.insecable} | n° 104, [29 décembre 2017]{.insecable}, pp. 4617-4618 | ajustement | Le président de l'instance nationale des télécommunications bénéficie des indemnités et avantages alloués au chef d'entreprise publique de la catégorie « exceptionnelle » [@decret2017-1387, art. 1] ; prime de présence des membres : 400 D par mois pour les deux membres à plein temps, 200 D par séance pour les autres (art. 2) ; abrogation du décret n° 2014-3507 et des dispositions contraires du décret n° 2003-923 (art. 3) ; exécutoire cinq jours après le dépôt du fascicule du 30 décembre 2017 |
+| [17 juillet 2020]{.insecable} | []{#r-conventionnel-dirigeants-2020}décret gouvernemental n° 2020-422 du [14 juillet 2020]{.insecable} | n° 68, [16 juillet 2020]{.insecable}, pp. 1526-1528 | ajustement | Les décrets n° 2014-764, n° 2015-2217 et n° 2017-647 ne s'appliquent pas à la société nationale des télécommunications [@decret2020-422, art. 3] ; son conseil d'administration approuve le régime de rémunération de ses dirigeants (art. 5 nouveau du décret n° 2006-1555) [@decret2020-422, art. 1] |
+| [3 mai 2023]{.insecable} | []{#r-conventionnel-dirigeants-2023}décret n° 2023-294 du [19 avril 2023]{.insecable} | n° 44, [2 mai 2023]{.insecable}, pp. 1410-1419 | ajustement | Art. 16 : le directeur général de l'hôpital militaire universitaire de Sfax, établissement public de santé que le décret crée, est nommé par décret et bénéficie du régime de rémunération des chefs d'établissements et d'entreprises publiques et de sociétés à majorité publique, « selon la réglementation en vigueur » [@decret2023-294, art. 16, p. 1413] ; exécutoire le lendemain de la publication électronique du fascicule du 2 mai 2023 |
+
+: Décrets sur la rémunération des dirigeants d'entreprises publiques, 1978-2023. {#tbl-conventionnel-dirigeants-registre}
+
+::::
+
+## Les augmentations générales des salaires {#sec-augmentations-ep .domicile-unique}
+
+Les augmentations générales des agents des entreprises publiques suivent les cycles de négociation de la fonction publique (@sec-cycles-revalorisation), mais par un autre circuit, qui change une fois (@tbl-conventionnel-circuits) : de 1991 à 2013, l'État approuve par décret des augmentations arrêtées hors du décret, sans en publier le montant ; en 2026, il en fixe lui-même le programme et les montants.
+
+| Cycles | Qui arrête les augmentations | Rôle du décret | Montants publiés au décret |
+|---|---|---|---|
+| [1991](#r-conventionnel-aug-1991) | commission supérieure des négociations sociales | approbation | non |
+| [1994](#r-conventionnel-aug-1994) à [2008-2010](#r-conventionnel-aug-2010) | commission supérieure de supervision et de coordination | approbation | non |
+| [2011-2012](#r-conventionnel-aug-2013) | augmentations « arrêtées conformément à la réglementation en vigueur » | approbation | non |
+| [2026-2028](#r-conventionnel-aug-2026) | le décret lui-même | fixation, par corps et par date | oui |
+
+: Le circuit des augmentations générales des agents des entreprises publiques, 1991-2026 {#tbl-conventionnel-circuits}
+
+**De 1991 à 2013 : l'approbation.** Un décret **approuve** les augmentations « de quelque forme que ce soit » arrêtées pour ces agents par une commission : la « commission supérieure des négociations sociales » [en 1991](#r-conventionnel-aug-1991), puis la « commission supérieure de supervision et de coordination » [de 1994](#r-conventionnel-aug-1994) [à 2010](#r-conventionnel-aug-2010). [En 2013](#r-conventionnel-aug-2013), les augmentations approuvées sont celles « arrêtées conformément à la réglementation en vigueur ». Aucun de ces décrets ne publie de montant. Les deux premiers n'énoncent pas non plus de période ; les suivants nomment le cycle couvert. Deux d'entre eux visent la pièce qui l'a ouvert : le communiqué conjoint signé par le Premier ministre et le secrétaire général de l'Union générale tunisienne du travail (UGTT) le 20 juin 1996, sur les négociations sociales de [la période 1996-1998](#r-conventionnel-aug-1997), et celui du 1^er^ juin 1999 pour [la période 1999-2001](#r-conventionnel-aug-2001).
+
+Les montants arrêtés par la commission pour les cycles de 1991 à 2012 ne sont pas identifiés ici : les décrets d'approbation n'en publient aucun. Les augmentations des agents des entreprises publiques ne peuvent donc pas, pour cette période, être rapprochées de celles de la fonction publique.
+
+<!-- RECHERCHE r-montants-ep-commission : montants des augmentations arrêtés par la commission supérieure pour les entreprises publiques, cycles 1991-2012 (voir docs/recherches.yml) -->
+
+**Des règles d'encadrement qui se précisent d'un cycle à l'autre.**
+
+- **Aucun autre avantage pendant l'application.** Il est interdit, [à partir de 1994](#r-conventionnel-aug-1994), d'accorder ou de revaloriser toute autre indemnité ou avantage ; l'interdiction s'étend [en 2003](#r-conventionnel-aug-2003) à toute augmentation des salaires, puis [en 2007](#r-conventionnel-aug-2007) aux avantages en nature et aux avantages sociaux.
+- **Hors de l'assiette des primes annuelles.** Les augmentations, décidées pour douze mois, n'entrent dans l'assiette des primes annuelles — treizième mois, prime de rendement et primes équivalentes — que si leur incidence a été prise en compte dans le programme approuvé ([2001](#r-conventionnel-aug-2001), [2013](#r-conventionnel-aug-2013)).
+- **Ni extension ni cumul.** Les augmentations accordées aux agents de la fonction publique ne s'appliquent pas aux agents des entreprises publiques ([1991](#r-conventionnel-aug-1991), [2001](#r-conventionnel-aug-2001)), et celles qui sont approuvées ne se cumulent avec aucune autre ([2003](#r-conventionnel-aug-2003)).
+
+Entre le décret n° 2013-4159, qui couvre la période 2011-2012, et le décret n° 2026-64, aucun décret relatif aux augmentations générales de ces agents n'est identifié ici.
+
+<!-- RECHERCHE r-augmentations-ep-2013-2025 : décret approuvant ou fixant les augmentations générales des agents des entreprises publiques entre le cycle 2011-2012 et le cycle 2026-2028 (voir docs/recherches.yml) -->
+
+**2026 : l'État fixe lui-même l'augmentation.** Par [le décret n° 2026-64](#r-conventionnel-aug-2026), pris au visa de l'article 15 de la loi de finances pour 2026, l'État arrête le programme et les montants de l'augmentation, par corps — cadre, maîtrise, exécution — et par date (@tbl-conventionnel-montants-2026). Les trois séries de montants sont celles qu'il fixe le même jour pour la fonction publique par [le décret n° 2026-63](#r-conventionnel-fp-2026).
+
+| Corps des entreprises publiques | Catégories correspondantes de la fonction publique | 1^er^ janvier 2026<br>(D) | 1^er^ janvier 2027<br>(D) | 1^er^ janvier 2028<br>(D) |
+|---|---|---|---|---|
+| Cadre | A1 et A2 | 120 | 120 | 120 |
+| Maîtrise | A3, B et ouvriers de la 3^e^ unité | 100 | 105 | 105 |
+| Exécution | C, D et ouvriers des 1^re^ et 2^e^ unités | 90 | 90 | 90 |
+
+: Montants de l'augmentation générale de 2026-2028 par corps, entreprises publiques et fonction publique {#tbl-conventionnel-montants-2026}
+
+- **Une indemnité propre.** L'augmentation est versée sous la forme d'une indemnité intitulée « Augmentation de salaires pour les années 2026-2027-2028 ». Elle est servie sur douze mois et n'entre pas sur cette base dans le calcul des primes annuelles.
+- **Soumise aux cotisations.** Elle supporte les cotisations de retraite, d'assurance maladie et de capital décès.
+- **Les pensions.** Le décret des entreprises publiques dispose : « L'augmentation des pensions des retraités intervient conformément à la législation en vigueur ». Celui de la fonction publique écrit : « L'augmentation prévue à l'article 2 du présent décret est applicable aux pensions des retraités conformément à la législation en vigueur ». Le premier renvoie à la législation des pensions ; le second déclare en outre l'augmentation applicable aux pensions.
+
+:::: {.chronologie-repliable titre="Augmentations générales des salaires des agents des entreprises publiques : décrets, articles et règles, cycle par cycle, 1991-2026"}
+
+| Période | Décret | *JORT* | Portée | Qui fixe les augmentations | Règle nouvelle |
+|---|---|---|---|---|---|
+| non énoncée | []{#r-conventionnel-aug-1991}n° 91-246 du [11 février 1991]{.insecable} | n° 15, [22 février 1991]{.insecable} | point de départ | Commission supérieure des négociations sociales ; le décret approuve [@decret91-246, art. 1] | Les augmentations de la fonction publique ne s'appliquent pas à ces agents [@decret91-246, art. 2] |
+| non énoncée | []{#r-conventionnel-aug-1994}n° 94-1223 du [16 mai 1994]{.insecable} | n° 44, [7 juin 1994]{.insecable} | étape | Commission supérieure de supervision et de coordination ; le décret approuve [@decret94-1223, art. 1] | Interdiction d'accorder ou de revaloriser toute indemnité ou avantage pendant l'application des augmentations [@decret94-1223, art. 2] |
+| 1996-1998 | []{#r-conventionnel-aug-1997}n° 97-2309 du [1^er^ décembre 1997]{.insecable} | n° 98, [9 décembre 1997]{.insecable} | ajustement | Même commission ; le décret approuve (art. 1) | — (visa du communiqué conjoint du 20 juin 1996 [@decret97-2309]) |
+| 1999-2001 | []{#r-conventionnel-aug-2001}n° 2001-1997 du [27 août 2001]{.insecable} | n° 70, [31 août 2001]{.insecable} | étape | Même commission ; le décret approuve (art. 1) | Augmentations hors de l'assiette des primes annuelles sauf incidence approuvée [@decret2001-1997, art. 3] ; augmentations de la fonction publique non applicables [@decret2001-1997, art. 4] ; visa du communiqué conjoint du 1^er^ juin 1999 [@decret2001-1997] |
+| 2002-2004 | []{#r-conventionnel-aug-2003}n° 2003-1932 du [8 septembre 2003]{.insecable} | n° 73, [12 septembre 2003]{.insecable} | étape | Même commission ; le décret approuve (art. 1) | Interdiction étendue à toute augmentation des salaires [@decret2003-1932, art. 2] ; non-cumul avec toute autre augmentation [@decret2003-1932, art. 4] |
+| 2005-2007 | []{#r-conventionnel-aug-2007}n° 2007-825 du [2 avril 2007]{.insecable} | n° 29, [10 avril 2007]{.insecable} | ajustement | Même commission ; le décret approuve (art. 1) | Interdiction étendue aux avantages en nature et aux avantages sociaux [@decret2007-825, art. 2] |
+| 2008-2010 | []{#r-conventionnel-aug-2010}n° 2010-1176 du [24 mai 2010]{.insecable} | n° 43, [28 mai 2010]{.insecable} | ajustement | Même commission ; le décret approuve [@decret2010-1176, art. 1] | — |
+| 2011-2012 | []{#r-conventionnel-aug-2013}n° 2013-4159 du [25 septembre 2013]{.insecable} | n° 82, 11 et [15 octobre 2013]{.insecable} | étape | Augmentations « arrêtées conformément à la réglementation en vigueur » ; le décret approuve [@decret2013-4159, art. 1] | Augmentations hors de l'assiette des primes annuelles sauf incidence approuvée [@decret2013-4159, art. 3] |
+| 2026-2028 | []{#r-conventionnel-aug-2026}n° 2026-64 du [30 avril 2026]{.insecable} | n° 44, [30 avril 2026]{.insecable} | **rupture** | Le décret lui-même : par corps, aux 1^er^ janvier 2026, 2027 et 2028, cadre 120, 120, 120 D ; maîtrise 100, 105, 105 D ; exécution 90, 90, 90 D [@decret2026-64, art. 1] | Indemnité propre, hors primes annuelles [@decret2026-64, art. 2], soumise aux cotisations sociales [@decret2026-64, art. 3] ; pensions augmentées « conformément à la législation en vigueur » [@decret2026-64, art. 4] |
+| 2026-2028 (fonction publique) | []{#r-conventionnel-fp-2026}n° 2026-63 du [30 avril 2026]{.insecable} | — | — | Le décret lui-même : 120 D à chaque date pour A1 et A2 ; 100, 105 puis 105 D pour A3, B et les ouvriers de la 3^e^ unité ; 90 D à chaque date pour C, D et les ouvriers des 1^re^ et 2^e^ unités [@decret2026-63] | Augmentation « applicable aux pensions des retraités conformément à la législation en vigueur » [@decret2026-63, art. 4] |
+
+: Décrets relatifs aux augmentations générales des salaires des agents des entreprises et des établissements publics régis par la loi n° 85-78 ou par des conventions d'établissement, 1991-2026. {#tbl-augmentations-ep}
+
+::::
+
+## Les prélèvements sur la rémunération {#sec-conventionnel-prelevements}
+
+L'affiliation à la sécurité sociale des agents des entreprises publiques **n'est pas uniforme** et ne se déduit pas mécaniquement de la forme juridique de l'entreprise : les uns cotisent à la CNSS, les autres à la CNRPS. L'[impôt sur le revenu](#g-irpp) et la [contribution sociale de solidarité](#g-css), eux, s'appliquent à tous.
+
+- **Le principe : la CNSS.** Les salariés du secteur relèvent du régime des salariés non agricoles géré par la **CNSS**, organisé par la loi n° 60-30 du 14 décembre 1960 [@loi60-30].
+- **L'exception : la CNRPS, par inscription nominative.** Une partie des EPIC et des sociétés nationales relève de la **CNRPS**, la caisse des agents publics : la loi n° 85-12 du 5 mars 1985 inclut à son article 1ᵉʳ les « établissements publics à caractère industriel et commercial et sociétés nationales dont la liste est fixée par décret » [@loi85-12]. Cette liste a été arrêtée par le **décret n° 85-1025 du 29 août 1985** [@decret85-1025], complété depuis par une série de décrets. Le rattachement à la CNRPS résulte donc d'une inscription par décret, et non de la seule nature de l'entreprise.
+- **Une seconde voie : l'absorption d'un régime spécial.** La caisse de retraite et de prévoyance sociale des personnels des services publics de l'électricité, du gaz et des transports a été transférée à la CNRPS en 1998, par la loi n° 98-37 du 25 mai 1998 [@loi98-37] et le décret n° 98-1981 du 12 octobre 1998 [@decret98-1981]. Les agents de la Société tunisienne de l'électricité et du gaz (**STEG**) et des services publics de transport relèvent de la CNRPS par cette voie, et non par la liste de 1985, sur laquelle ils ne figurent pas. L'absence d'une entreprise de cette liste ne signifie donc pas qu'elle relève de la CNSS.
+- **L'impôt sur le revenu.** Les traitements de ces agents sont soumis à la **[retenue à la source](#g-retenue-a-la-source)** au titre de l'impôt sur le revenu des personnes physiques (IRPP), comme les autres revenus salariaux, en application du code de l'IRPP et de l'IS [@loi-irpp-is-1989] ; le livre [« Fiscalité »](../fiscalite/_impot_revenu.html#sec-irpp-salaires) en expose les modalités générales.
+- **La contribution sociale de solidarité (CSS)**, instituée par la loi de finances pour 2018, s'y ajoute sur les revenus salariaux [@lf-2018, art. 53].
+
+:::: {.chronologie-repliable titre="Établissements et sociétés affiliés à la CNRPS : liste du décret n° 85-1025, rédaction d'origine de 1985"}
+
+Liste fixée par l'article 1ᵉʳ du décret n°85-1025 du 29 août 1985 [@decret85-1025], dans sa rédaction d'origine (elle a été complétée depuis par de nombreux décrets) :
+
+Société nationale des chemins de fer tunisiens (SNCFT) · Régie nationale des tabacs et allumettes · Imprimerie officielle de la République tunisienne · Office des ports nationaux tunisiens · Office des ports aériens tunisiens · Office de la formation et de la promotion professionnelle · Office de promotion de l'emploi et des travailleurs tunisiens à l'étranger · Office des terres domaniales · Office des céréales · Office du commerce de Tunisie · Office de la vigne · Office de l'élevage et des pâturages · Société nationale d'exploitation et de distribution des eaux (SONEDE) · Office national de l'artisanat · Office national de la famille et de la population · Office du tourisme · District de Tunis · Institut national des statistiques · Institut national d'économie quantitative · Agence foncière d'habitation · Pharmacie centrale · Cité nationale sportive · Office national de l'huile · Maison tunisienne de l'édition · Office topographique et cartographique · Régie des alcools · Agence foncière industrielle · Caisse nationale d'épargne-logement · Office de mise en valeur de Lakhmès · Bourse des valeurs mobilières · Office national des mines · Caisse nationale de retraite et de prévoyance sociale · Centre national pédagogique · Centre national informatique · Centre national d'études agricoles · Office de mise en valeur de Nebhana · Société nationale immobilière de Tunisie (SNIT) · Office de mise en valeur des périmètres irrigués de Jendouba · Agence de promotion de l'investissement · Centre de promotion des exportations · Office national de l'assainissement (ONAS) · Société nationale de motoculture · Agence foncière touristique · Centre national d'études industrielles · Centre national du cuir et de la chaussure · Agence tunisienne de coopération technique · Société nationale de protection des végétaux · Société nationale de cellulose et de papier alfa · Office de développement de la Tunisie centrale · Office du thermalisme · Institut des régions arides · Manufacture des tabacs de Kairouan · Office de mise en valeur des périmètres irrigués de Nabeul · Office de mise en valeur des périmètres irrigués de Gabès et Médenine · Office de mise en valeur des périmètres irrigués de Kairouan · Office de mise en valeur des périmètres irrigués de Gafsa et Djérid · Troupe nationale des arts populaires · Centre informatique du ministère des finances · Agence de réhabilitation et de rénovation urbaine · Institut national de la normalisation et de la propriété industrielle (INNORPI) · Groupement d'intérêt hydraulique de Gabès · Office de mise en valeur de la Medjerda et des périmètres irrigués · Office de mise en valeur des périmètres irrigués de Sidi Bouzid · Office national des pêches · Agence de la réforme agraire des périmètres publics irrigués · Office de développement du Sud · Office de développement sylvo-pastoral du Nord-Ouest · Société d'exploitation du canal et des adductions d'eaux du Nord (SECADENORD) · Commissariat général au développement régional · Office de mise en valeur de Souassi · Agence de promotion des investissements agricoles.
+
+*Transcription d'après le texte publié au JORT n°62 du 6-10 septembre 1985, p. 1095. La STEG et les opérateurs de transport public n'y figurent pas : leur rattachement à la CNRPS procède du transfert de 1998 (@sec-conventionnel-prelevements).*
+
+::::
+
+<!-- TODO: taux salarial/patronal exacts CNSS (régime salariés non agricoles) à sourcer par décret de cotisation -->
+<!-- TODO: énumération nominative exacte des opérateurs de transport couverts par l'ex-régime spécial (CREGT) transféré à la CNRPS en 1998 — non établie sur source primaire ici -->
+<!-- TODO: la liste 85-1025 a été complétée par ~45 décrets (1986-2021) ; chaîne référencée dans docs/notes/b3-regime-conventionnel-public.md §5.3, non reproduite ici -->
+
+## Repères historiques {#sec-conventionnel-historique}
+
+En 1985, deux lois fixent le statut des agents des entreprises publiques et l'affiliation d'une partie de ces entreprises à la CNRPS ; le circuit des augmentations générales par décret d'approbation s'ouvre en 1991 et change en 2026 ; le régime de rémunération des dirigeants change en 2015 (@tbl-conventionnel-reperes).
+
+| Année | Ce qui change | Portée |
+|---|---|---|
+| 1960 | le régime de sécurité sociale des salariés non agricoles, géré par la CNSS, est organisé [@loi60-30] | étape |
+| 1978 | le décret n° 78-885 du 11 octobre 1978 fixe le régime de la rémunération des chefs d'entreprise publique [@decret-78-885] | point de départ |
+| 1985 | les agents permanents des offices, des EPIC et des sociétés à capital entièrement public sont régis par des statuts particuliers approuvés par décret [@loi85-78, art. 1] ; les EPIC et sociétés nationales inscrits sur une liste fixée par décret cotisent à la CNRPS [@loi85-12; @decret85-1025] | étape |
+| 1989 | le périmètre des entreprises publiques est défini par la loi [@loi89-9, art. 8] | étape |
+| [1984](#r-conventionnel-dirigeants-1984) | le décret n° 84-865 du 1er août 1984 remplace le régime de 1978 : traitement de base, indemnité de logement, indemnité de représentation et indemnité de résultat annuelle | étape |
+| [1990](#r-conventionnel-dirigeants-1990) | le décret n° 90-1855 du 10 novembre 1990 remplace l'indemnité de résultat par une indemnité de gestion mensuelle de 350 D et ajoute les catégories G et M | étape |
+| [2006](#r-conventionnel-dirigeants-2006) | le décret n° 2006-2564 renvoie à des décrets les montants de rémunération et crée la catégorie exceptionnelle | étape |
+| [1991](#r-conventionnel-aug-1991) | les augmentations générales sont approuvées par décret, à part de celles de la fonction publique | point de départ |
+| 1998 | la caisse des services publics de l'électricité, du gaz et des transports est transférée à la CNRPS [@loi98-37; @decret98-1981] | étape |
+| [2014](#r-conventionnel-dirigeants-2014) | six éléments de rémunération des chefs d'entreprises publiques sont fixés, dont quatre indemnités liées à la catégorie de l'entreprise | étape |
+| [2015](#r-conventionnel-dirigeants-2015) | ces quatre indemnités sont réunies en une indemnité de responsabilité, le dirigeant choisit entre deux modalités de rémunération et sa rémunération devient exclusive de tout autre avantage | **rupture** |
+| [2026](#r-conventionnel-aug-2026) | l'État fixe lui-même, par décret, le programme et les montants de l'augmentation générale | **rupture** |
+
+: Les dates du régime conventionnel public, 1960-2026 {#tbl-conventionnel-reperes}
+
+## Repères budgétaires {#sec-conventionnel-budget}
+
+Le poids des entreprises publiques dans les finances publiques est documenté par une source budgétaire et par une évaluation extérieure.
+
+**La source budgétaire.** Le ministère des Finances publie un *Rapport sur les entreprises publiques* annexé à la loi de finances [@minfin-ep].
+
+<!-- TODO: construire les séries pluriannuelles (effectifs, masse salariale par entreprise, transferts/PIB) à partir des annexes aux lois de finances désormais récupérées pour plusieurs exercices [@minfin-ep]. Les chiffres de masse salariale par entreprise (STEG, CPG, Tunisie Télécom) issus de la presse et non du PDF officiel ne sont pas publiés ici : point unique non sourcé officiellement. -->
+
+**Un rapport officiel de réforme : le Livre blanc de 2018.** Dans son Livre blanc sur la réforme de la gouvernance des entreprises publiques, la Présidence du gouvernement écrit que « le montant des subventions d'exploitation et d'investissements versés par l'État aux entreprises publiques » a atteint 8,9 % du PIB en 2013 et 7,5 % en 2014 [@pm-livre-blanc-ep-2018, p. 12]. Le Livre blanc tient ces chiffres d'un rapport de l'Unité de suivi du système de productivité des établissements et entreprises publics, à la Présidence du gouvernement ; il n'expose pas leur calcul et ne précise pas la base du PIB : ces deux parts ne se comparent pas sans réserve à un ratio établi sur les comptes nationaux en base 2015 (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-sources)). Deux exercices donnent un ordre de grandeur ; ils ne permettent pas d'en inférer une tendance de long terme. Les transferts du budget de 2016 à 2024, les garanties et les résultats des entreprises sont exposés dans le volume [« Les entreprises publiques »](../entreprises_publiques/_transferts.html#sec-ep-transferts).
+
+## Les organismes de sécurité sociale : des statuts approuvés par décret {#sec-caisses-sociales}
+
+Les caisses de sécurité sociale — CNSS, CNRPS et [Caisse nationale d'assurance maladie](#g-cnam) (CNAM) — se classent différemment selon l'angle retenu. Juridiquement, ce sont des établissements publics à caractère non administratif (EPNA), dotés de la personnalité civile et de l'autonomie financière, placés sous la tutelle du ministère des Affaires sociales ; économiquement, elles relèvent des administrations publiques en tant que fonds de sécurité sociale [@sna2008].
+
+Leur personnel est régi par un statut que l'État approuve par décret, à deux reprises.
+
+- **1999.** Le décret n° 99-2024 approuve un statut du personnel des organismes de sécurité sociale [@decret-statut-caisses-1999].
+- **2022.** Le décret présidentiel n° 2022-76 approuve un statut particulier pour le personnel de ces organismes et du centre de recherches et d'études sociales, en abrogeant le décret de 1999 [@decret-statut-caisses-2022, art. 1-2].
+
+Le régime de rémunération et la grille de ce statut, portés par son texte annexé, ne sont pas établis ici.
+
+<!-- TODO (documentaliste) : obtenir et lire les textes des statuts approuvés en 1999 et en 2022 pour comparer les règles et établir la grille de rémunération. Les éditions française et arabe du JORT n° 20 de 2022 portent les trois articles du décret sans son annexe ; l'édition arabe du JORT n° 77 de 1999 porte le décret d'approbation, sans le statut intégral annoncé par l'édition française. Établir également les effectifs et la masse salariale des caisses. -->

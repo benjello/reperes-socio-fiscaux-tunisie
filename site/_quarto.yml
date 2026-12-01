@@ -52,7 +52,139 @@ book:
         - _mt_temps_travail.qmd
         - _mt_rupture_contrat.qmd
         - _mt_politiques_emploi.qmd
+    - part: "L'agriculture"
+      chapters:
+        - _agr_index.qmd
+        - _agr_institution.qmd
+        - _agr_depense.qmd
+        - _agr_credit.qmd
+        - _agr_investissement.qmd
+        - _agr_eau.qmd
+        - _agr_calamites.qmd
+        - _agr_etudes.qmd
+    - part: "La compensation"
+      chapters:
+        - _cmp_index.qmd
+        - _cmp_institution.qmd
+        - _cmp_reformes.qmd
+        - _cmp_depense.qmd
+        - _cmp_produits_base.qmd
+        - _cmp_carburants.qmd
+        - _cmp_electricite_gaz.qmd
+        - _cmp_transport.qmd
+        - _cmp_exterieurs.qmd
+        - _cmp_incidence.qmd
+    - part: "Les cotisations sociales"
+      chapters:
+        - _cot_index.qmd
+        - _cot_assiette.qmd
+        - _cot_taux_global.qmd
+        - _cot_prelevements_salaires.qmd
+        - _cot_pensions.qmd
+        - _cot_maladie.qmd
+        - _cot_accidents_travail.qmd
+        - _cot_autres_branches.qmd
+        - _cot_regimes.qmd
+        - _cot_bilan.qmd
+    - part: "L'éducation et la formation"
+      chapters:
+        - _edu_index.qmd
+        - _edu_histoire.qmd
+        - _edu_scolaire.qmd
+        - _edu_formation_professionnelle.qmd
+        - _edu_superieur.qmd
+        - _edu_aides.qmd
+        - _edu_depense.qmd
+    - part: "Les entreprises publiques"
+      chapters:
+        - _ent_index.qmd
+        - _ent_statut.qmd
+        - _ent_transferts.qmd
+        - _ent_garanties.qmd
+        - _ent_recettes.qmd
+        - _ent_cessions.qmd
+        - _ent_restructuration.qmd
+        - _ent_cotees.qmd
+        - _ent_grandes_entreprises.qmd
+        - _ent_energie.qmd
+        - _ent_transports.qmd
+        - _ent_offices.qmd
+        - _ent_eau_communications.qmd
+        - _ent_secteur_financier.qmd
+        - _ent_habitat.qmd
+        - _ent_industrie.qmd
+        - _ent_autres_entreprises.qmd
+        - _ent_emploi_comptes.qmd
+        - _ent_longue_periode.qmd
+        - _ent_etudes.qmd
+    - part: "L'environnement"
+      chapters:
+        - _env_index.qmd
+        - _env_institutions.qmd
+        - _env_depense.qmd
+        - _env_assainissement.qmd
+        - _env_dechets.qmd
+        - _env_depollution.qmd
+    - part: "Les finances locales"
+      chapters:
+        - _fl_index.qmd
+        - _fl_notions.qmd
+        - _fl_histoire.qmd
+        - _fl_competences.qmd
+        - _fl_budgets.qmd
+        - _fl_impots_immeubles.qmd
+        - _fl_impots_activite.qmd
+        - _fl_taxes_redevances.qmd
+        - _fl_transferts.qmd
+    - part: "L'informel"
+      chapters:
+        - _inf_index.qmd
+        - _inf_definitions.qmd
+        - _inf_mesures.qmd
+        - _inf_estimations.qmd
+        - _inf_couverture.qmd
+    - part: "Les prestations sociales"
+      chapters:
+        - _pre_index.qmd
+        - _pre_matrice.qmd
+        - _pre_prestations_familiales.qmd
+        - _pre_autres_risques.qmd
+        - _pre_soins.qmd
+        - _pre_non_contributives.qmd
+        - _pre_logement_social.qmd
+    - part: "Les rémunérations dans le secteur public"
+      chapters:
+        - _rem_index.qmd
+        - _rem_regime_indiciaire.qmd
+        - _rem_regime_statutaire_autonome.qmd
+        - _rem_fonctions_politiques.qmd
+        - _rem_regime_conventionnel.qmd
+        - _rem_regime_marche_controle.qmd
+    - part: "La santé"
+      chapters:
+        - _san_index.qmd
+        - _san_histoire.qmd
+        - _san_couverture.qmd
+        - _san_hopital.qmd
+        - _san_medecine_ville.qmd
+    - part: "Le transport"
+      chapters:
+        - _tra_index.qmd
+        - _tra_institution.qmd
+        - _tra_depense.qmd
+        - _tra_infrastructure.qmd
+        - _tra_ferroviaire.qmd
+        - _tra_urbain.qmd
+        - _tra_aerien_maritime.qmd
+        - _tra_rapports.qmd
   appendices:
+    - _cot_notations.qmd
+    - _cot_textes_modificatifs.qmd
+    - _ent_annexe_liste.qmd
+    - _ent_annexe_registre.qmd
+    - _ent_annexe_couverture.qmd
+    - _pre_annexe_circulaire_42.qmd
+    - _rem_references.qmd
     - _tva_tableaux.qmd
     - _chronologie.qmd
     - _mt_annexe_conventions.qmd

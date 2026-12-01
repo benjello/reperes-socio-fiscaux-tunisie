@@ -1,0 +1,551 @@
+# Maladie, maternité, décès, accidents du travail, cessation d'activité pour raisons économiques {#sec-prest-autres-risques .domicile-unique}
+
+Ce chapitre expose ce que les régimes contributifs versent, hors pensions et prestations familiales, quand survient l'un de cinq risques : la maladie, la maternité, le décès, l'accident du travail ou la maladie professionnelle, et la cessation d'activité pour des raisons économiques ou technologiques. Pour chacun, il dit qui est couvert, à quelles conditions le droit s'ouvre, pour quel montant et pendant combien de temps, et qui le finance.
+
+Les taux des cotisations qui financent ces prestations sont exposés au volume [« Les cotisations sociales »](../cotisations_sociales/index.html) ; les comptes des branches, au volume [« Les caisses de sécurité sociale »](../caisses/_comptes_longue_periode.html). Les prestations familiales ont leur chapitre (@sec-prest-familiales). Les montants sont en dinars (D) et en millions de dinars courants (MD).
+
+## Vue d'ensemble {#sec-ar-vue-ensemble}
+
+Pour la maternité, le décès et l'accident du travail, les salariés du secteur privé et les agents publics reçoivent des prestations différentes : au salarié, une indemnité calculée sur son salaire ; à l'agent public, pour la maternité et l'accident du travail, le maintien de son traitement, et, au décès, un capital financé par une cotisation propre (@tbl-ar-risques). Une mise en place et quatre réformes font naître ou refondent ces couvertures, de 1960 à 2024 (@tbl-ar-reformes).
+
+| Risque | Couverture née le | Qui est couvert | Qui gère | Ce qui est versé |
+|---|---|---|---|---|
+| [Maladie](#r-ar-1961) | [1^er^ avril 1961]{.insecable} | salariés non agricoles du secteur privé | caisse du secteur privé, puis [CNAM](#r-ar-2004) | indemnité journalière de 50 % du salaire journalier moyen, des deux tiers depuis le [15 février 1981]{.insecable} |
+| [Maternité](#r-ar-1961) | [1^er^ avril 1961]{.insecable} ; congés communs aux deux secteurs par la [loi du 12 août 2024](#r-ar-2024-44) | salariées du secteur privé ; la loi de 2024 fixe des congés communs aux agents publics et aux salariés et non-salariés du secteur privé | caisse du secteur privé, puis [CNAM](#r-ar-2004) | secteur privé : indemnité de 50 % du salaire journalier moyen, des deux tiers depuis le [15 février 1981]{.insecable} ; agents publics : plein traitement |
+| [Décès](#r-ar-1961) | secteur privé : [1^er^ avril 1961]{.insecable} ; secteur public : texte en vigueur depuis le [[1^er^ juillet 1993]{.insecable}](#r-ar-1993) | assurés du secteur privé et leur famille ; agents publics et retraités de la caisse du secteur public | CNSS ; CNRPS | secteur privé : jusqu'à 120 indemnités journalières, 90 au plus depuis le [15 février 1981]{.insecable}, et un capital décès pour les ayants droit de l'assuré ; secteur public : un capital calculé sur la rémunération annuelle |
+| [Accident du travail et maladie professionnelle](#r-ar-1995) | secteur privé : [1^er^ janvier 1995]{.insecable} ; [secteur public](#r-ar-1996-public) : [1^er^ janvier 1996]{.insecable} | tous les travailleurs ou assimilés ; agents publics affiliés à la CNRPS | secteur privé : CNSS, puis [CNAM](#r-ar-2004) ; secteur public : l'employeur et la CNRPS | soins, indemnité journalière des deux tiers du salaire, rente ; secteur public : salaire maintenu, indemnité compensatrice |
+| [Cessation d'activité pour raisons économiques ou technologiques](#r-ar-1996-101) | [1^er^ décembre 1996]{.insecable} ; règles en vigueur depuis le [[7 mars 2002]{.insecable}](#r-ar-2002-24) | salariés licenciés pour ces raisons ou, depuis 2002, après la fermeture inopinée et définitive de leur entreprise | CNSS | indemnités de licenciement impayées ; soins, allocations familiales et majoration pour salaire unique maintenus quatre trimestres |
+| [Soins](#r-ar-2007) | [1^er^ avril 1961]{.insecable} dans les établissements publics ; régime de base d'assurance maladie au [1^er^ juillet 2007]{.insecable} | assurés sociaux et leurs ayants droit | CNAM | prise en charge des soins dans les secteurs public et privé |
+
+: Les risques couverts : date de naissance de la couverture, public, gestionnaire et prestation {#tbl-ar-risques}
+
+| Réforme | Ce que la loi cherche | Avant → après | Effet |
+|---|---|---|---|
+| [**1960-1961 — les assurances sociales**](#r-ar-1961) | « protéger les travailleurs et leur famille contre les risques inhérents à la nature humaine » | → indemnités de maladie, de couches et de décès, et soins, pour les salariés non agricoles | [1^er^ avril 1961]{.insecable} |
+| [**1995-1996 — les accidents du travail gérés par la caisse**](#r-ar-1995) | « un régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles au profit des victimes ou de leurs ayants droit » | contrats d'assurance et « Fonds des accidents du travail » → régime légal géré par la caisse ; régime particulier des agents publics | [1^er^ janvier 1995]{.insecable} ; secteur public, [1^er^ janvier 1996]{.insecable} |
+| [**1996 — les travailleurs ayant cessé leur travail**](#r-ar-1996-101) | « déterminer les mesures de la protection sociale en faveur des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques » | → la caisse prend en charge les indemnités de licenciement impayées et maintient quatre trimestres les prestations familiales et le droit aux soins | [1^er^ décembre 1996]{.insecable} ; quatre articles remplacés au [[7 mars 2002]{.insecable}](#r-ar-2002-24) |
+| [**2007 — l'assurance maladie**](#r-ar-2004) | « un régime d'assurance maladie, au profit des assurés sociaux et de leurs ayants droit, fondé sur les principes de la solidarité et l'égalité des droits » | soins des assurances sociales, dans les établissements publics → régime de base commun aux deux secteurs, géré par une caisse nouvelle | [1^er^ juillet 2007]{.insecable} |
+| [**2024 — les congés de maternité et de paternité**](#r-ar-2024-44) | objet non dit par la loi, qui dit son champ : « tous les agents de la fonction publique et du secteur public » et les « salariés et non-salariés du secteur privé » | secteur privé : indemnité de couches du régime de 1960 → congés prénatal, postnatal et de paternité communs aux deux secteurs | [13 août 2024]{.insecable} |
+
+: La mise en place et quatre grandes réformes {#tbl-ar-reformes}
+
+*Note de lecture.* Les passages entre guillemets sont extraits des textes de lois.
+
+- **Secteur privé et secteur public ne reçoivent pas la même chose.** Le salarié malade ou accidenté touche une indemnité journalière ; l'agent public accidenté du travail, ou en congé de maternité, garde son traitement. Au décès, la caisse du secteur privé verse un multiple de l'indemnité journalière, celle du secteur public un capital calculé sur la rémunération annuelle (@sec-ar-deces).
+- **Une caisse sert des droits que d'autres lois fixent.** La Caisse nationale d'assurance maladie ([CNAM](#g-cnam)) reçoit de la loi de 2004 les indemnités de maladie et de couches et la réparation des accidents du travail ; les conditions et les montants restent ceux des lois de 1960, 1994 et 1995 (@sec-ar-reforme-2007).
+- **La cessation d'activité n'ouvre pas de revenu de remplacement.** La loi de 1996, dont quatre articles sont remplacés en 2002, garantit des créances et maintient des droits ; un fonds créé par la loi de finances pour 2025 annonce un régime d'assurance dont le décret de gestion n'est pas identifié ici (@sec-perte-emploi).
+- **Ce que les caisses ont versé.** De 1990 à 2004, les indemnités de maladie du régime des salariés non agricoles passent de 4,1 à 25,7 MD courants, celles de couches de 0,9 à 3,3 MD (@sec-ar-longue-periode).
+
+:::: {.chronologie-repliable titre="Maladie, maternité, décès, accidents du travail, cessation d'activité, assurance maladie : textes, articles et dates d'effet, date par date, 1957-2025"}
+
+| Date d'effet | Portée | Texte et article | Ce que le texte fait |
+|---|---|---|---|
+| []{#r-ar-1957}loi du [11 décembre 1957]{.insecable} ; date d'effet non relevée ici | état antérieur | loi n° 57-73 [@loi57-73] | réparation des accidents du travail et des maladies professionnelles avant 1995 ; la loi de 1994 met fin aux contrats d'assurance qui couvrent ces risques, reprend le « Fonds des accidents du travail » et abroge cette loi au 1^er^ janvier 1995 |
+| []{#r-ar-1961}[1^er^ avril 1961]{.insecable} | **mise en place** | loi n° 60-30 du 14 décembre 1960 [@loi60-30, art. 1, 2, 68 à 91 et 130] | intitulé : « relative à l'organisation des régimes de Sécurité Sociale ». Article 2 : l'organisation « assure, en faveur des travailleurs salariés, […] le service des prestations définies par un régime de prestations familiales et un régime d'assurances sociales ». Titre II, chapitre II, « Les assurances sociales » : indemnités de maladie, de couches et de décès, soins. Article 130 : « La présente loi entre en vigueur le 1^er^ avril 1961, sauf en ce qui concerne les dispositions prévues par les articles 1 à 33, 119, 124 à 126 et 129, qui sont d'application immédiate. » |
+| []{#r-ar-1974}loi et décret du [22 mai 1974]{.insecable} ; date d'effet non relevée ici | état antérieur | loi n° 74-41 et décret n° 74-572 [@loi74-41 ; @decret74-572] | le service du capital-décès du secteur public est attribué à la Caisse nationale des retraites ; le décret est abrogé au 1^er^ juillet 1993 |
+| []{#r-ar-1993}[1^er^ juillet 1993]{.insecable} | **rupture** propre au décès | décret n° 93-308 du 1^er^ février 1993 [@decret93-308, art. 14-15] | le régime du capital-décès du secteur public est récrit : champ, cotisation, ayants droit, montant ; le décret n° 74-572 est abrogé (article 14) ; effet au 1^er^ juillet 1993 (article 15) |
+| []{#r-ar-1995}[1^er^ janvier 1995]{.insecable} | **rupture** | loi n° 94-28 du 21 février 1994 [@loi94-28, art. 1, 2, 103-104 et 107] | intitulé : « portant régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles ». Article 2 : la gestion est « confiée à la Caisse Nationale de Sécurité Sociale ». Articles 103 et 104 : les contrats d'assurance prennent fin, la caisse se substitue au « Fonds des accidents du travail ». Article 107 : la loi n° 57-73 est abrogée à compter du 1^er^ janvier 1995 |
+| []{#r-ar-1995-101}[10 décembre 1995]{.insecable} | ajustement | loi n° 95-101 du 27 novembre 1995 [@loi95-101, art. 2] | un deuxième alinéa ajouté à l'article 111 de la loi de 1960 dispose que, pour l'indemnité dite « capital décès » et pour les pensions de vieillesse, d'invalidité et de survie, « le délai de prescription est fixé à cinq ans à partir de la date d'ouverture de droit à ces prestations ». Aucune date d'effet énoncée : la loi est exécutoire cinq jours après le dépôt du *Journal officiel* n° 96 au siège du gouvernorat de Tunis, le 5 décembre 1995, jour du dépôt non compté |
+| []{#r-ar-1996-public}[1^er^ janvier 1996]{.insecable} | **rupture**, second temps de celle de 1995 | loi n° 95-56 du 28 juin 1995 [@loi95-56, art. 1, 2, 5 et 58] | intitulé : « portant régime particulier de réparation des préjudices résultant des accidents de travail et des maladies professionnelles dans le secteur public ». Agents affiliés à la CNRPS ; gestion partagée entre l'employeur et la caisse ; effet au 1^er^ janvier 1996 (article 58) |
+| []{#r-ar-1996-101}[1^er^ décembre 1996]{.insecable} | **rupture** | loi n° 96-101 du 18 novembre 1996 [@loi96-101, art. 1 à 11] | intitulé : loi relative « à la protection sociale des travailleurs ». Chapitre I, « La prise en charge des indemnités de licenciement pour raisons économiques ou technologiques » ; chapitre II, « Octroi des prestations familiales et de soins en faveur des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques » ; chapitre III, interventions sociales. Aucune clause d'effet dans ses onze articles : la loi est exécutoire cinq jours après le dépôt du *Journal officiel* n° 94, le 26 novembre 1996, jour du dépôt non compté |
+| []{#r-ar-1997-rectificatif}[24 janvier 1997]{.insecable} (publication) | rectification | rectificatif à la loi n° 96-101 [@loi96-101-rectificatif] | trois articles de la loi sont à lire autrement qu'ils n'ont été imprimés en 1996 : à l'article 3, la caisse « procède au recouvrement » ; à l'article 4, alinéa 2, l'opposition aux états de liquidation en suspend l'exécution, là où le texte imprimé les disait exécutoires nonobstant opposition ; à l'article 7, une correction de forme |
+| []{#r-ar-1997}[1^er^ mai 1997]{.insecable} | étape | loi n° 97-58 du 28 juillet 1997 [@loi97-58] | article 91, alinéa 3 nouveau, de la loi de 1960 : les soins sont ouverts aux enfants à charge non assurés |
+| []{#r-ar-1998}[1^er^ mai 1998]{.insecable} | ajustement, qui commande le montant | loi n° 98-91 du 2 novembre 1998 [@loi98-91] | article 88 nouveau de la loi de 1960 : trimestre le plus favorable parmi les quatre précédents ; salaires plafonnés à deux fois le salaire minimum |
+| []{#r-ar-1997-decrets}décrets du 29 septembre 1997, exécutoires le [14 octobre 1997]{.insecable} | mise en œuvre de la rupture de 1996 | décrets n° 97-1926 et n° 97-1925 [@decret97-1926 ; @decret97-1925] | conditions de la prise en charge des indemnités de licenciement par la caisse ; dotation annuelle et aide aux travailleurs qui ont perdu leur emploi |
+| []{#r-ar-2002-24}[7 mars 2002]{.insecable} | étape : champ étendu, conditions récrites | loi n° 2002-24 du 27 février 2002 [@loi2002-24, art. 1-2] | l'article 8 de la loi de 1996 est supprimé, ses articles 1, 2, 6 et 7 sont remplacés ; les chapitres I et II s'étendent à la fermeture inopinée et définitive de l'entreprise sans respect des procédures du code du travail. Aucune clause d'effet : dépôt du *Journal officiel* n° 18 le 2 mars 2002, exécution cinq jours après, jour du dépôt non compté |
+| []{#r-ar-2002}[21 mars 2002]{.insecable} | étape | loi n° 2002-32 du 12 mars 2002 [@loi2002-32, art. 10-11] | régime de certaines catégories de travailleurs à faibles revenus : prestations de soins servies par la CNSS. Aucune clause d'effet : dépôt du *Journal officiel* n° 22 le 16 mars 2002, exécution cinq jours après, jour du dépôt non compté |
+| []{#r-ar-2004}loi du [2 août 2004]{.insecable} ; aucune date d'effet propre | **rupture** | loi n° 2004-71 [@loi2004-71, art. 1 à 8 et 15] | intitulé : loi portant institution d'un régime d'assurance maladie. Article premier : « Il est institué un régime d'assurance maladie, au profit des assurés sociaux et de leurs ayants droit, fondé sur les principes de la solidarité et l'égalité des droits dans le cadre d'un système sanitaire complémentaire qui englobe les prestations servies dans les secteurs public et privé de la santé ». Régime de base obligatoire et régimes complémentaires facultatifs ; étapes d'application fixées par décret (article 3) ; création de la CNAM (article 7), qui gère aussi la réparation des accidents du travail et sert les indemnités de maladie et de couches (article 8) ; cotisation de 6,75 % (article 15) |
+| []{#r-ar-2007}[1^er^ juillet 2007]{.insecable} | mise en œuvre de la rupture de 2004 | décret n° 2007-1366 du 11 juin 2007 [@decret2007-1366, art. 1-2] | la loi de 2004 s'applique aux affiliés de la CNRPS et à cinq régimes de la CNSS ; d'autres catégories « dans une étape ultérieure » |
+| []{#r-ar-2007-1406}du [1^er^ juillet 2007]{.insecable} à 2010 | étape | décret n° 2007-1406 du 18 juin 2007 [@decret2007-1406] | la cotisation d'assurance maladie des agents et des pensionnés de la CNRPS monte par paliers |
+| []{#r-ar-2017}[3 juillet 2017]{.insecable} | ajustement | loi n° 2017-47 du 15 juin 2017 [@loi2017-47, art. 1-2] | articles 16 nouveau et 16 bis de la loi de 2004 : circuit de recouvrement et de transfert des cotisations vers la CNAM. Aucune clause d'effet : dépôt du *Journal officiel* n° 50 le 28 juin 2017, exécution cinq jours après, jour du dépôt non compté |
+| []{#r-ar-2024-44}[13 août 2024]{.insecable} | **rupture** | loi n° 2024-44 du 12 août 2024 [@loi2024-44, art. 1 à 11] | intitulé : « relative à l'organisation des congés de maternité et de paternité dans la fonction publique et les secteurs public et privé ». Article premier : « Les dispositions de la présente loi s'appliquent à tous les agents de la fonction publique et du secteur public affiliés à la Caisse nationale de retraite et de prévoyance sociale et aux salariés et non-salariés du secteur privé affiliés et déclarés à la Caisse nationale de sécurité sociale. » Aucune clause d'effet dans ses onze articles : publication au *Journal officiel* n° 99 le 12 août 2024, exécutoire le lendemain de sa publication (décret-loi n° 2020-1, art. 2) |
+| []{#r-ar-2024-4}[24 octobre 2024]{.insecable} | étape de la rupture de 1995 : un nouveau public | décret-loi n° 2024-4 du 22 octobre 2024 [@decret-loi2024-4, art. 38-48] | les risques professionnels de la travailleuse agricole, salariée ou non, sont couverts ; gestion par la CNAM. Aucune clause d'effet : publication au *Journal officiel* n° 129 le 23 octobre 2024, exécutoire le lendemain de sa publication électronique (décret-loi n° 2020-1, art. 2) |
+| []{#r-ar-2025}[1^er^ janvier 2025]{.insecable} | **rupture** propre à la cessation d'activité | loi de finances pour 2025 [@lf-2025, art. 17 et 84] | un fonds spécial est créé pour financer un régime d'assurance de la perte collective d'emploi ; décret de gestion annoncé (article 17) ; les dispositions de la loi s'appliquent à compter du 1^er^ janvier 2025, l'article 17 ne portant pas de date propre (article 84) |
+
+: Les textes du chapitre, date par date ; la colonne « Portée » distingue la rupture, l'étape de sa mise en œuvre et l'ajustement {#tbl-ar-textes}
+
+::::
+
+<!-- TODO (documentaliste) : dates d'effet des lois n° 57-73 et n° 74-41 et du décret n° 74-572, toujours non relevées. -->
+
+## La mise en place, 1960-1961 {#sec-ar-mise-en-place}
+
+Les indemnités de maladie, de maternité et de décès et les soins des salariés naissent ensemble, dans la loi qui organise la sécurité sociale du secteur privé. [La loi du 14 décembre 1960](#r-ar-1961) institue « une organisation de la Sécurité Sociale, destinée à protéger les travailleurs et leur famille contre les risques inhérents à la nature humaine, susceptibles d'affecter les conditions matérielles et morales de leur existence ». Cette organisation sert deux régimes : les prestations familiales (@sec-prest-familiales) et les « assurances sociales ».
+
+- **Ce que les assurances sociales comprennent.** D'après la loi, « 1° des indemnités en espèces, en cas de maladie, de maternité ou de décès, dont le service est assuré par la Caisse Nationale ; 2° l'octroi des soins, en cas de consultations ou d'hospitalisation dans les établissements sanitaires et hospitaliers » publics.
+- **Qui en bénéficie.** Les travailleurs salariés du régime et leur famille, sous réserve de résider en Tunisie (@sec-ar-maladie-maternite, @sec-ar-deces).
+- **Depuis quand.** Le [1^er^ avril 1961]{.insecable} : la loi fixe elle-même cette date, hors ses dispositions d'organisation, d'application immédiate.
+- **Ce qui existe à côté.** La réparation des accidents du travail relève alors d'[une loi de 1957](#r-ar-1957) ; les agents publics ont un capital-décès dont le régime remonte à un arrêté de 1951 (@sec-ar-deces-public).
+
+## Les grandes réformes, 1995-2024 {#sec-ar-reformes}
+
+Quatre réformes suivent la mise en place : la caisse reprend la réparation des accidents du travail en 1995 ; elle garantit en 1996 des droits aux travailleurs licenciés pour raisons économiques ; une caisse nouvelle gère l'assurance maladie en 2007 ; les congés de maternité et de paternité sont unifiés en 2024 (@tbl-ar-reformes). Les règles sont dans la section de chaque risque.
+
+### 1995-1996 : les accidents du travail et les maladies professionnelles gérés par la caisse {#sec-ar-reforme-1995}
+
+Jusqu'en 1994, la réparation des accidents du travail relève d'[une loi de 1957](#r-ar-1957) : des contrats d'assurance couvrent ces risques, et il existe un « Fonds des accidents du travail ». [La loi du 21 février 1994](#r-ar-1995) institue « un régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles au profit des victimes ou de leurs ayants droit », et en confie la gestion à la Caisse nationale de sécurité sociale ([CNSS](#g-cnss)). Au [1^er^ janvier 1995]{.insecable}, les contrats d'assurance prennent fin et la caisse se substitue au Fonds ; le régime couvre « tous les travailleurs ou assimilés », hors les agents publics (@sec-ar-atmp-prive).
+
+Au [1^er^ janvier 1996]{.insecable}, [une seconde loi](#r-ar-1996-public) institue « un régime particulier de réparation des préjudices résultant des accidents de travail ou des maladies professionnelles au profit des agents du secteur public ou de leurs ayants droit » : l'employeur y maintient le salaire, la caisse du secteur public paie les indemnités d'incapacité permanente (@sec-ar-atmp-public).
+
+### 1996 : la protection sociale des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques {#sec-ar-reforme-1996}
+
+[La loi du 18 novembre 1996](#r-ar-1996-101) se donne pour objet, dans sa rédaction d'origine, « de déterminer les mesures de la protection sociale en faveur des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques ». Elle ne crée pas de revenu de remplacement : la caisse prend en charge les indemnités de licenciement que l'entreprise en cessation de paiement ne verse pas, et le travailleur licencié garde quatre trimestres ses prestations familiales et son droit aux soins. Aucun prélèvement nouveau ne la finance : 0,4 % des salaires sont pris sur le taux global de cotisation. Sans clause d'effet, la loi est exécutoire le [1^er^ décembre 1996]{.insecable}. [Une loi du 27 février 2002](#r-ar-2002-24), exécutoire le [7 mars 2002]{.insecable}, en remplace quatre articles : elle étend le dispositif à la fermeture inopinée et définitive de l'entreprise et en récrit les conditions (@sec-perte-emploi).
+
+### 2007 : l'assurance maladie et la Caisse nationale d'assurance maladie {#sec-ar-reforme-2007}
+
+[La loi du 2 août 2004](#r-ar-2004) institue un régime d'assurance maladie au profit des assurés sociaux et de leurs ayants droit : un régime de base obligatoire, et des régimes complémentaires facultatifs. Elle n'a pas de date d'effet propre ; [un décret](#r-ar-2007) l'applique à compter du [1^er^ juillet 2007]{.insecable}. Dans le régime de 1960, les soins sont une prestation des assurances sociales, servie dans les établissements publics de santé ; le régime de base, commun aux affiliés des deux caisses, prend en charge les soins des secteurs public et privé, contre une cotisation de 6,75 % du salaire ou du revenu (@sec-ar-assurance-maladie).
+
+Une caisse nouvelle, la CNAM, gère ce régime. La loi lui confie aussi les régimes de réparation des accidents du travail des secteurs public et privé, et le service des indemnités de maladie et de couches ; les lois de 1960, 1994 et 1995 qui fixent ces prestations ne sont pas modifiées.
+
+### 2024 : les congés de maternité et de paternité {#sec-ar-reforme-2024}
+
+[La loi du 12 août 2024](#r-ar-2024-44) organise les congés de maternité et de paternité « dans la fonction publique et les secteurs public et privé ». Elle ne dit pas de but ; elle dit son champ : les agents publics affiliés à la Caisse nationale de retraite et de prévoyance sociale ([CNRPS](#g-cnrps)) et les « salariés et non-salariés du secteur privé affiliés et déclarés » à la CNSS. À l'indemnité de couches du régime de 1960, servie à la salariée du secteur privé pendant la période légale de couches, elle ajoute des congés communs aux deux secteurs — quinze jours au plus avant la naissance, trois mois après, sept jours pour le père —, sans changer le taux de l'indemnité du secteur privé (@sec-ar-conges-2024).
+
+La même année, [un décret-loi](#r-ar-2024-4) ouvre la couverture des accidents du travail aux travailleuses agricoles, salariées ou non (@sec-ar-atmp-agricoles).
+
+## L'état du droit en 2026 {#sec-ar-etat-du-droit}
+
+Le @tbl-ar-etat-2026 donne, pour chaque prestation en 2026, qui la reçoit, à quelle condition, pour quel montant, pendant combien de temps et qui la finance.
+
+| Prestation | Qui la reçoit | Condition d'ouverture | Montant | Durée | Financement |
+|---|---|---|---|---|---|
+| [Indemnité de maladie](#r-ar-mm-art71) | salarié du secteur privé | six mois d'immatriculation ; 90 jours de travail dans les deux trimestres précédents | deux tiers du salaire journalier moyen ; 50 % pour les prolongations de longue maladie après trois ans | du 21^e^ au 180^e^ jour d'incapacité | cotisations du régime |
+| [Indemnité de couches](#r-ar-mm-art78) | salariée du secteur privé | un an d'immatriculation ; 150 jours de travail dans les quatre trimestres précédents | deux tiers du salaire journalier moyen | période légale de couches (1960) ; congés prénatal, postnatal et d'accouchement (2024) | cotisations du régime |
+| [Congés de maternité et de paternité](#r-ar-conges-art3) | agent public | affiliation à la CNRPS | plein traitement | 15 jours au plus avant la naissance, 3 mois après ; 7 jours pour le père | employeur public |
+| [Indemnité de décès](#r-ar-dp-art83-1981) | assuré du secteur privé, à la mort de son conjoint ou d'un enfant non assuré à sa charge | 50 jours de travail dans les deux trimestres précédents, ou 80 dans les quatre | de 10 à 90 indemnités journalières de maladie | — | cotisations du régime |
+| [Capital décès du secteur privé](#r-ar-dp-art85-1981) | ayants droit de l'assuré décédé | mêmes conditions que l'indemnité de décès ; aucun stage en cas d'accident | une annuité de salaire, majorée ; de 50 à 10 % pour les bénéficiaires d'une pension | — | cotisations du régime |
+| [Capital-décès](#r-ar-dpub-art5) | ayants droit de l'agent public ou du retraité | affiliation à la CNRPS, ou pension servie par elle | rémunération annuelle majorée ; pour un retraité, de 50 à 10 % de cette base | — | cotisation de 1 % de la rémunération, de 0,50 % de la pension |
+| [Réparation de l'accident du travail, secteur privé](#r-ar-at-art35) | tout travailleur ou assimilé | accident par le fait ou à l'occasion du travail, accident de trajet, maladie professionnelle | soins ; deux tiers du salaire quotidien ; rente | incapacité temporaire : toute sa durée, après trois jours de carence | cotisation propre au régime |
+| [Réparation de l'accident du travail, secteur public](#r-ar-atpub-art5) | agent affilié à la CNRPS, hors militaires et forces de sécurité intérieure | les mêmes | salaire maintenu ; soins ; indemnité compensatrice d'incapacité permanente | — | l'employeur |
+| [Protection des travailleurs ayant cessé leur travail](#r-ar-ce-art2) | salarié licencié pour raisons économiques ou technologiques, ou après la fermeture inopinée et définitive de l'entreprise | pour les indemnités : cessation de paiement de l'entreprise, et motif établi par un jugement passé en force de chose jugée ; pour les droits maintenus : motif constaté par l'inspection du travail | indemnités de licenciement et droits légaux dus ; soins ; allocations familiales et majoration pour salaire unique au taux plafond | quatre trimestres pour les soins et les prestations familiales | 0,4 % des salaires, pris sur le taux global |
+| [Soins du régime de base d'assurance maladie](./_soins.html#r-ar-am-art4) | assuré social et ses ayants droit | affiliation et déclaration à un régime entré dans la loi | prise en charge des soins | — | 6,75 % du salaire ou du revenu ; 4 % de la pension |
+
+: Les prestations en 2026 : bénéficiaire, condition, montant, durée, financement {#tbl-ar-etat-2026}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré, quand les indemnités de maladie, de couches et de décès et
+la réparation des accidents du travail seront portées en amont (docs/notes/backlog-modele.md). -->
+
+Chaque ligne renvoie à l'article qui fixe la condition, le taux et la durée. Les cotisations de la colonne « Financement » sont au volume « Les cotisations sociales » : la [part du taux global affectée aux assurances sociales](../cotisations_sociales/_maladie.html#tbl-assurances-sociales), la [cotisation des accidents du travail](../cotisations_sociales/_accidents_travail.html#sec-cot-at). Deux points ne sont fixés par aucun texte identifié : la manière dont les durées des congés de 2024 s'articulent avec l'année d'immatriculation exigée pour l'indemnité de couches (@sec-ar-conges-2024), et les conditions et la prestation du régime d'assurance qu'annonce la loi de finances pour 2025 (@sec-ar-cessation-2025). Les indemnités de maladie, de couches et de décès sont celles de la loi de 1960 telle que la loi du 12 février 1981 l'a réécrite ; aucun texte postérieur qui les modifie, ou qui modifie l'indemnité journalière des deux tiers de la loi de 1994 ou le capital-décès du décret de 1993, n'est identifié ici.
+
+<!-- RECHERCHE r-ar-etat-2026-modificatifs : texte postérieur modifiant les art. 71 à 90 de la loi n° 60-30, l'art. 35 de la loi n° 94-28 ou le décret n° 93-308 (voir docs/recherches.yml) -->
+
+<!-- TODO (documentaliste) : restes du ticket de l'architecte (note prestations-sociales-lectures-2026-10-10.md, § 5) —
+D12 : fait le 1er novembre 2026 (lois de finances de 2007 à 2026 lues en texte intégral : aucun article ne touche les
+art. 52, 54 et 61 de la loi n° 60-30, la majoration pour salaire unique ni la contribution de crèche ; voir docs/recherches.yml,
+fiche r-pf-art61-apres-1988) ; D13 : révisions du plafond annuel des soins ambulatoires lues pour 2010, mai 2021 et 2024 ;
+l'arrêté du 8 février 2021 (JORT n° 14, absent du corpus) reste non lu ; l'arrêté conjoint du 25 juin 2007 sur les
+affections lourdes ou chroniques est lu (JORT n° 51 de 2007, pp. 2228-2229 ; voir _soins.qmd, #r-soins-affections). -->
+
+## Les indemnités de maladie et de maternité {#sec-ar-maladie-maternite}
+
+Le salarié du secteur privé que la maladie empêche de travailler, et la salariée en congé de maternité, reçoivent de la caisse une [indemnité journalière](#g-indemnite-journaliere) égale aux deux tiers de leur [salaire journalier moyen](#g-salaire-journalier-moyen) depuis le [15 février 1981]{.insecable} (la moitié de 1961 à 1981). L'agent public, lui, garde son traitement pendant les congés de maternité et de paternité. Les montants versés par la caisse de 1990 à 2004 sont à la @sec-ar-longue-periode.
+
+### L'indemnité de maladie et l'indemnité de couches du secteur privé {#sec-ar-indemnites-1960}
+
+Les deux indemnités sont des prestations des assurances sociales de 1960 (@sec-ar-mise-en-place). Leur droit s'ouvre après un [stage](#g-stage-cotisation) — une durée d'immatriculation et un nombre de jours de travail —, et leur taux est le même (@tbl-ar-indemnites).
+
+| Indemnité | Immatriculation<br>(durée minimale) | Travail exigé<br>(jours) | Période de référence du travail | Période indemnisée | Taux<br>(% du salaire journalier moyen) |
+|---|---|---|---|---|---|
+| [de maladie](#r-ar-mm-art71) | six mois | 90 | les deux trimestres civils précédant l'incapacité | du 21^e^ au 180^e^ jour d'incapacité | 50 de 1961 à 1981 ; deux tiers depuis le [15 février 1981]{.insecable} |
+| [de couches](#r-ar-mm-art78) | un an, à la date de l'accouchement | 150 | les quatre trimestres civils précédant celui de l'accouchement | la période légale de couches | 50 de 1961 à 1981 ; deux tiers depuis le [15 février 1981]{.insecable} |
+
+: Indemnités de maladie et de couches du régime des salariés non agricoles : conditions d'ouverture, durée et taux, depuis le 1^er^ avril 1961 {#tbl-ar-indemnites}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+
+- **La [carence](#g-carence).** L'indemnité de maladie n'est due qu'à partir du vingt-et-unième jour d'incapacité ; le délai est ramené à trois jours pour les maladies de longue durée inscrites sur une liste fixée par arrêté. Aucun stage n'est exigé quand l'incapacité vient d'une blessure ou d'un accident, si la victime était assujettie à la date du fait.
+- **Le plafond de durée.** Trois cents jours indemnisés au plus sur vingt-quatre mois consécutifs.
+- **Les autres conditions de la maladie.** L'incapacité est constatée par le contrôle technique ; la maladie n'est pas provoquée intentionnellement.
+- **Les soins.** Depuis le [[1^er^ mai 1997]{.insecable}](#r-ar-mm-soins-1997), ils sont ouverts aux enfants mineurs à charge non assurés, au-delà de vingt ans pour les enfants infirmes ou atteints d'une maladie incurable, et à la fille tant que l'obligation alimentaire n'incombe pas à son époux.
+
+L'indemnité journalière est le produit du taux par le salaire journalier moyen. Celui-ci est le quatre-vingt-dixième des salaires du trimestre de référence, retenus dans la limite d'un plafond. Le taux est de 50 % de 1961 au 14 février 1981, puis des deux tiers ; le trimestre de référence et le plafond changent en 1998 (@tbl-ar-assiette).
+
+| Depuis | Trimestre de référence | Plafond des salaires du trimestre |
+|---|---|---|
+| [[1^er^ avril 1961]{.insecable}](#r-ar-mm-art88) | celui de l'incapacité ou du décès ; pour les couches, celui qui précède le congé | celui de la réparation des accidents du travail, dans la loi de 1957 |
+| [[1^er^ mai 1998]{.insecable}](#r-ar-mm-art88-1998) | celui des quatre trimestres précédents où les salaires sont les plus élevés | deux fois le salaire minimum du régime de quarante-huit heures, pour 600 heures ; révisable par décret |
+
+: Assiette de l'indemnité journalière de maladie, de couches et de décès : trimestre de référence et plafond, 1961 et 1998 {#tbl-ar-assiette}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+
+:::: {.chronologie-repliable titre="Indemnités de maladie et de couches du secteur privé : conditions, carence, non-cumul, paiement, assiette et soins, article par article, 1960-1998"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-mm-art68}Contenu des assurances sociales | loi n° 60-30 [@loi60-30, art. 68] | indemnités en espèces en cas de maladie, de maternité ou de décès, servies par la caisse ; soins dans les établissements publics de santé |
+| []{#r-ar-mm-art69}Bénéficiaires | loi n° 60-30 [@loi60-30, art. 69] | les travailleurs salariés visés à l'article 34 et leur famille, « sous réserve de résider en Tunisie » |
+| []{#r-ar-mm-art71}Indemnité de maladie : conditions | loi n° 60-30 [@loi60-30, art. 71] | quatre conditions cumulatives : incapacité dûment constatée par le contrôle technique ; immatriculation depuis au moins six mois ; au moins 90 jours de travail pendant les deux trimestres civils précédant celui du début de l'incapacité ; maladie, blessure ou accident non provoqués intentionnellement |
+| []{#r-ar-mm-art72}Indemnité de maladie : durée, carence, non-cumul | loi n° 60-30 [@loi60-30, art. 72] | due pour chaque jour, ouvrable ou non, du 21^e^ au 180^e^ jour d'incapacité, sans dépasser 300 jours sur 24 mois consécutifs ; carence ramenée à 3 jours pour les maladies de longue durée dont la liste est fixée par arrêté ; pas de cumul avec l'indemnité d'accident du travail ni avec le maintien d'une rémunération légale, conventionnelle ou réglementaire, sauf la différence, que sert la caisse ; aucun stage en cas de blessure ou d'accident, si la victime était assujettie à la date du fait |
+| []{#r-ar-mm-art76}Feuille de maladie | loi n° 60-30 [@loi60-30, art. 76, p. 1609] | l'employeur délivre au travailleur, à sa demande, une feuille de maladie qui porte les indications nécessaires à la caisse pour liquider l'indemnité journalière |
+| []{#r-ar-mm-liste-1963}Maladies de longue durée : liste, [19 mai 1963]{.insecable} | arrêté du 15 mai 1963 [@arrete-1963-05-15-longue-duree, art. unique, p. 695] | liste de l'article 72, alinéa 2 : tuberculose, maladie mentale, affection cancéreuse, poliomyélite |
+| []{#r-ar-mm-art77}Indemnité de maladie : taux et paiement, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 77] | 50 % du salaire journalier moyen ; due à terme échu, payable deux fois par mois |
+| []{#r-ar-mm-art78}Indemnité de couches : conditions | loi n° 60-30 [@loi60-30, art. 78] | la femme salariée qui suspend son travail à raison de sa grossesse ou de son accouchement ; immatriculée depuis au moins un an à la date de l'accouchement ; au moins 150 jours de travail pendant les quatre trimestres civils précédant celui de l'accouchement |
+| []{#r-ar-mm-art79}Indemnité de couches : durée, taux et paiement, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 79 et 82] | durée : la période légale de couches, telle que la détermine un décret du 6 avril 1950 (article 79) ; 50 % du salaire journalier moyen, à terme échu, payable mensuellement (article 82) |
+| []{#r-ar-mm-art88}Assiette, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 88-90] | salaires du trimestre au cours duquel s'est produit l'incapacité ou le décès, ou du trimestre précédant le début du congé de couches, plafonnés dans les mêmes conditions que l'article 27 de la loi n° 57-73 (article 88) ; le salaire journalier moyen en est le quatre-vingt-dixième (article 89) ; une indemnité perçue pendant le trimestre de référence s'ajoute au total des salaires (article 90) |
+| []{#r-ar-mm-art91}Soins : bénéficiaires, conditions et service, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 91-95, p. 1609-1610] | consultations externes et hospitalisation gratuites dans les formations du secrétariat d'État à la Santé publique et aux Affaires sociales pour le travailleur assujetti, non pris en charge par la réparation des accidents du travail, son conjoint et ses enfants mineurs à charge non assurés (article 91) ; consultations selon une convention, hospitalisation complète (article 92) ; conditions : immatriculation depuis au moins six mois, 90 jours de travail pendant les deux trimestres civils précédant l'hospitalisation, carnet de soins familial délivré par la caisse (article 93) ; hospitalisation autorisée au préalable par le médecin contrôleur, sauf urgence, avec avis à la caisse sous 48 heures, recours de trois jours au médecin contrôleur chef (article 94) ; convention avec le secrétariat d'État, à forfait annuel, approuvée par décret (article 95) |
+| []{#r-ar-mm-art77-1981}Indemnité de maladie : taux, [15 février 1981]{.insecable} | loi n° 81-5 du 12 février 1981, publiée au *Journal officiel* n° 9 du 13 février 1981 [@loi81-5, art. 1, art. 77 nouveau, p. 263] | deux tiers du salaire journalier moyen ; les prolongations de la longue maladie admises par la commission médicale au-delà de 180 jours sont indemnisées aux deux tiers pendant les trois premières années, puis à 50 % ; payable deux fois par mois, à terme échu ; la loi n'énonce pas de date d'effet : exécutoire un jour franc après la publication |
+| []{#r-ar-mm-art82-1981}Indemnité de couches : taux, [15 février 1981]{.insecable} | loi n° 81-5 [@loi81-5, art. 1, art. 82 nouveau, p. 263] | deux tiers du salaire journalier moyen, à terme échu, payable mensuellement |
+| []{#r-ar-mm-art93-1981}Carnet de soins, [15 février 1981]{.insecable} | loi n° 81-5 [@loi81-5, art. 1, art. 93, alinéa 4 nouveau, p. 264-265] | le carnet cesse d'être valable si l'assuré ne justifie d'aucune activité salariée assujettie ni d'aucune déclaration de salaires pendant huit trimestres consécutifs, hors assimilation à une période de travail, maladie de longue durée reconnue par la caisse ou incapacité permanente d'au moins 40 % résultant d'un accident du travail ou d'une maladie professionnelle |
+| []{#r-ar-mm-art91-1981}Soins : ascendants, [15 février 1981]{.insecable} | loi n° 81-5 [@loi81-5, art. 2, art. 91 4° nouveau, p. 265] | les ascendants à charge du travailleur, sans autre couverture de soins, ouvrent droit aux soins ; est à charge l'ascendant âgé de 60 ans au moins à qui le travailleur assure de façon effective et permanente le logement, la nourriture et l'habillement ; l'âge n'est pas exigé des veuves ni des ascendants infirmes |
+| []{#r-ar-mm-soins-1997}Soins : enfants à charge, [1^er^ mai 1997]{.insecable} | loi n° 97-58 [@loi97-58] | article 91, alinéa 3 nouveau : les soins sont ouverts aux enfants mineurs à charge non assurés, au-delà de vingt ans pour les enfants infirmes ou atteints d'une maladie incurable, et à la fille tant que l'obligation alimentaire n'incombe pas à son époux |
+| []{#r-ar-mm-art88-1998}Assiette, [1^er^ mai 1998]{.insecable} | loi n° 98-91 [@loi98-91] | article 88 nouveau : le salaire journalier moyen est déterminé sur le trimestre, choisi parmi les quatre qui précèdent l'incapacité, la maternité ou le décès, au cours duquel l'assuré a perçu les salaires les plus élevés ; ces salaires ne sont retenus que dans la limite de deux fois le salaire minimum du régime de quarante-huit heures rapporté à une durée d'occupation de 600 heures ; le plafond est révisable par décret |
+
+: Indemnités de maladie et de couches : les articles de la loi de 1960 et leurs modifications {#tbl-ar-indemnites-textes}
+
+::::
+
+<!-- TODO (documentaliste) : le décret du 6 avril 1950 (18 djoumada II 1369) qui détermine la « période légale de
+couches » de l'article 79 n'a pas de clé de bibliographie et n'est pas lu : le corpus de 1950 ne compte que l'édition arabe
+du *Journal officiel tunisien*, sans couche texte (OCR arabe des fascicules d'avril 1950 à lancer). Vérifier aussi, dans
+l'édition arabe de 1960, le diviseur de l'article 89 (« quatre-vingt-dixième » dans la traduction française). -->
+
+### Les congés de maternité et de paternité depuis 2024 {#sec-ar-conges-2024}
+
+Depuis la loi du 12 août 2024, les mêmes congés valent pour les agents publics affiliés à la CNRPS et pour les salariés et non-salariés du secteur privé affiliés et déclarés à la CNSS (@sec-ar-reforme-2024). Ce qui diffère d'un secteur à l'autre est la rémunération du congé (@tbl-ar-conges-2024).
+
+| Congé | Durée | Cas particuliers | Agents publics | Secteur privé |
+|---|---|---|---|---|
+| [Prénatal](#r-ar-conges-art3) | 15 jours au plus, au cours du dernier mois | — | plein traitement | indemnité |
+| [Postnatal](#r-ar-conges-art3) | 3 mois | 4 mois en cas de naissances multiples, de handicap, de prématurité ou de malformations ; 1 mois si l'enfant est mort-né | plein traitement | indemnité |
+| [De paternité](#r-ar-conges-art3) | 7 jours, à prendre dans les 30 jours | 10 jours dans les mêmes cas ; 3 jours si l'enfant est mort-né | plein traitement | plein traitement |
+| [D'accouchement](#r-ar-conges-art3), sur demande | de 1 à 4 mois | — | demi-traitement | indemnité |
+
+: Congés de maternité et de paternité de la loi du 12 août 2024 : durées et rémunération, par secteur {#tbl-ar-conges-2024}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+
+- **L'indemnité du secteur privé.** La loi ne fixe aucun taux : l'indemnité est calculée « conformément à la législation en vigueur », c'est-à-dire, depuis le [15 février 1981]{.insecable}, aux deux tiers du salaire journalier moyen (@tbl-ar-indemnites).
+- **Pendant le congé.** L'agent est réputé en activité et garde ses droits à l'avancement, à la promotion et à la retraite.
+- **L'allaitement.** Un repos quotidien et un congé d'allaitement de neuf mois s'ajoutent aux congés ; la loi ne dit pas de rémunération pour eux.
+
+La loi de 2024 allonge les durées sans toucher aux conditions d'ouverture de l'indemnité de couches — un an d'immatriculation, 150 jours de travail. Aucun texte d'application de cette loi n'est identifié ici, et elle n'en annonce pas. La manière dont les nouvelles durées s'articulent avec ce stage n'est donc fixée par aucun texte identifié.
+
+<!-- RECHERCHE r-loi2024-44-application : texte d'application de la loi n° 2024-44 réglant l'articulation des congés avec le stage de l'art. 78 de la loi n° 60-30 (voir docs/recherches.yml) -->
+
+:::: {.chronologie-repliable titre="Congés de maternité, de paternité et d'allaitement de la loi n° 2024-44 : articles, repos et congé d'allaitement, garanties contre le licenciement"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-conges-art1}Champ | loi n° 2024-44 [@loi2024-44, art. 1] | agents de la fonction publique et du secteur public affiliés à la CNRPS ; salariés et non-salariés du secteur privé affiliés et déclarés à la CNSS |
+| []{#r-ar-conges-art3}Congés et allaitement | loi n° 2024-44 [@loi2024-44, art. 3 à 8] | congé prénatal (article 3) ; congé postnatal (article 4) ; congé de paternité (article 5) ; congé d'accouchement, sur demande et après accord (article 6) ; position de l'agent (article 7) ; allaitement (article 8) |
+| []{#r-ar-conges-art8}Repos d'allaitement | loi n° 2024-44 [@loi2024-44, art. 8] | une heure par séance de travail d'au moins quatre heures ; deux fois une heure si le travail s'effectue en deux séances d'au moins sept heures par jour |
+| []{#r-ar-conges-art8-conge}Congé d'allaitement | loi n° 2024-44 [@loi2024-44, art. 8] | neuf mois à compter de la reprise du travail, ou jusqu'à l'échéance d'un an depuis l'accouchement si le congé d'accouchement a été pris |
+| []{#r-ar-conges-art7}Position pendant les congés | loi n° 2024-44 [@loi2024-44, art. 7] | l'agent est réputé en activité et conserve ses droits à l'avancement, à la promotion et à la retraite |
+| []{#r-ar-conges-art9}Indemnités du secteur privé | loi n° 2024-44 [@loi2024-44, art. 9] | calculées « conformément à la législation en vigueur » : aucun taux propre |
+| []{#r-ar-conges-art10}Protection | loi n° 2024-44 [@loi2024-44, art. 10] | le licenciement ou la sanction pour un motif lié à la grossesse, à l'accouchement ou à l'allaitement sont interdits |
+
+: Loi n° 2024-44 : articles {#tbl-ar-conges-textes}
+
+La loi ne comporte aucun article d'entrée en vigueur et ne renvoie à aucun décret d'application.
+
+::::
+
+## Le décès {#sec-ar-deces}
+
+Deux prestations de noms proches et de natures différentes sont versées au décès : dans le secteur privé, depuis le [1^er^ avril 1961]{.insecable}, une [indemnité de décès](#g-indemnite-de-deces), multiple de l'indemnité journalière de maladie, et, depuis le [15 février 1981]{.insecable}, un capital décès pour les ayants droit de l'assuré, servis par la CNSS ; dans le secteur public, un [capital-décès](#g-capital-deces), calculé sur la rémunération annuelle, financé par une cotisation propre et servi par la CNRPS (@tbl-ar-etat-2026). Le décès causé par un accident du travail relève de la réparation de ce risque (@sec-ar-atmp).
+
+### Le secteur privé : l'indemnité de décès {#sec-ar-deces-prive}
+
+L'indemnité de décès est accordée à l'assuré quand meurt son conjoint ou l'un de ses enfants non assurés à sa charge. Quand l'assuré meurt, ses [ayants droit](#g-ayant-droit) reçoivent, depuis le [15 février 1981]{.insecable}, un capital décès (@sec-ar-capital-deces-prive) ; de 1961 à 1981, ils recevaient l'indemnité de décès, à raison de 120 indemnités journalières.
+
+- **Condition d'ouverture.** Depuis le [15 février 1981]{.insecable}, cinquante jours de travail pendant les deux trimestres civils précédant celui du décès, ou quatre-vingts jours pendant les quatre trimestres ; les périodes de maladie ou de couches indemnisées comptent comme du travail. De 1961 à 1981, une immatriculation d'au moins six mois et quatre-vingt-dix jours de travail pendant les deux trimestres civils précédents, ou le bénéfice de l'indemnité de maladie ou de couches au moment du décès.
+- **Accident du travail.** De 1961 à 1981, l'indemnité n'est pas due si le décès est provoqué par un accident du travail ou une maladie professionnelle. Depuis 1981, l'article 85 ne reprend pas cette exclusion et dispense du stage le décès résultant d'un accident ; la réparation de l'accident du travail relève de la loi de 1994 (@sec-ar-atmp-prive).
+- **Montant.** L'indemnité est un multiple de l'indemnité journalière de maladie — 50 % du salaire journalier moyen jusqu'au 14 février 1981, les deux tiers ensuite (@sec-ar-indemnites-1960) ; le multiplicateur dépend de la personne décédée (@tbl-ar-deces-multiplicateurs).
+
+| Personne décédée | Multiplicateur<br>de 1961 à 1981 | Multiplicateur<br>depuis le 15 février 1981 |
+|---|---|---|
+| Le travailleur | 120 | capital décès |
+| Le conjoint, ou un enfant de plus de 16 ans | 60 | 90 |
+| Un enfant de plus de 6 ans et n'ayant pas dépassé 16 ans | 30 | 45 |
+| Un enfant de plus de 2 ans et n'ayant pas dépassé 6 ans | 20 | 30 |
+| Un enfant n'ayant pas dépassé 2 ans | 10 | 10 |
+
+: Indemnité de décès du secteur privé : [multiplicateur de l'indemnité journalière](#r-ar-dp-art86) selon la personne décédée, de 1961 et depuis 1981 {#tbl-ar-deces-multiplicateurs}
+
+### Le secteur privé : le capital décès {#sec-ar-capital-deces-prive}
+
+Le capital décès est versé aux ayants droit de l'assuré décédé qui remplit, au moment du décès, les conditions de l'indemnité de décès ; aucun stage n'est exigé quand le décès résulte d'un accident. Il est égal à une annuité de salaire, calculée sur la moyenne annuelle des salaires soumis à cotisation des trois ou des cinq dernières années, selon la période la plus avantageuse, chaque année étant plafonnée à six fois le SMIG rapporté à 2 400 heures. Il est majoré d'un douzième par période de 12 mois de cotisation, sans excéder 18 mois de salaires, puis de 10 % par enfant à charge, et ne peut être inférieur au SMIG rapporté à 2 400 heures. Pour les ayants droit d'un assuré titulaire d'une pension de vieillesse ou d'invalidité, il est réduit à 50 %, puis à 40 %, 30 %, 20 % et 10 % si le décès survient après 70, 75, 80 et 85 ans ([loi du 12 février 1981](#r-ar-dp-art85-1981), art. 85 à 87 bis). Le conjoint non divorcé en reçoit un tiers et les enfants mineurs à charge non assurés, ainsi que les enfants infirmes incapables de travailler, deux tiers ; à défaut d'enfants, le conjoint le reçoit en entier, et à défaut de conjoint, les enfants ; à défaut des uns et des autres, le père et la mère à charge, âgés de 60 ans au moins et sans pension (art. 87 ter).
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+
+:::: {.chronologie-repliable titre="Indemnité de décès et capital décès du secteur privé : conditions, multiplicateurs, délai et ordre de paiement, prescription, article par article"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-dp-art83}Bénéficiaires et conditions, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 83] | accordée à l'assuré, en cas de décès de son conjoint ou de ses enfants non assurés à sa charge ; immatriculation depuis au moins six mois au moment du décès ; au moins 90 jours de travail pendant les deux trimestres civils précédents, ou bénéfice de l'indemnité de maladie ou de couches au moment du décès ; les ayants droit de l'assuré décédé en bénéficient aux mêmes conditions |
+| []{#r-ar-dp-art85}Exclusion, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 85] | non due si le décès est provoqué par un accident du travail ou une maladie professionnelle |
+| []{#r-ar-dp-art86}Montant, rédaction de 1960 | loi n° 60-30 [@loi60-30, art. 86] | l'indemnité journalière de maladie multipliée par 120, 60, 30, 20 ou 10 selon la personne décédée |
+| []{#r-ar-dp-art87}Paiement | loi n° 60-30 [@loi60-30, art. 87] | dans les quinze jours suivant la production des attestations ; ordre de priorité : si le décès frappe le travailleur ou le conjoint non assuré, le conjoint survivant, puis les enfants ; si le décès frappe un enfant, le travailleur, son conjoint, les autres enfants |
+| []{#r-ar-dp-art83-1981}Bénéficiaires et conditions, [15 février 1981]{.insecable} | loi n° 81-5 du 12 février 1981, publiée au *Journal officiel* n° 9 du 13 février 1981 [@loi81-5, art. 1, art. 83, 84 bis, p. 263-264] | indemnité accordée à l'assuré à la mort de son conjoint ou de ses enfants non assurés à sa charge, s'il justifie de 50 jours de travail dans les deux trimestres civils précédents ou de 80 jours dans les quatre ; périodes de maladie ou de couches assimilées à du travail ; ordre de priorité des ayants droit inchangé ; exécutoire un jour franc après la publication |
+| []{#r-ar-dp-art84-1981}Montant, [15 février 1981]{.insecable} | loi n° 81-5 [@loi81-5, art. 1, art. 84, p. 263-264] | l'indemnité journalière de maladie multipliée par 90 (conjoint ou enfant de plus de 16 ans), 45, 30 ou 10 |
+| []{#r-ar-dp-art85-1981}Capital décès, [15 février 1981]{.insecable} | loi n° 81-5 [@loi81-5, art. 1, art. 85 à 87 quater, p. 264] | capital décès des ayants droit de l'assuré : annuité de salaire, majorations, réduction pour les pensionnés, répartition entre conjoint, enfants et ascendants ; indemnité et capital dus sur production de l'acte de décès et payés dans les quinze jours |
+| []{#r-ar-dp-prescription}Prescription | loi n° 95-101 du 27 novembre 1995 [@loi95-101, art. 2] | deuxième alinéa ajouté à l'article 111 de la loi de 1960 : pour l'indemnité dite « capital décès » et pour les pensions de vieillesse, d'invalidité et de survie, le délai de prescription est de cinq ans à partir de la date d'ouverture du droit ; la loi, sans date d'effet énoncée, est exécutoire le 10 décembre 1995 |
+
+: Indemnité de décès du secteur privé : articles {#tbl-ar-deces-prive-textes}
+
+::::
+
+### Le secteur public : le capital-décès {#sec-ar-deces-public}
+
+Le capital-décès est versé aux ayants droit de l'agent public ou du retraité qui décède. Son régime est celui d'[un décret de 1993](#r-ar-dpub-art14), en vigueur depuis le [1^er^ juillet 1993]{.insecable}, qui récrit un dispositif dont la lignée remonte à un arrêté de 1951.
+
+- **Qui est couvert.** Les agents de l'État, des collectivités locales et des établissements publics à caractère administratif ; les membres du gouvernement, les députés et les gouverneurs, pendant l'exercice de leurs fonctions ; les agents des établissements publics à caractère industriel et commercial et des sociétés nationales dont la liste est fixée par décret ; les retraités titulaires d'une pension servie par la CNRPS, à l'exclusion des titulaires d'une pension d'un régime subventionné.
+- **Qui reçoit.** Le conjoint non divorcé, les enfants à charge et, à défaut, les ascendants à charge : un tiers au conjoint et deux tiers aux enfants, par parts égales.
+- **Qui finance.** Une cotisation propre, à la différence de l'indemnité de décès du secteur privé : 1 % de la rémunération soumise à retenue pour pension pour les actifs, 0,50 % du produit brut de la pension pour les retraités.
+- **Combien, pour un agent en activité.** La rémunération annuelle qui sert de base à la liquidation de la pension, majorée d'un douzième par année de service effectif dans la limite de dix-huit mois de salaires, puis de 10 % par enfant à charge ; le capital est doublé si le décès est survenu accidentellement à l'occasion des fonctions ou dans un accident de la circulation.
+- **Combien, pour un retraité.** Une fraction de cette même rémunération, dégressive avec l'âge au décès (@tbl-ar-capital-deces-age), sans pouvoir être inférieure au salaire minimum annuel.
+
+| Âge du retraité au décès | Taux<br>(% de la rémunération annuelle de référence) |
+|---|---|
+| jusqu'à 70 ans | 50 |
+| plus de 70 ans | 40 |
+| plus de 75 ans | 30 |
+| plus de 80 ans | 20 |
+| plus de 85 ans | 10 |
+
+: Capital-décès des retraités du secteur public : [taux selon l'âge au décès](#r-ar-dpub-art6), depuis le 1^er^ juillet 1993 ; plancher : le salaire minimum annuel {#tbl-ar-capital-deces-age}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré (les grandeurs existent en amont ; il manque la fonction du
+générateur — docs/notes/backlog-precis.md). -->
+
+:::: {.chronologie-repliable titre="Capital-décès du secteur public : lignée des textes depuis 1951, champ, ayants droit, montant, taux selon l'âge du retraité et partage, décret n° 93-308"}
+
+Le capital-décès du secteur public descend d'un arrêté de 1951, passe par la loi n° 74-41, qui attribue son service à la Caisse nationale des retraites, et par le décret n° 74-572, et aboutit au décret n° 93-308, qui abroge ce dernier. Comme les indemnités à caractère familial, le dispositif descend d'un texte antérieur à l'indépendance, resté en vigueur jusqu'à sa réécriture des années 1990.
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-dpub-1974}Service par la caisse, 1974 | loi n° 74-41 et décret n° 74-572 du 22 mai 1974 [@loi74-41 ; @decret74-572] | le service du capital-décès est attribué à la Caisse nationale des retraites |
+| []{#r-ar-dpub-art14}Abrogation et effet | décret n° 93-308 [@decret93-308, art. 14-15] | le décret n° 74-572 est abrogé (article 14) ; effet au 1^er^ juillet 1993 (article 15) |
+| []{#r-ar-dpub-art1}Champ | décret n° 93-308 [@decret93-308, art. 1] | quatre catégories : agents de l'État, des collectivités publiques locales et des établissements publics à caractère administratif ; membres du gouvernement, députés et gouverneurs, pendant l'exercice de leurs fonctions ; agents des établissements publics à caractère industriel et commercial et des sociétés nationales dont la liste est fixée par décret ; retraités titulaires d'une pension servie par la CNRPS, à l'exclusion des titulaires d'une pension au titre d'un régime subventionné |
+| []{#r-ar-dpub-art2}Cotisation | décret n° 93-308 [@decret93-308, art. 2] | 1 % de la rémunération globale soumise à retenue pour pension, pour les actifs ; 0,50 % du produit brut de la pension, pour les retraités |
+| []{#r-ar-dpub-art3}Ayants droit | décret n° 93-308 [@decret93-308, art. 3] | le conjoint non divorcé ; les enfants à charge — jusqu'à 16 ans, jusqu'à la majorité pour ceux qui poursuivent des études sans occuper d'emploi rémunéré, sans limite d'âge en cas d'infirmité ou de maladie incurable ; les ascendants à charge âgés d'au moins 55 ans, sans couverture sociale et sans revenu permanent ou avec un revenu non imposable, la condition d'âge tombant en cas d'infirmité |
+| []{#r-ar-dpub-art5}Montant | décret n° 93-308 [@decret93-308, art. 5] | la rémunération annuelle servant de base à la liquidation de la pension, majorée d'un douzième par année de service effectif dans la limite de dix-huit mois de salaires — une période de plus de six mois compte pour un an —, puis de 10 % par enfant à charge ; doublée si le décès est survenu accidentellement à l'occasion de l'exercice des fonctions ou dans un accident de la circulation |
+| []{#r-ar-dpub-art6}Retraités | décret n° 93-308 [@decret93-308, art. 6] | 50 % de la rémunération annuelle ayant servi de base à la liquidation de la pension, majorée selon l'article 5 ; taux réduit à 40 % après 70 ans, 30 % après 75 ans, 20 % après 80 ans, 10 % après 85 ans ; jamais inférieur au salaire minimum annuel |
+| []{#r-ar-dpub-art7}Partage | décret n° 93-308 [@decret93-308, art. 7-9] | un tiers au conjoint non divorcé, deux tiers aux enfants par parts égales ; à défaut d'enfants, la totalité au conjoint ; à défaut de conjoint, la totalité aux enfants ; à défaut des deux, par parts égales au père et à la mère à charge (article 7) ; en cas de pluralité de conjoints non divorcés, leur fraction est partagée par parts égales (article 8) ; le décès de deux conjoints tous deux affiliés ouvre un capital au titre de chacun (article 9) |
+
+: Capital-décès du secteur public : articles {#tbl-ar-capital-deces-textes}
+
+::::
+
+<!-- TODO (documentaliste) : l'arrêté du 17 juillet 1951 et ses modificatifs (1956, 1963, 1964), le décret n° 73-90 du
+8 mars 1973 et le décret n° 85-1025 (liste des établissements) ne sont connus que par renvoi ; les articles 4
+(positions ouvrant droit), 10 (exclusion) et 11 (subrogation) du décret n° 93-308, relevés par la note
+prestations-contributif.md, § 4.2, ne sont pas repris ici. -->
+
+## Les accidents du travail et les maladies professionnelles {#sec-ar-atmp}
+
+La cotisation qui finance ce risque, son assiette et sa modulation sont au volume [« Les cotisations sociales »](../cotisations_sociales/_accidents_travail.html#sec-cot-at), qui donne aussi le [nombre d'accidents et de maladies déclarés de 2012 à 2022](../cotisations_sociales/_accidents_travail.html#fig-atmp-declares) ; les comptes du régime de 1995 à 2004 sont au volume [« Les caisses de sécurité sociale »](../caisses/_comptes_longue_periode.html#fig-cnss-atmp-pst).
+
+La victime d'un [accident du travail](#g-accident-du-travail) ou d'une maladie professionnelle reçoit des soins, une indemnité journalière tant qu'elle ne peut pas travailler, et une rente si elle garde une incapacité ; ses proches reçoivent une rente si elle décède. Dans le secteur privé, la caisse verse ces prestations depuis le [1^er^ janvier 1995]{.insecable} ; dans le secteur public, depuis le [1^er^ janvier 1996]{.insecable}, l'employeur maintient le salaire et la caisse paie l'incapacité permanente (@sec-ar-reforme-1995).
+
+### Le secteur privé {#sec-ar-atmp-prive}
+
+Le régime couvre « tous les travailleurs ou assimilés employés par des personnes physiques ou morales sous quelque forme que ce soit et quelle que soit la nature de l'activité, le statut du travailleur ou son mode de rémunération ».
+
+- **Qui est nommément ajouté.** Les stagiaires, les apprentis, les élèves des établissements d'enseignement technique ou professionnel, les détenus au titre des travaux pénitentiaires, les travailleurs des chantiers de développement et les gens de maison.
+- **Qui est exclu.** Les agents publics couverts par un régime particulier ; les entreprises familiales qui n'emploient que leurs propriétaires et des membres de leur famille, sauf option.
+- **Contre quoi.** L'accident survenu par le fait ou à l'occasion du travail, quels qu'en soient la cause et le lieu ; l'accident de trajet, si le parcours n'a pas été interrompu ou détourné pour un motif personnel ; la maladie professionnelle, imputable par présomption à l'activité, la liste des maladies et des travaux qui peuvent en être à l'origine étant fixée par arrêté.
+- **Qui gère.** La CNSS à l'origine ; la loi sur l'assurance maladie confie la gestion à la CNAM, sans que la loi de 1994 soit modifiée (@sec-ar-reforme-2007).
+
+Les prestations vont des soins à la rente (@tbl-ar-atmp-prestations).
+
+| Prestation | Montant | Durée ou condition |
+|---|---|---|
+| [Soins](#r-ar-at-art33) | pris en charge | dès que la caisse est informée |
+| [Indemnité journalière d'incapacité temporaire](#r-ar-at-art35) | deux tiers de la rémunération quotidienne habituelle | toute la durée de l'incapacité, jours ouvrables ou non ; journée de l'accident à la charge de l'employeur ; carence de 3 jours, sauf hospitalisation ou gravité prouvée |
+| [Rente d'incapacité permanente](#r-ar-at-art39) | [rente](#g-rente-accident-travail) égale au salaire annuel multiplié par le taux d'incapacité, ce taux comptant pour moitié jusqu'à 50 % et pour une fois et demie au-delà ; majorée de 25 % du salaire annuel en cas de recours à une tierce personne | à partir de 15 % d'incapacité ; au-dessus de 5 % et en dessous de 15 %, un capital de trois annuités de rente ; rien jusqu'à 5 % |
+| [Frais funéraires](#r-ar-at-art44) | un mois de salaire | jamais moins que le salaire minimum de 200 heures |
+| [Rente du conjoint survivant](#r-ar-at-art49) | 50 % du salaire annuel du défunt ; 40 % s'il y a des enfants rentiers | — |
+| [Rentes d'orphelins](#r-ar-at-art48) | 20 % du salaire annuel du défunt pour un orphelin, 30 % pour deux, 40 % au-delà ; de 50 à 80 % pour les orphelins de père et de mère | jusqu'à 16 ans ; 21 ans en études secondaires, techniques ou professionnelles ; 25 ans en études supérieures ; sans limite d'âge en cas d'affection incurable ou d'infirmité |
+| [Ensemble des rentes d'ayants droit](#r-ar-at-art50) | au plus 80 % du salaire du défunt | réduction proportionnelle au-delà |
+
+: Réparation des accidents du travail et des maladies professionnelles du secteur privé : prestations, depuis le 1^er^ janvier 1995 {#tbl-ar-atmp-prestations}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
+
+L'indemnité journalière se calcule sur le trimestre le plus favorable parmi les quatre qui précèdent l'accident, toutes indemnités comprises hors remboursements de frais. Le salaire annuel qui sert au calcul des rentes est borné : il n'est retenu que jusqu'à six fois le salaire minimum annuel, et ne peut lui être inférieur.
+
+<!-- TODO (documentaliste) : loi n° 94-28, art. 39 à 43 et 48 à 53 relus à l'image le 1er novembre 2026 (JORT n° 15 du
+22 février 1994, p. 311-313) : taux et bornes conformes à la couche texte. Reste à relire l'édition arabe. -->
+
+Les rentes en cours de paiement suivent le salaire minimum. [Le décret gouvernemental du 26 novembre 2019](#r-ar-at-rev2019) les augmente automatiquement à chaque hausse du salaire minimum interprofessionnel garanti du régime de 48 heures et du salaire minimum agricole garanti : le montant de la rente est multiplié par le taux de hausse du salaire minimum. La CNAM en supporte le coût. L'ajustement court depuis le [1^er^ mai 2018]{.insecable}.
+
+<!-- TODO (documentaliste) : décret gouvernemental n° 2019-1130 lu sur la couche texte des éditions française et arabe (JORT n° 99 du 10 décembre 2019, pp. 4303-4304 en français, 4532-4533 en arabe), non relu à l'image. Les taux de hausse appliqués depuis le 1er mai 2018 et les arrêtés qui les constatent ne sont pas cherchés. -->
+
+:::: {.chronologie-repliable titre="Accidents du travail et maladies professionnelles du secteur privé : définitions, champ, prestations, exclusivité et dispositions transitoires, article par article, loi n° 94-28"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-at-art107}Abrogation et effet | loi n° 94-28 [@loi94-28, art. 107] ; loi n° 57-73 [@loi57-73] | la loi n° 57-73 du 11 décembre 1957 est abrogée à compter du 1^er^ janvier 1995 |
+| []{#r-ar-at-art3}Définitions | loi n° 94-28 [@loi94-28, art. 3] | accident survenu par le fait ou à l'occasion du travail, quels qu'en soient la cause et le lieu ; accident de trajet entre le lieu de travail et le lieu de résidence, pourvu que le parcours n'ait pas été interrompu ou détourné pour un motif personnel ; maladie professionnelle : toute manifestation morbide, infection microbienne ou affection imputable par présomption à l'activité, la liste des maladies et des travaux susceptibles d'en être à l'origine étant fixée par arrêté conjoint des ministres de la santé publique et des affaires sociales, révisé au moins tous les trois ans |
+| []{#r-ar-at-art4}Champ | loi n° 94-28 [@loi94-28, art. 4] | tous les travailleurs ou assimilés ; nommément : stagiaires, apprentis, élèves des établissements d'enseignement technique ou professionnel, détenus pour les travaux pénitentiaires, travailleurs des chantiers nationaux ou régionaux de développement, gens de maison ; personnes envoyées en mission ou en stage à l'étranger. Exclus : agents de l'État, des collectivités locales et des établissements publics couverts par un régime particulier ; entreprises familiales n'employant que leurs propriétaires et des membres de leur famille, sauf option |
+| []{#r-ar-at-art5}Exclusivité | loi n° 94-28 [@loi94-28, art. 5] | le régime est exclusif de toute autre action contre l'employeur, sauf faute pénale ; il ne fait obstacle ni à des indemnités statutaires ou conventionnelles plus élevées, ni à une réparation complémentaire contre le tiers responsable |
+| []{#r-ar-at-art33}Soins | loi n° 94-28 [@loi94-28, art. 33-34] | servis dès l'information de la caisse |
+| []{#r-ar-at-art35}Incapacité temporaire | loi n° 94-28 [@loi94-28, art. 35] | indemnité journalière des deux tiers de la rémunération quotidienne habituelle, quelle que soit la durée, sans distinction de jours ouvrables, de repos ou fériés ; journée de l'accident intégralement à la charge de l'employeur ; carence de 3 jours, sauf hospitalisation ou caractère sérieux prouvé ; assiette : le trimestre, parmi les quatre précédant l'accident, où les salaires ont été les plus élevés, toutes indemnités comprises hors remboursements de frais |
+| []{#r-ar-at-art39}Incapacité permanente | loi n° 94-28 [@loi94-28, art. 42-43] | « Il n'est dû aucune indemnité en espèces pour l'incapacité permanente de travail dont le taux est égal ou inférieur à 5 % » (article 42) ; au-dessus de 5 % et en dessous de 15 %, un capital égal à trois fois la rente annuelle ; à partir de 15 %, une rente égale à la rémunération annuelle multipliée par le taux d'incapacité, réduit de moitié pour sa partie qui ne dépasse pas 50 % et augmenté de moitié pour celle qui excède 50 % (article 42) ; en cas d'incapacité totale obligeant à l'assistance d'une tierce personne, rente majorée de 25 % de la rémunération annuelle (article 43) |
+| []{#r-ar-at-art44}Frais funéraires | loi n° 94-28 [@loi94-28, art. 44] | un mois de salaire, jamais inférieur au salaire minimum correspondant à 200 heures |
+| []{#r-ar-at-art48}Rentes d'orphelins | loi n° 94-28 [@loi94-28, art. 48] | jusqu'à 16 ans sans condition ; 21 ans en études secondaires, techniques ou professionnelles ; 25 ans en études supérieures ; la fille tant qu'elle ne dispose pas de ressources et n'est pas à la charge de son mari ; sans limite d'âge en cas d'affection incurable ou d'infirmité |
+| []{#r-ar-at-art49}Rentes du conjoint survivant et des orphelins | loi n° 94-28 [@loi94-28, art. 49] | conjoint : 50 % du salaire annuel du défunt sans enfants rentiers, 40 % avec enfants, quel que soit leur nombre ; orphelins : 20 % pour un seul, 30 % pour deux, 40 % pour plus de deux ; orphelins de père et de mère : 50 %, 60 %, 70 % et 80 % pour un, deux, trois, quatre orphelins et plus |
+| []{#r-ar-at-art50}Plafond des rentes d'ayants droit, ascendants | loi n° 94-28 [@loi94-28, art. 50-51] | le total des rentes ne dépasse pas 80 % du salaire du défunt, avec réduction proportionnelle au-delà (article 50) ; à défaut de conjoint et d'enfants, 20 % du salaire annuel par ascendant ou descendant à charge, dans la limite de 50 % (article 51) |
+| []{#r-ar-at-art52}Salaire de référence des rentes | loi n° 94-28 [@loi94-28, art. 52-53] | le trimestre le plus élevé des quatre qui précèdent l'accident, multiplié par quatre, ou la moyenne de l'année précédente, selon ce qui est le plus favorable (article 52) ; salaire annuel retenu dans la limite de six fois le salaire minimum interprofessionnel garanti du régime de 48 heures rapporté à 2 400 heures par an, et jamais inférieur à ce salaire minimum annuel ; dans l'agriculture, les mêmes bornes sur le salaire minimum agricole de 300 jours (article 53) |
+| []{#r-ar-at-rev2019}Revalorisation des rentes en cours | décret gouvernemental n° 2019-1130 du 26 novembre 2019 [@decret-gouv-2019-1130-rentes-atmp, art. 1 à 4] | ajustement des rentes des victimes soumises à la loi n° 94-28 d'après l'évolution des salaires (article 1) : hausse automatique à chaque augmentation du salaire minimum interprofessionnel garanti du régime de 48 heures et du salaire minimum agricole garanti ; montant de la hausse égal au taux de hausse du salaire minimum multiplié par la rente avant la hausse (article 2) ; coût à la charge de la CNAM (article 3) ; ajustement à compter du 1^er^ mai 2018 (article 4) |
+| []{#r-ar-at-art103}Dispositions transitoires | loi n° 94-28 [@loi94-28, art. 103-104] | au 1^er^ janvier 1995, tous les contrats d'assurance couvrant ces risques prennent fin (article 103) ; la caisse se substitue au « Fonds des accidents du travail » et en liquide l'actif et le passif (article 104) |
+| []{#r-ar-at-cnam}Gestion par la CNAM | loi n° 2004-71 [@loi2004-71, art. 8] | la CNAM gère les régimes légaux de réparation des dommages résultant des accidents du travail et des maladies professionnelles dans les secteurs public et privé |
+
+: Loi n° 94-28 : articles {#tbl-ar-atmp-textes}
+
+::::
+
+### Le secteur public {#sec-ar-atmp-public}
+
+Les agents de l'État, des collectivités locales et des établissements publics à caractère administratif affiliés à la CNRPS ont un régime particulier depuis le [1^er^ janvier 1996]{.insecable}. Les militaires et les forces de sécurité intérieure n'en relèvent pas : ils ont leurs régimes de pensions d'invalidité.
+
+- **Pas d'indemnité journalière.** Le traitement est maintenu par l'employeur, qui assure aussi les secours et les soins.
+- **L'incapacité permanente.** La caisse paie des indemnités compensatrices à la victime, ou à ses ayants droit si elle décède.
+- **Qui paie.** L'employeur : il supporte les charges du régime et restitue à la caisse ce qu'elle a déboursé.
+- **Les mêmes risques.** L'accident du travail, l'accident de trajet et la maladie professionnelle sont définis dans les mêmes termes que dans le secteur privé.
+
+La loi de 1995 confie cette gestion à l'employeur et à la CNRPS ; la loi sur l'assurance maladie attribue à la CNAM la gestion des régimes de réparation des secteurs public et privé. Les deux textes sont donnés ici tels qu'ils sont ; la manière dont ils se combinent n'est pas établie.
+
+<!-- TODO (documentaliste) : établir qui, de l'employeur, de la CNRPS et de la CNAM, gère en 2026 la réparation des
+accidents du travail des agents publics (loi n° 95-56, art. 5 ; loi n° 2004-71, art. 8) ; décrets d'application de la
+loi n° 95-56 (n° 95-2487 modifié) non vérifiés. -->
+
+:::: {.chronologie-repliable titre="Accidents du travail du secteur public : champ, partage entre l'employeur et la caisse, date d'effet, loi n° 95-56"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-atpub-art2}Champ | loi n° 95-56 [@loi95-56, art. 2] | agents de l'État, des collectivités locales et des établissements publics à caractère administratif affiliés à la CNRPS, à l'exclusion des militaires et des forces de sécurité intérieure ; extension possible par décret à des agents d'entreprises publiques |
+| []{#r-ar-atpub-art5}Gestion partagée | loi n° 95-56 [@loi95-56, art. 5] | la gestion est confiée à l'employeur pour le maintien du salaire et la prestation des secours et des soins, à la caisse pour le paiement des indemnités compensatrices pour incapacité permanente ; les charges sont supportées par l'employeur, qui restitue à la caisse les indemnités qu'elle a déboursées |
+| []{#r-ar-atpub-art58}Effet | loi n° 95-56 [@loi95-56, art. 58] | 1^er^ janvier 1996 |
+
+: Loi n° 95-56 : articles {#tbl-ar-atmp-public-textes}
+
+::::
+
+### Les travailleuses agricoles, depuis 2024 {#sec-ar-atmp-agricoles}
+
+[Un décret-loi du 22 octobre 2024](#r-ar-at-agricoles) ouvre la couverture des risques professionnels à la travailleuse agricole, salariée ou non salariée, et en confie la gestion à la CNAM.
+
+- **Ce qui est servi.** Des soins et un appareillage ; une indemnité journalière en cas d'incapacité temporaire ; une [rente en cas d'incapacité permanente](#g-rente-accident-travail) ; au décès, une indemnité d'un mois de salaire et une rente.
+- **Qui paie.** L'État prend en charge les cotisations correspondantes pendant les trois premières années d'activité.
+
+:::: {.chronologie-repliable titre="Risques professionnels des travailleuses agricoles : articles du décret-loi n° 2024-4"}
+
+| Objet | Texte et article | Ce que dit le texte |
+|---|---|---|
+| []{#r-ar-at-agricoles}Couverture, gestion, prestations, cotisations | décret-loi n° 2024-4 du 22 octobre 2024 [@decret-loi2024-4, art. 38-48] | couverture des risques professionnels de la travailleuse agricole salariée ou non salariée ; gestion par la CNAM ; soins, appareillage, indemnité journalière, rente d'incapacité permanente, indemnité de décès d'un mois de salaire et rente de décès ; cotisations prises en charge par l'État pendant les trois premières années d'activité |
+
+: Décret-loi n° 2024-4 : articles sur les risques professionnels {#tbl-ar-atmp-agricoles-textes}
+
+::::
+
+## La protection sociale des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques {#sec-perte-emploi}
+
+Les programmes d'emploi destinés aux travailleurs licenciés sont au volume [« Le marché du travail »](../marche_travail/_politiques_emploi.html#sec-mt-pe-renvoi) ; la cotisation de 0,4 % et celle du fonds de 2025, au volume [« Les cotisations sociales »](../cotisations_sociales/_autres_branches.html#sec-cot-emploi).
+
+Le salarié qui perd son emploi pour des raisons économiques ou technologiques, ou parce que son entreprise ferme de façon inopinée et définitive, a deux garanties : la caisse lui paie les indemnités de licenciement que son entreprise, en cessation de paiement, ne lui verse pas, et il garde quatre trimestres ses soins, ses allocations familiales et sa majoration pour salaire unique. Ces règles viennent d'une loi du 18 novembre 1996, exécutoire le [1^er^ décembre 1996]{.insecable}, dont quatre articles sont remplacés le [7 mars 2002]{.insecable}. Cette [protection sociale des travailleurs](#g-indemnite-perte-emploi) ne comprend pas de revenu de remplacement. Depuis le [1^er^ janvier 2025]{.insecable}, un fonds créé par la loi de finances est destiné à financer un régime d'assurance, qui n'a encore ni conditions ni prestation.
+
+### La loi de 1996, dans sa rédaction de 2002 : des créances garanties, des droits maintenus {#sec-ar-cessation-1996}
+
+Trois mesures, gérées par la CNSS, forment cette protection : la prise en charge des indemnités de licenciement impayées, le maintien des soins et des prestations familiales, et des interventions sociales. Les deux premières sont, depuis le [7 mars 2002]{.insecable}, dans la rédaction d'[une loi du 27 février 2002](#r-ar-ce-2002), qui en étend le champ et en récrit les conditions (@tbl-ar-cessation-etats).
+
+| Règle | Du [1^er^ décembre 1996]{.insecable} au [6 mars 2002]{.insecable} | Depuis le [7 mars 2002]{.insecable} |
+|---|---|---|
+| [Cas couverts](#r-ar-ce-art2) | licenciement pour raisons économiques ou technologiques | le même, et la fermeture inopinée et définitive de l'entreprise sans respect des procédures du code du travail, hors lock-out |
+| [Indemnités et droits légaux](#r-ar-ce-art2) | la caisse « est habilitée à prendre en charge » ceux que l'entreprise en cessation de paiement ne verse pas | la caisse les prend en charge, à la même condition |
+| [Preuve du motif : indemnités](#r-ar-ce-art2) | aucune exigence dans la loi | un jugement passé en force de chose jugée |
+| [Preuve du motif : droits maintenus](#r-ar-ce-art7) | constat de l'inspection du travail, de la commission de contrôle des licenciements ou des tribunaux | constat de l'inspection du travail |
+| [Droits maintenus quatre trimestres](#r-ar-ce-art7) | allocations familiales et majoration pour salaire unique, au taux plafond ; les quatre trimestres comptent comme des périodes d'activité pour le droit aux soins | soins, allocations familiales et majoration pour salaire unique, au taux plafond |
+
+: Protection sociale des travailleurs ayant cessé leur travail : rédaction de 1996 et rédaction en vigueur depuis le 7 mars 2002 {#tbl-ar-cessation-etats tbl-colwidths="[24,38,38]"}
+
+- **Les indemnités de licenciement.** La CNSS prend en charge les indemnités de licenciement et les droits légaux du travailleur qui ne peut les recouvrer parce que son entreprise est en cessation de paiement ; le motif du licenciement doit être établi par un jugement passé en force de chose jugée. [Un décret](#r-ar-ce-d1926) borne l'intervention de la caisse à trois cas — la faillite, la fermeture définitive sans actif suffisant, la liquidation judiciaire ou administrative — et aux salaires et accessoires impayés, aux congés payés, au préavis et à la gratification de fin de service. La caisse est subrogée dans les droits du travailleur et recouvre ce qu'elle a payé ; l'opposition de l'entreprise aux états de liquidation en suspend l'exécution. Le financement vient des montants recouvrés et de 0,4 % des salaires, pris sur le taux global de cotisation de la loi de 1960 — donc sans prélèvement additionnel.
+- **Les soins et les prestations familiales.** Pour les salariés du régime de 1960, les soins, les allocations familiales et la majoration pour salaire unique sont maintenus au titre des quatre trimestres qui suivent celui de la cessation d'activité, au taux plafond. Le motif est constaté par l'inspection du travail, et le travailleur ne doit pas avoir exercé pendant ces trimestres une activité qui ouvre droit aux mêmes prestations.
+- **Les interventions sociales.** Une enveloppe annuelle prélevée sur les réserves de la caisse finance des interventions et actions sociales au profit des travailleurs. [Un décret](#r-ar-ce-d1925) en tire une aide au travailleur qui a perdu son emploi, sous condition de trois années d'ancienneté dans l'entreprise : elle est plafonnée à trois mensualités de salaire en 1997, à six en 2002, à douze en 2006, le salaire n'étant retenu que jusqu'au salaire minimum.
+
+De 1997 à 2004, la caisse verse à ce titre entre 0,1 et 3,7 MD par an, pour 11,4 à 18,2 MD de cotisations comptabilisées (@sec-ar-longue-periode).
+
+:::: {.chronologie-repliable titre="Protection sociale des travailleurs ayant cessé leur travail : articles en vigueur depuis le 7 mars 2002, rédaction de 1996, rectificatif de 1997, loi de 2002, décrets d'application et plafond de l'aide en mensualités de salaire, 1996-2006"}
+
+| Objet | Texte et article | Ce que dit le texte |
+|---|---|---|
+| []{#r-ar-ce-art1}Objet, depuis le [7 mars 2002]{.insecable} | loi n° 96-101, article premier nouveau [@loi96-101, art. 1 ; @loi2002-24, art. 2] | la loi détermine les mesures de la protection sociale en faveur des travailleurs ayant cessé leur travail conformément aux principes qu'elle énonce ; la rédaction de 1996 visait les travailleurs « ayant cessé leur travail pour des raisons économiques ou technologiques » |
+| []{#r-ar-ce-art2}Chapitre I : prise en charge des indemnités de licenciement, depuis le [7 mars 2002]{.insecable} | loi n° 96-101, articles 2 nouveau, 3 à 5 et 6 nouveau [@loi96-101, art. 2-6 ; @loi2002-24, art. 1-2 ; @loi96-101-rectificatif] | la CNSS prend en charge les indemnités dues aux travailleurs et leurs droits légaux, s'il est établi qu'ils ne peuvent recouvrer les sommes dues en raison de la cessation de paiement de l'entreprise, en cas de licenciement pour des raisons économiques ou technologiques ou de fermeture définitive et inopinée de l'entreprise sans respect des procédures du code du travail, hors les cas de lock-out de l'article 376 de ce code ; les motifs doivent être établis par un jugement passé en force de chose jugée (article 2 nouveau) ; la caisse est subrogée aux travailleurs et procède au recouvrement à concurrence des sommes payées (article 3) ; privilège des salaires, recouvrement par états de liquidation rendus exécutoires par le ministre des affaires sociales, l'opposition à ces états en suspendant l'exécution (article 4) ; financement par les montants recouvrés et par « une cotisation complémentaire de 0,4 % des salaires à prélever sur le taux global des cotisations de sécurité sociale » (article 5) ; conditions et modalités fixées par décret (article 6 nouveau) |
+| []{#r-ar-ce-art7}Chapitre II : maintien des soins et des prestations familiales, depuis le [7 mars 2002]{.insecable} | loi n° 96-101, article 7 nouveau [@loi96-101, art. 7 ; @loi2002-24, art. 2] | le bénéfice des prestations de soins, des allocations familiales et de la majoration pour salaire unique est maintenu aux travailleurs régis par la loi de 1960 et licenciés pour les raisons de l'article 2, au titre des quatre trimestres suivant celui de la cessation d'activité, au taux plafond ; les motifs du licenciement doivent être constatés par l'inspection du travail ; le travailleur ne doit pas avoir exercé pendant ces périodes une activité assujettie à un régime de sécurité sociale ouvrant droit aux mêmes prestations ou indemnités |
+| []{#r-ar-ce-art9}Chapitre III : interventions sociales | loi n° 96-101 [@loi96-101, art. 9-10] | une enveloppe annuelle prélevée sur les réserves de la caisse finance des interventions et actions sociales au profit des travailleurs (article 9) ; conditions, modalités et mode de fixation de l'enveloppe renvoyés à un décret (article 10) |
+| []{#r-ar-ce-2002}Loi du 27 février 2002, exécutoire le [7 mars 2002]{.insecable} | loi n° 2002-24 [@loi2002-24, art. 1-2] | les intitulés des chapitres I et II sont étendus au cas de fermeture inopinée et définitive de l'entreprise sans respect des procédures prévues au code du travail (article premier) ; l'article 8 de la loi de 1996 est supprimé, ses articles 1, 2, 6 et 7 sont remplacés (article 2). Aucune clause d'effet : dépôt du *Journal officiel* n° 18 le 2 mars 2002, exécution cinq jours après, jour du dépôt non compté |
+| []{#r-ar-ce-1996}Rédaction de 1996, du [1^er^ décembre 1996]{.insecable} au [6 mars 2002]{.insecable} | loi n° 96-101 [@loi96-101, art. 1, 2, 6, 7 et 8] | article premier : « La présente loi a pour objet de déterminer les mesures de la protection sociale en faveur des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques. » Article 2 : la caisse « est habilitée à prendre en charge » les indemnités dues aux travailleurs licenciés pour ces raisons et leurs droits légaux. Article 7 : allocations familiales et majoration pour salaire unique maintenues « au titre des quatre trimestres suivant celui au cours duquel ils ont cessé leur activité », au taux plafond ; ces périodes sont assimilées à des périodes d'activité pour l'ouverture du droit aux soins. Article 8 : le caractère économique ou technologique du licenciement est constaté « par l'inspection de travail ou la commission de contrôle des licenciements ou par les tribunaux » ; le travailleur ne doit pas avoir exercé une activité ouvrant droit aux mêmes prestations |
+| []{#r-ar-ce-rectificatif}Rectificatif publié le [24 janvier 1997]{.insecable} | rectificatif à la loi n° 96-101 [@loi96-101-rectificatif] | article 3, premier alinéa : lire que la caisse « procède au recouvrement », et non qu'elle « est habilitée à procéder au recouvrement » ; article 4, alinéa 2 : lire que l'opposition aux états de liquidation a un effet suspensif de leur exécution, et non que ces états sont exécutoires nonobstant opposition ; article 7, premier alinéa : correction de forme. Le rectificatif donne le texte tel qu'il doit se lire depuis l'origine |
+| []{#r-ar-ce-d1926}Conditions de la prise en charge des indemnités | décret n° 97-1926 du 29 septembre 1997 [@decret97-1926, art. 1-2] ; décret n° 2002-887 du 22 avril 2002 [@decret2002-887, art. 2] | la caisse intervient quand l'entreprise est en cessation de paiement, dans trois cas : la faillite ; la fermeture définitive et l'inexistence d'un actif suffisant ; la liquidation par la voie judiciaire ou en vertu d'une décision administrative (article 2, 1997 et 2002) ; les entreprises publiques habilitées à bénéficier du fonds de restructuration des entreprises publiques et les entreprises qui leur sont assimilées sont hors du régime. Le décret de 2002, sans clause d'effet, remplace le titre et les articles 1 à 7 : champ étendu à la fermeture définitive et inopinée, jugement passé en force de chose jugée, impossibilité du recouvrement constatée par huissier notaire ; la prise en charge porte sur les salaires et accessoires impayés, les congés payés non réglés, le préavis et la gratification de fin de service ; versement dans le mois du dépôt du dossier, après déduction de l'aide du décret n° 97-1925 |
+| []{#r-ar-ce-d1925}Dotation annuelle et aide aux travailleurs ayant perdu leur emploi | décret n° 97-1925 du 29 septembre 1997 [@decret97-1925, art. 2, 3 et 7] ; décrets n° 2002-886 du 22 avril 2002 et n° 2006-1025 du 13 avril 2006 [@decret2002-886, art. 1-2 ; @decret2006-1025, art. 1] | dotation annuelle fixée par arrêté du ministre des affaires sociales (article 2) ; aide plafonnée en mensualités du salaire d'activité, le salaire n'étant retenu que dans la limite du salaire minimum interprofessionnel garanti du régime de 48 heures pour 2 400 heures par an : trois mensualités en 1997, six par le décret de 2002, douze par celui de 2006 (article 3) ; conditions : trois années successives d'ancienneté dans le dernier emploi, caractère économique ou technologique reconnu — en 1997 par l'inspection du travail, la commission de contrôle des licenciements ou la justice, depuis 2002 par un certificat de l'inspection du travail —, pas de reprise d'activité assujettie, pas de droit à pension, inscription à un bureau d'emploi sans qu'un emploi ait été offert — pendant un mois au moins de 2002 à 2006, sans durée exigée depuis ; depuis 2002, l'aide n'est pas accordée à la fin d'un contrat à durée déterminée ni en cas de grève illégale, la caisse peut se la faire restituer si le travailleur exerce une activité assujettie ou si l'entreprise reprend son activité (article 3 bis), et le ministre des affaires sociales peut décider, dans la limite de la dotation, d'autres aides servies un an au plus (article 6) ; le décret de 2002 remplace les articles premier, 3 et 6 et ajoute l'article 3 bis, celui de 2006 remplace le premier paragraphe de l'article 3 et le f de son deuxième paragraphe ; aucun des deux ne porte de clause d'effet ; le décret n° 82-1029 du 15 juillet 1982 instituant une aide pour certains salariés est abrogé (article 7) ; aucune clause d'effet : le *Journal officiel* n° 80 est déposé le 9 octobre 1997, exécution cinq jours après, jour du dépôt non compté, soit le 14 octobre 1997 ; le décret de 2002 (fascicule n° 34, déposé le 27 avril 2002) devient exécutoire le 2 mai 2002, celui de 2006 (fascicule n° 31, déposé le 19 avril 2006) le 24 avril 2006 |
+
+: Protection sociale des travailleurs ayant cessé leur travail : textes et articles {#tbl-ar-cessation-textes}
+
+::::
+
+<!-- TODO (documentaliste) : aucun modificatif postérieur à 2006 dans les intitulés du Journal officiel jusqu'au 2 octobre 2026 (fiche r-loi96-101-extension). -->
+
+<!-- TODO (terminologue) : la notion g-indemnite-perte-emploi a pour terme « Protection contre la perte d'emploi »,
+mots qui ne sont pas dans la loi n° 96-101 (art. 1er : « protection sociale en faveur des travailleurs ayant cessé
+leur travail pour des raisons économiques ou technologiques ») ; terme et identifiant à revoir. -->
+
+### Le fonds de 2025 {#sec-ar-cessation-2025}
+
+[La loi de finances pour 2025](#r-ar-ce-2025) crée, à compter du [1^er^ janvier 2025]{.insecable}, un « Fonds d'assurance contre la perte d'emploi pour des motifs économiques », dont le ministre chargé des affaires sociales est l'ordonnateur. Son objet est de financer un régime d'assurance de la perte collective d'emploi pour des motifs non personnels aux deux parties de la relation de travail, et d'instaurer un système de prévoyance et de protection des travailleurs licenciés pour des motifs économiques.
+
+- **Ses ressources.** Une subvention du budget de l'État, plafonnée ; des frais d'adhésion de 0,5 %, supportés par chacun de l'employeur et de l'employé et dus sur la masse salariale déclarée — exposés au volume [« Les cotisations sociales »](../cotisations_sociales/_autres_branches.html#tbl-perte-emploi) ; une fraction du rendement de la majoration spécifique sur le tabac ; une taxe sur certains jeux ; des dons.
+- **Ce qu'il remplace.** Les articles 2 à 4 de la loi de finances complémentaire pour 2009, qui instauraient un fonds de financement des mesures exceptionnelles de mise à la retraite, sont abrogés, et le solde de ses ressources est transféré au fonds.
+- **Ce qui manque.** L'article renvoie à un décret pour les conditions et procédures de gestion du fonds. Ce décret n'est pas identifié ici. En l'état des textes identifiés, la loi de finances crée le véhicule financier et non le droit à prestation.
+
+<!-- RECHERCHE r-lf2025-art17-decret : décret de gestion du fonds de l'art. 17 de la loi de finances pour 2025 (voir docs/recherches.yml) -->
+
+:::: {.chronologie-repliable titre="Fonds d'assurance contre la perte d'emploi pour des motifs économiques, loi de finances pour 2025 : objet, ressources une à une, gestion, abrogations, date d'effet"}
+
+| Objet | Texte et article | Ce que dit l'article |
+|---|---|---|
+| []{#r-ar-ce-2025}Création et objet | loi de finances pour 2025 [@lf-2025, art. 17, 1)] | fonds spécial intitulé « Fonds d'assurance contre la perte d'emploi pour des motifs économiques », ayant pour objet de financer le régime d'assurance de la perte collective d'emploi pour des motifs non personnels pour les deux parties de la relation professionnelle, et d'instaurer un système de prévoyance et de protection des travailleurs licenciés pour des motifs économiques ; le ministre chargé des affaires sociales en est l'ordonnateur ; conditions et règles de gestion fixées par décret |
+| []{#r-ar-ce-2025-ressources}Ressources | loi de finances pour 2025 [@lf-2025, art. 17, 2)] | subvention du budget de l'État dans la limite de 5 millions de dinars ; frais d'adhésion au taux de 0,5 %, supportés par chacun de l'employeur et de l'employé et dus sur la masse salariale déclarée à la CNSS ; 14 % du rendement de la majoration spécifique due sur le tabac et les allumettes ; taxe de 30 % sur les jeux auxquels on participe par téléphone, message ou serveur vocal ; dons et autres ressources |
+| []{#r-ar-ce-2025-gestion}Gestion et abrogations | loi de finances pour 2025 [@lf-2025, art. 17, 3) et 4)] | gestion en vertu d'une convention entre les ministres chargés des affaires sociales, de l'emploi et des finances ; abrogation des articles 2 à 4 de la loi n° 2009-40 du 8 juillet 2009, loi de finances complémentaire pour 2009 [@lfc-2009, art. 2-4], relatifs à l'instauration d'un fonds de financement des mesures exceptionnelles de la mise à la retraite, dont le solde des ressources est transféré au fonds |
+| []{#r-ar-ce-2025-effet}Date d'effet | loi de finances pour 2025 [@lf-2025, art. 84] | les dispositions de la loi s'appliquent à compter du 1^er^ janvier 2025, sous réserve de ses dispositions contraires ; l'article 17 ne porte pas de date propre |
+
+: Loi de finances pour 2025, articles 17 et 84 {#tbl-ar-cessation-2025-textes}
+
+Les termes repris ici sont ceux du texte français de la loi, page 3423 pour l'article 17 et page 3456 pour l'article 84.
+
+::::
+
+<!-- Note de lecture : l'article 17 de la loi n° 2024-48 est relu à l'image dans l'édition française du fascicule (JORT n° 149 du 10 décembre 2024, p. 3423, copie du corpus local PDFs/JORT/2024/fr/Jo1492024.pdf, le 31 octobre 2026) : nom du fonds, montants et taux confirmés ; l'édition française n'est pas servie par pist.tn (HTTP 404 le 31 octobre 2026), d'où l'entrée sans URL dans les références. -->
+
+## L'assurance maladie {#sec-ar-assurance-maladie}
+
+Le régime de base d'assurance maladie, institué par la loi de 2004 et appliqué depuis le 1^er^ juillet 2007, est exposé au chapitre [« Le droit aux soins »](./_soins.html#sec-prest-soins) : qui est couvert, par quelle voie, à quel prix, et les textes article par article ([tableau des articles](./_soins.html#tbl-ar-assurance-maladie-textes)). Les taux de la cotisation sont au volume [« Les cotisations sociales »](../cotisations_sociales/_maladie.html#sec-cot-maladie). Les indemnités de maladie et de couches sont à la [section qui précède](#sec-ar-maladie-maternite), et la réparation des accidents du travail à [la section sur les accidents](#sec-ar-atmp).
+
+## La longue période : ce que la caisse a versé, 1990-2004 {#sec-ar-longue-periode}
+
+Les comptes de la CNSS donnent, de 1990 à 2004, ce que cette caisse verse au titre des prestations qu'elle sert [@cnss-retrospective-1990-2004]. Le volume « Les caisses de sécurité sociale » les trace année par année, avec les ressources et le résultat de chaque branche : la [branche des assurances sociales](../caisses/_comptes_longue_periode.html#fig-cnss-assurances-sociales) du régime des salariés non agricoles, de 1990 à 2004 ; les [accidents du travail et la protection sociale des travailleurs](../caisses/_comptes_longue_periode.html#fig-cnss-atmp-pst), à partir de 1995 pour les premiers, de 1997 pour la seconde. Le @tbl-ar-versements en reprend cinq années.
+
+| Ligne des comptes | 1990<br>(MD) | 1995<br>(MD) | 1997<br>(MD) | 2001<br>(MD) | 2004<br>(MD) |
+|---|---|---|---|---|---|
+| Indemnité de maladie | 4,1 | 5,3 | 5,9 | 15,6 | 25,7 |
+| Indemnité de couches | 0,9 | 1,6 | 1,8 | 2,8 | 3,3 |
+| « Capital-décès » | 4,0 | 8,2 | 8,7 | 12,5 | 16,6 |
+| « Indemnité de décès » | 0,1 | 0,1 | 0,1 | 0,2 | 0,2 |
+| Prestations d'accidents du travail, hors provisions | — | 14,0 | 22,8 | 21,6 | 31,4 |
+| Indemnités de licenciement | — | — | 3,6 | 0,0 | 0,7 |
+| Maintien des droits aux prestations familiales | — | — | 0,1 | 0,2 | 0,3 |
+
+: Prestations versées par la CNSS, en millions de dinars courants, 1990-2004 : assurances sociales du régime des salariés non agricoles (quatre premières lignes), accidents du travail, protection sociale des travailleurs {#tbl-ar-versements}
+
+- **La maladie.** Les indemnités de maladie sont multipliées par six en dinars courants de 1990 à 2004, et par plus de quatre de 1997 à 2004 ; les indemnités de couches par près de quatre de 1990 à 2004.
+- **Le décès.** Les comptes distinguent deux lignes, « Capital-décès » et « Indemnité de décès », sans dire ce que chacune recouvre ; leur rapprochement avec l'indemnité de décès de la loi de 1960 (@sec-ar-deces-prive) n'est pas établi ici.
+- **Les accidents du travail.** La caisse gère le régime à partir de 1995 ; les prestations sont données hors la ligne de provisions que les comptes leur ajoutent.
+- **Les travailleurs licenciés.** Les indemnités de licenciement prises en charge atteignent 3,6 MD en 1997, première année, et ne dépassent pas 1,3 MD ensuite ; le maintien des prestations familiales reste inférieur à 0,4 MD par an.
+
+Les montants sont des dinars courants : ils ne sont corrigés ni de la hausse des prix ni de celle des effectifs.
+
+<!-- TODO (documentaliste) : (1) établir ce que recouvrent les lignes « Capital-décès » et « Indemnité de décès » de la
+rétrospective financière de la CNSS (branche des assurances sociales du régime des salariés non agricoles) ; (2)
+prolonger après 2004 les indemnités de maladie et de couches et la réparation des accidents du travail auprès de la
+CNAM, et le capital-décès auprès de la CNRPS ; (3) effectifs de bénéficiaires, pour aucune de ces prestations. -->

@@ -1,0 +1,287 @@
+# Le régime de marché contrôlé {#sec-regime-marche-controle}
+
+## Vue d'ensemble {#sec-marche-controle-vue-ensemble}
+
+Le [« régime de marché contrôlé »](#g-regime-marche-controle) est la catégorie retenue dans ce livre pour les [entreprises publiques](#g-entreprises-publiques) **financières**. Le **sous-secteur juridique** documenté est celui des banques à capital public, sociétés anonymes où l'État et les actionnaires publics détiennent la majorité du capital.
+
+- **Qui il couvre.** Les agents des banques à capital public, couverts par la [convention collective sectorielle des banques et établissements financiers](#g-convention-collective-banques), commune aux établissements publics et privés. Dans l'assurance, la [convention collective de la branche](#g-convention-collective-assurances) vaut pour le secteur entier ; ni elle ni le rapport du ministère ne nomment d'assureur à capital public (@sec-marche-controle-assurances).
+- **Comment la rémunération s'y fixe.** Celle des agents, par la convention de leur branche ; celle des directeurs généraux des banques publiques, par le conseil d'administration, sur les éléments qu'un [comité de rémunération](#g-comite-de-remuneration) fixe (@sec-marche-controle-dirigeants) ; celle des chefs des autres entreprises publiques et sociétés à majorité publique, par le régime du chapitre précédent (@sec-conventionnel-dirigeants).
+- **À quelle caisse cotisent les agents.** En principe à la Caisse nationale de sécurité sociale.
+- **Ce que l'on en mesure.** Le *Rapport sur les entreprises publiques* du ministère chargé des finances donne le capital et la part publique des principales banques [@minfin-ep] ; pour l'assurance, la grille conventionnelle se compare au salaire minimum, de 1975 à 2021.
+
+Le chapitre présente le champ du régime (@sec-marche-controle-champ), la construction de la rémunération (@sec-marche-controle-remuneration), la rémunération des directeurs généraux des banques publiques (@sec-marche-controle-dirigeants), les prélèvements (@sec-marche-controle-prelevements), puis les dates (@sec-marche-controle-historique) et les sources chiffrées (@sec-marche-controle-budget).
+
+## Champ d'application {#sec-marche-controle-champ}
+
+Le périmètre actionnarial du régime de marché contrôlé n'est pas différent de celui du régime conventionnel public (@sec-regime-conventionnel) : il s'agit d'entreprises publiques au sens de l'article 8 de la loi n°89-9 du 1^er^ février 1989 — entreprises dont l'État, les collectivités ou les établissements publics détiennent directement ou indirectement la totalité du capital, ou une participation au moins égale à la moitié de celui-ci [@loi89-9, art. 8]. La spécificité du sous-secteur ne tient donc pas au périmètre du capital, mais à l'**activité financière** exercée — activité bancaire, de crédit ou d'assurance.
+
+### Les banques à capital public {#sec-marche-controle-banques}
+
+- **Un chapitre distinct dans le rapport du ministère.** Le *Rapport sur les entreprises publiques* annexé à la loi de finances, publié par le ministère chargé des finances, consacre un chapitre aux « entreprises publiques actives dans le secteur financier et assimilé », où figurent les banques publiques [@minfin-ep].
+- **Une activité régie par une loi sectorielle.** La loi n°2016-48 du 11 juillet 2016 relative aux banques et aux établissements financiers définit l'activité bancaire et ses conditions d'exercice [@loi2016-48] ; elle ne distingue pas le capital public du capital privé et ne régit pas la rémunération des agents. Elle délimite le champ « financier » du chapitre.
+- **Des sociétés à capital mixte.** La loi n°85-78 ne vise, parmi les sociétés, que celles dont le capital appartient directement et entièrement à l'État ou aux collectivités publiques (@sec-conventionnel-champ). Les trois principales banques publiques sont au contraire des sociétés anonymes à capital **mixte**, avec une participation publique majoritaire mais non exclusive. Le seul critère de détention du capital ne suffit pas à déduire le régime de tous les établissements financiers publics.
+- **Une convention collective de droit commun.** Les agents des banques — publiques comme privées — sont couverts par une **convention collective sectorielle de droit commun**, agréée par arrêté du ministre des Affaires sociales en application du Code du travail : la convention collective nationale du personnel des banques et des établissements financiers, en vigueur dans sa version révisée agréée par arrêté du 17 février 2014 [@cc-banques-2014] et complétée par des avenants successifs jusqu'à l'avenant n°5 (2022).
+
+:::: {.chronologie-repliable titre="Banques à participation publique majoritaire : capital et part publique à fin 2019 ; autres établissements du secteur financier public"}
+
+D'après le *Rapport sur les entreprises publiques* annexé à la loi de finances pour 2021 (données arrêtées à fin 2019) [@minfin-ep], la participation de l'État et des actionnaires publics dans les trois principales banques publiques s'établit comme suit :
+
+| Banque | Capital<br>(millions de dinars, MD) | Participation publique<br>(%) |
+|---|---|---|
+| **Société tunisienne de banque (STB)** | 776,9 | **83,3** |
+| **Banque nationale agricole (BNA)** | 320 | **50,23** |
+| **BH Bank** | 238 | **55,6** |
+
+: Capital et participation publique des trois principales banques publiques, fin 2019 {#tbl-marche-controle-banques}
+
+Le capital de la BNA a été porté de 176 MD (2018) à 320 MD (fin 2019) par conversion de créances de l'État (article 28 de la loi n°2018-56 du 27 décembre 2018 portant loi de finances pour 2019 [@loi2018-56-lf2019]).
+
+Ces parts sont données à leur **date de référence (fin 2019)** et **évoluent** au gré des recapitalisations — comme l'illustre l'augmentation de capital de la BNA. Les agents de ces banques relèvent de la convention collective sectorielle des banques et établissements financiers [@cc-banques-2014].
+
+D'autres banques à participation publique — banques spécialisées (Banque tunisienne de solidarité, Banque de financement des PME) et banques mixtes à capitaux d'États tiers (Banque de Tunisie et des Émirats, Banque tuniso-libyenne, Tunisian Saudi Bank) — n'entrent pas dans l'échantillon chiffré du Rapport ; leur participation publique est attestée par leurs textes de création.
+
+Le même Rapport classe également dans le « secteur financier et assimilé » la Poste tunisienne (Office national des postes) et la Caisse des prêts et de soutien des collectivités locales (CPSCL) — établissements publics à caractère non administratif. Leur personnel relève toutefois d'un régime distinct (statut d'EPNA), et non de la convention collective des banques.
+
+::::
+
+### Les sociétés d'assurance {#sec-marche-controle-assurances}
+
+Les agents des sociétés d'assurance sont couverts par une convention collective de branche, qui vaut pour le secteur entier, sociétés publiques et privées confondues.
+
+- **La convention et son champ.** Agréée le [24 décembre 1975]{.insecable}, comme celle des banques [@cc-assurances-1975], elle prend effet au 1^er^ janvier 1975 et vaut pour « l'ensemble du secteur des Assurances exerçant en Tunisie » [@cc-assurances-texte-1975]. Sa révision, agréée le [23 août 1983]{.insecable}, en exclut les agents généraux et leurs employés, les concierges des immeubles de rapport et les agents contractuels [@cc-assurances-1983]. Quinze avenants suivent, de 1989 à 2022.
+- **La classification.** Un salaire mensuel pour 40 heures par semaine ; 21 échelles, en 7 catégories puis en 5 depuis 1983 ; 12 échelons d'ancienneté, 14 depuis le 1^er^ juin 1999 [@cc-assurances-avenant5-1999].
+- **Le bas de la grille et le salaire minimum.** Le bas de la grille vaut 1,68 fois le salaire minimum interprofessionnel garanti ([SMIG](../marche_travail/_salaire_minimum.html)) mensuel du régime de 40 heures en 1975, et 4,37 fois en 2021 (@tbl-marche-controle-assurances-grille). Les hausses étant forfaitaires en dinars, l'éventail se resserre : le haut vaut 10,2 fois le bas en 1975, 1,8 fois en 2021.
+- **Les accessoires.** Treizième et quatorzième mois, prime de rendement annuelle, indemnité de transport de 15 D par mois en 1983 à 85 D en 2017.
+- **Les assureurs à capital public.** La convention ne nomme aucune société. L'arrêté de 1989 et l'avenant de 1990 visent, sans les nommer, des sociétés soumises au régime salarial des entreprises publiques, qui reçoivent une grille à part au 1^er^ juin 1990 [@cc-assurances-avenant1-1989, art. 3; @cc-assurances-avenant2-1990]. Le *Rapport sur les entreprises publiques* ne nomme aucune société d'assurance dans ses éditions annexées aux lois de finances pour 2020 à 2025 [@minfin-ep-2020; @minfin-ep; @minfin-ep-2022; @minfin-ep-2023; @minfin-ep-2024; @minfin-ep-2025].
+
+| Date d'effet | Bas de la grille<br>(D par mois) | Haut de la grille<br>(D par mois) | Bas de la grille / SMIG de 40 heures<br>(rapport) | Haut / bas de la grille<br>(rapport) |
+|---|---:|---:|---:|---:|
+| [1^er^ janvier 1975]{.insecable} | 37,800 | 386,100 | 1,68 | 10,21 |
+| [1^er^ juin 1993]{.insecable} | 181,137 | 642,206 | 1,45 | 3,55 |
+| [1^er^ juin 2002]{.insecable} | 343,617 | 936,900 | 2,01 | 2,73 |
+| [1^er^ juin 2012]{.insecable} | 670,617 | 1 522,900 | 2,72 | 2,27 |
+| [1^er^ juin 2021]{.insecable} | 1 598,617 | 2 917,900 | 4,37 | 1,83 |
+
+: La grille de la convention collective des assurances à cinq dates, 1975-2021 {#tbl-marche-controle-assurances-grille}
+
+Bas : échelle 1, premier échelon ; haut : échelle 21, dernier échelon (le 12^e^ jusqu'en 1998, le 14^e^ ensuite). Rapports calculés sur le SMIG en vigueur à la date d'effet ; aucun de 1983 à 1992, où les grilles excluent l'indemnité complémentaire provisoire que le SMIG comprend. Aucun avenant postérieur au n° 15, de 2022, n'est identifié ici.
+
+<!-- RECHERCHE r-cc-assurances-avenant-16 : avenant postérieur au n° 15 de la convention collective sectorielle des assurances, et son arrêté d'agrément (voir docs/recherches.yml) -->
+
+:::: {.chronologie-repliable titre="Convention collective des assurances : arrêtés d'agrément de la convention, de sa révision et des quinze avenants, dates d'effet, bas et haut de la grille en dinars par mois, 1975-2022"}
+
+| Texte | Arrêté d'agrément | *Journal officiel*, édition lue et pages | Objet | Dates d'effet des grilles |
+|-----|----------|----------|---------------|--------|
+| Convention | [24 décembre 1975]{.insecable} [@cc-assurances-1975] | n° 87, 30-31 décembre 1975 ; texte : n° 7, [30 janvier 1976]{.insecable} [@cc-assurances-texte-1975] ; édition française, p. 2898-2899 ; 270-279 | 7 catégories, 21 échelles, 12 échelons ; 13^e^ et 14^e^ mois ; prime de rendement | [1^er^ janvier 1975]{.insecable} |
+| Convention révisée | [23 août 1983]{.insecable} [@cc-assurances-1983] | n° 74, 15 et 18 novembre 1983 ; édition française, p. 2935-2947 | 5 catégories ; indemnité de transport de 15 D par mois | [1^er^ janvier 1983]{.insecable} |
+| Avenant n° 1 | [22 mars 1989]{.insecable} [@cc-assurances-avenant1-1989] | n° 21, [24 mars 1989]{.insecable} ; édition française, p. 569-570 | salaires ; prime de rendement complémentaire de 1988 | [1^er^ janvier 1989]{.insecable} |
+| Avenant n° 2 | [9 novembre 1990]{.insecable} [@cc-assurances-avenant2-1990] | n° 74, [16 novembre 1990]{.insecable} ; édition française, p. 1718-1722 | salaires : quatre grilles, dont deux au 1^er^ juin 1990 | 1^er^ juin 1990, 1991 et 1992 |
+| Avenant n° 3 | [7 septembre 1993]{.insecable} [@cc-assurances-avenant3-1993] | n° 72, [24 septembre 1993]{.insecable} ; édition française, p. 1597-1602 | salaires ; les grilles comprennent désormais l'indemnité complémentaire provisoire ; l'indemnité de transport entre dans l'assiette des primes | 1^er^ juin 1993, 1994 et 1995 |
+| Avenant n° 4 | [24 juillet 1996]{.insecable} [@cc-assurances-avenant4-1996] | n° 60, [26 juillet 1996]{.insecable} ; édition arabe, p. 1752-1757 | salaires ; durée du travail, congés, retraite | 1^er^ juin 1996, 1997 et 1998 |
+| Avenant n° 5 | [9 juin 1999]{.insecable} [@cc-assurances-avenant5-1999] | n° 48, [15 juin 1999]{.insecable} ; édition arabe, p. 1179-1183 | salaires ; 14 échelons ; prime de mise à la retraite | 1^er^ juin 1999, 2000 et 2001 |
+| Avenant n° 6 | [25 novembre 2002]{.insecable} [@cc-assurances-avenant6-2002] | n° 98, [3 décembre 2002]{.insecable} ; édition arabe, p. 3072-3077 | salaires ; transport : + 5 D au 1^er^ juin 2002, + 5 D au 1^er^ juin 2003 | 1^er^ juin 2002, 2003 et 2004 |
+| Avenant n° 7 | [24 mai 2007]{.insecable} [@cc-assurances-avenant7-2007] | n° 44, [1^er^ juin 2007]{.insecable} ; édition arabe, p. 1920-1925 | salaires ; transport : + 5 D au 1^er^ juin 2005, + 5 D au 1^er^ juin 2006 ; la convention devient « sectorielle » | 1^er^ juin 2005, 2006 et 2007 |
+| Avenant n° 8 | [1^er^ juin 2009]{.insecable} [@cc-assurances-avenant8-2009] | n° 45, [5 juin 2009]{.insecable} ; édition arabe, p. 1964-1968 | salaires ; droit syndical | 1^er^ juin 2008, 2009 et 2010 |
+| Avenant n° 9 | [21 mars 2012]{.insecable} [@cc-assurances-avenant9-2012] | n° 23, [23 mars 2012]{.insecable} ; édition arabe, p. 801-803 | salaires | [1^er^ juin 2011]{.insecable} |
+| Avenant n° 10 | [16 décembre 2014]{.insecable} [@cc-assurances-avenants-10-11] | n° 3, [9 janvier 2015]{.insecable} ; édition arabe, p. 86-88 et 91 | salaires ; transport : 45 D | [1^er^ juin 2012]{.insecable} |
+| Avenant n° 11 | [16 décembre 2014]{.insecable}, même arrêté | n° 3, [9 janvier 2015]{.insecable} ; édition arabe, p. 89-90 | transport : 55 D ; salaires : la grille paraît à part, au numéro suivant | [1^er^ juin 2014]{.insecable} |
+| Grille de l'avenant n° 11 | même arrêté que l'avenant n° 11 | n° 4, [13 janvier 2015]{.insecable} [@cc-assurances-avenant11-grille-2015] ; édition arabe, p. 151 | salaires : grille des 21 échelles et des 14 échelons | [1^er^ juin 2014]{.insecable} |
+| Avenant n° 12 | [5 avril 2016]{.insecable} [@cc-assurances-avenant12-2016] | n° 29, [8 avril 2016]{.insecable} ; édition arabe, p. 1238-1240 | salaires ; transport : 65 D | [1^er^ juin 2015]{.insecable} |
+| Avenant n° 13 | [3 juillet 2017]{.insecable} [@cc-assurances-avenant13-2017] | n° 53, [4 juillet 2017]{.insecable} ; édition arabe, p. 2249-2252 | salaires ; transport : 75 D puis 85 D | 1^er^ juin 2016 et 2017 |
+| Avenant n° 14 | [25 janvier 2019]{.insecable} [@cc-assurances-avenant14-2019] | n° 11, [5 février 2019]{.insecable} ; édition arabe, p. 398-401 | salaires : hausses par catégorie, de 130 D (V) à 188 D (I), en 2018 et en 2019 | 1^er^ juin 2018 et 2019 |
+| Avenant n° 15 | [20 octobre 2022]{.insecable} [@cc-assurances-avenant15-2022] | n° 116, [28 octobre 2022]{.insecable} ; édition arabe, p. 3169-3173 | salaires : hausses par catégorie, de 140 D (V) à 198 D (I) en 2020, de 160 D à 235 D en 2021 | [1^er^ octobre 2020]{.insecable} et [1^er^ juin 2021]{.insecable} |
+
+: La convention collective des assurances et ses quinze avenants, 1975-2022 {#tbl-marche-controle-assurances-avenants}
+
+| Date d'effet | Texte | Bas de la grille<br>(D par mois) | Haut de la grille<br>(D par mois) | Bas / SMIG de 40 heures<br>(rapport) | Haut / bas<br>(rapport) | Mention |
+|------|------|-----:|-----:|-----:|-----:|----------|
+| [1^er^ janvier 1975]{.insecable} | convention | 37,800 | 386,100 | 1,68 | 10,21 | |
+| [1^er^ juin 1993]{.insecable} | avenant n° 3 | 181,137 | 642,206 | 1,45 | 3,55 | |
+| [1^er^ juin 1994]{.insecable} | avenant n° 3 | 192,877 | 666,241 | 1,52 | 3,45 | |
+| [1^er^ juin 1995]{.insecable} | avenant n° 3 | 204,617 | 690,276 | 1,52 | 3,37 | |
+| [1^er^ juin 1996]{.insecable} | avenant n° 4 | 222,617 | 717,276 | 1,59 | 3,22 | |
+| [1^er^ juin 1997]{.insecable} | avenant n° 4 | 240,617 | 744,276 | 1,69 | 3,09 | |
+| [1^er^ juin 1998]{.insecable} | avenant n° 4 | 258,617 | 771,276 | 1,73 | 2,98 | |
+| [1^er^ juin 1999]{.insecable} | avenant n° 5 | 279,617 | 839,900 | 1,78 | 3,00 | haut au 14^e^ échelon à partir de cette date |
+| [1^er^ juin 2000]{.insecable} | avenant n° 5 | 300,617 | 871,900 | 1,84 | 2,90 | |
+| [1^er^ juin 2001]{.insecable} | avenant n° 5 | 321,617 | 903,900 | 1,96 | 2,81 | |
+| [1^er^ juin 2002]{.insecable} | avenant n° 6 | 343,617 | 936,900 | 2,01 | 2,73 | |
+| [1^er^ juin 2003]{.insecable} | avenant n° 6 | 365,617 | 969,900 | 2,07 | 2,65 | |
+| [1^er^ juin 2004]{.insecable} | avenant n° 6 | 387,617 | 1 002,900 | 2,11 | 2,59 | |
+| [1^er^ juin 2005]{.insecable} | avenant n° 7 | 410,617 | 1 043,900 | 2,16 | 2,54 | |
+| [1^er^ juin 2006]{.insecable} | avenant n° 7 | 433,617 | 1 084,900 | 2,23 | 2,50 | |
+| [1^er^ juin 2007]{.insecable} | avenant n° 7 | 456,617 | 1 125,900 | 2,27 | 2,47 | |
+| [1^er^ juin 2008]{.insecable} | avenant n° 8 | 489,617 | 1 185,900 | 2,36 | 2,42 | |
+| [1^er^ juin 2009]{.insecable} | avenant n° 8 | 522,617 | 1 245,900 | 2,40 | 2,38 | |
+| [1^er^ juin 2010]{.insecable} | avenant n° 8 | 555,617 | 1 305,900 | 2,47 | 2,35 | |
+| [1^er^ juin 2011]{.insecable} | avenant n° 9 | 605,617 | 1 406,900 | 2,46 | 2,32 | |
+| [1^er^ juin 2012]{.insecable} | avenant n° 10 | 670,617 | 1 522,900 | 2,72 | 2,27 | |
+| [1^er^ juin 2014]{.insecable} | avenant n° 11 | 749,617 | 1 652,900 | 2,73 | 2,20 | grille publiée à part, au n° 4 du [13 janvier 2015]{.insecable}, édition arabe, p. 151 |
+| [1^er^ juin 2015]{.insecable} | avenant n° 12 | 838,617 | 1 792,900 | 2,90 | 2,14 | |
+| [1^er^ juin 2016]{.insecable} | avenant n° 13 | 938,617 | 1 950,900 | 3,24 | 2,08 | |
+| [1^er^ juin 2017]{.insecable} | avenant n° 13 | 1 038,617 | 2 108,900 | 3,40 | 2,03 | |
+| [1^er^ juin 2018]{.insecable} | avenant n° 14 | 1 168,617 | 2 296,900 | 3,61 | 1,97 | |
+| [1^er^ juin 2019]{.insecable} | avenant n° 14 | 1 298,617 | 2 484,900 | 3,78 | 1,91 | |
+| [1^er^ octobre 2020]{.insecable} | avenant n° 15 | 1 438,617 | 2 682,900 | 3,93 | 1,86 | |
+| [1^er^ juin 2021]{.insecable} | avenant n° 15 | 1 598,617 | 2 917,900 | 4,37 | 1,83 | |
+
+: Bas et haut de la grille de la convention collective des assurances aux dates d'effet comparables au SMIG, 1975-2021 {#tbl-marche-controle-assurances-dates}
+
+| Date d'effet | Texte | Bas de la grille<br>(D par mois) | Haut de la grille<br>(D par mois) | Mention |
+|------|--------|-----:|-----:|------------|
+| [1^er^ janvier 1983]{.insecable} | convention révisée | 64,547 | 430,637 |  |
+| [1^er^ janvier 1989]{.insecable} | avenant n° 1 | — | 470,529 | bas non établi : un chiffre du montant est illisible dans les deux éditions du *Journal officiel* |
+| [1^er^ juin 1990]{.insecable} | avenant n° 2, grille n° 1 | 108,488 | 507,735 | sociétés ayant appliqué l'avenant n° 1 |
+| [1^er^ juin 1990]{.insecable} | avenant n° 2, grille n° 2 | 111,494 | 526,157 | sociétés ayant servi les hausses des entreprises publiques |
+| [1^er^ juin 1991]{.insecable} | avenant n° 2 | 124,196 | 552,164 | toutes sociétés |
+| [1^er^ juin 1992]{.insecable} | avenant n° 2 | 136,897 | 578,171 |  |
+
+: Bas et haut de la grille de la convention collective des assurances de 1983 à 1992, hors indemnité complémentaire provisoire {#tbl-marche-controle-assurances-1983-1992}
+
+Bas : échelle 1, premier échelon ; haut : échelle 21, dernier échelon. Les rapports sont calculés sur le SMIG mensuel du régime de 40 heures en vigueur à la date d'effet ; ni la grille ni le SMIG ne comprennent l'indemnité de transport. De 1983 à 1992, les grilles excluent l'indemnité complémentaire provisoire que le SMIG comprend : aucun rapport ne se calcule. Depuis le 1^er^ juin 1999, chaque grille porte 14 échelons ; à l'échelle 21, l'écart d'un échelon au suivant, du 12^e^ au 14^e^, est de 18,312 D à chacune des dates d'effet, de 1999 à 2021 (grilles des avenants n° 5 à 15, @tbl-marche-controle-assurances-avenants).
+
+::::
+
+<!-- TODO (documentaliste) : liste des sociétés d'assurance à capital public et part publique de chacune — le Rapport sur les entreprises publiques n'en nomme aucune (éditions des lois de finances pour 2020 à 2025, toutes citées) ; pistes : rapports annuels du Comité général des assurances et de la FTUSA, rapport sur les participations de l'État ; aucune fiche de recherche n'est proposée pour ce point par la note. Convention collective des assurances (docs/notes/remunerations-convention-collective-assurances.md, corrigée par …-assurances-relecture-2026-10-08.md) : bas de grille du 1er janvier 1989 illisible au Journal officiel (autre source à trouver : recueil de la FTUSA, exemplaire papier) ; page française de la grille de 2014 (n° 4 de 2015) à relever ; grilles entières (28) à relever pour le versement en paramètres ; protocole du 8 juin 1984 ; dates de signature contradictoires (convention révisée, avenants n° 1, 7 et 9) ; « révision du 24 juillet 1997 » visée par cinq arrêtés (fiche r-cc-assurances-revision-1997 proposée par la note, non versée) ; un montant en dinars constants à côté des dinars courants. Rémunération des dirigeants des sociétés d'assurance. Institutions financières spécialisées et filiales (sociétés de leasing publiques, etc.) : à cadrer si le précis veut les couvrir. -->
+<!-- TODO: parts de capital des banques spécialisées/mixtes (BTS, BFPME, BTE, BTL, TSB) à sourcer une à une sur leurs textes fondateurs JORT (pist.tn) si l'on veut l'exhaustivité de l'encadré. -->
+
+## La construction de la rémunération {#sec-marche-controle-remuneration}
+
+La rémunération des agents se fixe par convention collective ; celle des directeurs généraux des banques publiques, par leur conseil d'administration, dans le cadre d'un décret gouvernemental.
+
+- **Les agents : la convention collective.** La convention collective sectorielle des banques et établissements financiers [@cc-banques-2014] fixe la classification des emplois et les grilles applicables, dans le cadre de la négociation collective et de l'agrément ministériel prévus par le Code du travail. Ce mécanisme est distinct de la rémunération [indiciaire](#g-regime-indiciaire) de la fonction publique comme des statuts particuliers approuvés pour les entreprises relevant de la loi n°85-78.
+- **Les dirigeants : le conseil d'administration, pour les banques publiques.** Le décret gouvernemental n°2015-968 du 6 août 2015 règle la rémunération des directeurs généraux des banques publiques (@sec-marche-controle-dirigeants). Les chefs des autres entreprises publiques et sociétés à majorité publique, y compris les autres sociétés financières, relèvent du décret gouvernemental n°2015-2217 du 11 décembre 2015 (@sec-conventionnel-dirigeants).
+- **Deux mécanismes.** La rémunération des agents relève d'un mécanisme conventionnel de marché ; celle des directeurs généraux des banques publiques est approuvée par le conseil d'administration, sur les éléments qu'un comité de rémunération fixe, avec une part variable plafonnée.
+
+**La convention collective de 2014.** La convention collective sectorielle des agents des banques et des établissements financiers, révisée, est signée le [29 novembre 2013]{.insecable} par l'Association professionnelle tunisienne des banques et des établissements financiers et par la Fédération générale des banques et des établissements financiers de l'Union générale tunisienne du travail. Un arrêté du ministre des affaires sociales du [17 février 2014]{.insecable} l'agrée et la rend obligatoire pour tous les employeurs et salariés de la profession bancaire, hors Banque centrale de Tunisie [@cc-banques-2014]. Elle s'applique depuis le [1^er^ mai 2012]{.insecable} et remplace la convention de 1983 et ses avenants [@cc-banques-texte-2014, art. 57]. Les clauses plus favorables de la convention-cadre et des conventions antérieures restent applicables [@cc-banques-texte-2014, art. 56].
+
+- **Trois groupes d'agents.** Les agents d'administration et d'encadrement (de rédacteur à directeur), les agents de réalisation (de l'agent de bureau au chef de division) et les agents de suivi et de services, répartis en rangs puis en classes [@cc-banques-texte-2014, art. 12].
+- **Un traitement par la grille annexée.** Le salaire mensuel dépend du rang, de la classe et du degré de l'agent ; un agent dont l'avancement ne subit aucun retard atteint le degré le plus élevé de sa classe en 33 ans au plus [@cc-banques-texte-2014, art. 47]. L'avancement de degré est automatique à l'ancienneté ; la promotion de rang ou de classe se fait au choix, sur des tableaux d'aptitude arrêtés chaque année [@cc-banques-texte-2014, art. 13].
+- **Des primes fixées par la convention.** Une indemnité de transport et, du chef de division au directeur, une indemnité de représentation, mensuelles, par rang (@tbl-marche-controle-banques-indemnites) ; un treizième mois égal à un mois de salaire de la grille, majoré des primes mensuelles, au prorata des mois travaillés ; une prime de production annuelle de 0 à 250 % du salaire ; une prime de compte de fin d'année jusqu'à 200 % du salaire ; une prime de départ à la retraite de six mois de salaire, portée à douze mois de salaire, calculés sur le dernier mois travaillé, à compter du [31 mai 2021]{.insecable} [@cc-banques-texte-2014, art. 51 à 54 ; @cc-banques-avenant5-2022, art. 1 de l'avenant, éd. arabe, p. 3441].
+- **Une assurance sociale complémentaire.** Les agents permanents adhèrent à un régime d'assurance sociale complémentaire à celle de la Caisse nationale d'assurance maladie, financé à 80 % par l'employeur et à 20 % par l'agent [@cc-banques-texte-2014, art. 55].
+
+La grille en vigueur à partir du [1^er^ mai 2012]{.insecable} compte un stage puis 18 degrés, du deuxième, après deux ans d'ancienneté effective, au dix-neuvième, après 33 ans. Ses montants comprennent la prime complémentaire provisoire des décrets de 1981 et 1982, relevée de 15 dinars par l'avenant n° 1 de 1989. Du bas de la grille, 739,106 dinars par mois pour un agent de services de troisième classe en stage, au haut, 1 843,826 dinars pour un directeur de première classe au 19^e^ degré, le rapport est de 2,5 (@tbl-marche-controle-banques-grille).
+
+| Rang et classe | Stage<br>(D par mois) | 19^e^ degré, 33 ans<br>(D par mois) |
+|---|---:|---:|
+| Agent de services (عون خدمات), 3^e^ classe | 739,106 | 831,386 |
+| Agent de suivi principal (عون تتبع رئيسي) | 765,796 | 855,576 |
+| Agent de bureau (عون مكتب), 4^e^ classe | 927,446 | 1 036,486 |
+| Chef de division (رئيس قسم) | 1 211,096 | 1 334,396 |
+| Rédacteur (محرر), 3^e^ classe | 1 222,726 | 1 346,026 |
+| Rédacteur principal (محرر رئيسي) | 1 398,776 | 1 522,076 |
+| Chef de service (رئيس مصلحة) | 1 428,526 | 1 551,826 |
+| Délégué d'autorité (مفوض سلطة) | 1 640,626 | 1 763,926 |
+| Directeur (مدير), 3^e^ classe | 1 697,126 | 1 820,426 |
+| Directeur (مدير), 1^re^ classe | 1 720,526 | 1 843,826 |
+
+: Grille de la convention collective des banques au 1^er^ mai 2012 : stage et 19^e^ degré de dix rangs et classes, en dinars par mois [@cc-banques-texte-2014, grille p. 716] {#tbl-marche-controle-banques-grille}
+
+Intitulés traduits par le précis ; « sous-directeur » rend كاهية مدير, comme dans les nominations de l'administration. La grille complète compte 34 lignes (rangs et classes) et 19 colonnes (le stage et les degrés 2 à 19).
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré. -->
+
+| Rang | Transport<br>(D par mois) | Représentation<br>(D par mois) |
+|---|---:|---:|
+| Agent de services, agent de suivi, agent de suivi principal | 25 | — |
+| Agent de bureau, secrétaire (كاتب), secrétaire principal (كاتب رئيسي) | 30 | — |
+| Chef de division, chef de division hors classe | 45 | 13 |
+| Rédacteur | 55 | 16 |
+| Rédacteur principal | 60 | 25 |
+| Chef de service adjoint (كاهية رئيس مصلحة) | 75 | 32 |
+| Chef de service | 75 | 55 |
+| Chef de service principal (رئيس مصلحة رئيسي) | 75 | 75 |
+| Délégué d'autorité | 85 | 80 |
+| Sous-directeur (كاهية مدير) | 95 | 90 |
+| Directeur adjoint (مدير مساعد) | 110 | 110 |
+| Directeur | 130 | 120 |
+
+: Indemnités de transport et de représentation de la convention collective des banques, par rang, en vigueur au 1^er^ mai 2012 [@cc-banques-texte-2014, art. 49 et 50] {#tbl-marche-controle-banques-indemnites}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré. -->
+
+**Les avenants de 2014 à 2022.** Cinq avenants complètent la convention révisée : quatre fixent les grilles de salaires de 2014 à 2019, le cinquième ajoute des augmentations pour 2020 et 2021 et change la prime de départ à la retraite. Chacun est signé par l'Association professionnelle tunisienne des banques et des établissements financiers et par la Fédération générale des banques et des établissements financiers de l'Union générale tunisienne du travail, puis agréé par un arrêté du ministre des affaires sociales. Leur texte n'est publié qu'en arabe. Du premier avenant au dernier, la grille passe, pour un agent de services de troisième classe en stage, de 832,106 dinars par mois au [1^er^ mai 2014]{.insecable} à 1 687,106 dinars au [1^er^ mai 2021]{.insecable}, et pour un directeur de première classe au 19^e^ degré, de 2 007,826 à 3 537,826 dinars ; le rapport du haut au bas de la grille passe de 2,5 en 2012 à 2,1 en 2021 (@tbl-marche-controle-banques-avenants-grilles).
+
+:::: {.chronologie-repliable titre="Convention collective des banques : avenants n° 1 à 5, arrêtés d'agrément, dates d'effet et grilles, 2014-2022"}
+
+| Avenant | Arrêté d'agrément | *Journal officiel*, édition arabe, pages | Objet | Date d'effet |
+|-----|----------|----------|---------------|--------|
+| n° 1, signé le [27 novembre 2014]{.insecable} | [16 décembre 2014]{.insecable} [@cc-banques-avenant1-2014] | n° 2, [6 janvier 2015]{.insecable} ; p. 41-45 | article 1 : modification de l'article 13 de la convention (avancement et promotion), qui fixe la durée minimale de service effectif par rang pour l'inscription au tableau de qualification à la promotion ; article 2 : grille de salaires | [1^er^ mai 2014]{.insecable} (art. 3) |
+| n° 2, signé le [9 mars 2016]{.insecable} | [5 avril 2016]{.insecable} [@cc-banques-avenant2-2016] | n° 29, [8 avril 2016]{.insecable} ; p. 1235-1237 | article 1 : grille de salaires | [1^er^ mai 2015]{.insecable} (art. 2) |
+| n° 3, signé le [15 mai 2017]{.insecable} | [15 juin 2017]{.insecable} [@cc-banques-avenant3-2017] | n° 50, [23 juin 2017]{.insecable} ; p. 2081-2084 | article 1 : deux grilles de salaires, au 1^er^ mai 2016 et au 1^er^ mai 2017 | [1^er^ mai 2016]{.insecable} (art. 2) |
+| n° 4, signé le [28 janvier 2019]{.insecable} | [18 février 2019]{.insecable} [@cc-banques-avenant4-2019] | n° 17, [26 février 2019]{.insecable} ; p. 607-609 | article 1 : deux grilles de salaires, au 1^er^ mai 2018 et au 1^er^ mai 2019 | [1^er^ mai 2018]{.insecable} (art. 2) |
+| n° 5, signé le [22 août 2022]{.insecable} | [17 novembre 2022]{.insecable} [@cc-banques-avenant5-2022] | n° 126, [22 novembre 2022]{.insecable} ; p. 3440-3444 | article 1 : prime de départ à la retraite de douze mois de salaire à compter du 31 mai 2021 ; article 2 : augmentation mensuelle des salaires pour 2020 et pour 2021, par catégorie, de 126 à 230 dinars puis de 164 à 298 dinars ; article 3 : deux grilles, au 1^er^ septembre 2020 et au 1^er^ mai 2021 | [1^er^ septembre 2020]{.insecable} (art. 4) |
+
+: Avenants à la convention collective des banques de 2014 : agrément, pages et dates d'effet {#tbl-marche-controle-banques-avenants}
+
+L'augmentation de l'avenant n° 5 s'exprime par catégorie : 126 dinars par mois pour 2020 et 164 pour 2021 dans la catégorie 1 (agent de services, agent de suivi), 134 et 176 dans la catégorie 2 (agent de bureau, secrétaire, secrétaire principal), 160 et 208 dans la catégorie 3 (chef de division, chef de division hors classe, rédacteur), 184 et 239 dans la catégorie 4 (rédacteur principal, chef de service adjoint, chef de service, chef de service principal), 230 et 298 dans la catégorie 5 (délégué d'autorité, sous-directeur, directeur adjoint, directeur) [@cc-banques-avenant5-2022, art. 2, p. 3441-3442]. La première grille de l'avenant ajoute l'augmentation de 2020 à celle du 1^er^ mai 2019, la seconde ajoute celle de 2021 à la première : la ligne de l'agent de services en stage passe de 1 397,106 dinars à 1 523,106, puis à 1 687,106, et celle du directeur de première classe au 19^e^ degré de 3 009,826 à 3 239,826, puis à 3 537,826.
+
+| Date d'application | Avenant | Agent de services, 3^e^ classe, stage<br>(D par mois) | Directeur, 1^re^ classe, 19^e^ degré<br>(D par mois) | Rapport du haut au bas |
+|---|---|---:|---:|---:|
+| [1^er^ mai 2012]{.insecable} | convention de 2014 [@cc-banques-texte-2014, grille p. 716] | 739,106 | 1 843,826 | 2,49 |
+| [1^er^ mai 2014]{.insecable} | n° 1 [@cc-banques-avenant1-2014, grille p. 45] | 832,106 | 2 007,826 | 2,41 |
+| [1^er^ mai 2015]{.insecable} | n° 2 [@cc-banques-avenant2-2016, grille p. 1237] | 927,106 | 2 173,826 | 2,34 |
+| [1^er^ mai 2016]{.insecable} | n° 3 [@cc-banques-avenant3-2017, grille n° 1, p. 2083] | 1 032,106 | 2 354,826 | 2,28 |
+| [1^er^ mai 2017]{.insecable} | n° 3 [@cc-banques-avenant3-2017, grille n° 2, p. 2084] | 1 137,106 | 2 535,826 | 2,23 |
+| [1^er^ mai 2018]{.insecable} | n° 4 [@cc-banques-avenant4-2019, grille n° 1, p. 608] | 1 267,106 | 2 772,826 | 2,19 |
+| [1^er^ mai 2019]{.insecable} | n° 4 [@cc-banques-avenant4-2019, grille n° 2, p. 609] | 1 397,106 | 3 009,826 | 2,15 |
+| [1^er^ septembre 2020]{.insecable} | n° 5 [@cc-banques-avenant5-2022, grille n° 1, p. 3443] | 1 523,106 | 3 239,826 | 2,13 |
+| [1^er^ mai 2021]{.insecable} | n° 5 [@cc-banques-avenant5-2022, grille n° 2, p. 3444] | 1 687,106 | 3 537,826 | 2,10 |
+
+: Bas et haut de la grille de la convention collective des banques, de 1^er^ mai 2012 à 1^er^ mai 2021, en dinars par mois {#tbl-marche-controle-banques-avenants-grilles}
+
+Chaque grille porte, sous la grille, la même note : ses montants comprennent la prime complémentaire provisoire des décrets de 1981 et 1982, relevée de 15 dinars par l'avenant n° 1 de 1989 à la convention nationale (@tbl-marche-controle-banques-grille).
+
+::::
+
+<!-- TODO (documentaliste) : convention de 1983 et avenants, qui portent la grille avant 2012 (scans à lire à l'image) ; avenant postérieur au n° 5 de 2022 et grille postérieure au 1er mai 2021 : non identifiés dans l'index du Journal officiel (voir docs/recherches.yml) ; indemnités de transport et de représentation aux dates des avenants (les avenants de 2014 à 2022 ne portent que des grilles et l'article 13 puis l'article 54) ; intitulés français officiels des rangs (مفوض سلطة, كاهية رئيس مصلحة, رئيس قسم), à vérifier sur un fascicule en français du secteur ; part variable propre à chaque établissement, non établie ici. -->
+
+## Les dirigeants des banques publiques {#sec-marche-controle-dirigeants}
+
+Pour les directeurs généraux des banques publiques, le conseil d'administration approuve le régime de rémunération, après que le [comité de rémunération](#g-comite-de-remuneration) en a fixé les éléments [@decret2015-968, art. 2]. Les chefs des autres entreprises publiques et sociétés à majorité publique, y compris les autres sociétés financières, relèvent du décret gouvernemental n°2015-2217 (@sec-conventionnel-dirigeants).
+
+- **Le comité.** Le conseil fixe la composition du comité, qui compte trois membres dont un au moins représente les participants publics et le préside [@decret2015-968, art. 2].
+- **L'élément fixe.** Un salaire mensuel fixé « en adéquation avec les performances à moyen et longs termes de la banque en matière de rentabilité et de risque » ; le décret ne fixe aucun plafond de cet élément [@decret2015-968, art. 2].
+- **L'élément variable.** Un élément annuel qui « ne dépasse pas 50 % du montant de l'élément fixe », calculé sur des indicateurs du contrat programme que fixe un arrêté du ministre des finances [@decret2015-968, art. 2].
+- **Le président du conseil.** Il reçoit le jeton de présence, que le conseil peut relever dans la limite du double de celui des autres membres [@decret2015-968, art. 3].
+- **Les règles écartées.** Le décret n°90-1855 ne s'applique pas à ces dirigeants, et les banques publiques sont retirées de la liste de la catégorie exceptionnelle [@decret2015-968, arts 4 et 5]. Le décret n°2013-4953 applique aux banques publiques l'exclusion prévue par l'article 22 ter de la loi n°89-9 [@decret2013-4953, art. 1] et charge déjà leurs conseils d'administration d'approuver « la politique de rémunération et de son adaptation par rapport au contrat programme de la banque », sans fixer aucun élément de rémunération [@decret2013-4953, art. 7, p. 3407] ; il est exécutoire le 17 décembre 2013 (*JORT* n° 98 du 10 décembre 2013). Le décret n°2015-968 (*JORT* n° 63 du 7 août 2015, pp. 1765-1766) est exécutoire le 15 août 2015 ; il écarte, pour ces dirigeants, le décret n°90-1855 et la liste de la catégorie exceptionnelle, seuls textes antérieurs qu'il nomme.
+
+<!-- TODO (documentaliste) : éléments de rémunération des directeurs généraux des banques publiques avant le 15 août 2015 (les articles 4 et 5 du décret n°2015-968 écartent le décret n°90-1855 et la liste de la catégorie exceptionnelle du décret n°2006-242 : lire la liste, modifiée par les décrets n°2009-188, 2010-24 et 2010-215, pour savoir quelles banques y figuraient) ; liste nominative des « banques publiques » : ni le décret n°2013-4953 ni le décret n°2015-968 n'en donne une, leurs visas citent seulement les décrets d'organisation de la banque nationale agricole, de la société tunisienne de banque, de la banque de l'habitat, de la banque tunisienne de solidarité et de la banque de financement des petites et moyennes entreprises ; circulaire d'application n°04 du 10 mars 2021 (texte non trouvé) -->
+
+## Les prélèvements sur la rémunération {#sec-marche-controle-prelevements}
+
+Les agents des banques publiques cotisent en principe au régime des salariés non agricoles et supportent les prélèvements fiscaux communs à tous les salaires.
+
+- **La sécurité sociale.** Les agents couverts par la convention bancaire relèvent en principe du régime des salariés non agricoles géré par la [Caisse nationale de sécurité sociale (CNSS)](#g-cnss), institué par la loi n°60-30 du 14 décembre 1960 [@loi60-30]. Les banques ne figurent pas sur la liste originelle des organismes affiliés à la Caisse nationale de retraite et de prévoyance sociale (CNRPS) fixée par le décret n°85-1025 (@sec-conventionnel-prelevements). Cette règle générale ne préjuge pas de l'existence éventuelle d'un régime complémentaire propre à un établissement.
+- **L'impôt sur le revenu.** Les traitements versés sont soumis à la [retenue à la source](#g-retenue-a-la-source) au titre des traitements et salaires, en application du Code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés [@loi-irpp-is-1989] ; le livre [« Fiscalité »](../fiscalite/_impot_revenu.html#sec-irpp-salaires) en expose les modalités générales.
+- **La [contribution sociale de solidarité (CSS)](#g-css)**, applicable aux revenus salariaux et instituée par l'article 53 de la loi de finances pour 2018, s'y ajoute [@lf-2018, art. 53].
+
+<!-- TODO: confirmer l'absence de tout régime de retraite complémentaire ou spécial propre à un établissement bancaire public particulier avant d'affirmer une affiliation CNSS sans exception ; taux de cotisation salarial/patronal exacts (décret de cotisation / fiche CLEISS), non reproduits ici. -->
+
+## Repères historiques {#sec-marche-controle-historique}
+
+Le trait constant du régime est la convention collective sectorielle commune aux banques publiques et privées. Trois suites de textes se succèdent (@tbl-marche-controle-reperes) : les lois bancaires, les conventions collectives des banques et des assurances et les décrets sur la rémunération des dirigeants de banques publiques.
+
+| Année | Ce qui change | Portée |
+|---|---|---|
+| 1967 | la profession bancaire est réglementée par la loi n°67-51 du 7 décembre 1967 [@loi67-51] | point de départ |
+| 1975 | un arrêté agrée la convention collective du personnel des banques dont procède la convention en vigueur [@cc-banques-1975] ; un autre, du même jour, la convention collective nationale des assurances, signée le 24 juillet et en vigueur depuis le 1^er^ janvier [@cc-assurances-1975] | point de départ |
+| 1983 | la convention collective nationale des assurances, révisée, est agréée le 23 août, avec effet pécuniaire au 1^er^ janvier ; ses catégories passent de 7 à 5 [@cc-assurances-1983] | étape |
+| 2001 | l'activité est régie par la loi n°2001-65 du 10 juillet 2001 relative aux établissements de crédit [@loi2001-65] | étape |
+| 2013 | le décret n°2013-4953 du 5 décembre 2013, exécutoire le 17 décembre, applique aux banques publiques l'exclusion prévue par l'article 22 ter de la loi n°89-9 [@decret2013-4953, art. 1] | étape |
+| 2014 | la convention collective révisée, signée le 29 novembre 2013 et applicable depuis le 1^er^ mai 2012, est agréée le 17 février [@cc-banques-2014] ; les avenants n° 10 et 11 de la convention des assurances le sont le 16 décembre [@cc-assurances-avenants-10-11] | étape |
+| 2015 | le décret gouvernemental n°2015-968, exécutoire le 15 août, confie au conseil d'administration l'approbation de la rémunération des directeurs généraux des banques publiques, sur les éléments fixés par un comité de rémunération, avec une part variable d'au plus la moitié de l'élément fixe [@decret2015-968, art. 2] | **rupture** |
+| 2016 | l'activité est régie par la loi n°2016-48 relative aux banques et aux établissements financiers [@loi2016-48] | étape |
+| 2022 | la convention collective des banques reçoit son avenant n°5, agréé le 17 novembre, qui porte la prime de départ à la retraite à douze mois de salaire et ajoute des augmentations pour 2020 et 2021 [@cc-banques-avenant5-2022] ; celle des assurances son avenant n° 15, agréé le 20 octobre, dont la dernière grille prend effet au 1^er^ juin 2021 [@cc-assurances-avenant15-2022] | ajustement |
+
+: Les dates du régime de marché contrôlé, 1967-2022 {#tbl-marche-controle-reperes}
+
+## Repères budgétaires et statistiques {#sec-marche-controle-budget}
+
+Le *Rapport sur les entreprises publiques* donne le capital et la part publique des trois principales banques publiques [@minfin-ep] (@tbl-marche-controle-banques).
+
+La convention commune documente un mécanisme juridique partagé et établit l'unité du cadre conventionnel ; elle ne permet pas, à elle seule et sans données salariales comparables, de comparer les niveaux effectifs de rémunération ni de conclure à leur égalité entre banques publiques et privées.
+
+<!-- NB éditorial : toute comparaison du niveau de rémunération du secteur financier public avec le reste du secteur public ou avec le privé est écartée tant qu'aucune série officielle (INS, comptes de la nation par branche « activités financières et d'assurance », ou BCT) ne l'étaye. Rester purement factuel et descriptif. -->
+<!-- TODO: si une série officielle de salaire moyen / coût du travail du secteur financier devient disponible, l'introduire avec sa vue d'évolution ; sinon ne rien affirmer. -->
+<!-- TODO: effectifs du secteur financier public sur source officielle. -->

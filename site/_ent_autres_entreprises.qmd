@@ -1,0 +1,159 @@
+# Tunisie Trade Net {#sec-ep-autres-entreprises .domicile-unique}
+
+Ce chapitre présente Tunisie Trade Net (TTN), seule entreprise publique qui ne relève d'aucun des chapitres de secteur : sa naissance et son statut, ses comptes, sa dette, sa subvention d'exploitation et son emploi. Les entreprises d'énergie sont au chapitre « L'énergie » (@sec-ep-energie), celles du transport au chapitre « Les transports » (@sec-ep-transports), les offices et les monopoles au chapitre « Les offices et les monopoles » (@sec-ep-offices), celles de l'eau et des communications au chapitre « L'eau et les communications » (@sec-ep-eau-communications), celles de l'industrie au chapitre « L'industrie » (@sec-ep-industrie), les banques publiques au chapitre « Le secteur financier public » (@sec-ep-secteur-financier), celles de l'habitat et de l'équipement au chapitre « L'habitat et l'équipement » (@sec-ep-habitat). Les transferts et les résultats de l'ensemble des entreprises sont au chapitre « Les grandes entreprises » (@sec-ep-lp-entreprises).
+
+[]{#sec-ep-ge-ttn}
+
+Les droits et les formalités de douane à l'importation et à l'exportation sont exposés au volume « La fiscalité », chapitre [« Les droits de douane »](../fiscalite/_droits_douane.html#sec-dd).
+
+```{python}
+#| label: fig-ep-ttn-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.figure(
+    "ttn_va",
+    caption=("Valeur ajoutée brute de Tunisie Trade Net et valeur ajoutée par agent, exercices 2017-2025."),
+    note_lecture=("VA calculée et corroborée par l'identité indépendante résultat plus personnel plus dotations (niveau B) ; service à faible consommation intermédiaire, d'où une valeur ajoutée voisine des produits."),
+)
+```
+
+**[Tunisie Trade Net](#g-ttn) (TTN), société anonyme au capital de 2 MD détenu à 85,25 % par des actionnaires publics autres que l'État et placée sous la tutelle du ministère des Finances, a une dette et une subvention d'exploitation nulles de 2018 à 2020 dans la fiche du ministère des Finances, qui n'en porte aucune ensuite ; dans la dernière édition qui donne chaque exercice, ses produits d'exploitation passent de 6,1 MD en 2018 à 10,4 MD en 2023, son résultat net de 2,1 à 7,1 MD et son effectif de 69 à 61 agents.**
+
+```{python}
+#| label: fig-ep-ttn-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.figure(
+    "ttn_fiches",
+    caption=("Tunisie Trade Net d'après le rapport sur les entreprises publiques, exercices "
+             "2018-2023, en millions de dinars courants et en agents : chaque exercice dans la "
+             "dernière édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 50 ; @minfin-ep-2024, p. 74 ; "
+             "@minfin-ep-2025, p. 50]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année ; les éditions LF 2024 et LF 2025 disent "
+        "tous les exercices réalisés, l'édition LF 2022 ne donne pas le statut du chiffre. La "
+        "dette totale et la subvention d'exploitation sont imprimées « 0 » dans l'édition "
+        "LF 2022 ; la subvention est laissée vide (« – ») ensuite. Le total des passifs de 2020 "
+        "n'est pas tracé : l'édition LF 2024 imprime sous ce libellé le total des actifs "
+        "(20,4 MD), fonds propres compris. Le résultat net est celui d'avant modifications "
+        "comptables, égal à celui d'après. Toutes les valeurs imprimées, édition par édition, "
+        "sont dans les tableaux repliés."),
+)
+```
+
+- **Une société sous la tutelle du ministère des Finances, sans participation directe de l'État.** Dans l'édition LF 2021 du rapport, son capital est de 2 MD : l'État n'en détient rien directement, d'autres actionnaires publics 85,25 % (1,705 MD) et des actionnaires privés 14,75 % (0,295 MD) [@minfin-ep, p. 13-14]. Le rapport la range parmi les entreprises du ministère des Finances, dans les « autres services » (édition LF 2021) [@minfin-ep, p. 9], puis dans le secteur de l'économie numérique (édition LF 2022) [@minfin-ep-2022, p. 50], et la compte parmi les cinquante entreprises de l'échantillon de son analyse financière (édition LF 2024) [@minfin-ep-2024, p. 51]. Son organigramme est fixé par [un décret de 2006](#r-ep-ttn-2006), pris sur proposition du ministre des Finances, et les conditions d'attribution des emplois fonctionnels de directeur à chef de section par [un autre décret de 2006](#r-ep-ttn-2006-emplois), que remplace [le décret de 2009](#r-ep-ttn-2009), qui y ajoute quatre emplois de direction de projet.
+- **Des comptes sans dette ni subvention.** Dans l'édition LF 2022, la dette totale et chacun de ses cinq créanciers sont imprimés « 0 » de 2018 à 2020, comme la subvention d'exploitation ; les éditions LF 2024 et LF 2025 laissent vides les concours bancaires, les emprunts à plus d'un an et la subvention d'exploitation. Les passifs, hors fonds propres, sont de 2,3 MD fin 2021, 2,9 MD fin 2022 et 3,3 MD fin 2023, pour un total des actifs de 24,7, 30,4 et 37,4 MD (@fig-ep-ttn-fiches).
+- **Une activité qui croît et des fonds propres qui augmentent.** Les produits d'exploitation sont de 6,1 MD en 2018, 6,6 MD en 2019 et 7,2 MD en 2020, puis de 9,3 MD en 2021, 10,1 MD en 2022 et 10,4 MD en 2023, dont 10,1 MD de recettes ; les charges d'exploitation restent entre 4,3 et 5,0 MD. Le résultat net passe de 2,1 MD en 2018 à 2,4 MD en 2020, puis de 4,7 MD en 2021 à 7,1 MD en 2023, dont 1,8 MD de produits des placements cette année-là. Les fonds propres passent de 14,1 MD fin 2018 à 18,2 MD fin 2020 et à 34,0 MD fin 2023, dont 23,8 MD de résultats reportés ; les liquidités, de 4,1 MD fin 2020 à 7,7 MD fin 2023 (@fig-ep-ttn-fiches).
+- **Un effectif qui baisse.** L'effectif est de 69 agents en 2018, 64 en 2020 dans l'édition LF 2022 et 66 dans l'édition LF 2024, puis de 62 en 2021, 59 en 2022 et 61 en 2023 ; les charges de personnel restent entre 2,8 et 2,9 MD (@fig-ep-ttn-fiches, @tbl-ep-effectifs-entreprises).
+- **Des éditions qui ne concordent pas.** Pour 2021, réalisé dans les deux éditions, l'édition LF 2024 donne 59 agents, 2,8 MD de charges de personnel et 0,6 MD d'immobilisations nettes, l'édition LF 2025 62 agents, 2,9 MD et 1,0 MD ; pour 2022, le résultat net passe de 5,6 à 5,7 MD. L'édition LF 2024 imprime sous « total des passifs » le total des actifs, fonds propres compris (20,4 ; 24,7 ; 30,4 MD), quand l'édition LF 2025 donne les passifs hors fonds propres.
+
+:::: {.chronologie-repliable titre="Tunisie Trade Net : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes d'organisation et d'emplois fonctionnels, 2006-2009"}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import grandes_entreprises as ge
+ge.tableau_fiche_detail("ttn", ("LF2022",),
+    caption=("Tunisie Trade Net, édition LF 2022 : dette par créancier, fonds propres, "
+             "investissements, résultat et emploi, exercices 2018-2020 ; la dette et la "
+             "subvention d'exploitation sont imprimées « 0 ». Source : ministère des Finances "
+             "[@minfin-ep-2022, p. 50]"),
+    tbl_id="tbl-ep-ttn-fiche-a")
+ge.tableau_fiche_detail("ttn", ("LF2024", "LF2025"),
+    caption=("Tunisie Trade Net, éditions LF 2024 et LF 2025 : bilan et résultat, exercices "
+             "2020-2023, tous dits réalisés. Dans l'édition LF 2024, le « total des passifs » "
+             "imprimé égale le total des actifs, fonds propres compris. Source : ministère des "
+             "Finances [@minfin-ep-2024, p. 74 ; @minfin-ep-2025, p. 50]"),
+    tbl_id="tbl-ep-ttn-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-ttn-2006}[10 juillet 2006]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 5 juillet 2006, plus cinq jours, jour du dépôt non compté | décret n° 2006-1807 du 26 juin 2006 [@decret2006-1807-ttn, art. 1^er^ à 4, p. 1758-1759] | sur proposition du ministre des finances, et au visa de la loi n° 89-9 du 1^er^ février 1989 et du décret n° 2002-2197 du 7 octobre 2002 relatif à la tutelle des entreprises publiques : organigramme de la société Tunisie TradeNet fixé conformément au schéma et à l'annexe joints, que l'édition française du *Journal officiel* n'imprime pas (art. 1^er^) ; mise en application sur la base de fiches de fonction, nominations dans les emplois fonctionnels selon le décret n° 2006-1808 (art. 2) ; manuel de procédures établi par la direction générale (art. 3) | étape |
+| []{#r-ep-ttn-2006-emplois}[10 juillet 2006]{.insecable} : même *Journal officiel* | décret n° 2006-1808 du 26 juin 2006 [@decret2006-1808-ttn, art. 1^er^ et 2, p. 1759-1760] | emplois fonctionnels de directeur, de sous-directeur, de chef de service et de chef de section attribués par décision du président-directeur général, sur proposition des chefs hiérarchiques (art. 1^er^) ; conditions : emploi vacant et prévu par l'organigramme, pas de sanction disciplinaire du second degré dans les cinq dernières années, diplôme et expérience minimaux fixés par un tableau (art. 2) | étape |
+| []{#r-ep-ttn-2009}[23 novembre 2009]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 18 novembre 2009, plus cinq jours, jour du dépôt non compté | décret n° 2009-3511 du 9 novembre 2009 [@decret2009-3511-ttn, art. 1^er^ et 10, p. 3553-3555] | emplois fonctionnels de la société Tunisie Trade Net : structurels (directeur, sous-directeur, chef de service, chef de section) et non structurels (directeur de projet, chef de projet principal, chef de projet, chef de projet adjoint) (art. 1^er^) ; dispositions du décret n° 2006-1808 annulées (art. 10) | ajustement (remplace le décret n° 2006-1808) |
+
+: Les textes de Tunisie Trade Net : organigramme et emplois fonctionnels {#tbl-ep-registre-ttn}
+
+::::
+
+<!-- TODO (documentaliste) : fiche de Tunisie Trade Net des éditions LF 2022 (p. 50, tableau 24, rang 49 du fichier), LF 2024 (p. 74, rang 75) et LF 2025 (p. 50) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-ttn, code ttn). Grandeur d'activité non versée : nombre de dossiers (« عدد الملفات », LF 2022 : 2 422 104 ; 2 453 677 ; 2 277 097) et documents traités en millions (LF 2024 : 2,2 ; 2,5 ; 2,6 ; LF 2025 : 2,5 ; 2,6 ; 2,6). Édition LF 2023 (p. 86, tableau 24) : fiche de 2019 à 2021 non versée (la série ne retient pas cette édition). Édition LF 2021 : capital et besoins minimaux en capitaux propres (tableau 32, p. 152 : capital 2,00 MD, résultats reportés 9,25 MD, capitaux propres 14,08 MD en 2018) et équilibres financiers (tableau 34, p. 157 : fonds de roulement 13,7 MD, besoin en fonds de roulement 2,0 MD, trésorerie nette 1,4 MD) : lus sur les pages, non versés ; identité des « autres actionnaires publics » qui détiennent 85,25 % du capital : non établie. Rôle de la société dans le système intégré de traitement automatisé des formalités du commerce extérieur : aucun texte lu ne la nomme ; le décret n° 97-2470 du 22 décembre 1997 (JORT n° 104 de 1997, p. 2595 ; effet le 5 janvier 1998) institue la liasse unique et ce système, l'arrêté conjoint du 20 avril 2001 (JORT n° 34 de 2001, p. 974-976 ; effet le 3 mai 2001) en confie la gestion du centre serveur à un « fournisseur de services à valeur ajoutée des télécommunications », agréé et lié par convention aux intervenants et aux utilisateurs, sans le nommer ; le décret n° 2006-2620 (JORT n° 81 de 2006, p. 3525-3526) modifie la composition de la liasse à l'importation. Textes fiscaux du même système, à verser au chapitre « Les droits de douane » du volume « La fiscalité », qui ne les donne pas : loi de finances pour 2000, art. 71 (droit de timbre, numéro 33 de l'article 118 du code des droits d'enregistrement et de timbre : documents dématérialisés de la liasse unique ; JORT n° 105 de 1999, p. 2750-2751) et loi de finances pour 2003, art. 67 (paiement électronique des impôts et taxes dus à l'importation et à l'exportation par les utilisateurs du système ; JORT n° 102 de 2002, p. 2885). Création de la société et statuts : non identifiés dans jort_cache.db (intitulés français et arabes « شبكة تونس للتجارة »). Schéma et annexe de l'organigramme de 2006 : non imprimés dans l'édition française du JORT n° 53 de 2006 (le décret n° 2006-1808 suit directement) ; édition arabe non vérifiée ; à demander à la société. Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+<!-- TODO (documentaliste) : fiches par entreprise des éditions LF 2022, LF 2024 et LF 2025 versées pour la CPG, le GCT, El Fouladh, les Ciments de Bizerte, les Ciments d'Oum El Kélil, la SNCPA, l'AFI et Tunisie Trade Net (série entreprises-publiques-fiches-entreprises). Restent à verser, mêmes pages de ces éditions (effectifs déjà versés, voir entreprises-publiques-effectifs.csv de tunisia-data pour les pages) : Les éditions françaises LF 2020 et LF 2021 et l'édition LF 2023 donnent les comptes dans la prose, pas en tableau. Classements par charges de personnel et par produits d'exploitation : non versés. -->
+
+<!-- TODO (documentaliste) : rapports annuels et comptes certifiés de Tunisie Trade Net, lot du 4 novembre 2026 (catalogue : listes/inventaire-rapports-autres.csv). Le site actuel met en ligne, sur sa page « Publications » (/egovdoc), le rapport d'activité et le fichier « Rapports CAC + États financiers » de 2023, 2024 et 2025 (notices ra-ttn-2023, es-ttn-2023, ra-ttn-2024, es-ttn-2024, ra-ttn-2025, es-ttn-2025) ; l'ancien portail avait mis en ligne ceux de 2017 et de 2018, dont l'Internet Archive a gardé quatre captures du 4 février 2023 (notices ra-ttn-2017, 42 pages, et es-ttn-2018, 29 pages). Les captures du rapport annuel 2018 et des états financiers 2017 sont coupées à 1 048 576 octets : la première est illisible, la seconde s'arrête au début du bilan. Les documents de 2017 et de 2018 ne contiennent pas le rapport des commissaires aux comptes (le rapport annuel 2017 nomme le cabinet, p. 9) : pas de ligne 2017-2018 dans listes/opinions-cac.csv. Exercices 2019 à 2021 : aucun document en ligne retrouvé (la page « Publications » ne liste rien avant 2023, les adresses /portal/telechargerTelechargement?lien=rapport_financier_2019 et suivantes n'ont pas de capture connue) ; l'Internet Archive était hors service le 4 novembre 2026 lors de la seconde vérification, la recherche de captures de 2019 à 2022 est donc à refaire ; le Registre national liste des états financiers déposés pour 2020 à 2023 (payants, non achetés). Rapports des commissaires aux comptes de 2023 à 2025 : rapport général relevé exercice par exercice (opinions-cac.csv, trois lignes) ; chaque fichier contient aussi un rapport spécial (conventions et engagements, pages 9 à 11), non relevé ; celui de 2023 est un scan sans couche texte, lu à l'écran, nombres relus une seconde fois sur l'image. Écart inexpliqué : le rapport d'activité 2023 (p. 4) nomme « CACI » comme commissaire aux comptes nommé le 29 juin 2021 pour 2021-2023, alors que le rapport de 2023 porte l'en-tête d'un autre cabinet, qui dit tenir sa mission de la même assemblée du 29 juin 2021 (es-ttn-2023, p. 5) : lien entre les deux noms non établi. Montants des observations de 2024 et de 2025 sur les applications développées en interne (rapport de 2024 : 5 338 235 DT bruts, 167 679 DT nets ; rapport de 2025 : 5 623 543 et 336 743 DT) : les notes aux états financiers donnent les applications « TTN » en service (2024 : 5 158 964 bruts, 127 369 nets, es-ttn-2024 p. 24 ; 2025 : 5 223 081 bruts, 75 242 nets, es-ttn-2025 p. 24) et les immobilisations incorporelles en cours (40 310 DT en 2024, 261 501 DT en 2025, note 4, p. 25) ; les montants nets du rapport sont la somme des deux (127 369 + 40 310 = 167 679 ; 75 242 + 261 501 = 336 743), les montants bruts du rapport dépassent de 138 961 DT les deux années cette somme des soldes bruts en service et en cours : origine de cet écart non établie. Les rapports d'activité 2023 à 2025 ne sont pas cités dans le texte, hors le mandat des commissaires aux comptes ; leurs séries d'activité (dossiers traités du guichet unique, effectif) ne sont pas versées, et le total des dossiers de 2022 diffère entre le rapport de 2023 (2 603 083) et celui de 2024 (2 602 922). Le rapport d'activité 2025 porte la mention « Projet du Rapport annuel 2025 ». Les comptes du texte plus haut, tirés des fiches du ministère des Finances, ont été recoupés avec les états financiers publiés : 2018, 2022 et 2023 concordent (produits d'exploitation 6 117 234 ; 10 059 671 ; 10 363 938 DT ; résultat net 2 054 129 ; 5 666 177 ; 7 094 691 DT). -->
+
+::::: {.chronologie-repliable titre="Tunisie Trade Net : source"}
+
+La source est le rapport sur les entreprises publiques que le ministère des Finances joint au projet de loi de finances : la fiche de l'entreprise, exercices 2018 à 2023, en trois éditions. L'édition française LF 2021 donne aussi la structure de son capital, et les éditions LF 2021, LF 2022 et LF 2024 la rangent parmi les entreprises sous la tutelle du ministère des Finances. Ce que l'État paie à la place de l'entreprise au titre de sa dette garantie vient d'une autre source, les rapports de la Cour des comptes sur la clôture du budget, cités à part.
+
+:::::
+
+## Les rapports annuels en ligne {#sec-ep-autres-ttn-rapports}
+
+**Le site de Tunisie Trade Net met en ligne, pour 2023, 2024 et 2025, un rapport d'activité et un fichier qui réunit les rapports des commissaires aux comptes et les états financiers ; l'ancien portail de la société avait publié ceux de 2017 et de 2018** [@ra-ttn-2023 ; @es-ttn-2023 ; @ra-ttn-2024 ; @es-ttn-2024 ; @ra-ttn-2025 ; @es-ttn-2025 ; @ra-ttn-2017 ; @es-ttn-2018]. Les capitaux propres passent de 14,1 MD fin 2018 à 47,6 MD fin 2025 et le résultat net de 2,1 à 7,9 MD (@tbl-ep-ttn-comptes-publies).
+
+- **Les comptes publiés par la société.** Le tableau ne porte que les exercices dont un document en ligne donne les comptes ; 2017 et 2022 sont les chiffres comparatifs des états de 2018 et de 2023. Les produits d'exploitation et le résultat net de 2018 et de 2023 concordent avec ceux des fiches du ministère des Finances, qui les donnent en millions de dinars [@es-ttn-2018, p. 4-5 ; @es-ttn-2023, p. 15-16].
+- **Qui certifie les comptes.** Le rapport d'activité de 2023 donne un commissaire aux comptes nommé par l'assemblée générale ordinaire du 29 juin 2021 pour les exercices 2021 à 2023, et celui de 2024 un autre cabinet, nommé par l'assemblée générale ordinaire du 27 juin 2023 pour les exercices 2024 à 2026 [@ra-ttn-2023, p. 4 ; @ra-ttn-2024, p. 4]. Le rapport des commissaires aux comptes de 2023 est signé le 10 juin 2024, celui de 2024 le 9 juin 2025 et celui de 2025 le 10 juin 2026 [@es-ttn-2023, p. 8 ; @es-ttn-2024, p. 8 ; @es-ttn-2025, p. 8].
+- **2017 et 2018 : pas de rapport des commissaires aux comptes.** Le rapport annuel de 2017 nomme le commissaire aux comptes parmi les organes de contrôle sans reproduire son rapport, et les états financiers de 2018 ne contiennent pas ce rapport [@ra-ttn-2017, p. 9 ; @es-ttn-2018].
+
+| Exercice | Produits d'exploitation (DT) | Résultat net (DT) | Capitaux propres avant affectation (DT) | Source |
+|---|---:|---:|---:|---|
+| 2017 | 6 079 135 | 1 823 829 | 12 651 419 | [@es-ttn-2018, p. 4-5] |
+| 2018 | 6 117 234 | 2 054 129 | 14 079 017 | [@es-ttn-2018, p. 4-5] |
+| 2022 | 10 059 671 | 5 666 177 | 27 504 066 | [@es-ttn-2023, p. 15-16] |
+| 2023 | 10 363 938 | 7 094 691 | 34 049 336 | [@es-ttn-2023, p. 15-16] |
+| 2024 | 11 273 547 | 7 259 997 | 40 487 440 | [@es-ttn-2024, p. 16-17] |
+| 2025 | 11 971 633 | 7 866 451 | 47 552 561 | [@es-ttn-2025, p. 16-17] |
+
+: Tunisie Trade Net, comptes de la société d'après ses états financiers publiés {#tbl-ep-ttn-comptes-publies}
+
+## L'opinion des commissaires aux comptes {#sec-ep-autres-ttn-cac}
+
+**Les commissaires aux comptes de Tunisie Trade Net émettent une opinion sans réserve sur les comptes de 2023, de 2024 et de 2025 ; chaque rapport porte un paragraphe d'observation sur les applications développées en interne, et un manquement signalé à l'assemblée générale sur l'actionnariat du président-directeur général** [@es-ttn-2023, p. 5 et 8 ; @es-ttn-2024, p. 4-5 et 8 ; @es-ttn-2025, p. 4-5 et 8].
+
+- **2023 : sans réserve.** Les états financiers font ressortir des capitaux propres de 34 049 336 DT et un résultat net de 7 094 691 DT. L'observation porte sur les immobilisations incorporelles, 6 834 376 DT bruts et 132 596 DT nets, dont 5 061 471 DT bruts (74 %) d'applications développées en interne par les services de la société : faute de comptabilité analytique fiable, les commissaires ne peuvent pas confirmer que leur valeur correspond à leur valeur réelle. Leur examen du contrôle interne n'a pas révélé de défaillance significative [@es-ttn-2023, p. 5 et 7].
+- **2024 : sans réserve.** Les capitaux propres sont de 40 487 440 DT et le résultat net de 7 259 997 DT. Deux observations. D'abord, la valorisation du coût de développement interne des applications d'exploitation (5 338 235 DT bruts, 167 679 DT nets, montants du rapport) : sans comptabilité analytique fiable, les commissaires ne peuvent pas confirmer que les dépenses activées respectent les règles de calcul du coût de production. Ensuite, le budget du fonds social fait apparaître un déséquilibre négatif de 92 751 DT, un manque d'actifs et d'emplois du fonds : des charges et des actifs du fonds sont inscrits chez la société, et des dettes du fonds sont réglées sur le compte de la société ; la régularisation peut modifier le total de l'actif de 2024 et des exercices antérieurs, et l'effet ne peut pas être estimé de façon fiable à la date de clôture [@es-ttn-2024, p. 4-5].
+- **2025 : sans réserve.** Les capitaux propres sont de 47 552 561 DT et le résultat net de 7 866 451 DT. Les deux observations de 2024 reviennent : applications développées en interne (5 623 543 DT bruts, 336 743 DT nets, montants du rapport) et déséquilibre négatif du budget du fonds social, 94 834 DT [@es-ttn-2025, p. 4-5].
+- **Chaque année : un manquement signalé à l'assemblée.** Au titre de l'article 270 du code des sociétés commerciales, les commissaires signalent que le président-directeur général n'a pas la qualité d'actionnaire de la société, qui le qualifie, selon l'article 208 du même code, pour être élu à cette fonction ; le rapport de 2023 dit qu'il ne détient aucune action au capital. Ce rapport ajoute que les statuts mis à jour le 10 mars 2020 ne respectent pas non plus cet article [@es-ttn-2023, p. 8 ; @es-ttn-2024, p. 8 ; @es-ttn-2025, p. 8].
+
+```{python}
+#| label: fig-ep-ttn-cac
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import cotees as ct
+ct.figure_cac(
+    "TTN", "ttn",
+    caption=("Les réserves des commissaires aux comptes sur les comptes de Tunisie Trade Net, par thème et par exercice, "
+             "et leur nombre, d'après leurs rapports généraux joints aux états financiers publiés par la société, 2023 à 2025. "
+             "Source : [@es-ttn-2023 ; @es-ttn-2024 ; @es-ttn-2025]"),
+    note_lecture=(
+        "En haut, une case par thème de réserve et par exercice ; aucun des trois exercices lus n'en porte. Au milieu, le "
+        "nombre de motifs de réserve, nul chaque année. Les paragraphes d'observation et le manquement signalé à "
+        "l'assemblée ne sont pas des réserves : ils ne sont pas comptés ici et figurent dans le tableau qui suit. Les thèmes "
+        "sans case sont ceux des banques. Les exercices sans rapport lu sont en gris."))
+```
+
+::: {.chronologie-repliable titre="L'opinion des commissaires aux comptes sur les comptes de Tunisie Trade Net, exercice par exercice, 2023-2025"}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import cotees as ct
+ct.tableau_opinions(
+    "TTN",
+    caption=("L'opinion des commissaires aux comptes sur les comptes de Tunisie Trade Net, d'après le rapport général joint "
+             "aux états financiers publiés par la société (2023 à 2025). Un exercice sans réserve porte le résumé des "
+             "paragraphes d'observation. Chaque motif résume l'intitulé du rapport, avec la page du PDF."),
+    tbl_id="tbl-ep-ttn-cac")
+```
+
+:::
