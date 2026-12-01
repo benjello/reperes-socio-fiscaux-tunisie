@@ -12,7 +12,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
-site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "openfisca-tunisia", "itables>=2.0", "pyyaml>=6.0", "arabic-reshaper>=3", "python-bidi>=0.4"]
+site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "itables>=2.0", "pyyaml>=6.0", "arabic-reshaper>=3", "python-bidi>=0.4"]
 
 [build-system]
 requires = ["hatchling"]
@@ -28,7 +28,9 @@ bypass-selection = true
 # sur la source git après que l'humain aura relu et poussé le socle.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 # Modèle OpenFisca de la Tunisie (dépôt local) — pour lire le barème de la page IRPP.
-openfisca-tunisia = { path = "../openfisca-tunisia", editable = true }
+# Le modèle OpenFisca de la Tunisie n'est PAS une dépendance du site : les figures qui en
+# dérivent sont figées dans le cache _freeze (versionné). Pour les rafraîchir en local :
+#   uv run --with-editable ../openfisca-tunisia socle-rendre --racine . --site site
 
 [tool.ruff]
 line-length = 100
