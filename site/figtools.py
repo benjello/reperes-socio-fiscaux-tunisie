@@ -43,3 +43,16 @@ set_font_ar(Path(__file__).resolve().parent / "fonts" / "NotoNaskhArabic-Regular
 set_ipc_escalier(("ipc-longue-periode", "annee", "indice_base1970"))
 set_entete_figdata("Figure-data du précis socio-fiscal tunisien — généré le {stamp}",
                    "séries (tunisia_data)")
+
+
+# --- gap socle : `abscisse_date` manque à `socle.figtools_riche` ---
+# Les figures du volume « Marché du travail » (figures/marche_travail.py) l'appellent pour
+# convertir une date d'effet en année décimale. Recopiée verbatim du précis
+# (scripts/figtools.py) en attendant sa remontée au socle.
+import datetime as _dt
+
+
+def abscisse_date(date_iso: str) -> float:
+    """Date d'effet -> année décimale : le 1er juillet 1988 tombe au milieu de 1988."""
+    d = _dt.date.fromisoformat(str(date_iso)[:10])
+    return d.year + (d.timetuple().tm_yday - 1) / (366 if d.year % 4 == 0 else 365)

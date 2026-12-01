@@ -2622,3 +2622,2219 @@ entries:
 
       '
     synonymes: []
+- id: agrement-convention-collective
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - convention-collective-sectorielle
+  - convention-collective-cadre
+  - avenant-convention-collective
+  fr:
+    terme: Agrément d'une convention collective
+    definition: 'Arrêté par lequel, après avis de la commission consultative des conventions collectives,
+      une convention est rendue applicable à tous les employeurs et à tous les travailleurs de la branche
+      qu''elle vise, signataires ou non (code du travail de 1966, art. 37 et 38). Les avenants d''une
+      convention sont agréés de la même façon. Les intitulés du Journal officiel disent tantôt « agrément
+      », tantôt « approbation ».
+
+      '
+    synonymes:
+    - arrêté d'agrément
+    - approbation d'une convention collective
+  ar:
+    terme: المصادقة على الاتفاقية المشتركة
+    definition: 'قرار تُجعل به اتفاقيةٌ، بعد رأي اللجنة الاستشارية للاتفاقيات المشتركة، منطبقةً على جميع
+      المؤجرين وجميع العمال في القطاع الذي تشمله، موقّعين كانوا أم لا (مجلة الشغل لسنة 1966، الفصلان 37
+      و38). وتتمّ المصادقة على الملاحق التعديلية للاتفاقية بالطريقة نفسها. وتستعمل عناوين الرائد الرسمي
+      في نصّها الفرنسي تارة لفظ « agrément » وتارة لفظ « approbation ».
+
+      '
+    synonymes:
+    - قرار المصادقة
+- id: aneti
+  acronyme: ANETI
+  statut: valide
+  references:
+  - loi93-11
+  voir_aussi:
+  - fonds-national-emploi
+  - politique-active-emploi
+  - indemnite-de-stage
+  fr:
+    terme: Agence nationale pour l'emploi et le travail indépendant
+    definition: 'Établissement public chargé du placement des demandeurs d''emploi et de la gestion des
+      programmes d''emploi. C''est le nom que prend en 2003 l''Agence tunisienne de l''emploi, créée par
+      la loi n° 93-11 du 17 février 1993. Elle reçoit du Fonds national de l''emploi les crédits des programmes
+      et verse leurs indemnités aux bénéficiaires.
+
+      '
+    synonymes: []
+  ar:
+    terme: الوكالة الوطنية للتشغيل والعمل المستقل
+    definition: 'مؤسسة عمومية مكلفة بتوظيف طالبي الشغل وبالتصرف في برامج التشغيل. وهي التسمية التي اتخذتها
+      سنة 2003 الوكالة التونسية للتشغيل المحدثة بالقانون عدد 11 لسنة 1993 المؤرخ في 17 فيفري 1993. وتُحوَّل
+      إليها من الصندوق الوطني للتشغيل اعتمادات البرامج، وتسند منحها إلى المنتفعين.
+
+      '
+    synonymes: []
+- id: avance-tfp
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret2009-292
+  voir_aussi:
+  - tfp
+  fr:
+    terme: Avance sur la taxe de formation professionnelle
+    definition: 'Crédit d''impôt ouvert depuis 2009 aux entreprises qui forment leur personnel, imputable
+      sur la taxe de formation professionnelle dans la limite de 60 % de la taxe due au titre de l''année
+      précédente, lorsque celle-ci atteint au moins 1 000 dinars.
+
+      '
+    synonymes: []
+  ar:
+    terme: التسبقة على الأداء على التكوين المهني
+    definition: 'قرض جبائي مفتوح منذ سنة 2009 للمؤسسات التي تكوّن أعوانها، يُطرح من الأداء على التكوين
+      المهني في حدود 60 % من الأداء المستوجب بعنوان السنة السابقة، إذا بلغ هذا الأداء 1000 دينار على الأقلّ.
+
+      '
+    synonymes: []
+- id: avenant-convention-collective
+  acronyme: null
+  statut: valide
+  references:
+  - loi66-27
+  - arretes-1996-07-24-avenants-quarante-conventions
+  voir_aussi:
+  - convention-collective-sectorielle
+  - agrement-convention-collective
+  - grille-de-salaires-conventionnelle
+  fr:
+    terme: Avenant à une convention collective
+    definition: 'Accord qui révise une convention collective, en particulier ses grilles de salaires et
+      ses indemnités. Agréé par arrêté comme la convention, il s''impose à toute la branche. Ainsi l''avenant
+      n° 18 à la convention du textile, signé le 29 février 2024 et agréé le 8 avril 2024, fixe les grilles
+      des 1er janvier 2024, 2025 et 2026. Depuis 1996, les grilles des avenants ne paraissent plus que
+      dans l''édition arabe du Journal officiel.
+
+      '
+    synonymes:
+    - avenant
+  ar:
+    terme: الملحق التعديلي
+    definition: 'اتفاق ينقّح اتفاقية مشتركة، وخاصة جداول الأجور والمنح الواردة بها. وتتمّ المصادقة عليه
+      بقرار شأنه شأن الاتفاقية، فيصبح منطبقًا على كامل القطاع. ومثال ذلك الملحق التعديلي عدد 18 للاتفاقية
+      المشتركة القطاعية للنسيج، الممضى في 29 فيفري 2024 والمصادق عليه في 8 أفريل 2024، الذي يضبط جداول
+      الأجور في غرّة جانفي 2024 و2025 و2026. ومنذ سنة 1996، لم تعد جداول أجور الملاحق التعديلية تُنشر
+      إلا في النسخة العربية من الرائد الرسمي.
+
+      '
+    synonymes: []
+- id: caip
+  acronyme: CAIP
+  statut: valide
+  references:
+  - decret2011-621
+  - decret2012-2369
+  - decret2019-542
+  voir_aussi:
+  - sivp
+  - cides
+  - crva
+  - civp
+  fr:
+    terme: Contrat d'adaptation et d'insertion professionnelle
+    definition: 'Programme du Fonds national de l''emploi créé par le décret n° 2009-349 pour les demandeurs
+      d''emploi qui ne sont pas diplômés du supérieur, sur une offre d''emploi restée non satisfaite.
+      Il dure un an, comprend une formation de 400 heures au plus et donne lieu à une indemnité mensuelle
+      de l''État. Maintenu à titre transitoire en 2012, il cesse le 2 juillet 2019 avec l''abrogation
+      du décret qui le maintenait, sans être nommé et sans successeur ; les contrats en cours sont menés
+      à leur terme.
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد التأهيل والإدماج المهني
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر عدد 349 لسنة 2009 لفائدة طالبي الشغل
+      من غير حاملي شهادات التعليم العالي، بناء على عرض شغل لم تقع تلبيته. ويدوم سنة، ويتضمن تكوينا لا
+      يتجاوز 400 ساعة، مع منحة شهرية تسندها الدولة. وأُبقي عليه بصفة انتقالية سنة 2012، ثم انتهى العمل
+      به في 2 جويلية 2019 بإلغاء الأمر الذي أبقى عليه، دون أن يُذكر بالاسم ودون أن يخلفه برنامج آخر؛ وتتواصل
+      العقود الجارية إلى نهاية مدتها.
+
+      '
+    synonymes: []
+- id: cause-reelle-serieuse
+  acronyme: null
+  statut: valide
+  references:
+  - loi94-29
+  voir_aussi:
+  - licenciement-abusif
+  - faute-grave
+  fr:
+    terme: Cause réelle et sérieuse
+    definition: 'Motif qui justifie un licenciement ; depuis le 1er mars 1994, le licenciement qui en
+      est dépourvu est abusif (art. 14 ter du code du travail). La faute grave en est une (art. 14 quater).
+      Le juge apprécie le caractère réel et sérieux des causes au vu des preuves apportées par les parties
+      (art. 14 quinter).
+
+      '
+    synonymes: []
+  ar:
+    terme: سبب حقيقي وجدي
+    definition: 'السبب الذي يبرر الطرد؛ ومنذ 1 مارس 1994، يُعتبر تعسفيا الطرد الواقع دون وجوده (الفصل
+      14 ثالثا من مجلة الشغل). ويُعتبر الخطأ الفادح من الأسباب الحقيقية والجدية التي تبرر الطرد (الفصل
+      14 رابعا). ويرجع للقاضي تقدير مدى وجود الصبغة الحقيقية والجدية لأسباب الطرد بناء على عناصر الإثبات
+      المقدمة إليه من طرفي النزاع (الفصل 14 خامسا).
+
+      '
+    synonymes:
+    - الأسباب الحقيقية والجدية
+- id: cides
+  acronyme: CIDES
+  statut: valide
+  references:
+  - decret2011-1
+  - decret2012-2369
+  - decret2019-542
+  voir_aussi:
+  - sivp
+  - caip
+  - prise-en-charge-contribution-patronale
+  - civp
+  fr:
+    terme: Contrat d'insertion des diplômés de l'enseignement supérieur
+    definition: 'Programme du Fonds national de l''emploi créé par le décret n° 2009-349 pour les diplômés
+      du supérieur au chômage depuis plus de trois ans — depuis deux ans par une seconde voie ouverte
+      en 2011. Le stage dure un an, avec une indemnité mensuelle de l''État ; pour les recrutements de
+      2009 à 2011, l''entreprise qui recrute le stagiaire bénéficie de la prise en charge de la contribution
+      patronale. Maintenu à titre transitoire en 2012, il cesse le 2 juillet 2019 avec l''abrogation du
+      décret qui le maintenait, sans être nommé et sans successeur ; les contrats en cours sont menés
+      à leur terme.
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد إدماج حاملي شهادات التعليم العالي
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر عدد 349 لسنة 2009 لفائدة حاملي شهادات
+      التعليم العالي الذين تجاوزت فترة بطالتهم ثلاث سنوات، وسنتين بصيغة ثانية فُتحت سنة 2011. ويدوم التربص
+      سنة، مع منحة شهرية تسندها الدولة؛ وتنتفع المؤسسة التي تنتدب المتربص، بالنسبة إلى انتدابات سنوات
+      2009 إلى 2011، بتكفل الصندوق بمساهمة الأعراف. وأُبقي عليه بصفة انتقالية سنة 2012، ثم انتهى العمل
+      به في 2 جويلية 2019 بإلغاء الأمر الذي أبقى عليه، دون أن يُذكر بالاسم ودون أن يخلفه برنامج آخر؛ وتتواصل
+      العقود الجارية إلى نهاية مدتها.
+
+      '
+    synonymes: []
+- id: civp
+  acronyme: CIVP
+  statut: valide
+  references:
+  - decret2023-461
+  voir_aussi:
+  - sivp
+  - cides
+  - caip
+  - contrat-dignite
+  - indemnite-de-stage
+  fr:
+    terme: Contrat d'initiation à la vie professionnelle
+    definition: 'Programme du Fonds national de l''emploi fixé en juillet 2019 par le décret gouvernemental
+      n° 2019-542 : c''est le stage d''initiation à la vie professionnelle, devenu un contrat. Il est
+      ouvert aux demandeurs d''un premier emploi, diplômés du supérieur ou non, pour douze mois renouvelables
+      une fois, avec une indemnité mensuelle de l''État. En juin 2023, le décret n° 2023-461 l''écrit
+      en français « contrat d''insertion à la vie professionnelle » et subordonne l''accueil de nouveaux
+      bénéficiaires à l''insertion de la moitié de ceux que l''entreprise a accueillis les trois années
+      précédentes.
+
+      '
+    synonymes:
+    - contrat d'insertion à la vie professionnelle
+  ar:
+    terme: عقد الإعداد للحياة المهنية
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل ضبطه في جويلية 2019 الأمر الحكومي عدد 542 لسنة
+      2019: هو تربص الإعداد للحياة المهنية وقد صار عقدا. ويُفتح لطالبي الشغل لأول مرة، من حاملي شهادات
+      التعليم العالي ومن غيرهم، لمدة اثني عشر شهرا قابلة للتجديد مرة واحدة، مع منحة شهرية تسندها الدولة.
+      وفي جوان 2023 علّق الأمر عدد 461 لسنة 2023 قبول منتفعين جدد على إدماج نصف من قبلتهم المؤسسة خلال
+      السنوات الثلاث السابقة.
+
+      '
+    synonymes: []
+- id: commission-controle-licenciement
+  acronyme: null
+  statut: valide
+  references:
+  - loi96-62
+  - decret-loi2020-2
+  - loi66-27
+  voir_aussi:
+  - licenciement-economique
+  - indemnite-perte-emploi
+  - crva
+  fr:
+    terme: Commission de contrôle du licenciement
+    definition: 'Commission tripartite, régionale (présidée par le chef de l''inspection du travail territorialement
+      compétente) ou centrale (présidée par le directeur général de l''inspection du travail, quand les
+      travailleurs concernés relèvent de filiales situées dans deux gouvernorats ou plus), qui comprend
+      un représentant de l''organisation syndicale la plus représentative et un représentant de l''organisation
+      d''employeurs. Depuis le 31 juillet 1996, elle donne son avis, dans les quinze jours de sa saisine,
+      sur les demandes de licenciement ou de mise en chômage pour raisons économiques ou technologiques
+      que l''inspection n''a pu concilier ; elle peut proposer notamment le rejet motivé, la reconversion,
+      la réduction des heures de travail, la retraite anticipée ou l''acceptation motivée, et donne son
+      avis sur la gratification de fin de service (art. 21-3 à 21-10). Le licenciement intervenu sans
+      son avis préalable est abusif, sauf force majeure ou accord des parties (art. 21-12).
+
+      '
+    synonymes:
+    - Commission régionale de contrôle du licenciement
+    - Commission centrale de contrôle du licenciement
+  ar:
+    terme: لجنة مراقبة الطرد
+    definition: 'لجنة ثلاثية، جهوية (يترأسها رئيس تفقدية الشغل المختصة ترابيا) أو مركزية (يترأسها المدير
+      العام لتفقدية الشغل، إذا كان العملة المعنيون ينتمون إلى فروع مؤسسة متواجدة بولايتين أو أكثر)، تضم
+      ممثلا عن المنظمة النقابية للعمال الأكثر تمثيلا وممثلا عن المنظمة المهنية للمؤجرين. ومنذ 31 جويلية
+      1996، تبدي رأيها في أجل لا يتجاوز خمسة عشر يوما من تاريخ تعهدها في ملفات الطرد أو الإيقاف عن العمل
+      لأسباب اقتصادية أو فنية التي تعذر فيها الصلح لدى تفقدية الشغل، وتقترح بالخصوص رفض المطلب مع التعليل،
+      أو إعادة تكوين العمال أو رسكلتهم، أو التخفيض في عدد الفرق أو ساعات العمل، أو الإحالة على التقاعد
+      المبكر، أو قبول المطلب مع التعليل، وتبدي رأيها في مكافأة نهاية الخدمة (الفصول 21-3 إلى 21-10). ويُعتبر
+      تعسفيا الطرد الذي يتم دون الحصول مسبقا على رأيها، إلا في صورة القوة القاهرة أو اتفاق الطرفين (الفصل
+      21-12).
+
+      '
+    synonymes:
+    - اللجنة الجهوية لمراقبة الطرد
+    - اللجنة المركزية لمراقبة الطرد
+- id: commission-nationale-smig
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret74-63
+  voir_aussi:
+  - smig
+  - smag
+  fr:
+    terme: Commission nationale du salaire minimum garanti
+    definition: 'Commission instituée par le décret n° 74-493 du 20 avril 1974. À son institution, en
+      1974, y siègent l''État, le Parti socialiste destourien, l''Union tunisienne de l''industrie, du
+      commerce et de l''artisanat, l''Union nationale des agriculteurs et l''Union générale tunisienne
+      du travail. Le même décret pose que le SMIG et le SMAG sont déterminés par décret. En 1974, le décret
+      n° 74-63 (art. 4) prévoit que le SMIG varie selon le coût de la vie, par arrêté, après avis de la
+      commission.
+
+      '
+    synonymes: []
+  ar:
+    terme: اللجنة الوطنية للأجر الأدنى المضمون
+    definition: 'لجنة أُحدثت بالأمر عدد 493 لسنة 1974 المؤرخ في 20 أفريل 1974. وتضمّ عند إحداثها سنة 1974
+      الدولة والحزب الاشتراكي الدستوري والاتحاد التونسي للصناعة والتجارة والصناعات التقليدية والاتحاد
+      القومي للفلاحين والاتحاد العام التونسي للشغل. وينصّ الأمر نفسه على أن الأجر الأدنى المضمون لمختلف
+      المهن والأجر الأدنى الفلاحي المضمون يُضبطان بأمر. وفي سنة 1974، ينصّ الأمر عدد 63 لسنة 1974 (الفصل
+      4) على تعديل الأجر الأدنى المضمون لمختلف المهن بحسب كلفة المعيشة، بقرار، بعد أخذ رأي اللجنة.
+
+      '
+    synonymes: []
+- id: conge-annuel-paye
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi66-27
+  - loi96-62
+  voir_aussi:
+  - indemnite-compensatrice-conge
+  - jours-feries-chomes-payes
+  fr:
+    terme: Congé annuel payé
+    definition: 'Congé auquel le salarié a droit chaque année, après un mois de travail effectif chez
+      le même employeur : un jour ouvrable par mois de travail, au plus 12 jours ouvrables, davantage
+      pour les jeunes salariés, plus un jour ouvrable par cinq ans d''ancienneté, au plus 18 jours ouvrables
+      (code du travail, art. 112 à 115). Depuis 1996, l''indemnité de congé est égale au salaire et aux
+      indemnités habituellement perçus (art. 119, rédaction de la loi n° 96-62).
+
+      '
+    synonymes:
+    - congé payé
+  ar:
+    terme: الرخصة السنوية الخالصة الأجر
+    definition: 'رخصة يستحقها الأجير كل سنة بعد شهر من العمل الفعلي لدى نفس المؤجر: يوم عمل عن كل شهر
+      عمل، في حدود اثني عشر يوم عمل، وأكثر للأجراء الشبان، يُضاف إليها يوم عمل عن كل خمس سنوات أقدمية
+      في حدود ثمانية عشر يوم عمل (مجلة الشغل، الفصول من 112 إلى 115). ومنذ 1996 تساوي منحة الرخصة الأجر
+      والمنح التي يتقاضاها الأجير عادة (الفصل 119، كما نقّح بالقانون عدد 62 لسنة 1996).
+
+      '
+    synonymes:
+    - الراحة السنوية
+    - عطلة الاستراحة السنوية
+- id: conge-paternite
+  acronyme: null
+  statut: valide
+  references:
+  - loi2024-44
+  - loi66-27
+  voir_aussi:
+  - conge-annuel-paye
+  fr:
+    terme: Congé de paternité
+    definition: 'Congé accordé au père à la naissance d''un enfant. Depuis le 13 août 2024, il est de
+      sept jours à plein traitement, dix en cas de naissances multiples, d''enfant handicapé ou prématuré,
+      trois en cas d''enfant mort-né, à prendre dans les trente jours (loi n° 2024-44, art. 2 et 5). Le
+      code du travail accordait auparavant un jour.
+
+      '
+    synonymes: []
+  ar:
+    terme: عطلة الأبوة
+    definition: 'عطلة تُمنح للأب عند ولادة طفل. ومنذ 13 أوت 2024 مدتها سبعة أيام بأجر كامل، وعشرة أيام
+      في صورة الولادات المتعددة أو ولادة طفل ذي إعاقة أو قبل الأوان، وثلاثة أيام في صورة ولادة طفل ميت،
+      تُؤخذ خلال الثلاثين يومًا (القانون عدد 44 لسنة 2024، الفصلان 2 و5). وكانت مجلة الشغل تمنح قبل ذلك
+      يومًا واحدًا.
+
+      '
+    synonymes: []
+- id: contrat-dignite
+  acronyme: null
+  statut: valide
+  references:
+  - decret2019-542
+  - decret2023-461
+  voir_aussi:
+  - civp
+  - prise-en-charge-contribution-patronale
+  fr:
+    terme: Contrat-dignité
+    definition: 'Programme du Fonds national de l''emploi créé par le décret gouvernemental n° 2017-358
+      pour les diplômés du supérieur à la recherche d''un premier emploi et au chômage depuis deux ans
+      au moins. Pendant deux ans, le Fonds prend en charge une part du salaire versé par l''entreprise
+      qui les recrute, ainsi que des cotisations de sécurité sociale. Le décret gouvernemental n° 2019-542
+      en garde le nom ; en juin 2023, le décret n° 2023-461 lui substitue « programme d''appui au recrutement
+      pour les titulaires des diplômes supérieurs », sans récrire les articles du programme.
+
+      '
+    synonymes:
+    - contrat dignité
+    - Karama
+    - programme d'appui au recrutement pour les titulaires des diplômes supérieurs
+  ar:
+    terme: عقد الكرامة
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر الحكومي عدد 358 لسنة 2017 لفائدة حاملي
+      شهادات التعليم العالي طالبي الشغل لأول مرة الذين بلغت فترة بطالتهم سنتين على الأقل. ويتكفل الصندوق
+      طيلة سنتين بجزء من الأجر الذي تدفعه المؤسسة المنتدِبة وبمساهمات في الضمان الاجتماعي. وأبقى الأمر
+      الحكومي عدد 542 لسنة 2019 على التسمية؛ وفي جوان 2023 عوّضها الأمر عدد 461 لسنة 2023 بعبارة «برنامج
+      دعم انتداب حاملي الشهادات العليا»، دون تنقيح فصول البرنامج.
+
+      '
+    synonymes:
+    - برنامج دعم انتداب حاملي الشهادات العليا
+- id: contrat-duree-determinee
+  acronyme: CDD
+  statut: valide
+  references:
+  - loi2025-9
+  - loi94-29
+  - loi96-62
+  voir_aussi:
+  - contrat-duree-indeterminee
+  - periode-essai
+  - titularisation
+  fr:
+    terme: Contrat à durée déterminée
+    definition: 'Contrat de travail conclu pour une durée convenue ou pour l''accomplissement d''un travail
+      déterminé ; il prend fin à l''expiration de cette durée ou à l''achèvement de ce travail (art. 14
+      du code du travail, rédaction du 1er mars 1994). Depuis le 24 mai 2025, il n''est permis que pour
+      un surcroît extraordinaire de services ou de travaux, le remplacement provisoire d''un salarié permanent
+      absent ou dont le contrat est suspendu, des travaux saisonniers ou des activités qui, selon l''usage
+      ou par leur nature, excluent le contrat à durée indéterminée. Il est écrit, mentionne sa durée et
+      son cas d''exception, et ne comporte pas de période d''essai ; à défaut d''écrit ou de ces mentions,
+      il est réputé conclu pour une durée indéterminée. Le salarié a les mêmes droits que les salariés
+      permanents de même activité (art. 6-4).
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد شغل لمدة معينة
+    definition: 'عقد شغل يُبرم لمدة متفق عليها أو لإنجاز عمل معيّن، وينتهي بانقضاء تلك المدة أو بإنجاز
+      العمل موضوع العقد (الفصل 14 من مجلة الشغل، صيغة 1 مارس 1994). ومنذ 28 ماي 2025، يُمنع إبرامه في
+      غير الحالات الاستثنائية: زيادة غير عادية في حجم الخدمات أو الأشغال، أو التعويض الوقتي لأجير قار
+      متغيب أو توقف تنفيذ عقد شغله، أو الأعمال الموسمية أو الأنشطة الأخرى التي لا يمكن حسب العرف أو بحكم
+      طبيعتها اللجوء فيها إلى عقود لمدة غير معينة. يُبرم كتابيا وينص على مدته وحالة الاستثناء، ولا يتضمن
+      فترة تجربة، وإلا اعتُبر مبرما لمدة غير معينة. ويتمتع الأجير بنفس حقوق الأجراء القارين العاملين بنفس
+      النشاط (الفصل 6-4).
+
+      '
+    synonymes:
+    - عقد معين المدة
+- id: contrat-duree-indeterminee
+  acronyme: CDI
+  statut: valide
+  references:
+  - loi2025-9
+  - loi94-29
+  voir_aussi:
+  - contrat-duree-determinee
+  - periode-essai
+  - preavis
+  fr:
+    terme: Contrat à durée indéterminée
+    definition: 'Contrat de travail conclu sans terme convenu. Il prend fin à l''expiration du délai de
+      préavis notifié par l''une des parties, ou dans les autres cas de l''article 14 du code du travail
+      : accord des parties, faute grave de l''autre partie, force majeure ou décès du travailleur, résolution
+      prononcée par le juge (rédaction en vigueur depuis le 1er mars 1994). Depuis le 24 mai 2025, tout
+      contrat de travail est réputé conclu pour une durée indéterminée (art. 6-2).
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد شغل لمدة غير معينة
+    definition: 'عقد شغل لا يُحدَّد له أجل. ينتهي بانتهاء أجل الإعلام بإنهاء العمل الذي يوجّهه أحد الطرفين،
+      أو في الحالات الأخرى التي يضبطها الفصل 14 من مجلة الشغل: اتفاق الطرفين، أو ارتكاب الطرف الآخر خطأ
+      فادحا، أو القوة القاهرة أو وفاة العامل، أو الفسخ المصرّح به من طرف القاضي (الصيغة النافذة منذ 1
+      مارس 1994). ومنذ 28 ماي 2025، يُعتبر كل عقد شغل مبرما لمدة غير معينة (الفصل 6-2).
+
+      '
+    synonymes:
+    - عقد غير معين المدة
+- id: contrat-emploi-formation
+  acronyme: null
+  statut: valide
+  references:
+  - loi81-75
+  - decret81-1220
+  - loi93-17
+  - decret2009-349
+  voir_aussi:
+  - sivp
+  - tfp
+  - fonds-formation-apprentissage
+  - salaire-minimum-garanti
+  fr:
+    terme: Contrat emploi-formation
+    definition: 'Contrat de stage d''adaptation professionnelle issu de la loi n° 81-75 du 9 août 1981
+      sur la promotion de l''emploi des jeunes : l''entreprise accueille un jeune pendant un an et reçoit
+      de l''État une subvention, avec une exonération de la part patronale des cotisations sociales. Le
+      décret n° 93-1049 le reprend, l''employeur versant au stagiaire une bourse égale aux deux tiers
+      du salaire minimum garanti en vigueur dans son secteur d''activité. Il cesse le 16 février 2009,
+      avec l''abrogation du décret de 1993 par le décret n° 2009-349, qui ne le nomme pas, ne le compte
+      pas parmi ses programmes et ne le fait pas passer au Fonds national de l''emploi.
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد التشغيل والتكوين
+    definition: 'عقد تربص للتأهيل المهني منبثق عن القانون عدد 75 لسنة 1981 المؤرخ في 9 أوت 1981: تقبل
+      المؤسسة شابا لمدة سنة وتنتفع بمنحة من الدولة وبإعفاء من مساهمة الأعراف في الضمان الاجتماعي. وأعاده
+      الأمر عدد 1049 لسنة 1993، ويسند المشغّل فيه للمتربص منحة تساوي ثلثي الأجر الأدنى المضمون المعمول
+      به في قطاع النشاط الذي ينتمي إليه. وانتهى العمل به في 16 فيفري 2009 بإلغاء أمر سنة 1993 بمقتضى الأمر
+      عدد 349 لسنة 2009، الذي لم يذكره بالاسم ولم يجعله من برامجه ولم يحمله على الصندوق الوطني للتشغيل.
+
+      '
+    synonymes: []
+- id: contrat-emploi-solidarite
+  acronyme: null
+  statut: valide
+  references:
+  - decret2011-98
+  - decret2012-2369
+  - decret2019-542
+  voir_aussi:
+  - fonds-national-emploi
+  - contrat-service-civil
+  fr:
+    terme: Contrat emploi-solidarité
+    definition: 'Programme du Fonds national de l''emploi créé par le décret n° 2009-349, ouvert à tous
+      les demandeurs d''emploi dans le cadre d''initiatives régionales ou locales. L''État verse au bénéficiaire
+      une indemnité mensuelle, plus élevée pour les diplômés du supérieur, dont le contrat peut durer
+      trois ans — quatre depuis 2011 — contre un an pour les autres. Maintenu à titre transitoire en 2012,
+      il cesse le 2 juillet 2019 avec l''abrogation du décret qui le maintenait, sans être nommé ; les
+      contrats en cours sont menés à leur terme.
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد التشغيل والتضامن
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر عدد 349 لسنة 2009، مفتوح لكل طالبي
+      الشغل في إطار مبادرات جهوية أو محلية. وتسند الدولة للمنتفع منحة شهرية أرفع لحاملي شهادات التعليم
+      العالي، الذين يمكن أن يدوم عقدهم ثلاث سنوات، وأربعا منذ سنة 2011، مقابل سنة لغيرهم. وأُبقي عليه
+      بصفة انتقالية سنة 2012، ثم انتهى العمل به في 2 جويلية 2019 بإلغاء الأمر الذي أبقى عليه، دون أن يُذكر
+      بالاسم؛ وتتواصل العقود الجارية إلى نهاية مدتها.
+
+      '
+    synonymes: []
+- id: contrat-service-civil
+  acronyme: null
+  statut: valide
+  references:
+  - decret2011-621
+  - decret2019-542
+  - oneq-oit-2023-karama-csc
+  voir_aussi:
+  - contrat-emploi-solidarite
+  - contrat-dignite
+  - indemnite-de-stage
+  fr:
+    terme: Programme du service civil volontaire
+    definition: 'Programme du Fonds national de l''emploi créé par le décret n° 2010-87 : un stage à mi-temps
+      de douze mois dans une association ou une organisation professionnelle, pour les diplômés du supérieur
+      à la recherche d''un premier emploi, avec une indemnité mensuelle de l''État. En juillet 2019, le
+      décret gouvernemental n° 2019-542 le reprend sous le nom de contrat de service civil.
+
+      '
+    synonymes:
+    - service civil volontaire
+    - contrat de service civil
+    - CSC
+  ar:
+    terme: برنامج الخدمة المدنية التطوعية
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر عدد 87 لسنة 2010: تربص لنصف الوقت
+      مدته اثنا عشر شهرا لدى جمعية أو منظمة مهنية، لفائدة حاملي شهادات التعليم العالي طالبي الشغل لأول
+      مرة، مع منحة شهرية تسندها الدولة. وفي جويلية 2019 أعاده الأمر الحكومي عدد 542 لسنة 2019 بتسمية عقد
+      الخدمة المدنية.
+
+      '
+    synonymes:
+    - عقد الخدمة المدنية
+- id: convention-collective-cadre
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi66-27
+  voir_aussi:
+  - convention-collective-sectorielle
+  - agrement-convention-collective
+  - salaire-conventionnel
+  fr:
+    terme: Convention collective cadre
+    definition: 'Convention conclue le 20 mars 1973 entre l''Union tunisienne de l''industrie, du commerce
+      et de l''artisanat et l''Union générale tunisienne du travail, approuvée par arrêté du 29 mai 1973
+      et rendue obligatoire pour toutes les activités non agricoles. Elle sert de base à chaque convention
+      de branche, qui en fixe les grilles de salaires et les indemnités.
+
+      '
+    synonymes:
+    - convention-cadre
+  ar:
+    terme: الاتفاقية المشتركة الإطارية
+    definition: 'اتفاقية أُبرمت في 20 مارس 1973 بين الاتحاد التونسي للصناعة والتجارة والصناعات التقليدية
+      والاتحاد العام التونسي للشغل، وصودق عليها بقرار مؤرخ في 29 ماي 1973 وجُعلت إلزامية في جميع الأنشطة
+      غير الفلاحية. وهي أساس كلّ اتفاقية قطاعية تضبط سلالم الأجور والمنح.
+
+      '
+    synonymes: []
+- id: convention-collective-sectorielle
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi85-78
+  voir_aussi:
+  - convention-collective-cadre
+  - agrement-convention-collective
+  - avenant-convention-collective
+  - grille-de-salaires-conventionnelle
+  - regime-conventionnel-public
+  - convention-collective-banques
+  - entreprises-publiques
+  - epic
+  fr:
+    terme: Convention collective sectorielle
+    definition: 'Accord négocié entre organisations d''employeurs et de salariés, fixant les conditions
+      d''emploi et de rémunération (classification des emplois, grilles de salaires, indemnités) pour
+      une branche d''activité donnée. Agréée par arrêté, elle s''impose à tous les employeurs et à tous
+      les travailleurs de la branche. De 1969 à 2025, d''après les intitulés des arrêtés publiés au Journal
+      officiel, 61 conventions sectorielles sont agréées dans 56 branches, et une cinquante-septième branche
+      n''est connue que par ses avenants ; ce décompte est une borne basse. L''article 2 de la loi n°
+      85-78 permettait, à titre transitoire, à certaines sociétés à capital partiellement public de choisir
+      entre le régime statutaire et les conventions collectives du secteur.
+
+      '
+    synonymes:
+    - convention de branche
+    - convention collective nationale
+  ar:
+    terme: الاتفاقية المشتركة القطاعية
+    definition: 'اتفاق متفاوَض عليه بين منظمات المؤجرين ومنظمات الأجراء، يضبط شروط الشغل والتأجير (تصنيف
+      المواطن الشغلية وجداول الأجور والمنح) لقطاع نشاط معيَّن. وبالمصادقة عليها بقرار تصبح منطبقة على
+      جميع المؤجرين وجميع العمال في القطاع. ومن سنة 1969 إلى سنة 2025، وحسب عناوين القرارات المنشورة بالرائد
+      الرسمي، تمّت المصادقة على 61 اتفاقية مشتركة قطاعية في 56 قطاعًا، ولا يُعرف قطاع سابع وخمسون إلا
+      من خلال ملاحقه التعديلية؛ وهذا العدد حدّ أدنى. وقد أتاح الفصل 2 من القانون عدد 85-78، بصفة انتقالية،
+      لبعض الشركات ذات رأس المال العمومي الجزئي الاختيار بين النظام الأساسي والاتفاقيات المشتركة للقطاع.
+
+      '
+    synonymes:
+    - الاتفاقية المشتركة القومية
+- id: cout-du-travail
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - salaire-brut
+  - salaire-net
+  - taux-global
+  fr:
+    terme: Coût du travail
+    definition: 'Coût supporté par l''employeur pour l''emploi de main-d''œuvre : la rémunération du travail,
+      y compris le temps payé non travaillé, les primes et les avantages en nature, augmentée des dépenses
+      de sécurité sociale de l''employeur, des frais de formation, des services sociaux et des impôts
+      assis sur l''emploi ou les salaires (résolution de la onzième Conférence internationale des statisticiens
+      du travail, 1966, § 3).
+
+      '
+    synonymes: []
+  ar:
+    terme: كلفة العمل
+    definition: 'الكلفة التي يتحمّلها المؤجر لتشغيل اليد العاملة: أجر العمل، بما في ذلك الوقت المدفوع
+      غير المعمول والمنح والمنافع العينية، تُضاف إليه نفقات الضمان الاجتماعي المحمولة على المؤجر ونفقات
+      التكوين والخدمات الاجتماعية والأداءات الموظَّفة على التشغيل أو على الأجور (قرار المؤتمر الدولي الحادي
+      عشر لخبراء إحصاءات العمل، 1966، الفقرة 3).
+
+      '
+    synonymes: []
+- id: crva
+  acronyme: CRVA
+  statut: valide
+  references:
+  - decret2001-1722
+  - lf-2005
+  - decret2012-2369
+  - decret2019-542
+  - decret2023-461
+  voir_aussi:
+  - caip
+  - indemnite-perte-emploi
+  fr:
+    terme: Contrat de réinsertion dans la vie active
+    definition: 'Programme du Fonds national de l''emploi, créé deux fois. Il naît sous ce nom avec le
+      décret n° 2009-349, pour les travailleurs qui ont perdu leur emploi pour des raisons économiques
+      ou techniques, permanents ou comptant trois ans d''ancienneté : il dure alors un an, comprend une
+      adaptation de 200 heures au plus à un poste identifié dans une entreprise privée et donne lieu à
+      une indemnité mensuelle de l''État. Deux dispositifs le précèdent, sans lien établi avec lui : un
+      système de contrats de formation aux fins de réinsertion, institué en 2001, et un « contrat de réinsertion
+      dans la vie professionnelle », créé par la loi de finances pour 2005. Maintenu à titre transitoire
+      en 2012, il cesse le 2 juillet 2019 avec l''abrogation du décret qui le maintenait, sans être nommé.
+      En juin 2023, le décret n° 2023-461 le recrée, pour les personnes ayant perdu leur emploi dans une
+      entreprise du secteur privé et pour douze mois au plus.
+
+      '
+    synonymes: []
+  ar:
+    terme: عقد إعادة الإدماج في الحياة النشيطة
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أُحدث مرتين. أحدثه بهذه التسمية الأمر عدد 349
+      لسنة 2009 لفائدة العمال الذين فقدوا شغلهم لأسباب اقتصادية أو فنية، من القارّين أو ممن لهم أقدمية
+      ثلاث سنوات: يدوم حينئذ سنة، ويتضمن تأهيلا لا يتجاوز 200 ساعة لموطن عمل مشخّص مسبقا بمؤسسة خاصة،
+      مع منحة شهرية تسندها الدولة. وسبقته آليتان لم تثبت صلتهما به: نظام عقود تكوين لإعادة الإدماج أُحدث
+      سنة 2001، وعقد لإعادة الإدماج في الحياة المهنية أحدثه قانون المالية لسنة 2005. وأُبقي عليه بصفة
+      انتقالية سنة 2012، ثم انتهى العمل به في 2 جويلية 2019 بإلغاء الأمر الذي أبقى عليه، دون أن يُذكر
+      بالاسم. وفي جوان 2023 أعاد إحداثه الأمر عدد 461 لسنة 2023، لفائدة من فقدوا شغلهم بمؤسسات القطاع
+      الخاص ولمدة أقصاها اثنا عشر شهرا.
+
+      '
+    synonymes: []
+- id: duree-legale-travail
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi66-27
+  - loi96-62
+  voir_aussi:
+  - regime-horaire
+  - heures-supplementaires
+  - travail-temps-partiel
+  fr:
+    terme: Durée légale du travail
+    definition: 'Durée maximale du travail effectif fixée par le code du travail : 48 heures par semaine
+      dans les activités non agricoles, ou une limitation équivalente sur une période d''un an au plus.
+      Depuis 1996, une convention collective ou un texte réglementaire peut la ramener jusqu''à 40 heures
+      (code du travail, art. 79, rédaction de la loi n° 96-62). Les heures faites au-delà sont des heures
+      supplémentaires.
+
+      '
+    synonymes:
+    - durée du travail
+    - durée du travail effectif
+  ar:
+    terme: مدة الشغل
+    definition: 'المدة القصوى للشغل الفعلي التي تضبطها مجلة الشغل: ثمان وأربعون ساعة في الأسبوع في الأنشطة
+      غير الفلاحية، أو تحديد معادل لها على فترة لا تتجاوز سنة. ومنذ 1996 يمكن التخفيض فيها إلى أربعين
+      ساعة بمقتضى اتفاقية مشتركة أو نص ترتيبي (مجلة الشغل، الفصل 79، كما نقّح بالقانون عدد 62 لسنة 1996).
+      والساعات المنجزة بعدها ساعات إضافية.
+
+      '
+    synonymes:
+    - مدة العمل
+- id: entreprise-prestation-services
+  acronyme: null
+  statut: valide
+  references:
+  - loi2025-9
+  - arrete-2025-09-23-garantie-prestataires
+  voir_aussi:
+  - sous-traitance-main-oeuvre
+  fr:
+    terme: Entreprise de prestation de services ou de fourniture de travaux
+    definition: 'Entreprise, dite « prestataire », qui fournit par contrat écrit à une entreprise bénéficiaire
+      des services ou des travaux nécessitant des connaissances professionnelles ou une spécialisation
+      technique, à condition qu''ils ne relèvent pas de l''activité principale et permanente de l''entreprise
+      bénéficiaire et que ses salariés ne soient pas placés sous la direction et le contrôle de celle-ci
+      (art. 30 du code du travail, depuis le 24 mai 2025). Elle fournit une garantie financière pour les
+      salaires et les cotisations de sécurité sociale de ses salariés (art. 30 quater).
+
+      '
+    synonymes:
+    - Entreprise prestataire
+  ar:
+    terme: مؤسسة لإسداء خدمات أو للقيام بأشغال
+    definition: 'مؤسسة، تسمى «المؤسسة المسدية»، تقدّم بمقتضى عقد كتابي لفائدة مؤسسة مستفيدة خدمات أو أشغالا
+      تتطلب معارف مهنية أو تخصصا فنيا، على أن لا تتعلق هذه الخدمات أو الأشغال بالنشاط الأساسي والدائم
+      للمؤسسة المستفيدة، وأن لا يكون العمال المستخدمون تحت إدارتها ومراقبتها (الفصل 30 من مجلة الشغل،
+      منذ 28 ماي 2025). وتقدّم ضمانا ماليا لخلاص أجور أجرائها ومساهماتهم في الضمان الاجتماعي (الفصل 30
+      رابعا).
+
+      '
+    synonymes:
+    - المؤسسة المسدية
+- id: faute-grave
+  acronyme: null
+  statut: valide
+  references:
+  - loi94-29
+  voir_aussi:
+  - cause-reelle-serieuse
+  - licenciement-abusif
+  - gratification-fin-service
+  fr:
+    terme: Faute grave
+    definition: 'Faute qui permet à l''autre partie de rompre un contrat de travail, à durée déterminée
+      ou indéterminée (art. 14 du code du travail, depuis le 1er mars 1994). Commise par le travailleur,
+      elle est une cause réelle et sérieuse de licenciement (art. 14 quater) et le prive de la gratification
+      de fin de service (art. 22). La loi énumère onze cas, appréciés selon les circonstances, parmi lesquels
+      l''acte volontaire qui entrave le fonctionnement de l''entreprise, le refus injustifié d''exécuter
+      les ordres, le vol, l''état d''ébriété au travail, l''abandon de poste, la violence et la divulgation
+      d''un secret professionnel (art. 14 quater).
+
+      '
+    synonymes: []
+  ar:
+    terme: خطأ فادح
+    definition: 'خطأ يجيز للطرف الآخر إنهاء عقد الشغل، سواء كان مبرما لمدة معينة أو لمدة غير معينة (الفصل
+      14 من مجلة الشغل، منذ 1 مارس 1994). وإذا ارتكبه العامل، يُعتبر من الأسباب الحقيقية والجدية التي
+      تبرر الطرد (الفصل 14 رابعا) ويحرمه من مكافأة نهاية الخدمة (الفصل 22). ويعدّد القانون إحدى عشرة حالة
+      تُقدَّر حسب ظروف ارتكابها، منها العمل أو التقصير المتعمد الذي من شأنه أن يعرقل سير النشاط العادي
+      للمؤسسة، والامتناع غير المبرر عن تنفيذ الأوامر المتعلقة بالعمل، والسرقة، والحضور للعمل في حالة سكر
+      واضح، والغياب عن العمل أو ترك مركزه دون ترخيص، وأعمال العنف، وإفشاء سر مهني (الفصل 14 رابعا).
+
+      '
+    synonymes:
+    - الخطأ الفادح
+- id: fonds-formation-apprentissage
+  acronyme: null
+  statut: valide
+  references:
+  - lf-2003
+  - lf-2018
+  voir_aussi:
+  - tfp
+  - fonds-special-tresor
+  - fonds-national-emploi
+  - contrat-emploi-formation
+  - sivp
+  fr:
+    terme: Fonds de promotion de la formation professionnelle et de l'apprentissage
+    definition: 'Compte spécial du Trésor créé par la loi de finances pour 2000, dont l''ordonnateur est
+      le ministre chargé de la formation professionnelle et dont la ressource est le produit de la taxe
+      de formation professionnelle net des ristournes. Il finance la formation initiale et continue et
+      l''apprentissage ; de 2000 à 2002, il finance aussi les stages d''initiation à la vie professionnelle
+      et les contrats emploi-formation, que la loi de finances pour 2003 ne nomme plus parmi ses dépenses.
+      De 2003 à février 2009, le fonds qui les paie n''est pas établi ; en février 2009, seul le stage
+      des diplômés du supérieur passe au Fonds national de l''emploi, et le contrat emploi-formation cesse.
+      La loi de finances pour 2018 l''intitule « fonds de promotion de la formation et de l''apprentissage
+      professionnel ».
+
+      '
+    synonymes:
+    - Fonds de promotion de la formation et de l'apprentissage professionnel
+  ar:
+    terme: صندوق النهوض بالتكوين والتدريب المهني
+    definition: 'حساب خاص في الخزينة أحدثه قانون المالية لسنة 2000، يأذن بدفع مصاريفه الوزير المكلف بالتكوين
+      المهني، ومورده موارد الأداء على التكوين المهني صافية من العائدات. ويموّل التكوين الأساسي والمستمر
+      والتدريب المهني؛ وموّل كذلك من سنة 2000 إلى سنة 2002 تربصات الإعداد للحياة المهنية وعقود التشغيل
+      والتكوين، ولم يعد قانون المالية لسنة 2003 يذكرها ضمن نفقاته. ومن سنة 2003 إلى فيفري 2009 الصندوق
+      الذي يتحمّل نفقاتها غير ثابت؛ وفي فيفري 2009 لم يُحمل على الصندوق الوطني للتشغيل سوى تربص حاملي
+      شهادات التعليم العالي، وانتهى العمل بعقد التشغيل والتكوين. ويرد في قانون المالية لسنة 2018 بالتسمية
+      العربية نفسها.
+
+      '
+    synonymes: []
+- id: fonds-national-emploi
+  acronyme: FNE
+  statut: valide
+  references:
+  - lf-2001
+  - lf-2003
+  - dl2011-16
+  - decret2009-349
+  - decret2012-2369
+  - decret2019-542
+  voir_aussi:
+  - fonds-special-tresor
+  - fonds-formation-apprentissage
+  - aneti
+  - politique-active-emploi
+  fr:
+    terme: Fonds national de l'emploi
+    definition: 'Compte spécial du Trésor créé par la loi de finances pour 2000 pour financer les opérations
+      qui développent la qualification des demandeurs d''emploi et leurs possibilités d''emploi. Il est
+      alimenté par des dons, par une part des produits de privatisation et, depuis 2001, par des taxes
+      affectées ; son ordonnateur, d''abord celui de la présidence de la République, est depuis 2011 le
+      ministre chargé de l''emploi (décret-loi n° 2011-16). Depuis février 2009, il finance seul les programmes
+      que fixent les décrets successifs (décret n° 2009-349, puis décrets de 2012 et de 2019) ; de 2003
+      à février 2009, le fonds qui paie les stages d''initiation à la vie professionnelle et le contrat
+      emploi-formation n''est pas établi. Les rapports de la Banque centrale le nomment « Fonds national
+      de l''emploi 21-21 ».
+
+      '
+    synonymes:
+    - Fonds 21-21
+  ar:
+    terme: الصندوق الوطني للتشغيل
+    definition: 'حساب خاص في الخزينة أحدثه قانون المالية لسنة 2000 لتمويل العمليات التي ترفع من مؤهلات
+      طالبي الشغل وتوفّر إمكانيات التشغيل. وتتأتّى موارده من الهبات ومن قسط من العائدات المتأتية من عمليات
+      التخصيص، ومنذ سنة 2001 من معاليم مخصّصة له؛ وكان يأذن بدفع مصاريفه آمر الصرف لرئاسة الجمهورية ثم
+      صار ذلك منذ سنة 2011 إلى الوزير المكلف بالتشغيل (المرسوم عدد 16 لسنة 2011). ومنذ فيفري 2009 صار
+      يموّل وحده البرامج التي تضبطها الأوامر المتعاقبة (الأمر عدد 349 لسنة 2009 ثم أمرا سنتي 2012 و2019)؛
+      أما من سنة 2003 إلى فيفري 2009 فالصندوق الذي يتحمّل نفقات تربصات الإعداد للحياة المهنية وعقد التشغيل
+      والتكوين غير ثابت. وتسمّيه تقارير البنك المركزي «الصندوق الوطني للتشغيل 21-21».
+
+      '
+    synonymes: []
+- id: fonds-special-tresor
+  acronyme: null
+  statut: provisoire
+  references:
+  - lf-1971
+  - lf-2014
+  - lf-1995
+  voir_aussi:
+  - caisse-generale-compensation
+  fr:
+    terme: Fonds spéciaux du Trésor
+    definition: 'Compte du Trésor auquel la loi de finances affecte des recettes et dont elle arrête chaque
+      année les prévisions dans un tableau annexé. La loi de finances pour 1971 (art. 48) fait de la Caisse
+      générale de compensation un fonds spécial du Trésor, auquel reviennent les taxes et redevances de
+      compensation.
+
+      '
+    synonymes:
+    - Fonds spécial du Trésor
+  ar:
+    terme: الحسابات الخاصة في الخزينة
+    definition: 'حساب في الخزينة يخصّص له قانون المالية موارد ويضبط تقديراته كلّ سنة في جدول ملحق به.
+      وقد جعل قانون المالية لسنة 1971 (الفصل 48) الصندوق العام للتعويض من هذه الحسابات، وأرجع إليه الأداءات
+      والأتاوات التعويضية.
+
+      '
+    synonymes: []
+- id: gratification-fin-service
+  acronyme: null
+  statut: valide
+  references:
+  - loi94-29
+  - loi66-27
+  voir_aussi:
+  - preavis
+  - licenciement-abusif
+  - faute-grave
+  - periode-essai
+  - indemnite-perte-emploi
+  fr:
+    terme: Gratification de fin de service
+    definition: 'Somme due par l''employeur au travailleur lié par un contrat à durée indéterminée et
+      licencié après la période d''essai, sauf faute grave. Depuis le 1er mai 1966, elle est d''un jour
+      de salaire par mois de service effectif dans l''entreprise, plafonnée à trois mois de salaire sauf
+      disposition plus favorable ; depuis le 1er mars 1994, elle se calcule sur le salaire perçu au moment
+      du licenciement, avantages compris hors remboursements de frais (art. 22). Elle s''ajoute à l''indemnité
+      de préavis et aux dommages-intérêts pour rupture abusive (art. 23). Elle s''appelait « indemnité
+      de licenciement » jusqu''à la loi n° 94-29, qui l''a renommée (art. 2).
+
+      '
+    synonymes:
+    - Indemnité de licenciement
+  ar:
+    terme: مكافأة نهاية الخدمة
+    definition: 'مبلغ يدفعه المؤجر للعامل المرتبط بعقد لمدة غير معينة الذي يقع طرده بعد انقضاء فترة التجربة،
+      ما عدا صورة الخطأ الفادح. ومنذ 1 ماي 1966، تقدَّر بأجر يوم عن كل شهر عمل فعلي في نفس المؤسسة، ولا
+      تفوق أجر ثلاثة أشهر إلا في صورة وجود شروط أحسن؛ ومنذ 1 مارس 1994، تُحتسب على أساس الأجر الذي يتقاضاه
+      العامل عند الطرد مع مراعاة جميع الامتيازات التي ليست لها صبغة إرجاع مصاريف (الفصل 22). ولا تختلط
+      بغرم الضرر عن القطع التعسفي (الفصل 23). وكانت تسمّى «منحة الطرد» إلى أن عوّض القانون عدد 29 لسنة
+      1994 هذه التسمية (الفصل الثاني).
+
+      '
+    synonymes:
+    - منحة الطرد
+- id: grille-de-salaires-conventionnelle
+  acronyme: null
+  statut: provisoire
+  references:
+  - convention-textile-1974
+  - convention-btp-1975
+  voir_aussi:
+  - salaire-conventionnel
+  - salaire-de-base-conventionnel
+  - salaire-d-entree-conventionnel
+  - avenant-convention-collective
+  - convention-collective-sectorielle
+  fr:
+    terme: Grille de salaires conventionnelle
+    definition: 'Tableau annexé à une convention collective de branche ou à l''un de ses avenants, qui
+      donne le salaire de base de chaque catégorie professionnelle et, quand la grille en comporte, de
+      chaque échelon. La convention collective cadre de 1973 renvoie les grilles de salaires et les indemnités
+      aux conventions de branche (art. 1 et 50). Une convention peut porter plusieurs grilles : celle
+      du textile de 1974 porte une grille des agents payés à l''heure, par catégorie et par échelon ;
+      celle du bâtiment et des travaux publics de 1975 donne au personnel occasionnel un salaire horaire
+      par catégorie, sans échelon.
+
+      '
+    synonymes:
+    - grille conventionnelle
+  ar:
+    terme: جدول الأجور
+    definition: 'جدول ملحق باتفاقية مشتركة قطاعية أو بأحد ملاحقها التعديلية، يضبط الأجر الأساسي لكلّ صنف
+      مهني، ولكلّ درجة إن كان الجدول يتضمّن درجات. وتحيل الاتفاقية المشتركة الإطارية لسنة 1973 جداول الأجور
+      والمنح إلى الاتفاقيات القطاعية (الفصلان 1 و50). ويمكن أن تتضمّن الاتفاقية الواحدة عدّة جداول: فاتفاقية
+      النسيج لسنة 1974 تتضمّن جدولًا للأعوان الخالصين بالساعة حسب الصنف والدرجة، واتفاقية البناء والأشغال
+      العامة لسنة 1975 تضبط للعملة العرضيين أجرًا بالساعة لكلّ صنف، دون درجات.
+
+      '
+    synonymes:
+    - شبكات الأجور
+- id: heures-supplementaires
+  acronyme: null
+  statut: valide
+  references:
+  - loi66-27
+  - loi96-62
+  - loi2021-37
+  voir_aussi:
+  - duree-legale-travail
+  - regime-horaire
+  fr:
+    terme: Heures supplémentaires
+    definition: 'Heures de travail effectuées au-delà de la durée normale du régime applicable. Depuis
+      1996, elles sont majorées de 75 % du salaire de base horaire dans le régime de 48 heures ; dans
+      un régime inférieur, de 25 % jusqu''à 48 heures et de 50 % au-delà ; pour le salarié à temps partiel,
+      de 50 % (code du travail, art. 90, rédaction de la loi n° 96-62).
+
+      '
+    synonymes: []
+  ar:
+    terme: الساعات الإضافية
+    definition: 'ساعات العمل المنجزة بعد المدة العادية للنظام المطبق. ومنذ 1996 يُزاد في أجرها بنسبة 75
+      بالمائة من الأجر الأساسي للساعة في نظام ثمان وأربعين ساعة، وفي نظام أقل بنسبة 25 بالمائة إلى حدود
+      ثمان وأربعين ساعة و50 بالمائة بعدها، وللعامل لوقت جزئي بنسبة 50 بالمائة (مجلة الشغل، الفصل 90، كما
+      نقّح بالقانون عدد 62 لسنة 1996).
+
+      '
+    synonymes:
+    - الساعات الزائدة
+- id: indemnite-cherte-de-vie
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret74-63
+  voir_aussi:
+  - smig
+  - indemnite-complementaire-provisoire
+  fr:
+    terme: Indemnité de cherté de vie
+    definition: 'Indemnité instituée le 1er mai 1971 par le décret n° 71-164 dans l''industrie, le commerce
+      et les professions libérales : 0,020 dinar l''heure, soit 4 dinars par mois pour les salariés payés
+      au mois, en sus du salaire minimum. Elle n''entre ni dans l''assiette des cotisations ni dans le
+      calcul des prestations sociales. Le SMIG fixé au 1er janvier 1974 par le décret n° 74-63 l''intègre.
+
+      '
+    synonymes: []
+  ar:
+    terme: منحة لغلو المعاش
+    definition: 'منحة أُحدثت بداية من غرّة ماي 1971 بالأمر عدد 164 لسنة 1971 في الصناعة والتجارة والمهن
+      الحرة: 0,020 دينار في الساعة، أي 4 دنانير في الشهر للأجراء الخالصين بالشهر، زيادة على الأجر الأدنى.
+      ولا تدخل في قاعدة المساهمات ولا في احتساب المنافع الاجتماعية. وقد أُدمجت في الأجر الأدنى المضمون
+      لمختلف المهن المضبوط بداية من غرّة جانفي 1974 بالأمر عدد 63 لسنة 1974.
+
+      '
+    synonymes: []
+- id: indemnite-compensatrice-conge
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi66-27
+  voir_aussi:
+  - conge-annuel-paye
+  - indemnite-compensatrice
+  fr:
+    terme: Indemnité compensatrice de congé payé
+    definition: 'Somme versée au salarié dont le contrat prend fin avant qu''il ait pris tout son congé
+      annuel payé, pour la fraction de congé non prise. Elle n''est pas due en cas de faute lourde du
+      salarié (code du travail, art. 120).
+
+      '
+    synonymes:
+    - indemnité compensatrice de congé
+  ar:
+    terme: منحة التعويض عن الرخصة
+    definition: 'مبلغ يُصرف للأجير الذي ينتهي عقده قبل أن يتمتع بكامل رخصته السنوية الخالصة الأجر، مقابل
+      الجزء الذي لم يتمتع به منها. ولا يُستحق في صورة الخطأ الفادح من الأجير (مجلة الشغل، الفصل 120).
+
+      '
+    synonymes: []
+- id: indemnite-complementaire-provisoire
+  acronyme: ICP
+  statut: valide
+  references:
+  - decret82-501
+  - decret2026-67
+  voir_aussi:
+  - smig
+  fr:
+    terme: Indemnité complémentaire provisoire
+    definition: 'Indemnité instituée le 1er avril 1981 par le décret n° 81-437, servie en sus du salaire
+      de base des salariés des secteurs non agricoles régis par le code du travail, et majorée au 1er
+      février 1982 par le décret n° 82-501. Depuis 1981, elle est une composante du SMIG : les décrets
+      qui le fixent, ainsi en 1992 et en 2000, le décomposent en salaire de base et indemnité complémentaire
+      provisoire, et celui de 2026 précise encore qu''il la comprend.
+
+      '
+    synonymes: []
+  ar:
+    terme: المنحة الإضافية المؤقتة
+    definition: 'منحة أُحدثت بداية من غرّة أفريل 1981 بالأمر عدد 437 لسنة 1981، تُصرف زيادة على الأجر
+      الأساسي لأجراء القطاعات غير الفلاحية الخاضعة لمجلة الشغل، وتمّ الترفيع فيها بداية من غرّة فيفري
+      1982 بالأمر عدد 501 لسنة 1982. وهي منذ سنة 1981 أحد مكوّنات الأجر الأدنى المضمون لمختلف المهن: فالأوامر
+      التي تضبطه، كما في سنتي 1992 و2000، تفصّله إلى أجر أساسي ومنحة إضافية مؤقتة، ويوضّح أمر سنة 2026
+      أنه يتضمّنها.
+
+      '
+    synonymes: []
+- id: indemnite-de-stage
+  acronyme: null
+  statut: valide
+  references:
+  - arrete-2009-03-19-indemnites-fne
+  - decret2019-542
+  voir_aussi:
+  - sivp
+  - civp
+  - aneti
+  - prise-en-charge-contribution-patronale
+  fr:
+    terme: Indemnité de stage
+    definition: 'Somme que l''État verse chaque mois, par l''intermédiaire de l''agence chargée de l''emploi,
+      au bénéficiaire d''un stage ou d''un contrat d''insertion, pendant toute sa durée. Elle se distingue
+      de l''indemnité complémentaire que l''entreprise d''accueil doit verser de son côté. Son montant,
+      fixé par programme, est modifié par les décrets successifs.
+
+      '
+    synonymes:
+    - indemnité mensuelle
+  ar:
+    terme: منحة التربص
+    definition: 'مبلغ تسنده الدولة شهريا، عن طريق الوكالة المكلفة بالتشغيل، للمنتفع بتربص أو بعقد إدماج
+      طيلة مدته. وهي غير المنحة التكميلية التي تلتزم المؤسسة المحتضنة بإسنادها من جهتها. ويُضبط مقدارها
+      لكل برنامج، وتنقّحه الأوامر المتعاقبة.
+
+      '
+    synonymes:
+    - منحة شهرية
+- id: indemnite-perte-emploi
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi96-101
+  voir_aussi:
+  - assure-social
+  - cnss
+  fr:
+    terme: Protection contre la perte d'emploi
+    definition: 'Mécanisme de la loi n° 96-101 qui garantit, en cas de cessation de paiement de l''entreprise,
+      les indemnités de licenciement et les droits légaux des travailleurs ayant perdu leur emploi pour
+      des raisons économiques ou technologiques. Il maintient temporairement les prestations familiales
+      et le droit aux soins, sans créer de revenu de remplacement.
+
+      '
+    synonymes: []
+  ar:
+    terme: الحماية الاجتماعية للعمال الذين يفقدون شغلهم لأسباب اقتصادية أو فنية
+    definition: 'آلية أقرّها القانون عدد 101 لسنة 1996 لضمان تعويضات الطرد والحقوق القانونية للعمال الذين
+      فقدوا شغلهم لأسباب اقتصادية أو فنية عند توقف المؤسسة عن الدفع. وتُبقي مؤقتًا على المنح العائلية
+      والحق في العلاج، دون أن تُحدث دخلًا بديلًا.
+
+      '
+    synonymes: []
+- id: jours-feries-chomes-payes
+  acronyme: null
+  statut: valide
+  references:
+  - loi66-27
+  - loi63-55
+  - loi88-55
+  - loi91-15
+  - dl2011-51
+  - dl2021-11
+  voir_aussi:
+  - conge-annuel-paye
+  - repos-hebdomadaire
+  fr:
+    terme: Jours fériés chômés et payés
+    definition: 'Jours pendant lesquels le travail est suspendu sans perte de salaire. Le code du travail
+      en donne la liste (art. 445) : six jours depuis 1991, liste dans sa rédaction du décret-loi n° 2021-11,
+      en vigueur depuis le 15 décembre 2021. La convention collective cadre en ajoute pour les activités
+      non agricoles. Le salarié qui travaille un jour férié dans une activité continue reçoit, en plus
+      de son salaire, une indemnité égale à celui-ci (art. 109).
+
+      '
+    synonymes:
+    - jours fériés payés
+  ar:
+    terme: أيام الأعياد التي يبطل فيها العمل مع خلاص الأجر
+    definition: 'أيام يتوقف فيها العمل دون نقص في الأجر. وتضبط مجلة الشغل قائمتها (الفصل 445): ستة أيام
+      منذ 1991، والقائمة كما نقّحها المرسوم عدد 11 لسنة 2021 النافذ منذ 15 ديسمبر 2021. وتضيف إليها الاتفاقية
+      المشتركة الإطارية أيامًا في الأنشطة غير الفلاحية. ويتقاضى الأجير الذي يعمل يوم عيد في نشاط مستمر
+      منحة تساوي أجره زيادة على هذا الأجر (الفصل 109).
+
+      '
+    synonymes:
+    - أيام عطلة خالصة الأجر
+    - أيام الأعياد والعطل الخالصة
+- id: licenciement-abusif
+  acronyme: null
+  statut: valide
+  references:
+  - loi94-29
+  - loi96-62
+  - loi66-27
+  voir_aussi:
+  - cause-reelle-serieuse
+  - faute-grave
+  - preavis
+  - gratification-fin-service
+  fr:
+    terme: Licenciement abusif
+    definition: 'Licenciement intervenu sans cause réelle et sérieuse ou sans respect des procédures légales,
+      réglementaires ou conventionnelles (art. 14 ter, depuis le 1er mars 1994), ou licenciement pour
+      raisons économiques sans l''avis préalable de la commission de contrôle du licenciement, sauf force
+      majeure ou accord des parties (art. 21-12, depuis le 31 juillet 1996). Il ouvre droit à des dommages-intérêts,
+      distincts de l''indemnité de préavis et de la gratification de fin de service (art. 23) : depuis
+      le 1er mars 1994, d''un à deux mois de salaire par année d''ancienneté, dans la limite de trois
+      années de salaire, ou d''un à quatre mois de salaire quand la cause est réelle et sérieuse mais
+      la procédure non respectée (art. 23 bis). La rupture abusive par l''une ou l''autre partie relève
+      de l''article 23.
+
+      '
+    synonymes: []
+  ar:
+    terme: الطرد التعسفي
+    definition: 'الطرد الواقع دون وجود سبب حقيقي وجدي يبرره أو دون احترام الإجراءات القانونية أو الترتيبية
+      أو التعاقدية (الفصل 14 ثالثا، منذ 1 مارس 1994)، أو الطرد لأسباب اقتصادية أو فنية دون الحصول مسبقا
+      على رأي اللجنة الجهوية أو المركزية لمراقبة الطرد، إلا في صورة القوة القاهرة أو اتفاق الطرفين (الفصل
+      21-12، منذ 31 جويلية 1996). ويقع جبر الضرر بغرامة لا تختلط بمنحة أجل الإعلام ولا بمكافأة نهاية الخدمة
+      (الفصل 23): منذ 1 مارس 1994، تتراوح بين أجر شهر وأجر شهرين عن كل سنة أقدمية دون أن تتجاوز أجر ثلاث
+      سنوات، أو بين أجر شهر وأجر أربعة أشهر إذا كان للطرد سبب حقيقي وجدي دون احترام الإجراءات (الفصل 23
+      مكرر). أما القطع التعسفي لعقد الشغل من أحد الطرفين فيخضع للفصل 23.
+
+      '
+    synonymes: []
+- id: licenciement-economique
+  acronyme: null
+  statut: valide
+  references:
+  - loi96-62
+  - loi66-27
+  - decret-loi2020-2
+  voir_aussi:
+  - commission-controle-licenciement
+  - priorite-reembauchage
+  - indemnite-perte-emploi
+  fr:
+    terme: Licenciement ou mise en chômage pour raisons économiques ou technologiques
+    definition: 'Licenciement ou mise en chômage de tout ou partie du personnel permanent pour des raisons
+      économiques ou technologiques. Depuis le 31 juillet 1996, l''employeur le notifie au préalable à
+      l''inspection du travail, qui enquête et tente la conciliation dans les quinze jours ; à défaut
+      de conciliation, le dossier est soumis à la commission régionale ou centrale de contrôle du licenciement
+      (art. 21 à 21-3). Les travailleurs licenciés ont une priorité de réembauchage pendant un an (art.
+      21-13).
+
+      '
+    synonymes:
+    - Licenciement économique
+    - Licenciement pour raisons économiques ou technologiques
+  ar:
+    terme: الطرد أو الإيقاف عن العمل لأسباب اقتصادية أو فنية
+    definition: 'طرد بعض العملة القارين أو كاملهم أو إيقافهم عن العمل لأسباب اقتصادية أو فنية. ومنذ 31
+      جويلية 1996، يُعلم المؤجر بذلك مسبقا تفقدية الشغل، التي تجري بحثا وتقوم بمحاولة صلحية في أجل أقصاه
+      خمسة عشر يوما؛ وإذا تعذر الصلح، يُعرض الملف على اللجنة الجهوية أو اللجنة المركزية لمراقبة الطرد
+      (الفصول 21 إلى 21-3). وللعملة المطرودين حق الأولوية في التشغيل طيلة عام (الفصل 21-13).
+
+      '
+    synonymes:
+    - الطرد لأسباب اقتصادية أو فنية
+- id: micro-entreprise
+  acronyme: null
+  statut: provisoire
+  references:
+  - ins-micro-entreprises-2007
+  - ins-micro-entreprises-2012
+  voir_aussi:
+  - salarie-permanent
+  - emploi-informel
+  fr:
+    terme: Micro-entreprise
+    definition: 'Dans les enquêtes de l''INS, entreprise non agricole employant moins de six salariés.
+      Les rapports des enquêtes de 2007, 2012 et 2016 portent sur celles qui ne tiennent pas de comptabilité
+      ; en 2016, le champ est en outre limité aux entreprises dont le chiffre d''affaires est inférieur
+      à un million de dinars. Les entreprises de six salariés et plus relèvent d''une autre enquête de
+      l''INS, l''enquête « Emploi et salaires ».
+
+      '
+    synonymes: []
+  ar:
+    terme: مؤسسة صغرى
+    definition: 'في مسوح المعهد الوطني للإحصاء، مؤسسة غير فلاحية تشغّل أقلّ من ستّة أجراء. وتتناول تقارير
+      مسوح سنوات 2007 و2012 و2016 المؤسسات التي لا تمسك محاسبة؛ وفي سنة 2016 يقتصر الميدان كذلك على المؤسسات
+      التي يقلّ رقم معاملاتها عن مليون دينار. أمّا المؤسسات التي تشغّل ستّة أجراء فأكثر فيشملها مسح آخر
+      للمعهد، هو مسح « التشغيل والأجور ».
+
+      '
+    synonymes: []
+- id: ouvriers-de-chantiers
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - politique-active-emploi
+  - fonds-national-emploi
+  fr:
+    terme: Ouvriers de chantiers
+    definition: 'Travailleurs employés sur les chantiers régionaux et les chantiers agricoles que l''État
+      finance au titre du soutien à l''emploi. Le décret gouvernemental n° 2021-436 du 17 juin 2021 met
+      fin à ce mécanisme : ceux qui étaient en exercice continu au 20 octobre 2020 sont, selon leur âge,
+      intégrés dans la fonction publique, maintenus en activité jusqu''à 60 ans ou sortis du mécanisme
+      avec une allocation.
+
+      '
+    synonymes:
+    - ouvriers des chantiers régionaux et des chantiers agricoles
+  ar:
+    terme: عملة الحضائر
+    definition: 'عملة مشغَّلون بالحضائر الجهوية والحضائر الفلاحية التي تموّلها الدولة بعنوان دعم التشغيل.
+      وقد أنهى الأمر الحكومي عدد 436 لسنة 2021 المؤرخ في 17 جوان 2021 العمل بهذه الآلية: فالمباشرون منهم
+      بصفة مستمرة في 20 أكتوبر 2020 يُدمجون، بحسب سنّهم، في الوظيفة العمومية، أو يواصلون نشاطهم إلى سن
+      الستين، أو يغادرون الآلية مع منحة.
+
+      '
+    synonymes:
+    - عملة الحضائر الجهوية والحضائر الفلاحية
+- id: periode-essai
+  acronyme: null
+  statut: valide
+  references:
+  - loi2025-9
+  - loi94-29
+  - arrete-1973-05-29-convention-cadre
+  voir_aussi:
+  - contrat-duree-indeterminee
+  - contrat-duree-determinee
+  - gratification-fin-service
+  fr:
+    terme: Période d'essai
+    definition: 'Période, au début d''un contrat de travail, pendant laquelle chaque partie peut y mettre
+      fin ; la gratification de fin de service n''est due qu''au salarié licencié après son expiration
+      (art. 22 du code du travail). Depuis le 24 mai 2025, elle dure six mois au plus, renouvelable une
+      fois pour la même durée ; la partie qui y met fin en informe l''autre, par un moyen laissant une
+      trace écrite, quinze jours avant son expiration ; elle est interdite dans un contrat à durée déterminée
+      (art. 6-3 et 6-4).
+
+      '
+    synonymes: []
+  ar:
+    terme: فترة التجربة
+    definition: 'فترة في بداية عقد الشغل يمكن خلالها لكل من الطرفين إنهاء العمل بالعقد، ولا تُستحق مكافأة
+      نهاية الخدمة إلا للعامل الذي يقع طرده بعد انقضائها (الفصل 22 من مجلة الشغل). ومنذ 28 ماي 2025، لا
+      تتجاوز مدتها ستة أشهر قابلة للتجديد مرة واحدة ولنفس المدة، ويُعلم الطرف الذي ينهيها الطرف الآخر
+      بأي وسيلة تترك أثرا كتابيا قبل خمسة عشر يوما من انقضائها، ولا يجوز التنصيص عليها في عقد الشغل معين
+      المدة (الفصلان 6-3 و6-4).
+
+      '
+    synonymes:
+    - فترة تجربة
+- id: politique-active-emploi
+  acronyme: null
+  statut: provisoire
+  references:
+  - decret2012-2369
+  - oneq-suivi-pae-2012
+  voir_aussi:
+  - fonds-national-emploi
+  - aneti
+  - ouvriers-de-chantiers
+  fr:
+    terme: Politique active de l'emploi
+    definition: 'Ensemble des programmes par lesquels l''État finance l''insertion des demandeurs d''emploi
+      : stages et contrats dont il verse l''indemnité, prise en charge de cotisations ou d''une part du
+      salaire, appui à la création d''entreprise, chantiers. Le terme est celui des rapports de suivi
+      et des études ; les textes ne l''emploient qu''à propos de l''évaluation des interventions du Fonds
+      national de l''emploi.
+
+      '
+    synonymes:
+    - politiques actives de l'emploi
+    - programmes actifs d'emploi
+  ar:
+    terme: السياسة النشيطة للتشغيل
+    definition: 'مجموع البرامج التي تموّل بها الدولة إدماج طالبي الشغل: تربصات وعقود تسند الدولة منحتها،
+      وتكفل بالمساهمات الاجتماعية أو بجزء من الأجر، ودعم لبعث المؤسسات، وحضائر. والمصطلح مستعمل في تقارير
+      المتابعة والدراسات؛ ولا يرد في النصوص إلا في باب تقييم تدخلات الصندوق الوطني للتشغيل.
+
+      '
+    synonymes: []
+- id: preavis
+  acronyme: null
+  statut: valide
+  references:
+  - loi94-29
+  - loi66-27
+  - arrete-1973-05-29-convention-cadre
+  voir_aussi:
+  - contrat-duree-indeterminee
+  - gratification-fin-service
+  - licenciement-abusif
+  fr:
+    terme: Préavis
+    definition: 'Délai entre la notification de la rupture d''un contrat à durée indéterminée et la rupture
+      elle-même ; le contrat prend fin à son expiration. Depuis le 1er mars 1994, il est d''un mois et
+      notifié par lettre recommandée à l''autre partie, sauf disposition plus avantageuse pour le travailleur
+      (accord, convention collective, usage) ; le travailleur peut s''absenter pendant toute la seconde
+      moitié du délai pour chercher un emploi, sans perte de salaire, et l''employeur indique dans la
+      lettre de préavis les causes du licenciement (art. 14, 14 bis et 14 ter). Son inobservation ouvre
+      droit à une indemnité, distincte des dommages-intérêts pour rupture abusive (art. 23).
+
+      '
+    synonymes:
+    - Délai-congé
+    - Délai de préavis
+  ar:
+    terme: أجل الإعلام
+    definition: 'الأجل الفاصل بين الإعلام بإنهاء عقد الشغل لمدة غير معينة وإنهائه، وينتهي العقد بانتهائه.
+      ومنذ 1 مارس 1994، مدته شهر ويتم الإعلام برسالة مضمونة الوصول توجّه إلى الطرف الآخر، ما لم توجد مقتضيات
+      أكثر فائدة للعامل ناتجة عن اتفاق الطرفين أو الاتفاقية المشتركة أو العرف؛ ويُرخَّص للعامل بالتغيّب
+      كامل النصف الثاني من الأجل للبحث عن شغل آخر دون تخفيض في الأجر، ويبيّن المؤجر أسباب الطرد في رسالة
+      الإعلام بإنهاء العمل (الفصول 14 و14 مكرر و14 ثالثا). وتُستحق عن عدم مراعاته منحة لا تختلط بغرم الضرر
+      عن القطع التعسفي (الفصل 23).
+
+      '
+    synonymes:
+    - الإعلام بإنهاء عقد الشغل
+    - أجل الإعلام بإنهاء العمل
+- id: priorite-reembauchage
+  acronyme: null
+  statut: valide
+  references:
+  - loi96-62
+  - loi66-27
+  voir_aussi:
+  - licenciement-economique
+  fr:
+    terme: Priorité de réembauchage
+    definition: 'Droit du travailleur dont l''emploi a été supprimé pour des raisons économiques d''être
+      réembauché en priorité, aux mêmes conditions de rémunération, si l''entreprise recrute dans sa catégorie
+      professionnelle. Le droit dure un an à compter du licenciement ; les travailleurs sont réembauchés
+      selon leur ancienneté, majorée d''un an par enfant de moins de seize ans, et l''employeur en informe
+      par écrit l''inspection du travail (art. 21-13, depuis le 31 juillet 1996 ; art. 9 du code de 1966
+      auparavant).
+
+      '
+    synonymes:
+    - Droit de priorité à l'emploi
+  ar:
+    terme: حق الأولوية في التشغيل
+    definition: 'حق العامل الذي فُسخ عقد شغله نتيجة حذف مركز عمله لظروف اقتصادية في الأولوية في التشغيل
+      حسب شروط التأجير التي كان ينتفع بها عند طرده، إذا قامت المؤسسة بانتداب عملة من نفس الصنف المهني.
+      ويجري العمل بهذا الحق طيلة عام بداية من تاريخ الطرد، وتقع إعادة انتداب العملة المطرودين حسب أقدميتهم
+      بالمؤسسة مرفّعا فيها بسنة عن كل ولد دون السادسة عشرة، ويُعلم المؤجر كتابيا تفقدية الشغل (الفصل 21-13،
+      منذ 31 جويلية 1996؛ والفصل 9 من مجلة 1966 قبل ذلك).
+
+      '
+    synonymes:
+    - إعادة انتداب العملة المطرودين
+- id: prise-en-charge-contribution-patronale
+  acronyme: null
+  statut: valide
+  references:
+  - loi97-79
+  - lf-2004
+  - lf-2005
+  - decret2010-87
+  - decret2012-2369
+  - decret2017-358
+  - decret2019-542
+  voir_aussi:
+  - cotisations-sociales
+  - fonds-national-emploi
+  - cides
+  - civp
+  - contrat-dignite
+  fr:
+    terme: Prise en charge par le Fonds national de l'emploi de la contribution patronale au régime légal
+      de sécurité sociale
+    definition: 'Avantage accordé à l''entreprise qui recrute : la part patronale des cotisations de sécurité
+      sociale sur le salaire du nouveau recruté est payée à sa place, pendant une durée limitée, par l''État
+      puis par le Fonds national de l''emploi. La mesure naît en novembre 1997 (loi n° 97-79) : l''État
+      la prend à sa charge pendant cinq ans pour le recrutement de diplômés du supérieur. La loi de finances
+      pour 2005 la porte à sept ans, à taux dégressif, pour les recrutements de 2005 à 2009 ; une prise
+      en charge d''une part du salaire existe à côté d''elle depuis 2004. Le décret n° 2009-349 applique
+      le même barème, à la charge du Fonds, aux recrutements issus d''un contrat d''insertion des diplômés.
+      Le Fonds reprend la mesure en janvier 2010, et son terme est fixé au 31 décembre 2014. Les programmes
+      de 2017 et de 2019 comportent une prise en charge limitée à deux ans.
+
+      '
+    synonymes:
+    - prise en charge de la contribution patronale
+    - prise en charge des cotisations patronales
+  ar:
+    terme: تكفل الصندوق الوطني للتشغيل بمساهمة الأعراف في النظام القانوني للضمان الاجتماعي
+    definition: 'امتياز يُمنح للمؤسسة المنتدِبة: تُدفع عوضا عنها، لمدة محدودة، مساهمة الأعراف في الضمان
+      الاجتماعي بعنوان أجر المنتدَب الجديد، تتكفل بها الدولة ثم الصندوق الوطني للتشغيل. وقد أُحدث هذا
+      الامتياز في نوفمبر 1997 (القانون عدد 79 لسنة 1997): تتكفل الدولة بالمساهمة لمدة خمس سنوات عند انتداب
+      حاملي شهادات التعليم العالي. ورفع قانون المالية لسنة 2005 المدة إلى سبع سنوات وبنسب تنازلية بالنسبة
+      إلى المنتدبين من سنة 2005 إلى سنة 2009؛ ويوجد إلى جانبه منذ سنة 2004 تكفل الدولة بجزء من الأجر.
+      وأخذ الأمر عدد 349 لسنة 2009 بالجدول نفسه، على حساب الصندوق، للانتدابات الناتجة عن عقد إدماج حاملي
+      شهادات التعليم العالي. وتولّى الصندوق هذا الامتياز في جانفي 2010، وحُدّد أجله بيوم 31 ديسمبر 2014.
+      وتتضمن برامج سنتي 2017 و2019 تكفلا محصورا في سنتين.
+
+      '
+    synonymes: []
+- id: programme-amal
+  acronyme: null
+  statut: valide
+  references:
+  - decret2012-953
+  voir_aussi:
+  - programme-forsati
+  - indemnite-de-stage
+  fr:
+    terme: Programme de recherche active d'emploi
+    definition: 'Programme institué par le décret n° 2011-621 du 23 mai 2011 et connu sous le nom d''usage
+      « AMAL » : une indemnité mensuelle servie pendant un an au plus aux demandeurs d''emploi, plus élevée
+      pour les diplômés du supérieur. Il est abrogé à compter du 1^er^ janvier 2012 et remplacé par un
+      programme d''encouragement à l''emploi (décret n° 2012-953).
+
+      '
+    synonymes:
+    - AMAL
+    - programme AMAL
+  ar:
+    terme: برنامج البحث النشيط عن شغل
+    definition: 'برنامج أحدثه الأمر عدد 621 لسنة 2011 المؤرخ في 23 ماي 2011: منحة شهرية تُسند لمدة أقصاها
+      سنة لطالبي الشغل، وهي أرفع لحاملي شهادات التعليم العالي. وأُلغي ابتداء من غرة جانفي 2012 وعوّضه
+      برنامج آخر بمقتضى الأمر عدد 953 لسنة 2012.
+
+      '
+    synonymes: []
+- id: programme-appui-promoteurs
+  acronyme: PAPPE
+  statut: valide
+  references:
+  - decret2011-621
+  - decret2012-2369
+  - decret2019-542
+  - decret2023-461
+  voir_aussi:
+  - fonds-national-emploi
+  - aneti
+  fr:
+    terme: Programme d'accompagnement des promoteurs des petites entreprises
+    definition: 'Programme du Fonds national de l''emploi créé par le décret n° 2009-349 pour ceux qui
+      créent une petite entreprise : sessions de formation, assistance technique et, pendant la première
+      phase d''implantation du projet, une indemnité mensuelle. En octobre 2012, le « programme d''appui
+      aux promoteurs des petites entreprises » le remplace, nom que garde le décret gouvernemental n°
+      2019-542 ; en juin 2023, le décret n° 2023-461 l''étend aux entreprises de l''économie sociale et
+      solidaire et aux sociétés communautaires.
+
+      '
+    synonymes:
+    - programme d'appui aux promoteurs des petites entreprises
+  ar:
+    terme: برنامج مرافقة باعثي المؤسسات الصغرى
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر عدد 349 لسنة 2009 لفائدة باعثي المؤسسات
+      الصغرى: دورات تأهيل، ومساعدة فنية، ومنحة شهرية خلال المرحلة الأولى لتركيز المشروع. وعوّضه في أكتوبر
+      2012 «برنامج دعم باعثي المؤسسات الصغرى»، وهي التسمية التي أبقى عليها الأمر الحكومي عدد 542 لسنة
+      2019؛ وفي جوان 2023 وسّعه الأمر عدد 461 لسنة 2023 ليشمل مؤسسات الاقتصاد الاجتماعي والتضامني والشركات
+      الأهلية.
+
+      '
+    synonymes:
+    - برنامج دعم باعثي المؤسسات الصغرى
+- id: programme-forsati
+  acronyme: null
+  statut: valide
+  references:
+  - decret2019-542
+  voir_aussi:
+  - programme-amal
+  - indemnite-de-stage
+  fr:
+    terme: Programme « FORSATI »
+    definition: 'Programme du Fonds national de l''emploi créé par le décret gouvernemental n° 2016-904
+      : un accompagnement individuel du demandeur d''emploi vers un projet professionnel, de douze mois
+      prorogeables de six, assorti d''une indemnité mensuelle. Le décret gouvernemental n° 2019-542 le
+      reprend.
+
+      '
+    synonymes:
+    - Forsati
+  ar:
+    terme: برنامج "فرصتي"
+    definition: 'برنامج من برامج الصندوق الوطني للتشغيل أحدثه الأمر الحكومي عدد 904 لسنة 2016: مرافقة
+      فردية لطالب الشغل نحو مشروع مهني، مدتها اثنا عشر شهرا قابلة للتمديد بستة أشهر، مع منحة شهرية. وأعاده
+      الأمر الحكومي عدد 542 لسنة 2019.
+
+      '
+    synonymes: []
+- id: regime-horaire
+  acronyme: null
+  statut: valide
+  references:
+  - loi96-62
+  - loi66-27
+  voir_aussi:
+  - duree-legale-travail
+  - heures-supplementaires
+  fr:
+    terme: Régime de travail à plein temps
+    definition: 'Durée hebdomadaire normale applicable dans une entreprise ou une branche, qui sert de
+      seuil aux heures supplémentaires : régime de 48 heures par semaine, fixé par le code, ou régime
+      réduit, de 40 heures au moins, fixé par convention collective ou par texte réglementaire (code du
+      travail, art. 79 et 90, rédaction de la loi n° 96-62). La majoration des heures supplémentaires
+      et le montant du salaire minimum dépendent du régime.
+
+      '
+    synonymes:
+    - régime horaire
+    - régime de 48 heures
+    - régime de 40 heures
+  ar:
+    terme: نظام عمل كامل الوقت
+    definition: 'المدة الأسبوعية العادية المطبقة في مؤسسة أو قطاع، وهي العتبة التي تُحتسب بعدها الساعات
+      الإضافية: نظام ثمان وأربعين ساعة في الأسبوع الذي تضبطه المجلة، أو نظام أقل لا يقل عن أربعين ساعة
+      تضبطه اتفاقية مشتركة أو نص ترتيبي (مجلة الشغل، الفصلان 79 و90، كما نقّحا بالقانون عدد 62 لسنة 1996).
+      ويتوقف على النظام مقدار الزيادة في أجر الساعات الإضافية ومبلغ الأجر الأدنى.
+
+      '
+    synonymes:
+    - نظام أسبوع الثمان والأربعين ساعة
+- id: repos-hebdomadaire
+  acronyme: null
+  statut: valide
+  references:
+  - loi66-27
+  - loi96-62
+  voir_aussi:
+  - jours-feries-chomes-payes
+  - duree-legale-travail
+  fr:
+    terme: Repos hebdomadaire
+    definition: 'Repos de 24 heures consécutives auquel le salarié a droit chaque semaine, le vendredi,
+      le samedi ou le dimanche (code du travail, art. 95). Depuis 1996, un autre jour peut être fixé par
+      accord ou par autorisation du gouverneur (art. 95, rédaction de la loi n° 96-62).
+
+      '
+    synonymes: []
+  ar:
+    terme: الراحة الأسبوعية
+    definition: 'راحة مدتها أربع وعشرون ساعة متتالية يستحقها الأجير كل أسبوع، يوم الجمعة أو السبت أو الأحد
+      (مجلة الشغل، الفصل 95). ومنذ 1996 يمكن تعيين يوم آخر بالاتفاق أو بترخيص من الوالي (الفصل 95، كما
+      نقّح بالقانون عدد 62 لسنة 1996).
+
+      '
+    synonymes: []
+- id: salaire-brut
+  acronyme: null
+  statut: provisoire
+  references:
+  - oit-cist12-1973-salaires
+  voir_aussi:
+  - salaire-net
+  - cout-du-travail
+  fr:
+    terme: Salaire brut
+    definition: 'Rémunération due au travailleur avant toute retenue : salaire de base et accessoires,
+      indemnités et avantages en espèces ou en nature, à l''exception des remboursements de frais (code
+      du travail, art. 134-2). Le bulletin de paie en indique le montant, puis la nature et le montant
+      des retenues opérées sur lui (art. 143). La statistique internationale retient la même notion :
+      la rémunération totale avant les retenues de l''employeur au titre des impôts et des cotisations
+      du salarié.
+
+      '
+    synonymes:
+    - rémunération brute
+  ar:
+    terme: الأجر الخام
+    definition: 'الأجر المستحقّ للعامل قبل أيّ خصم: الأجر الأساسي وتوابعه من منح ومنافع نقدية أو عينية،
+      باستثناء ما يكتسي صبغة استرجاع مصاريف (مجلة الشغل، الفصل 134-2). وتبيّن بطاقة الخلاص مبلغه ثمّ نوع
+      الخصومات المجراة عليه ومبلغها (الفصل 143).
+
+      '
+    synonymes: []
+- id: salaire-conventionnel
+  acronyme: null
+  statut: provisoire
+  references:
+  - arrete-1973-05-29-convention-cadre
+  voir_aussi:
+  - salaire-minimum-garanti
+  - convention-collective-sectorielle
+  - convention-collective-cadre
+  - grille-de-salaires-conventionnelle
+  fr:
+    terme: Salaire conventionnel
+    definition: 'Salaire fixé, par catégorie professionnelle, par une convention collective ou par ses
+      avenants. Depuis le décret n° 73-247 du 26 mai 1973, les conventions collectives peuvent fixer les
+      salaires, leurs accessoires et les classifications, sur la base d''un salaire minimum interprofessionnel
+      garanti fixé par décret.
+
+      '
+    synonymes: []
+  ar:
+    terme: الأجر التعاقدي
+    definition: 'أجر تضبطه اتفاقية مشتركة أو ملاحقها التعديلية حسب الأصناف المهنية. ومنذ الأمر عدد 247
+      لسنة 1973 المؤرخ في 26 ماي 1973، يجوز للاتفاقيات المشتركة ضبط الأجور وتوابعها والتصنيفات، على أساس
+      أجر أدنى مضمون لمختلف المهن يُضبط بأمر.
+
+      '
+    synonymes: []
+- id: salaire-d-entree-conventionnel
+  acronyme: null
+  statut: provisoire
+  references:
+  - convention-textile-1974
+  - convention-btp-1975
+  - avenant18-textile-2024
+  - avenant16-btp-2022
+  voir_aussi:
+  - grille-de-salaires-conventionnelle
+  - salaire-de-base-conventionnel
+  - smig
+  fr:
+    terme: Salaire d'entrée d'une grille conventionnelle
+    definition: 'Salaire de base de la catégorie et de l''échelon les plus bas d''une grille de salaires
+      conventionnelle, hors indemnités ; c''est le bas de la grille, que l''on rapporte au SMIG horaire
+      du régime de 48 heures pour mesurer ce qu''une convention ajoute au salaire minimum. Dans le textile,
+      c''est le salaire horaire de l''agent payé à l''heure de la catégorie I, à l''échelon de confirmation,
+      connu de 1974 à 2026 et sans interruption de 1994 à 2026 ; dans le bâtiment et les travaux publics,
+      celui du manœuvre ordinaire, dans la grille du personnel occasionnel, connu de 1974 à 2024 et sans
+      interruption de 1996 à 2024.
+
+      '
+    synonymes:
+    - salaire d'entrée
+    - bas de grille
+  ar:
+    terme: أدنى أجر في جدول الأجور
+    definition: 'الأجر الأساسي لأدنى صنف وأدنى درجة في جدول أجور ملحق باتفاقية مشتركة، دون المنح؛ وهو
+      أسفل الجدول، ويُقارَن بالأجر الأدنى المضمون لمختلف المهن بالساعة في نظام 48 ساعة لقياس ما تضيفه
+      الاتفاقية إلى الأجر الأدنى. وفي قطاع النسيج، هو أجر الساعة للعون الخالص بالساعة من الصنف الأول في
+      درجة الترسيم، وهو معروف من 1974 إلى 2026 ودون انقطاع من 1994 إلى 2026؛ وفي قطاع البناء والأشغال
+      العامة، هو أجر العامل العادي في جدول العملة العرضيين، وهو معروف من 1974 إلى 2024 ودون انقطاع من
+      1996 إلى 2024.
+
+      '
+    synonymes: []
+- id: salaire-de-base-conventionnel
+  acronyme: null
+  statut: provisoire
+  references:
+  - avenant5-textile-1994
+  voir_aussi:
+  - grille-de-salaires-conventionnelle
+  - salaire-conventionnel
+  - indemnite-complementaire-provisoire
+  fr:
+    terme: Salaire de base (grilles conventionnelles)
+    definition: 'Montant qu''une grille de salaires conventionnelle inscrit pour une catégorie et un échelon,
+      hors les indemnités de la convention — de transport et de présence notamment —, qui s''y ajoutent.
+      Dans le textile, l''indemnité complémentaire provisoire est intégrée aux salaires de base à compter
+      du 1er mai 1994 (avenant n° 5). Le décret n° 2026-68 du 30 avril 2026 applique une hausse de 5 %
+      par an, en 2026, 2027 et 2028, aux salaires de base de tous les échelons des dernières grilles annexées
+      aux conventions sectorielles, ainsi qu''aux indemnités de transport et de présence.
+
+      '
+    synonymes: []
+  ar:
+    terme: الأجر الأساسي
+    definition: 'المبلغ الذي يضبطه جدول الأجور الملحق باتفاقية مشتركة لصنف ودرجة معيَّنين، دون منح الاتفاقية
+      — وخاصة منحة النقل ومنحة الحضور — التي تُضاف إليه. وفي قطاع النسيج، أُدمجت المنحة الإضافية المؤقتة
+      في الأجور الأساسية بداية من غرّة ماي 1994 (الملحق التعديلي عدد 5). ويقرّ الأمر عدد 68 لسنة 2026
+      المؤرخ في 30 أفريل 2026 زيادة بـ5 % سنويًا، في سنوات 2026 و2027 و2028، في الأجور الأساسية لكلّ الدرجات
+      بآخر جداول الأجور الملحقة بالاتفاقيات المشتركة القطاعية، وكذلك في منحتي النقل والحضور.
+
+      '
+    synonymes: []
+- id: salaire-declare
+  acronyme: null
+  statut: provisoire
+  references:
+  - cnss-annuaire-2006
+  - cnss-annuaire-2018
+  voir_aussi:
+  - salaire-moyen-declare
+  - assiette-cotisations
+  - cnss
+  - rsna
+  - indemnite-complementaire-provisoire
+  - salaire-brut
+  fr:
+    terme: Salaire déclaré
+    definition: 'Salaire qu''un employeur déclare à la CNSS pour un salarié, et sur lequel les cotisations
+      sont calculées. Dans le régime des salariés non agricoles, cette assiette comprend, depuis la loi
+      n° 95-101 (article 42 nouveau de la loi n° 60-30), l''ensemble des éléments du salaire, primes et
+      avantages compris, sans plafond. Les annuaires statistiques de la CNSS, qui publient la masse et
+      la distribution des salaires déclarés de 1970 à 2018, ne définissent pas le terme et ne le disent
+      ni brut ni net. L''indemnité complémentaire provisoire, entrée dans le SMIG en 1981, reste alors
+      hors de l''assiette des cotisations ; l''annuaire la compte dans les salaires déclarés à partir
+      de 1988.
+
+      '
+    synonymes:
+    - salaire déclaré à la CNSS
+  ar:
+    terme: الأجر المصرّح به
+    definition: 'الأجر الذي يصرّح به المؤجّر للصندوق الوطني للضمان الاجتماعي عن كلّ أجير، وعليه تُحتسب
+      الاشتراكات. وفي نظام الأجراء غير الفلاحيين، تشمل هذه القاعدة، منذ القانون عدد 101 لسنة 1995 (الفصل
+      42 جديد من القانون عدد 30 لسنة 1960)، مجموع عناصر الأجر، بما فيها المنح والمنافع، دون سقف. والنشريات
+      الإحصائية السنوية للصندوق، التي تنشر كتلة الأجور المصرّح بها وتوزيعها من سنة 1970 إلى سنة 2018،
+      لا تعرّف هذه العبارة ولا تبيّن إن كان الأجر خامًا أو صافيًا. أمّا المنحة الإضافية المؤقتة، التي
+      أُدرجت في الأجر الأدنى المضمون لمختلف المهن سنة 1981، فقد بقيت حينها خارج قاعدة الاشتراكات، ولا
+      تحتسبها النشرية ضمن الأجور المصرّح بها إلّا بداية من سنة 1988.
+
+      '
+    synonymes:
+    - الأجور المصرّح بها
+- id: salaire-minimum-garanti
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi66-27
+  voir_aussi:
+  - smig
+  - smag
+  - salaire-conventionnel
+  fr:
+    terme: Salaire minimum garanti
+    definition: 'Seuil au-dessous duquel il n''est pas possible de rémunérer un travailleur chargé de
+      travaux ne nécessitant pas de qualification professionnelle (code du travail, art. 134-2, issu de
+      la loi n° 96-62). Il est fixé par décret, sous deux formes : le salaire minimum interprofessionnel
+      garanti (SMIG) pour les secteurs non agricoles et le salaire minimum agricole garanti (SMAG).
+
+      '
+    synonymes:
+    - salaire minimum légal
+  ar:
+    terme: الأجر الأدنى المضمون
+    definition: 'العتبة الدنيا التي لا يجوز دونها تأجير عامل مكلَّف بأعمال لا تستوجب تأهيلًا مهنيًا (مجلة
+      الشغل، الفصل 134-2، كما أُضيف بالقانون عدد 62 لسنة 1996). ويُضبط بأمر في صيغتين: الأجر الأدنى المضمون
+      لمختلف المهن في القطاعات غير الفلاحية، والأجر الأدنى الفلاحي المضمون.
+
+      '
+    synonymes: []
+- id: salaire-moyen-declare
+  acronyme: null
+  statut: valide
+  references:
+  - cnss-annuaire-2006
+  - cnss-annuaire-2013
+  - ins-guide-salaires-prive-2026
+  voir_aussi:
+  - salaire-declare
+  - salarie-permanent
+  - rsna
+  - cnss
+  fr:
+    terme: Salaire moyen déclaré
+    definition: 'Quotient que l''annuaire statistique de la CNSS imprime pour le régime des salariés non
+      agricoles : la masse des salaires déclarés de l''année divisée par le nombre de salariés déclarés
+      au moins une fois dans l''année, en dinars par an. Les années incomplètes l''abaissent : en 2013,
+      il est de 8 495 dinars pour l''ensemble des salariés déclarés et de 11 036 dinars pour ceux qui
+      le sont les quatre trimestres. Les annuaires le donnent de 1970 à 2018, dans deux éditions qui ne
+      se raccordent pas : celle de 2006 pour 1970-1999 et 2002-2006, celle de 2018 pour 2000-2018. Il
+      ne se confond pas avec le taux d''évolution du salaire moyen que l''INS tire des mêmes déclarations
+      de 2001 à 2025 : ce taux suit des salariés déclarés cinq trimestres de suite et ne donne aucun niveau.
+
+      '
+    synonymes:
+    - salaire annuel moyen déclaré
+  ar:
+    terme: معدّل الأجر السنوي المصرّح به
+    definition: 'حاصل قسمة تنشره النشرية الإحصائية السنوية للصندوق الوطني للضمان الاجتماعي بعنوان نظام
+      الأجراء غير الفلاحيين: كتلة الأجور المصرّح بها خلال السنة مقسومة على عدد الأجراء المصرّح بهم مرّة
+      واحدة على الأقلّ خلال السنة، بالدينار في السنة. وتخفّضه السنوات غير الكاملة: ففي سنة 2013 يبلغ 8
+      495 دينارًا لمجموع الأجراء المصرّح بهم و11 036 دينارًا للمصرّح بهم طيلة الثلاثيات الأربع. وتورده
+      النشريات من سنة 1970 إلى سنة 2018، في طبعتين لا تتّصل سلسلتاهما: طبعة 2006 للفترتين 1970-1999 و2002-2006،
+      وطبعة 2018 للفترة 2000-2018. ولا يُخلط بينه وبين نسبة تطوّر معدّل الأجر التي يستخرجها المعهد الوطني
+      للإحصاء من التصاريح نفسها من سنة 2001 إلى سنة 2025: فهذه النسبة تتابع أجراء مصرّحًا بهم خمس ثلاثيات
+      متتالية ولا تعطي أيّ مستوى للأجر.
+
+      '
+    synonymes: []
+- id: salaire-net
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - salaire-brut
+  - cout-du-travail
+  fr:
+    terme: Salaire net
+    definition: 'Rémunération effectivement perçue par le travailleur, une fois opérées sur la rémunération
+      brute les retenues — cotisations sociales du salarié, impôt retenu à la source. Le bulletin de paie
+      en porte le montant (code du travail, art. 143).
+
+      '
+    synonymes:
+    - rémunération nette
+  ar:
+    terme: الأجر الصافي
+    definition: 'الأجر الذي يتقاضاه العامل فعلًا بعد إجراء الخصومات على الأجر الخام، من مساهمات اجتماعية
+      محمولة على الأجير وضريبة محجوزة من المورد. وتبيّن بطاقة الخلاص مبلغه (مجلة الشغل، الفصل 143).
+
+      '
+    synonymes: []
+- id: salarie-permanent
+  acronyme: null
+  statut: provisoire
+  references:
+  - ins-ees-2012
+  - ins-micro-entreprises-2012
+  - ins-micro-entreprises-2016
+  voir_aussi:
+  - salaire-moyen-declare
+  - micro-entreprise
+  - salaire-declare
+  fr:
+    terme: Salarié permanent
+    definition: 'Terme que deux sources de l''INS emploient en deux sens. Pour le taux d''évolution trimestriel
+      des salaires du secteur privé non agricole, c''est le salarié déclaré à la CNSS de manière continue
+      au cours des cinq derniers trimestres : ces salariés forment l''échantillon fixe sur lequel le taux
+      est calculé, selon le guide méthodologique que l''INS publie en 2026. Dans l''enquête « Emploi et
+      salaires » auprès des entreprises de six salariés et plus, dont le rapport de 2012 donne la définition,
+      c''est le salarié qui fait partie intégrante de l''entreprise, par opposition à l''occasionnel,
+      recruté à titre temporaire pour renforcer l''effectif ; la distinction ne repose pas sur le type
+      de contrat. Les rapports de l''enquête sur les micro-entreprises (2012, 2016) ne définissent pas
+      le terme : ils opposent les personnes employées de façon permanente dans l''entreprise à l''emploi
+      occasionnel.
+
+      '
+    synonymes:
+    - permanent
+  ar:
+    terme: أجير قارّ
+    definition: 'عبارة يستعملها مصدران للمعهد الوطني للإحصاء بمعنيين. ففي نسبة التطوّر الثلاثية للأجور
+      في القطاع الخاصّ غير الفلاحي، هو الأجير المصرّح به لدى الصندوق الوطني للضمان الاجتماعي بصفة متواصلة
+      خلال الثلاثيات الخمس الأخيرة: ويكوّن هؤلاء الأجراء العيّنة الثابتة التي تُحتسب عليها النسبة، حسب
+      الدليل المنهجي الذي نشره المعهد سنة 2026. وفي مسح « التشغيل والأجور » لدى المؤسسات التي تشغّل ستّة
+      أجراء فأكثر، الذي يورد تقريره لسنة 2012 التعريف، هو الأجير الذي يُعدّ جزءًا لا يتجزّأ من المؤسسة،
+      مقابل الأجير الوقتي المنتدب بصفة ظرفية لتدعيم عدد العاملين؛ ولا يقوم هذا التمييز على نوع العقد.
+      أمّا تقارير المسح حول المؤسسات الصغرى (2012 و2016) فلا تعرّف العبارة: وإنّما تقابل بين الأشخاص المشغَّلين
+      بصفة قارّة في المؤسسة والتشغيل الوقتي.
+
+      '
+    synonymes: []
+- id: sivp
+  acronyme: SIVP
+  statut: valide
+  references:
+  - decret88-715
+  - decret93-1049
+  - decret2009-349
+  voir_aussi:
+  - civp
+  - cides
+  - indemnite-de-stage
+  - fonds-formation-apprentissage
+  - fonds-national-emploi
+  fr:
+    terme: Stage d'initiation à la vie professionnelle
+    definition: 'Stage en entreprise ou dans le secteur public pendant lequel l''État verse au stagiaire
+      une indemnité mensuelle. Institué pour les diplômés du supérieur par le décret n° 87-1190 du 26
+      août 1987, il est étendu en 1988 aux diplômés du second cycle secondaire, puis réservé de nouveau
+      aux diplômés du supérieur par le décret n° 2009-349, qui en fait un programme du Fonds national
+      de l''emploi ; le stage du niveau secondaire cesse alors. En juillet 2019, le décret gouvernemental
+      n° 2019-542 en fait un contrat, ouvert aussi à ceux qui ne sont pas diplômés du supérieur : le contrat
+      d''initiation à la vie professionnelle.
+
+      '
+    synonymes: []
+  ar:
+    terme: تربص الإعداد للحياة المهنية
+    definition: 'تربص بمؤسسة أو بالقطاع العمومي تسند الدولة خلاله منحة شهرية للمتربص. أُحدث لفائدة حاملي
+      شهادات التعليم العالي بالأمر عدد 1190 لسنة 1987 المؤرخ في 26 أوت 1987، ثم شمل سنة 1988 حاملي شهادات
+      المرحلة الثانية من التعليم الثانوي، وعاد الأمر عدد 349 لسنة 2009 فخصّ به حاملي شهادات التعليم العالي
+      وجعله من برامج الصندوق الوطني للتشغيل، وانتهى حينئذ العمل بتربص مستوى التعليم الثانوي. وفي جويلية
+      2019 جعله الأمر الحكومي عدد 542 لسنة 2019 عقدا مفتوحا كذلك لغير حاملي شهادات التعليم العالي: عقد
+      الإعداد للحياة المهنية.
+
+      '
+    synonymes: []
+- id: smig-reference-cnss
+  acronyme: null
+  statut: provisoire
+  references:
+  - cnss-annuaire-2013
+  voir_aussi:
+  - smig
+  - salaire-declare
+  - salaire-minimum-garanti
+  fr:
+    terme: SMIG de référence de la CNSS
+    definition: 'Montant que l''annuaire statistique de la CNSS imprime sous sa pyramide des salaires
+      déclarés en dinars, et qui sert d''unité à sa pyramide exprimée en SMIG, de 2000 à 2018. Il vaut
+      200 heures au taux horaire du SMIG du régime de 48 heures — 290,200 dinars en 2013 —, ce que l''annuaire
+      n''écrit pas et que les montants établissent. Il est inférieur au SMIG mensuel de ce régime, qui
+      compte 208 heures, soit 301,808 dinars en 2013 : un salaire déclaré inférieur à un SMIG de référence
+      n''est pas pour autant inférieur au salaire minimum légal.
+
+      '
+    synonymes:
+    - SMIG de référence
+  ar:
+    terme: الأجر الأدنى المرجعي المعتمد لدى الصندوق الوطني للضمان الاجتماعي
+    definition: 'المبلغ الذي تورده النشرية الإحصائية السنوية للصندوق الوطني للضمان الاجتماعي أسفل هرم
+      الأجور المصرّح بها بالدينار، وتتّخذه وحدةً لهرمها المعبَّر عنه بالأجر الأدنى، من سنة 2000 إلى سنة
+      2018. ويساوي 200 ساعة بأجر الساعة للأجر الأدنى المضمون لمختلف المهن في نظام عمل 48 ساعة، أي 290,200
+      دينارًا سنة 2013، وهو ما لا تذكره النشرية وتثبته المبالغ. وهو أقلّ من الأجر الأدنى الشهري لهذا النظام،
+      المحتسب على 208 ساعات، أي 301,808 دينارًا سنة 2013: فالأجر المصرّح به الذي يقلّ عن أجر أدنى مرجعي
+      واحد ليس بالضرورة أقلّ من الأجر الأدنى القانوني.
+
+      '
+    synonymes: []
+- id: sous-traitance-main-oeuvre
+  acronyme: null
+  statut: valide
+  references:
+  - loi2025-9
+  - decret2025-327
+  voir_aussi:
+  - entreprise-prestation-services
+  - titularisation
+  fr:
+    terme: Sous-traitance de main-d'œuvre
+    definition: 'Tout contrat ou accord entre une entreprise de location de main-d''œuvre et une entreprise
+      bénéficiaire, par lequel la main-d''œuvre est louée et mise à la disposition de l''entreprise bénéficiaire
+      par l''entreprise de location ; les activités de gardiennage et de nettoyage en relèvent. Elle est
+      interdite depuis le 24 mai 2025 (art. 28 du code du travail).
+
+      '
+    synonymes: []
+  ar:
+    terme: مناولة اليد العاملة
+    definition: 'كل العقود أو الاتفاقات المبرمة بين مؤسسة مؤجرة لليد العاملة ومؤسسة مستفيدة يتم بمقتضاها
+      إجارة اليد العاملة ووضعها من المؤسسة المؤجرة على ذمة المؤسسة المستفيدة، ويُعتبر مناولة يد عاملة
+      نشاط الحراسة والتنظيف. وهي ممنوعة منذ 28 ماي 2025 (الفصل 28 من مجلة الشغل).
+
+      '
+    synonymes: []
+- id: taux-de-couverture-negociation-collective
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - convention-collective-sectorielle
+  - agrement-convention-collective
+  fr:
+    terme: Taux de couverture de la négociation collective
+    definition: 'Part des salariés que couvre une convention collective, en pourcentage du nombre de salariés.
+      L''Organisation internationale du travail la publie pour la Tunisie dans sa base ILOSTAT, de 2010
+      à 2019, sans l''année 2015, sous l''intitulé « Collective bargaining coverage rate (%) » ; elle
+      déclare pour source des fichiers administratifs, sans en préciser le producteur national ni la méthode,
+      et ne publie ni le numérateur ni le dénominateur. Le taux porte sur les salariés pris ensemble :
+      il ne mesure pas la part des salariés du secteur privé qu''une convention sectorielle couvre.
+
+      '
+    synonymes:
+    - taux de couverture conventionnelle
+  ar:
+    terme: نسبة تغطية المفاوضة الجماعية
+    definition: 'نسبة الأجراء الذين تشملهم اتفاقية مشتركة، من مجموع عدد الأجراء. وتنشرها منظمة العمل الدولية
+      بالنسبة إلى تونس في قاعدة بياناتها ILOSTAT، من سنة 2010 إلى سنة 2019 باستثناء سنة 2015، تحت عنوان
+      « Collective bargaining coverage rate (%) »؛ وتصرّح بأنّ مصدرها سجلات إدارية، دون تحديد الجهة الوطنية
+      المنتجة لها ولا المنهجية، ولا تنشر البسط ولا المقام. وتتعلّق هذه النسبة بالأجراء مجتمعين: فهي لا
+      تقيس نسبة أجراء القطاع الخاص الذين تشملهم اتفاقية مشتركة قطاعية.
+
+      '
+    synonymes: []
+- id: tfp
+  acronyme: TFP
+  statut: valide
+  references:
+  - decret-1956-01-12-formation-professionnelle
+  - decret66-527
+  voir_aussi:
+  - foprolos
+  - avance-tfp
+  fr:
+    terme: Taxe de formation professionnelle
+    definition: 'Prélèvement à la charge de l''employeur, institué en 1956, assis depuis 1989 sur les
+      salaires et rétributions versés, au taux de 1 % dans les industries manufacturières et de 2 % dans
+      les autres secteurs. Son produit alimente depuis 2000 un fonds spécial du Trésor consacré à la formation
+      professionnelle.
+
+      '
+    synonymes: []
+  ar:
+    terme: الأداء على التكوين المهني
+    definition: 'أداء محمول على المؤجّر، أُحدث سنة 1956، ويُوظَّف منذ سنة 1989 على الأجور والمرتّبات المدفوعة
+      بنسبة 1 % في الصناعات المعملية و2 % في القطاعات الأخرى. يموّل محصوله منذ سنة 2000 صندوقًا خاصًّا
+      في الخزينة مخصَّصًا للتكوين المهني.
+
+      '
+    synonymes: []
+- id: titularisation
+  acronyme: null
+  statut: valide
+  references:
+  - loi2025-9
+  - loi96-62
+  voir_aussi:
+  - contrat-duree-determinee
+  - sous-traitance-main-oeuvre
+  fr:
+    terme: Titularisation
+    definition: 'Intégration d''un salarié dans le personnel permanent de l''employeur. À l''entrée en
+      vigueur de la loi n° 2025-9, le 24 mai 2025, les salariés de la sous-traitance de main-d''œuvre
+      interdite et les agents employés de façon permanente par les offices, établissements et entreprises
+      publics à caractère industriel, commercial et agricole sont réputés titularisés auprès de l''entreprise
+      bénéficiaire, avec reprise de leur ancienneté (art. 8) ; le salarié dont le contrat à durée déterminée
+      a été rompu entre le 6 mars 2024 et cette date est titularisé de plein droit si la relation de travail
+      a duré quatre ans ou plus (art. 9).
+
+      '
+    synonymes: []
+  ar:
+    terme: ترسيم
+    definition: 'إدماج الأجير ضمن الأعوان القارين لدى المؤجر. وبدخول القانون عدد 9 لسنة 2025 حيز النفاذ
+      في 28 ماي 2025، يُعتبر الأجراء المستخدمون في إطار مناولة اليد العاملة الممنوعة والأعوان المستخدمون
+      بصفة دائمة من قبل الدواوين والمؤسسات والمنشآت العمومية ذات الصبغة الصناعية والتجارية والفلاحية مرسمين
+      بالمؤسسة المستفيدة، مع احتساب أقدميتهم (الفصل 8)؛ ويُعدّ إنهاء عقد الشغل معين المدة بين 6 مارس 2024
+      وذلك التاريخ موجبا لترسيم الأجير بقوة القانون إذا بلغت مدة العلاقة الشغلية أربع سنوات أو أكثر (الفصل
+      9).
+
+      '
+    synonymes: []
+- id: travail-de-nuit
+  acronyme: null
+  statut: valide
+  references:
+  - loi96-62
+  - loi2025-9
+  voir_aussi:
+  - duree-legale-travail
+  fr:
+    terme: Travail de nuit
+    definition: 'Travail effectué pendant la période de nuit. Depuis 1996, il est interdit aux femmes
+      et aux moins de 18 ans pendant une période de 12 heures consécutives comprenant l''intervalle de
+      22 heures à 6 heures (code du travail, art. 66, rédaction de la loi n° 96-62). Le code ne le majore
+      pas ; les conventions de branche peuvent le faire.
+
+      '
+    synonymes: []
+  ar:
+    terme: العمل الليلي
+    definition: 'العمل المنجز خلال الفترة الليلية. ومنذ 1996 يُمنع تشغيل النساء ومن سنّهم دون الثامنة
+      عشرة ليلًا خلال فترة اثنتي عشرة ساعة متتالية تشمل الفترة الممتدة من الساعة العاشرة ليلًا إلى الساعة
+      السادسة صباحًا (مجلة الشغل، الفصل 66، كما نقّح بالقانون عدد 62 لسنة 1996). ولا تنص المجلة على زيادة
+      في أجره، ويمكن للاتفاقيات القطاعية أن تنص عليها.
+
+      '
+    synonymes: []
+- id: travail-domestique
+  acronyme: null
+  statut: valide
+  references:
+  - loi2021-37
+  voir_aussi:
+  - employes-de-maison
+  fr:
+    terme: Travail domestique
+    definition: 'Travaux liés au domicile ou à la famille qu''une personne accomplit de manière continue
+      et habituelle pour un ou plusieurs employeurs (loi n° 2021-37, art. 3). Depuis le 30 janvier 2022,
+      cette loi en fixe la durée — 48 heures par semaine —, les congés et le salaire, qui ne peut être
+      inférieur au salaire minimum du régime de 48 heures ; le code du travail s''applique en ce qu''elle
+      ne contredit pas (art. 4, 11, 13 et 14).
+
+      '
+    synonymes: []
+  ar:
+    terme: العمل المنزلي
+    definition: 'الأعمال المرتبطة بالمنزل أو بالأسرة التي يؤديها شخص بصفة مستمرة واعتيادية لفائدة مؤجر
+      أو أكثر (القانون عدد 37 لسنة 2021، الفصل 3). ومنذ 30 جانفي 2022 يضبط هذا القانون مدة العمل، وهي
+      ثمان وأربعون ساعة في الأسبوع، والعطل والأجر الذي لا يقل عن الأجر الأدنى لنظام ثمان وأربعين ساعة،
+      وتنطبق مجلة الشغل في ما لا يتعارض معه (الفصول 4 و11 و13 و14).
+
+      '
+    synonymes: []
+- id: travail-temps-partiel
+  acronyme: null
+  statut: valide
+  references:
+  - loi96-62
+  - loi2025-9
+  voir_aussi:
+  - regime-horaire
+  - heures-supplementaires
+  fr:
+    terme: Travail à temps partiel
+    definition: 'Travail dont la durée ne dépasse pas 70 % de la durée normale du travail de l''entreprise,
+      régi depuis 1996 par une section du code du travail (art. 94-2 à 94-14, ajoutés par la loi n° 96-62).
+      Les heures supplémentaires du salarié à temps partiel ne dépassent pas le tiers de la durée de son
+      contrat et sont majorées de 50 % (art. 90 et 94-6). La loi n° 2025-9 a récrit l''alinéa qui le définit
+      sans changer cette limite.
+
+      '
+    synonymes:
+    - temps partiel
+  ar:
+    terme: العمل لوقت جزئي
+    definition: 'عمل لا تتجاوز مدته 70 بالمائة من المدة العادية للعمل في المؤسسة، تنظمه منذ 1996 الفصول
+      من 94-2 إلى 94-14 من مجلة الشغل، المضافة بالقانون عدد 62 لسنة 1996. ولا تتجاوز الساعات الإضافية
+      للعامل لوقت جزئي ثلث مدة عقده، ويُزاد في أجرها بنسبة 50 بالمائة (الفصلان 90 و94-6). وأعاد القانون
+      عدد 9 لسنة 2025 صياغة الفقرة التي تعرّفه دون تغيير هذا الحد.
+
+      '
+    synonymes: []
+- id: zone-franche-economique
+  acronyme: null
+  statut: provisoire
+  references:
+  - loi92-81
+  - loi2001-76
+  - loi2025-9
+  voir_aussi:
+  - contrat-duree-determinee
+  fr:
+    terme: Zone franche économique
+    definition: 'Zone du territoire tunisien créée par décret, délimitée et aménagée pour les activités
+      autorisées, soustraite au régime douanier, où les investissements relèvent du régime d''encouragement
+      de la loi n° 92-81 (art. 1er et 2). Depuis le 26 juillet 2001, la loi n° 92-81 les nomme « parcs
+      d''activités économiques » (loi n° 2001-76, art. 1er) : « zone franche économique » n''est plus
+      leur dénomination légale. Du 9 août 1992 au 24 mai 2025, les contrats de travail qui y étaient conclus
+      étaient réputés à durée déterminée (art. 23, abrogé par la loi n° 2025-9, art. 5).
+
+      '
+    synonymes:
+    - Zone économique franche
+    - Parc d'activités économiques
+  ar:
+    terme: منطقة اقتصادية حرة
+    definition: 'منطقة من التراب التونسي تُحدث بأمر، محددة ومهيأة لممارسة الأنشطة المرخص فيها، ومستثناة
+      من النظام الديواني، وتخضع الاستثمارات المنجزة فيها لنظام التشجيع الذي يضبطه القانون عدد 81 لسنة
+      1992 (الفصلان 1 و2). ومنذ 26 جويلية 2001، غيّر القانون عدد 76 لسنة 2001 (الفصل الأول) تسميتها في
+      هذا القانون، فلم تعد «المنطقة الاقتصادية الحرة» تسميتها القانونية. ومن 9 أوت 1992 إلى 28 ماي 2025،
+      كانت عقود الشغل المبرمة فيها تُعتبر عقودا لمدة معينة (الفصل 23، الذي ألغاه الفصل 5 من القانون عدد
+      9 لسنة 2025).
+
+      '
+    synonymes:
+    - المناطق الاقتصادية الحرة

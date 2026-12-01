@@ -40,9 +40,23 @@ book:
         - _comptes_regimes.qmd
         - _etat_caisses.qmd
         - _comptes_longue_periode.qmd
+    - part: "Marché du travail"
+      chapters:
+        - _mt_index.qmd
+        - _mt_notions.qmd
+        - _mt_employeurs.qmd
+        - _mt_institutions.qmd
+        - _mt_salaire_minimum.qmd
+        - _mt_conventions.qmd
+        - _mt_negociations.qmd
+        - _mt_temps_travail.qmd
+        - _mt_rupture_contrat.qmd
+        - _mt_politiques_emploi.qmd
   appendices:
     - _tva_tableaux.qmd
     - _chronologie.qmd
+    - _mt_annexe_conventions.qmd
+    - _mt_annexe_repertoire.qmd
     - _glossaire.qmd
 
 bibliography:
