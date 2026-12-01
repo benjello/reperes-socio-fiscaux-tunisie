@@ -1,0 +1,913 @@
+<!-- Fichier généré par scripts/build_glossary.py — ne pas éditer. Source : precis/glossaire.yml -->
+
+# Glossaire {.unnumbered}
+
+Glossaire bilingue des notions fondamentales. Chaque terme renvoie à son équivalent arabe (navigation FR ⇄ AR) afin de garantir la cohérence terminologique entre les deux versions du précis.
+
+## Agent temporaire {#g-agent-temporaire}
+
+[العربية → العون الوقتي](../../ar/remunerations_publiques/_glossaire.html#g-agent-temporaire)
+
+Catégorie d'agents publics distincte des fonctionnaires titulaires et des ouvriers, dotée avant 1998 de sa propre chaîne de textes de classement et de rémunération (décret n°73-316), et faisant l'objet d'une grille distincte dans les barèmes postérieurs.
+
+*Voir aussi :* [Ouvrier de l'État](#g-ouvrier-de-l-etat), [Chiffre indiciaire](#g-chiffre-indiciaire)
+
+*Références :* [@decret-73-316]
+
+## Agents des douanes {#g-agents-des-douanes}
+
+[العربية → أعوان الديوانة](../../ar/remunerations_publiques/_glossaire.html#g-agents-des-douanes)
+
+Agents des divers corps des douanes, régis par un statut général propre (loi n° 95-46 du 15 mai 1995), distinct du statut général de la fonction publique, et par des statuts particuliers pris par décret. Ils portent des grades de type militaire, mais sont payés sur la grille des salaires des agents de l'État ; leurs indemnités propres comprennent une prime de risque et une part du produit des amendes et confiscations.
+
+*Source de la définition :* [@loi95-46, art. 1er]
+
+*Terme officiel :* [@loi95-46]
+
+*Voir aussi :* [Forces de sécurité intérieure](#g-forces-de-securite-interieure), [Prime de risque](#g-prime-de-risque)
+
+*Références :* [@decret2013-3798]
+
+## Augmentation générale des salaires {#g-augmentation-generale-des-salaires}
+
+[العربية → الزيادة العامة في الأجور](../../ar/remunerations_publiques/_glossaire.html#g-augmentation-generale-des-salaires)
+
+Relèvement de la rémunération des agents publics, négocié par cycles entre l'Union générale tunisienne du travail (UGTT) et le gouvernement et fixé par décret, en dinars par mois et non en pourcentage ; un accord salarial n'a d'effet qu'une fois repris par décret. Dans la fonction publique, de 1993 à 2013, la majoration porte sur l'indemnité propre à chaque corps ; à compter du 1er janvier 2016, l'augmentation est fixée par catégorie, de A1 à D, et pour les ouvriers (décret gouvernemental n°2016-1) ; le programme de 2026 à 2028 est fixé par le décret n°2026-63. Pour les agents des entreprises publiques, un décret approuve, de 1991 à 2013, des augmentations dont il ne publie pas le montant ; le décret n°2026-64 en fixe lui-même le programme et les montants, par corps.
+
+*Source de la définition :* [@decret2016-1]
+
+*Terme officiel :* [@decret-2022-797]
+
+*Voir aussi :* [Régime indiciaire](#g-regime-indiciaire), [Catégorie de grade](#g-categorie-de-grade), [Indemnité de gestion et d'exécution](#g-indemnite-de-gestion-et-d-execution), [Indemnité spécifique](#g-indemnite-specifique), [Entreprises publiques](#g-entreprises-publiques), [Régime conventionnel public](#g-regime-conventionnel-public)
+
+*Références :* [@decret2016-1] [@decret-2022-797] [@decret2026-63] [@decret91-246] [@decret2026-64]
+
+## Avancement d'échelon {#g-avancement-echelon}
+
+[العربية → الترقّي في الدرجة](../../ar/remunerations_publiques/_glossaire.html#g-avancement-echelon)
+
+Progression d'un agent à l'échelon immédiatement supérieur de son grade. Dans le régime indiciaire, l'avancement d'échelon est automatique : il s'opère selon les cadences fixées par les statuts particuliers de chaque corps (loi n°83-112 portant statut général, art. 23 et 24).
+
+*Source de la définition :* [@loi83-112, art. 23-24]
+
+*Voir aussi :* [Régime indiciaire](#g-regime-indiciaire), [Échelon](#g-echelon), [Grade](#g-grade), [Traitement de base](#g-traitement-de-base)
+
+*Références :* [@loi83-112]
+
+## Caisse nationale d'assurance maladie (CNAM) {#g-cnam}
+
+[العربية → الصندوق الوطني للتأمين على المرض](../../ar/remunerations_publiques/_glossaire.html#g-cnam)
+
+Organisme gérant le régime unifié d'assurance maladie (créé en 2004) ; établissement public à caractère non administratif sous tutelle du ministère des Affaires sociales.
+
+*Source de la définition :* [@loi2004-71, art. 7]
+
+*Voir aussi :* [Caisse nationale de sécurité sociale](#g-cnss), [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps)
+
+## Caisse nationale de retraite et de prévoyance sociale (CNRPS) {#g-cnrps}
+
+[العربية → الصندوق الوطني للتقاعد والحيطة الاجتماعية](../../ar/remunerations_publiques/_glossaire.html#g-cnrps)
+
+Organisme gérant les régimes de retraite et de prévoyance du secteur public ; établissement public à caractère non administratif sous tutelle du ministère des Affaires sociales.
+
+*Source de la définition :* [@loi85-12]
+
+*Voir aussi :* [Caisse nationale de sécurité sociale](#g-cnss), [Caisse nationale d'assurance maladie](#g-cnam), [Régime indiciaire](#g-regime-indiciaire), [Pensions civiles et militaires](#g-pensions-civiles-militaires)
+
+*Références :* [@loi85-12]
+
+## Caisse nationale de sécurité sociale (CNSS) {#g-cnss}
+
+[العربية → الصندوق الوطني للضمان الاجتماعي](../../ar/remunerations_publiques/_glossaire.html#g-cnss)
+
+Organisme gérant les régimes de sécurité sociale des travailleurs du secteur privé ; établissement public à caractère non administratif sous tutelle du ministère des Affaires sociales.
+
+*Source de la définition :* [@loi60-30]
+
+*Voir aussi :* [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps), [Caisse nationale d'assurance maladie](#g-cnam)
+
+## Catégorie de classement de l'entreprise publique {#g-categorie-entreprise-publique}
+
+[العربية → صنف المؤسسة](../../ar/remunerations_publiques/_glossaire.html#g-categorie-entreprise-publique)
+
+Classement d'une entreprise ou d'un établissement public, ou d'une société à majorité publique, dans l'une des six catégories — exceptionnelle, G, M, A, B, C — dont dépendent les éléments de rémunération de son chef. Le chef du gouvernement fixe le classement par arrêté, après avis d'une commission de classement ; un décret gouvernemental fixe la liste des entreprises de la catégorie exceptionnelle.
+
+*Source de la définition :* [@decret2015-2217, art. 2]
+
+*Terme officiel :* [@decret2015-2217]
+
+*Voir aussi :* [Rémunération des dirigeants d'entreprises publiques](#g-remuneration-dirigeants-entreprises-publiques), [Indemnité de responsabilité](#g-indemnite-de-responsabilite)
+
+*Références :* [@decret2015-2217]
+
+## Catégorie de grade {#g-categorie-de-grade}
+
+[العربية → صنف الرتبة](../../ar/remunerations_publiques/_glossaire.html#g-categorie-de-grade)
+
+Classement hiérarchique des grades de la fonction publique fixé par le décret n°99-12 du 4 janvier 1999 (modifié), qui répartit les grades en quatre catégories A, B, C et D selon le niveau de diplôme exigé au recrutement par concours externe ; ce classement sert de support à la grille de traitement de base. La catégorie A étant subdivisée en trois sous-catégories, les grades se rangent en six catégories, de A1 à D ; les augmentations générales des salaires sont fixées selon elles depuis le 1er janvier 2016. La catégorie A (art. 2) comprend trois sous-catégories : A1, recrutement au niveau du mastère au moins, ou du diplôme national d'ingénieur, ou équivalent (les anciens diplômes de troisième cycle — DEA/DESS — antérieurs à la réforme LMD restent admis ; sous-catégorie réécrite par le décret n°2003-2338 du 11 novembre 2003) (usuellement conception, cadres supérieurs) ; A2, niveau de la maîtrise au moins ou équivalent ; A3, niveau du premier cycle de l'enseignement supérieur au moins ou équivalent (A2 et A3 usuellement encadrement). La catégorie B (art. 3) correspond au baccalauréat au moins ou équivalent (usuellement maîtrise). La catégorie C (art. 4) correspond au cycle primaire achevé et à la 6ᵉ année secondaire au moins, ou au diplôme de fin d'études de l'enseignement de base et à la 3ᵉ année secondaire. La catégorie D (art. 5) correspond au cycle primaire achevé et à la 3ᵉ année secondaire au moins, ou au diplôme de fin d'études de l'enseignement de base (C et D usuellement exécution). Les diplômes de formation homologués au niveau requis sont admis dans chaque catégorie.
+
+*Source de la définition :* [@decret-99-12]
+
+*Terme officiel :* [@decret-99-12]
+
+*Voir aussi :* [Grade](#g-grade), [Échelon](#g-echelon), [Régime indiciaire](#g-regime-indiciaire), [Grille des salaires](#g-grille-des-salaires)
+
+*Références :* [@decret-99-12] [@decret-2003-2338]
+
+## Chiffre indiciaire {#g-chiffre-indiciaire}
+
+[العربية → الرقم القياسي](../../ar/remunerations_publiques/_glossaire.html#g-chiffre-indiciaire)
+
+Nombre affecté à chaque emploi ou grade dans le système de rémunération en vigueur jusqu'au 31 décembre 1997, et à partir duquel le traitement était calculé. Les décrets de « classement hiérarchique et échelonnement indiciaire » attribuaient l'indice, tandis que des décrets « fixant le traitement global annuel » lui donnaient sa valeur en dinars. Ce mécanisme de conversion disparaît au 1er janvier 1998, avec la grille en dinars du décret n°97-1832, sans que le régime cesse d'être appelé « indiciaire ».
+
+*Voir aussi :* [Valeur du point d'indice](#g-point-indice), [Échelonnement indiciaire](#g-echelonnement-indiciaire), [Régime indiciaire](#g-regime-indiciaire), [Traitement de base](#g-traitement-de-base)
+
+*Références :* [@decret-73-316] [@decret-79-93] [@decret-60-328]
+
+## Comité de rémunération {#g-comite-de-remuneration}
+
+[العربية → لجنة التأجير](../../ar/remunerations_publiques/_glossaire.html#g-comite-de-remuneration)
+
+Comité que le conseil d'administration d'une banque publique constitue obligatoirement en son sein. Il fixe les éléments de la rémunération du directeur général, que le conseil approuve, et les indicateurs de la part variable. Il compte trois membres, dont au moins un représente les participants publics et le préside.
+
+*Source de la définition :* [@decret2015-968, art. 2]
+
+*Terme officiel :* [@decret2015-968]
+
+*Voir aussi :* [Rémunération des dirigeants d'entreprises publiques](#g-remuneration-dirigeants-entreprises-publiques), [Régime de marché contrôlé](#g-regime-marche-controle)
+
+*Références :* [@decret2015-968]
+
+## Concours externe sur dossiers {#g-concours-externe-sur-dossiers}
+
+[العربية → مناظرة خارجية بالملفات](../../ar/remunerations_publiques/_glossaire.html#g-concours-externe-sur-dossiers)
+
+Concours de recrutement dans le secteur public où les candidats sont classés sur dossier, selon des critères que fixe le texte. Le décret-loi n° 2011-32 en fait, à titre dérogatoire, la voie des recrutements autorisés pour 2011 (art. 1er et 2) : un jury classe les candidats sur la base de l'année d'obtention du diplôme, de l'âge, de la situation familiale, de la mention du diplôme et des stages de formation (art. 3). La loi n° 2012-4 lui substitue le concours externe sur dossiers et sur épreuves.
+
+*Source de la définition :* [@decretloi2011-32, art. 2]
+
+*Terme officiel :* [@decretloi2011-32, art. 2]
+
+*Voir aussi :* [Recrutement direct](#g-recrutement-direct)
+
+*Références :* [@loi2012-4]
+
+## Congé pour création d'entreprise {#g-conge-creation-entreprise}
+
+[العربية → عطلة لبعث مؤسسة](../../ar/remunerations_publiques/_glossaire.html#g-conge-creation-entreprise)
+
+Congé qui peut être accordé au fonctionnaire titulaire pour créer une entreprise, pour trois ans au plus, renouvelable une fois, par arrêté du chef de l'administration ou décision du chef de l'établissement (statut général de la fonction publique, art. 50 bis, dans sa rédaction issue de la loi de finances pour 2022, art. 15). Pendant les trois premières années, le fonctionnaire garde sa couverture sociale, sans droit à l'avancement ni à la promotion : il verse ses cotisations de retraite, d'assurance maladie et de capital décès, et l'administration la part de l'employeur. Il perçoit la moitié de son traitement la première année, ou les deux premières années si l'entreprise est créée dans une zone de développement régional.
+
+*Source de la définition :* [@dl2021-21-lf2022, art. 15]
+
+*Terme officiel :* [@dl2021-21-lf2022, art. 15]
+
+*Voir aussi :* [Départ volontaire (agents publics)](#g-depart-volontaire)
+
+*Références :* [@loi83-112]
+
+## Conseil supérieur de la magistrature {#g-conseil-superieur-magistrature}
+
+[العربية → المجلس الأعلى للقضاء](../../ar/remunerations_publiques/_glossaire.html#g-conseil-superieur-magistrature)
+
+Institution constitutionnelle garante, dans le cadre de ses attributions, du bon fonctionnement de la justice et de l'indépendance de l'autorité judiciaire (loi organique n° 2016-34, art. 1er). Il se compose de quatre organes : les conseils de la magistrature judiciaire, administrative et financière, et l'assemblée plénière des trois conseils (art. 8). Chaque conseil statue sur la carrière des magistrats qui relèvent de lui — nomination, promotion, mutation — et sur leur détachement ou leur mise à la retraite anticipée (art. 45) ; il ne fixe pas leur barème de rémunération. En 2022, un Conseil supérieur provisoire de la magistrature le remplace (décret-loi n° 2022-11).
+
+*Source de la définition :* [@loi-org-2016-34, art. 1er]
+
+*Terme officiel :* [@loi-org-2016-34, art. 1er]
+
+*Voir aussi :* [Magistrat](#g-magistrat)
+
+*Références :* [@decret-loi2022-11]
+
+## Contribution sociale de solidarité (CSS) {#g-css}
+
+[العربية → المساهمة الاجتماعية التضامنية](../../ar/remunerations_publiques/_glossaire.html#g-css)
+
+Contribution instituée « au profit des caisses sociales » par la loi de finances pour 2018 (art. 53), due par les personnes physiques soumises au barème de l'impôt sur le revenu et par les entreprises soumises à l'impôt sur les sociétés, y compris celles qui en sont exonérées. Depuis 2022, son produit alimente le compte de diversification des sources de sécurité sociale.
+
+*Source de la définition :* [@lf-2018, art. 53]
+
+*Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Retenue à la source](#g-retenue-a-la-source)
+
+*Références :* [@lf-2018]
+
+## Convention collective sectorielle {#g-convention-collective-sectorielle}
+
+[العربية → الاتفاقية المشتركة القطاعية](../../ar/remunerations_publiques/_glossaire.html#g-convention-collective-sectorielle)
+
+Accord négocié entre organisations d'employeurs et de salariés, fixant les conditions d'emploi et de rémunération (classification des emplois, grilles de salaires, indemnités) pour une branche d'activité donnée. Agréée par arrêté, elle s'impose à tous les employeurs et à tous les travailleurs de la branche. De 1969 à 2025, d'après les intitulés des arrêtés publiés au Journal officiel, 61 conventions sectorielles sont agréées dans 56 branches, et une cinquante-septième branche n'est connue que par ses avenants ; ce décompte est une borne basse. L'article 2 de la loi n° 85-78 permettait, à titre transitoire, à certaines sociétés à capital partiellement public de choisir entre le régime statutaire et les conventions collectives du secteur.
+
+*Voir aussi :* [Régime conventionnel public](#g-regime-conventionnel-public), [Convention collective sectorielle des banques et établissements financiers](#g-convention-collective-banques), [Entreprises publiques](#g-entreprises-publiques), [Établissement public à caractère industriel et commercial](#g-epic)
+
+*Références :* [@loi85-78]
+
+## Convention collective sectorielle des assurances {#g-convention-collective-assurances}
+
+[العربية → الاتفاقية المشتركة القطاعية للتأمين](../../ar/remunerations_publiques/_glossaire.html#g-convention-collective-assurances)
+
+Convention collective de branche qui régit la classification et la rémunération des agents des sociétés d'assurance, publiques et privées confondues. Agréée par arrêté du 24 décembre 1975, elle prend effet au 1er janvier 1975 et vaut pour « l'ensemble du secteur des Assurances exerçant en Tunisie » ; sa révision est agréée le 23 août 1983, et quinze avenants suivent, de 1989 à 2022. D'abord dite « nationale », elle est dite « sectorielle » depuis l'avenant n° 7, agréé le 24 mai 2007. Sa grille donne un salaire mensuel pour 40 heures par semaine, sur 21 échelles — en 7 catégories, puis en 5 depuis 1983 — et 12 échelons d'ancienneté, 14 depuis le 1er juin 1999.
+
+*Source de la définition :* [@cc-assurances-texte-1975]
+
+*Terme officiel :* [@cc-assurances-avenant7-2007]
+
+*Voir aussi :* [Convention collective sectorielle](#g-convention-collective-sectorielle), [Convention collective sectorielle des banques et établissements financiers](#g-convention-collective-banques), [Régime de marché contrôlé](#g-regime-marche-controle)
+
+*Références :* [@cc-assurances-1975] [@cc-assurances-1983] [@cc-assurances-avenant5-1999] [@cc-assurances-avenant15-2022]
+
+## Convention collective sectorielle des banques et établissements financiers {#g-convention-collective-banques}
+
+[العربية → الاتفاقية المشتركة القطاعية لأعوان البنوك والمؤسسات المالية](../../ar/remunerations_publiques/_glossaire.html#g-convention-collective-banques)
+
+Convention collective de droit commun du travail régissant la classification des emplois et la rémunération des agents des banques et établissements financiers, publics comme privés, agréée par arrêté du ministre des Affaires sociales en application du Code du travail. Sa lignée remonte à un agrément de 1975 ; la convention révisée est agréée par arrêté du 17 février 2014, puis complétée par des avenants jusqu'à l'avenant n°5, de 2022. Son champ commun aux banques publiques et privées établit l'unité du cadre conventionnel, sans permettre à lui seul de comparer leurs niveaux effectifs de rémunération.
+
+*Source de la définition :* [@cc-banques-2014]
+
+*Terme officiel :* [@cc-banques-2014]
+
+*Voir aussi :* [Convention collective sectorielle](#g-convention-collective-sectorielle), [Régime de marché contrôlé](#g-regime-marche-controle), [Caisse nationale de sécurité sociale](#g-cnss)
+
+*Références :* [@cc-banques-2014] [@loi2016-48]
+
+## Corps diplomatique {#g-corps-diplomatique}
+
+[العربية → السلك الدبلوماسي](../../ar/remunerations_publiques/_glossaire.html#g-corps-diplomatique)
+
+Corps des agents diplomatiques du ministère des affaires étrangères, régi par un statut particulier (décret n° 91-1077 du 22 juillet 1991) et, en ce qui n'y est pas dérogé, par le statut général de la fonction publique. Il compte quatre grades, trois en sous-catégorie A1 et un en A2. Depuis 1999, leurs échelons correspondent aux niveaux de rémunération de la grille des agents de l'État (décret n° 99-2358). En poste à l'étranger, les agents perçoivent en outre une rémunération propre au service à l'étranger (décret n° 73-167).
+
+*Source de la définition :* [@decret-91-1077, art. 23]
+
+*Terme officiel :* [@decret-91-1077]
+
+*Voir aussi :* [Indemnité de poste](#g-indemnite-de-poste), [Indemnité de représentation](#g-indemnite-de-representation)
+
+*Références :* [@decret-99-2358] [@decret-73-167]
+
+## Départ volontaire (agents publics) {#g-depart-volontaire}
+
+[العربية → المغادرة الاختيارية](../../ar/remunerations_publiques/_glossaire.html#g-depart-volontaire)
+
+Cessation définitive de fonctions qu'un agent public soumis à l'un des statuts généraux peut demander, à titre exceptionnel, en contrepartie d'une indemnité de départ (loi n° 2018-5, art. 1er et 7). L'agent doit compter cinq ans au moins de travail effectif soumis à retenue pour la retraite, et une commission spéciale statue sur sa demande (art. 2 à 4). Il ne peut plus être recruté, à quelque titre que ce soit, par l'État, les collectivités locales et les établissements et entreprises publics (art. 7), et garde ses droits à pension de retraite ou à allocation de vieillesse selon la législation en vigueur (art. 8).
+
+*Source de la définition :* [@loi2018-5, art. 1er]
+
+*Terme officiel :* [@loi2018-5]
+
+*Voir aussi :* [Prime de départ volontaire](#g-prime-de-depart-volontaire)
+
+*Références :* [@decret2018-205]
+
+## Différence compensatrice {#g-difference-compensatrice}
+
+[العربية → الفارق التعويضي في الأجر](../../ar/remunerations_publiques/_glossaire.html#g-difference-compensatrice)
+
+Écart de salaire qui compense les désavantages d'un emploi — danger, éloignement, pénibilité — pour que des candidats de même qualification l'acceptent. Notion de l'analyse économique, distincte de l'indemnité compensatrice, élément de rémunération prévu par les textes.
+
+*Source de la définition :* [@dalbo-finan-rossi-2013-state-capabilities]
+
+*Voir aussi :* [Élasticité de l'offre de travail](#g-elasticite-offre-travail)
+
+*Références :* [@finan-olken-pande-2017-personnel-economics]
+
+## Échelon {#g-echelon}
+
+[العربية → الدرجة](../../ar/remunerations_publiques/_glossaire.html#g-echelon)
+
+Subdivision d'un grade traduisant l'ancienneté ; l'avancement d'échelon, par ancienneté, fait progresser l'agent dans son grade et relève le traitement de base correspondant au couple grade × échelon dans la grille.
+
+*Source de la définition :* [@decret-2007-268]
+
+*Voir aussi :* [Grade](#g-grade), [Régime indiciaire](#g-regime-indiciaire), [Traitement de base](#g-traitement-de-base)
+
+*Références :* [@decret-2007-268]
+
+## Échelonnement indiciaire {#g-echelonnement-indiciaire}
+
+[العربية → التدرّج القياسي](../../ar/remunerations_publiques/_glossaire.html#g-echelonnement-indiciaire)
+
+Classement hiérarchique des grades d'un corps les uns par rapport aux autres. Il était fixé, corps par corps, par une longue série de décrets « relatifs au classement hiérarchique et à l'échelonnement indiciaire », qui attribuaient à chaque grade son chiffre indiciaire (au moins depuis le décret n°60-328 de 1960). Depuis 1998, ce classement situe chaque grade dans la grille de traitement de base sans recourir à une valeur du point d'indice.
+
+*Voir aussi :* [Catégorie de grade](#g-categorie-de-grade), [Grade](#g-grade), [Échelon](#g-echelon), [Régime indiciaire](#g-regime-indiciaire), [Chiffre indiciaire](#g-chiffre-indiciaire)
+
+*Références :* [@decret-60-328] [@decret-73-316] [@decret-99-12]
+
+## Effectif global du personnel autorisé {#g-effectif-autorise}
+
+[العربية → العدد الجملي للأعوان المرخص فيهم](../../ar/remunerations_publiques/_glossaire.html#g-effectif-autorise)
+
+Nombre de personnels autorisé au titre de l'année budgétaire au profit des ministères, y compris leurs services centraux et régionaux, et des établissements publics dont les budgets sont rattachés pour ordre au budget de l'État (loi organique du budget n° 2019-15, art. 1er). La loi de finances le fixe par mission, et il fait l'objet d'un vote global (art. 45 et 48) ; ces dispositions s'appliquent au plus tard à la fin de l'année 2020 (art. 70). C'est une autorisation votée, non un effectif observé.
+
+*Source de la définition :* [@loi-org-2019-15-lob, art. 1er]
+
+*Terme officiel :* [@loi-org-2019-15-lob, art. 45]
+
+*Voir aussi :* [Mission budgétaire](#g-mission-budgetaire)
+
+## Élasticité de l'offre de travail {#g-elasticite-offre-travail}
+
+[العربية → مرونة عرض العمل](../../ar/remunerations_publiques/_glossaire.html#g-elasticite-offre-travail)
+
+Rapport entre la variation relative de la quantité de travail offerte — nombre de candidats, d'engagements ou d'heures — et la variation relative du salaire qui la provoque. Pour un employeur public, elle mesure de combien un relèvement du salaire relatif accroît le nombre de candidats ou d'engagés.
+
+*Source de la définition :* [@dalbo-finan-rossi-2013-state-capabilities]
+
+*Voir aussi :* [Différence compensatrice](#g-difference-compensatrice)
+
+*Références :* [@warner-asch-2001-all-volunteer]
+
+## Emploi fonctionnel {#g-emploi-fonctionnel}
+
+[العربية → الخطة الوظيفية](../../ar/remunerations_publiques/_glossaire.html#g-emploi-fonctionnel)
+
+Emploi de l'administration centrale — secrétaire général de département, directeur général, directeur, sous-directeur, chef de service — que le décret n° 85-980 prend pour référence dans le régime des pensions civiles et militaires. La voiture de fonction y est évaluée, au titre de la retraite, par référence à la rémunération de l'emploi fonctionnel que le décret fait correspondre à chaque catégorie de bénéficiaires (art. 5), et les chefs de missions diplomatiques et consulaires cotisent sur la rémunération de l'emploi fonctionnel qui leur correspond (art. 4). Le décret emploie la notion sans la définir.
+
+*Source de la définition :* [@decret85-980, art. 4 et 5]
+
+*Terme officiel :* [@decret85-980, art. 4 et 5]
+
+*Références :* [@decret85-980]
+
+## Enseignant-chercheur {#g-enseignant-chercheur}
+
+[العربية → المدرس الباحث](../../ar/remunerations_publiques/_glossaire.html#g-enseignant-chercheur)
+
+Membre du corps des enseignants chercheurs des universités, régi par un statut particulier pris en application du statut général de la fonction publique (décret n° 93-1825 du 6 septembre 1993). Le corps compte quatre grades permanents : professeur de l'enseignement supérieur, maître de conférences, maître assistant et assistant. Depuis 1999, les échelons de ces grades correspondent aux niveaux de rémunération de la sous-catégorie A1 de la grille des agents de l'État (décret n° 99-1804). La rémunération comprend en outre des indemnités propres au corps, dont l'indemnité d'encadrement et de recherche.
+
+*Source de la définition :* [@decret-93-1825, art. 2]
+
+*Terme officiel :* [@decret-93-1825]
+
+*Voir aussi :* [Statut particulier](#g-statut-particulier), [Indemnité d'encadrement et de recherche](#g-indemnite-encadrement-recherche)
+
+*Références :* [@decret-99-1804] [@decret-85-1405]
+
+## Entreprises publiques {#g-entreprises-publiques}
+
+[العربية → المنشآت العمومية](../../ar/remunerations_publiques/_glossaire.html#g-entreprises-publiques)
+
+Sous-secteur des comptes nationaux (Public Corporations) regroupant les unités contrôlées par l'État qui produisent des biens et services marchands ; au sens juridique, périmètre défini par la loi n°89-9.
+
+*Source de la définition :* [@loi89-9, art. 8]
+
+*Terme officiel :* [@loi89-9]
+
+*Voir aussi :* [Établissement public à caractère non administratif](#g-epna), [Établissement public à caractère industriel et commercial](#g-epic)
+
+*Références :* [@loi89-9] [@sna2008]
+
+## Établissement public à caractère administratif (EPA) {#g-epa}
+
+[العربية → المؤسسة العمومية ذات الصبغة الإدارية](../../ar/remunerations_publiques/_glossaire.html#g-epa)
+
+Organisme public doté de la personnalité morale et de l'autonomie financière, exerçant une mission administrative ; son personnel relève du statut général de la fonction publique, dont l'article premier vise l'ensemble de ces établissements (loi n°83-112).
+
+*Source de la définition :* [@loi83-112]
+
+*Terme officiel :* [@loi83-112]
+
+*Voir aussi :* [Établissement public à caractère non administratif](#g-epna), [Établissement public à caractère industriel et commercial](#g-epic)
+
+*Références :* [@loi83-112]
+
+## Établissement public à caractère industriel et commercial (EPIC) {#g-epic}
+
+[العربية → المؤسسة العمومية ذات الصبغة الصناعية والتجارية](../../ar/remunerations_publiques/_glossaire.html#g-epic)
+
+Établissement public exerçant une activité industrielle ou commerciale, dont les agents relèvent de la loi n°85-78 et non du statut général de la fonction publique.
+
+*Source de la définition :* [@loi85-78]
+
+*Terme officiel :* [@loi85-78]
+
+*Voir aussi :* [Établissement public à caractère non administratif](#g-epna), [Entreprises publiques](#g-entreprises-publiques), [Régime conventionnel public](#g-regime-conventionnel-public)
+
+*Références :* [@loi85-78]
+
+## Établissement public à caractère non administratif (EPNA) {#g-epna}
+
+[العربية → المؤسسة العمومية التي لا تكتسي صبغة إدارية](../../ar/remunerations_publiques/_glossaire.html#g-epna)
+
+Organisme public doté de la personnalité morale et de l'autonomie de gestion, exerçant une activité technique, économique ou sociale ; certains EPNA sont, par décret, considérés comme entreprises publiques.
+
+*Source de la définition :* [@loi89-9, art. 8]
+
+*Terme officiel :* [@loi89-9]
+
+*Voir aussi :* [Établissement public à caractère administratif](#g-epa), [Établissement public à caractère industriel et commercial](#g-epic), [Entreprises publiques](#g-entreprises-publiques)
+
+*Références :* [@loi89-9]
+
+## Forces de sécurité intérieure {#g-forces-de-securite-interieure}
+
+[العربية → قوات الأمن الداخلي](../../ar/remunerations_publiques/_glossaire.html#g-forces-de-securite-interieure)
+
+Corps chargés du maintien de l'ordre et de la sécurité publique, dotés d'un statut spécial distinct du statut général de la fonction publique (loi n°82-70 du 6 août 1982). Ce statut couvre les agents de la sûreté nationale, de la garde nationale, de la protection civile ainsi que des services des prisons et de la rééducation.
+
+*Source de la définition :* [@loi82-70]
+
+*Voir aussi :* [Régime statutaire autonome](#g-regime-statutaire-autonome), [Statut particulier](#g-statut-particulier), [Pensions civiles et militaires](#g-pensions-civiles-militaires), [Agents des douanes](#g-agents-des-douanes)
+
+*Références :* [@loi82-70]
+
+## Grade {#g-grade}
+
+[العربية → الرتبة](../../ar/remunerations_publiques/_glossaire.html#g-grade)
+
+Position d'un agent dans la hiérarchie d'un corps, déterminant ses fonctions et, combinée à l'échelon, son traitement de base ; les grades sont organisés en catégories par le décret n°99-12. L'avancement de grade traduit une promotion.
+
+*Source de la définition :* [@decret-99-12]
+
+*Voir aussi :* [Échelon](#g-echelon), [Catégorie de grade](#g-categorie-de-grade), [Régime indiciaire](#g-regime-indiciaire), [Traitement de base](#g-traitement-de-base)
+
+*Références :* [@decret-99-12]
+
+## Gratification exceptionnelle {#g-gratification-exceptionnelle}
+
+[العربية → مكافأة استثنائية](../../ar/remunerations_publiques/_glossaire.html#g-gratification-exceptionnelle)
+
+Gratification qui peut être accordée aux agents des forces de sécurité intérieure, sous forme de promotion à un grade supérieur, d'avancement d'un ou de plusieurs échelons ou d'une prime globale, à ceux qui ont amélioré la qualité des services, évité à l'administration des dégâts graves ou se sont distingués par un haut degré de perfection dans leurs fonctions (loi n° 82-70, art. 25 quater, ajouté par la loi n° 2000-58). Elle est accordée directement par le Président de la République, ou sur proposition du ministre de l'intérieur après avis du conseil d'honneur du corps ; le ministre peut lui-même l'accorder, sous forme de promotion ou d'avancement, pour courage ou blessure grave en service.
+
+*Source de la définition :* [@loi2000-58, art. 25 quater]
+
+*Terme officiel :* [@loi2000-58]
+
+*Voir aussi :* [Forces de sécurité intérieure](#g-forces-de-securite-interieure)
+
+*Références :* [@loi82-70]
+
+## Grille des salaires {#g-grille-des-salaires}
+
+[العربية → شبكة الأجور](../../ar/remunerations_publiques/_glossaire.html#g-grille-des-salaires)
+
+Barème annexé au décret n°97-1832 du 16 septembre 1997, qui fixe directement en dinars, depuis le 1er janvier 1998, le traitement de base mensuel pour chaque couple grade × échelon. Elle comprend trois tableaux distincts : fonctionnaires, agents temporaires et ouvriers. Sa composition est celle du 1er avril 2007 : l'article 2 bis, inséré par le décret n°2007-268, y intègre une partie des indemnités spécifiques et dispose que la grille est fixée conformément aux annexes, et non calculée à partir d'un point d'indice. Elle ne se confond pas avec la grille indiciaire en vigueur jusqu'au 31 décembre 1997, qui attribuait à chaque emploi un chiffre indiciaire converti en dinars par un décret distinct.
+
+*Source de la définition :* [@decret-2007-268, art. 2 bis]
+
+*Terme officiel :* [@decret-2007-268, art. 2 bis]
+
+*Voir aussi :* [Traitement de base](#g-traitement-de-base), [Régime indiciaire](#g-regime-indiciaire), [Grade](#g-grade), [Échelon](#g-echelon), [Valeur du point d'indice](#g-point-indice)
+
+*Références :* [@decret-97-1832] [@decret-2007-268]
+
+## Impôt sur le revenu des personnes physiques (IRPP) {#g-irpp}
+
+[العربية → الضريبة على دخل الأشخاص الطبيعيين](../../ar/remunerations_publiques/_glossaire.html#g-irpp)
+
+Impôt direct et progressif frappant le revenu net global des personnes physiques, retenu à la source sur les salaires (code de l'IRPP et de l'IS, loi n°89-114).
+
+*Source de la définition :* [@loi-irpp-is-1989]
+
+*Voir aussi :* [Contribution sociale de solidarité](#g-css), [Retenue à la source](#g-retenue-a-la-source)
+
+*Références :* [@loi-irpp-is-1989]
+
+## Indemnité compensatrice {#g-indemnite-compensatrice}
+
+[العربية → المنحة التعويضية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-compensatrice)
+
+Différentiel alloué lors du passage du calcul indiciaire à la grille en dinars de 1998, égal à l'écart entre l'ancienne rémunération de base de l'agent et l'échelon de la nouvelle grille auquel il est reclassé (décret n°97-1832, art. 6). Ce n'est pas un complément pérenne : elle est maintenue lors des avancements d'échelon mais cesse d'être servie en cas de promotion, de changement de grille ou au terme du dépassement du dernier échelon du grade, l'agent étant alors rangé au traitement immédiatement supérieur à la somme de son traitement et de son indemnité (décret n°97-2127, art. 1 et 2).
+
+*Source de la définition :* [@decret-97-1832, art. 6]
+
+*Terme officiel :* [@decret-97-2127]
+
+*Voir aussi :* [Traitement de base](#g-traitement-de-base), [Indemnité spécifique](#g-indemnite-specifique), [Chiffre indiciaire](#g-chiffre-indiciaire), [Promotion](#g-promotion)
+
+*Références :* [@decret-97-1832] [@decret-97-2127]
+
+## Indemnité complémentaire de responsabilité {#g-indemnite-complementaire-de-responsabilite}
+
+[العربية → المنحة التكميلية بعنوان المسؤولية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-complementaire-de-responsabilite)
+
+Indemnité mensuelle de la première modalité de rémunération d'un chef d'entreprise publique, versée en plus du salaire que le dirigeant percevait légalement juste avant sa nomination. Son montant dépend de la catégorie de l'entreprise ; le décret de 2015 n'en donne aucun pour la catégorie exceptionnelle. Elle se distingue de l'indemnité provisoire pour remboursement des frais liés à la responsabilité du décret n°2014-12.
+
+*Source de la définition :* [@decret2015-2217, art. 3]
+
+*Terme officiel :* [@decret2015-2217]
+
+*Voir aussi :* [Rémunération des dirigeants d'entreprises publiques](#g-remuneration-dirigeants-entreprises-publiques), [Catégorie de classement de l'entreprise publique](#g-categorie-entreprise-publique), [Indemnité de responsabilité](#g-indemnite-de-responsabilite)
+
+*Références :* [@decret2015-2217]
+
+## Indemnité d'encadrement et de recherche {#g-indemnite-encadrement-recherche}
+
+[العربية → منحة التأطير والبحث](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-encadrement-recherche)
+
+Indemnité instituée au profit du corps de l'enseignement supérieur par le décret n° 85-1405 du 8 novembre 1985, et servie aux enseignants chercheurs des universités selon leur grade. Ses taux sont augmentés par des décrets successifs, notamment en 2011 et de 2020 à 2021 ; l'augmentation générale des salaires de 2026 à 2028 est servie aux enseignants chercheurs par son intermédiaire.
+
+*Source de la définition :* [@decret-85-1405]
+
+*Voir aussi :* [Enseignant-chercheur](#g-enseignant-chercheur)
+
+## Indemnité de charge de sécurité {#g-indemnite-charge-securite}
+
+[العربية → منحة التكاليف الأمنية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-charge-securite)
+
+Indemnité propre aux agents des forces de sécurité intérieure, attribuée par un décret du 1er février 1992 avec trois autres indemnités du même corps : l'indemnité de risque, l'indemnité de commandement et de responsabilité et l'indemnité de logement. Pour les agents relevant du ministère de la justice, ses montants sont augmentés par tranches en 2004, puis de 2005 à 2007 (décrets n° 2004-1335 et 2005-3168).
+
+*Source de la définition :* [@decret2004-1335]
+
+*Terme officiel :* [@decret2004-1335, art. 1er]
+
+*Voir aussi :* [Forces de sécurité intérieure](#g-forces-de-securite-interieure)
+
+*Références :* [@decret2005-3168]
+
+## Indemnité de gestion et d'exécution {#g-indemnite-de-gestion-et-d-execution}
+
+[العربية → منحة التصرف والتنفيذ](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-de-gestion-et-d-execution)
+
+Indemnité du corps administratif commun et des grades équivalents de la fonction publique, instituée par le décret n°82-505 du 16 mars 1982. De 1993 à 2013, les augmentations des salaires de ses bénéficiaires prennent la forme d'une majoration de cette indemnité : par cycles de trois ans de 1993 à 2010, chaque tranche prenant effet au 1er juillet ; puis par deux tranches de 35 dinars, au 1er juillet 2012 et au 1er janvier 2013 (décret n°2012-2959). Les autres corps reçoivent leur majoration sur leur indemnité propre, par des décrets parallèles.
+
+*Source de la définition :* [@decret93-2062]
+
+*Voir aussi :* [Augmentation générale des salaires](#g-augmentation-generale-des-salaires), [Indemnité spécifique](#g-indemnite-specifique), [Régime indiciaire](#g-regime-indiciaire)
+
+*Références :* [@decret93-2062] [@decret2012-2959]
+
+## Indemnité de magistrature {#g-indemnite-de-magistrature}
+
+[العربية → منحة القضاء](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-de-magistrature)
+
+Indemnité attribuée aux magistrats selon leur grade, qui s'ajoute au traitement de base. Le décret n° 85-814 du 7 juin 1985 l'attribue aux magistrats de l'ordre judiciaire ; les magistrats du Tribunal administratif et de la Cour des comptes ont la leur. Depuis 1999, le traitement de base des magistrats suit la grille des agents de l'État : l'indemnité de magistrature et les avantages d'un emploi fonctionnel attachés au grade sont ce qui distingue leur rémunération.
+
+*Source de la définition :* [@decret85-814]
+
+*Terme officiel :* [@decret85-814]
+
+*Voir aussi :* [Magistrat](#g-magistrat), [Indemnité de permanence (magistrats)](#g-indemnite-de-permanence-magistrats)
+
+## Indemnité de permanence (magistrats) {#g-indemnite-de-permanence-magistrats}
+
+[العربية → منحة الاستمرار](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-de-permanence-magistrats)
+
+Indemnité spécifique instituée au profit des magistrats de l'ordre judiciaire (décret n° 2001-2125, art. 1er), en contrepartie des séances de permanence qu'ils assurent en dehors de l'horaire administratif (art. 2). Servie mensuellement depuis le 1er janvier 2002, selon le grade, elle est soumise à l'impôt sur le revenu et aux retenues au titre de la retraite, de la prévoyance sociale et du capital décès (art. 3).
+
+*Source de la définition :* [@decret2001-2125, art. 1er à 3]
+
+*Terme officiel :* [@decret2001-2125, art. 1er]
+
+*Voir aussi :* [Magistrat](#g-magistrat), [Indemnité de magistrature](#g-indemnite-de-magistrature)
+
+## Indemnité de poste {#g-indemnite-de-poste}
+
+[العربية → منحة المركز](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-de-poste)
+
+Indemnité versée aux agents du ministère des affaires étrangères en service à l'étranger, en sus des émoluments de leur grade (décret n° 73-167 du 6 avril 1973). Son taux dépend de la zone du poste, parmi trois zones, et de la tranche d'indice de l'agent (décret n° 73-168 du 6 avril 1973).
+
+*Source de la définition :* [@decret-73-167, art. 5]
+
+*Voir aussi :* [Corps diplomatique](#g-corps-diplomatique), [Indemnité de représentation](#g-indemnite-de-representation)
+
+*Références :* [@decret-73-168]
+
+## Indemnité de représentation {#g-indemnite-de-representation}
+
+[العربية → منحة التمثيل](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-de-representation)
+
+Indemnité annuelle allouée aux agents du ministère des affaires étrangères qui dirigent une mission à l'étranger : ambassadeur chef de mission, consul général ou chargé d'affaires dirigeant une mission diplomatique, consul dirigeant un consulat (décret n° 73-167 du 6 avril 1973). Son montant, fonction de la qualité du chef de mission, est fixé par arrêté du Premier ministre.
+
+*Source de la définition :* [@decret-73-167, art. 7]
+
+*Voir aussi :* [Corps diplomatique](#g-corps-diplomatique), [Indemnité de poste](#g-indemnite-de-poste)
+
+*Références :* [@arrete-1973-04-06-representation]
+
+## Indemnité de responsabilité {#g-indemnite-de-responsabilite}
+
+[العربية → منحة المسؤولية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-de-responsabilite)
+
+Élément de la deuxième modalité de rémunération d'un chef d'entreprise publique, servi chaque mois avec le traitement de base et l'indemnité de logement, selon la catégorie de l'entreprise. Il réunit les quatre indemnités que prévoyait le décret n°2014-12 (représentation, gestion, frais liés à la responsabilité, indemnité spéciale ou complémentaire) et il est soumis à l'impôt sur le revenu et aux retenues de sécurité sociale.
+
+*Source de la définition :* [@decret2015-2217, art. 4]
+
+*Terme officiel :* [@decret2015-2217]
+
+*Voir aussi :* [Rémunération des dirigeants d'entreprises publiques](#g-remuneration-dirigeants-entreprises-publiques), [Catégorie de classement de l'entreprise publique](#g-categorie-entreprise-publique), [Indemnité complémentaire de responsabilité](#g-indemnite-complementaire-de-responsabilite)
+
+*Références :* [@decret2015-2217]
+
+## Indemnité parlementaire {#g-indemnite-parlementaire}
+
+[العربية → المنحة البرلمانية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-parlementaire)
+
+Indemnité mensuelle versée au président et aux membres de l'assemblée parlementaire pendant leur mandat. Le décret-loi n° 60-9 du 18 février 1960 l'institue et en fixe le montant forfaitaire ; le fonctionnaire élu ne la cumule pas avec son traitement. De 1960 à 1988, la loi fixe son montant ; depuis la loi de finances pour 1989 (art. 72 à 74), un décret le fixe, et l'indemnité peut, à la demande du parlementaire, être calculée sur la base des salaires et indemnités de son grade d'origine dans la fonction publique ou les entreprises publiques. La règle est étendue aux membres de la Chambre des conseillers en 2005.
+
+*Source de la définition :* [@decret-loi-60-9]
+
+*Terme officiel :* [@decret-loi-60-9]
+
+*Références :* [@loi88-145-lf1989] [@loi2005-54]
+
+## Indemnité pour charges militaires {#g-indemnite-charges-militaires}
+
+[العربية → منحة الكلف العسكرية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-charges-militaires)
+
+Indemnité servie aux officiers, sous-officiers et hommes de troupe des armées de terre, de l'air et de la mer. Instituée pour l'armée de terre par le décret n° 67-158 du 31 mai 1967, puis pour les deux autres armées en 1968, elle est annuelle et son taux dépend du grade et de la situation de famille. Depuis le 1er octobre 2013, elle est majorée d'un montant mensuel uniforme pour tous les grades (décret n° 2013-3797).
+
+*Source de la définition :* [@decret-67-158, art. 1er]
+
+*Terme officiel :* [@decret2013-3797, art. 1er]
+
+*Voir aussi :* [Solde (militaire)](#g-solde-militaire)
+
+*Références :* [@decret2013-3797]
+
+## Indemnité provisoire complémentaire (militaires et forces de sécurité intérieure) {#g-indemnite-provisoire-complementaire}
+
+[العربية → المنحة الوقتية التكميلية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-provisoire-complementaire)
+
+Indemnité instituée en 1982 au profit des personnels militaires et des personnels de la police nationale, de la sûreté nationale, de la garde nationale, de la protection civile et des services pénitentiaires et du travail rééducatif (décret n° 82-515 du 16 mars 1982). Elle est commune aux militaires et aux corps de sécurité intérieure, et ne se confond pas avec l'indemnité complémentaire provisoire servie aux agents civils.
+
+*Source de la définition :* [@decret82-515]
+
+*Terme officiel :* [@decret82-515]
+
+*Voir aussi :* [Solde (militaire)](#g-solde-militaire), [Forces de sécurité intérieure](#g-forces-de-securite-interieure)
+
+## Indemnité spécifique {#g-indemnite-specifique}
+
+[العربية → المنحة الخصوصية](../../ar/remunerations_publiques/_glossaire.html#g-indemnite-specifique)
+
+Indemnité propre à chaque corps, s'ajoutant au traitement de base. La recomposition de 2007 (décret n°2007-267) a transféré une partie des indemnités spécifiques de corps vers le traitement de base, à effet du 1ᵉʳ avril 2007.
+
+*Voir aussi :* [Prime de rendement](#g-prime-de-rendement), [Traitement de base](#g-traitement-de-base), [Régime indiciaire](#g-regime-indiciaire)
+
+*Références :* [@decret-2007-267]
+
+## Magistrat {#g-magistrat}
+
+[العربية → القاضي](../../ar/remunerations_publiques/_glossaire.html#g-magistrat)
+
+Membre d'un corps de magistrats doté d'un statut propre, distinct du statut général de la fonction publique. Le droit tunisien connaît trois statuts distincts : les magistrats de l'ordre judiciaire (loi n°67-29 du 14 juillet 1967), les magistrats du Tribunal administratif (loi n°72-67 du 1ᵉʳ août 1972) et les membres de la Cour des comptes (décret-loi n°70-6 du 26 septembre 1970). Depuis 1999, leurs échelons correspondent aux niveaux de rémunération de la sous-catégorie A1 de la grille des agents de l'État ; ce qui leur est propre tient à leurs indemnités, dont l'indemnité de magistrature.
+
+*Source de la définition :* [@loi67-29]
+
+*Terme officiel :* [@loi67-29]
+
+*Voir aussi :* [Régime statutaire autonome](#g-regime-statutaire-autonome), [Pensions civiles et militaires](#g-pensions-civiles-militaires)
+
+*Références :* [@loi67-29] [@loi72-67] [@decret-loi-70-6]
+
+## Mission budgétaire {#g-mission-budgetaire}
+
+[العربية → المهمة](../../ar/remunerations_publiques/_glossaire.html#g-mission-budgetaire)
+
+Ensemble de programmes qui concourent à des politiques publiques déterminées, et des crédits mis à la disposition de chaque chef de mission.
+
+*Source de la définition :* [@loi-org-2019-15-lob, art. 1er]
+
+*Terme officiel :* [@loi-org-2019-15-lob, art. 1er]
+
+*Références :* [@loi-org-2019-15-lob] [@mineducation-pap-2014]
+
+## Niveau de rémunération {#g-niveau-de-remuneration}
+
+[العربية → مستوى التأجير](../../ar/remunerations_publiques/_glossaire.html#g-niveau-de-remuneration)
+
+Rang de la grille des salaires des agents de l'État établie en 1997, à laquelle correspond, dans chaque catégorie ou sous-catégorie de grades, un traitement de base en dinars. Des décrets de concordance, pris corps par corps en 1999 et 2000, font correspondre chaque échelon de chaque grade à un niveau de rémunération et remplacent les classements indiciaires antérieurs. L'agent promu à un grade de la catégorie immédiatement supérieure est reclassé au niveau dont le traitement de base est immédiatement supérieur à celui qu'il percevait (décret n° 97-1832, art. 10, rédaction du décret n° 2007-268). Les militaires et les forces de sécurité intérieure ont une grille de niveaux qui leur est propre.
+
+*Source de la définition :* [@decret-97-1832]
+
+*Terme officiel :* [@decret-2007-268, art. 10]
+
+*Voir aussi :* [Grille des salaires](#g-grille-des-salaires), [Grade](#g-grade)
+
+*Références :* [@decret-99-1804] [@decret-99-2358] [@decret-99-1208]
+
+## Ouvrier de l'État {#g-ouvrier-de-l-etat}
+
+[العربية → عامل الدولة](../../ar/remunerations_publiques/_glossaire.html#g-ouvrier-de-l-etat)
+
+Agent public relevant du statut du personnel ouvrier de l'État, des collectivités publiques locales et des établissements publics à caractère administratif (décret n°73-384). Distincts des fonctionnaires depuis le statut des ouvriers permanents de 1956, les ouvriers ont toujours été rémunérés sur une grille propre ; ils sont classés par « unités » et apparaissent à ce titre dans les accords salariaux.
+
+*Voir aussi :* [Agent temporaire](#g-agent-temporaire), [Chiffre indiciaire](#g-chiffre-indiciaire)
+
+*Références :* [@decret-73-384] [@decret-79-94]
+
+## Pensions civiles et militaires {#g-pensions-civiles-militaires}
+
+[العربية → الجرايات المدنية والعسكرية](../../ar/remunerations_publiques/_glossaire.html#g-pensions-civiles-militaires)
+
+Régime de retraite commun aux agents civils et militaires du secteur public, géré par la Caisse nationale de retraite et de prévoyance sociale (CNRPS) : il n'existe pas de caisse militaire distincte. Ce régime est fixé par la loi n°85-12 du 5 mars 1985 portant régime des pensions civiles et militaires de retraite et des survivants dans le secteur public, modifiée notamment par la loi n°2019-37. Au sein de ce régime commun, le volet militaire connaît des paramètres dérogatoires (durées de services et âges de jouissance différenciés selon le grade).
+
+*Source de la définition :* [@loi85-12]
+
+*Voir aussi :* [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps), [Régime statutaire autonome](#g-regime-statutaire-autonome), [Solde (militaire)](#g-solde-militaire)
+
+*Références :* [@loi85-12] [@loi2019-37]
+
+## Prime de départ volontaire {#g-prime-de-depart-volontaire}
+
+[العربية → منحة المغادرة](../../ar/remunerations_publiques/_glossaire.html#g-prime-de-depart-volontaire)
+
+Indemnité forfaitaire de départ que l'employeur d'origine verse, en une seule fois et immédiatement, à l'agent public dont la demande de départ volontaire est acceptée (loi n° 2018-5, art. 5). Elle est égale à trente-six salaires mensuels nets, calculés sur le dernier salaire mensuel net perçu, et ne peut dépasser 50 % des salaires nets que l'agent aurait perçus jusqu'à l'âge légal de mise à la retraite. Elle est exonérée de l'impôt sur le revenu et de la retenue à la source.
+
+*Source de la définition :* [@loi2018-5, art. 5]
+
+*Terme officiel :* [@loi2018-5, art. 5]
+
+*Voir aussi :* [Départ volontaire (agents publics)](#g-depart-volontaire)
+
+## Prime de rendement {#g-prime-de-rendement}
+
+[العربية → منحة المردودية](../../ar/remunerations_publiques/_glossaire.html#g-prime-de-rendement)
+
+Composante indemnitaire de la rémunération du régime indiciaire, s'ajoutant au traitement de base et aux indemnités spécifiques ; ces composantes sont souvent exclusives les unes des autres.
+
+*Voir aussi :* [Indemnité spécifique](#g-indemnite-specifique), [Traitement de base](#g-traitement-de-base), [Régime indiciaire](#g-regime-indiciaire)
+
+## Prime de risque {#g-prime-de-risque}
+
+[العربية → منحة الخطر](../../ar/remunerations_publiques/_glossaire.html#g-prime-de-risque)
+
+Prime mensuelle attribuée aux agents des services douaniers. Depuis le 1er septembre 2013, son montant est le même pour tous les grades, des sous-catégories A1, A2 et A3 aux catégories B, C et D (décret n° 2013-3798, art. 1er) ; il remplace les taux par grade fixés en 1997. Les militaires et les forces de sécurité intérieure perçoivent une indemnité de risque qui leur est propre.
+
+*Source de la définition :* [@decret2013-3798, art. 1er]
+
+*Terme officiel :* [@decret2013-3798, art. 1er]
+
+*Voir aussi :* [Agents des douanes](#g-agents-des-douanes), [Forces de sécurité intérieure](#g-forces-de-securite-interieure)
+
+## Promotion {#g-promotion}
+
+[العربية → الترقية](../../ar/remunerations_publiques/_glossaire.html#g-promotion)
+
+Accession du fonctionnaire au grade immédiatement supérieur à celui dont il est titulaire (loi n°83-112, art. 28). Elle emprunte deux voies : le concours interne, l'examen professionnel ou le cycle de formation ; ou le choix, sur liste d'aptitude établie après consultation de la commission administrative paritaire. À la différence de l'avancement d'échelon, automatique et lié à l'ancienneté, la promotion fait intervenir la sélection et la manière de servir.
+
+*Source de la définition :* [@loi83-112, art. 28]
+
+*Terme officiel :* [@loi83-112]
+
+*Voir aussi :* [Avancement d'échelon](#g-avancement-echelon), [Grade](#g-grade), [Échelon](#g-echelon), [Traitement de base](#g-traitement-de-base)
+
+*Références :* [@loi83-112] [@loi97-83] [@decret-2007-268]
+
+## Recrutement direct {#g-recrutement-direct}
+
+[العربية → الانتداب المباشر](../../ar/remunerations_publiques/_glossaire.html#g-recrutement-direct)
+
+Recrutement dans le secteur public sans concours, par dérogation au concours externe sur dossiers et sur épreuves. La loi n° 2012-4 (art. 3) le réserve à un membre de chaque famille des martyrs de la révolution, aux blessés de la révolution et aux bénéficiaires de l'amnistie générale, ou, en cas d'empêchement, à un membre de leur famille. La loi n° 2020-38 le prévoit, par tranches annuelles consécutives, pour les diplômés du supérieur au chômage depuis dix ans et plus, les diplômés chômeurs de 35 ans et plus et un membre de chaque famille dont tous les membres sont au chômage (art. 1er à 3).
+
+*Source de la définition :* [@loi2012-4, art. 3]
+
+*Terme officiel :* [@loi2020-38, art. 1er]
+
+*Voir aussi :* [Concours externe sur dossiers](#g-concours-externe-sur-dossiers)
+
+*Références :* [@loi2020-38]
+
+## Régime conventionnel public {#g-regime-conventionnel-public}
+
+[العربية → النظام الاتفاقي العمومي](../../ar/remunerations_publiques/_glossaire.html#g-regime-conventionnel-public)
+
+Catégorie d'analyse retenue dans ce précis pour les entreprises publiques non financières. La loi n° 85-78 régit les agents permanents des offices, des établissements industriels et commerciaux et des sociétés à capital entièrement public par des statuts particuliers approuvés par décret. Elle prévoit aussi, à titre transitoire, une option entre statut et convention sectorielle pour certaines sociétés à capital partiellement public.
+
+*Source de la définition :* [@loi85-78, art. 1-2 et 75]
+
+*Voir aussi :* [Entreprises publiques](#g-entreprises-publiques), [Établissement public à caractère industriel et commercial](#g-epic), [Convention collective sectorielle](#g-convention-collective-sectorielle), [Statut particulier](#g-statut-particulier)
+
+*Références :* [@loi85-78] [@loi89-9]
+
+## Régime de marché contrôlé {#g-regime-marche-controle}
+
+[العربية → نظام السوق الموجَّه](../../ar/remunerations_publiques/_glossaire.html#g-regime-marche-controle)
+
+Catégorie d'analyse retenue dans ce précis pour les entreprises publiques financières : banques et sociétés d'assurance. La rémunération des agents s'y fixe par la convention collective de leur branche, commune aux établissements publics et privés : celle des banques et établissements financiers, révisée et agréée le 17 février 2014 ; celle des assurances, agréée le 24 décembre 1975 pour le secteur entier, révisée en 1983 et suivie de quinze avenants de 1989 à 2022. La rémunération des directeurs généraux des banques publiques relève du décret gouvernemental n°2015-968 du 6 août 2015 : le conseil d'administration l'approuve, sur les éléments fixés par un comité de rémunération. Celle des chefs des autres entreprises publiques et sociétés à majorité publique relève du décret gouvernemental n°2015-2217 du 11 décembre 2015. La convention des assurances ne nomme aucune société.
+
+*Voir aussi :* [Entreprises publiques](#g-entreprises-publiques), [Convention collective sectorielle des banques et établissements financiers](#g-convention-collective-banques), [Convention collective sectorielle des assurances](#g-convention-collective-assurances), [Rémunération des dirigeants d'entreprises publiques](#g-remuneration-dirigeants-entreprises-publiques), [Comité de rémunération](#g-comite-de-remuneration), [Régime conventionnel public](#g-regime-conventionnel-public), [Caisse nationale de sécurité sociale](#g-cnss)
+
+*Références :* [@loi89-9] [@cc-banques-2014] [@cc-assurances-1975] [@decret2015-968] [@decret2015-2217]
+
+## Régime indiciaire {#g-regime-indiciaire}
+
+[العربية → النظام الاستدلالي للتأجير](../../ar/remunerations_publiques/_glossaire.html#g-regime-indiciaire)
+
+Régime de rémunération des agents de l'État, des collectivités locales et des établissements publics à caractère administratif, régis par le statut général (loi n°83-112), fondé sur un grade et un échelon. Depuis le 1er janvier 1998, à chaque couple grade × échelon correspond un traitement de base mensuel fixé directement en dinars par la grille annexée au décret n°97-1832 ; depuis le 1er avril 2007, une partie des indemnités spécifiques y est intégrée (décret n°2007-268, art. 2 bis). Le régime doit son nom au mécanisme en vigueur jusqu'au 31 décembre 1997, où un chiffre indiciaire attaché à l'emploi était converti en dinars par un décret distinct ; depuis, aucune « valeur du point » n'opère, et le point d'indice ne subsiste que dans le vocabulaire et dans certains décrets de classement des corps.
+
+*Voir aussi :* [Grille des salaires](#g-grille-des-salaires), [Traitement de base](#g-traitement-de-base), [Valeur du point d'indice](#g-point-indice), [Grade](#g-grade), [Échelon](#g-echelon)
+
+*Références :* [@loi83-112] [@decret-97-1832] [@decret-2007-268]
+
+## Régime statutaire autonome {#g-regime-statutaire-autonome}
+
+[العربية → النظام الأساسي الخاص](../../ar/remunerations_publiques/_glossaire.html#g-regime-statutaire-autonome)
+
+Catégorie retenue dans ce précis pour les corps régis par un statut propre, distinct du statut général de la fonction publique : magistrats, militaires, forces de sécurité intérieure et agents des douanes. Chaque corps reçoit un traitement ou une solde de base, placé depuis 1999-2000 sur une grille de niveaux de rémunération — la grille des agents de l'État pour les magistrats et les douanes, une grille propre aux militaires et aux forces de sécurité intérieure —, et des indemnités fixées corps par corps. Pour les trois premiers, le détachement procède d'une clause d'exclusion de champ, et non d'une sortie progressive : l'article premier de la loi n°83-112 portant statut général les écarte de son champ d'application et les renvoie à leurs textes propres — loi n°67-29 (magistrats de l'ordre judiciaire), loi n°67-20 (militaires), loi n°82-70 (forces de sécurité intérieure). L'autonomie des agents des douanes repose sur leur statut général propre (loi n°95-46 du 15 mai 1995).
+
+*Source de la définition :* [@loi83-112, art. 1er]
+
+*Voir aussi :* [Régime indiciaire](#g-regime-indiciaire), [Forces de sécurité intérieure](#g-forces-de-securite-interieure), [Statut particulier](#g-statut-particulier), [Magistrat](#g-magistrat), [Solde (militaire)](#g-solde-militaire), [Pensions civiles et militaires](#g-pensions-civiles-militaires)
+
+*Références :* [@loi83-112] [@loi67-29] [@loi67-20] [@loi82-70] [@loi95-46]
+
+## Rémunération des dirigeants d'entreprises publiques {#g-remuneration-dirigeants-entreprises-publiques}
+
+[العربية → تأجير رؤساء المؤسسات والمنشآت العمومية](../../ar/remunerations_publiques/_glossaire.html#g-remuneration-dirigeants-entreprises-publiques)
+
+Rémunération des chefs d'entreprises et d'établissements publics et des sociétés à majorité publique, c'est-à-dire des sociétés dont des participants publics et des entreprises publiques détiennent 50 % du capital ou plus. Le décret gouvernemental n°2015-2217 du 11 décembre 2015 en fixe le régime : classement de l'entreprise en six catégories, deux modalités de rémunération au choix du dirigeant, avantages en nature, exclusivité de la rémunération. Les directeurs généraux des banques publiques en sont exclus : ils relèvent du décret gouvernemental n°2015-968 du 6 août 2015. Le décret de 2015 abroge le décret n°90-1855 (1990) et le décret n°2014-12 (2014) ; le décret n°78-885 (1978) ouvre la suite de ces textes.
+
+*Source de la définition :* [@decret2015-2217]
+
+*Terme officiel :* [@decret2015-2217]
+
+*Voir aussi :* [Catégorie de classement de l'entreprise publique](#g-categorie-entreprise-publique), [Indemnité de responsabilité](#g-indemnite-de-responsabilite), [Indemnité complémentaire de responsabilité](#g-indemnite-complementaire-de-responsabilite), [Comité de rémunération](#g-comite-de-remuneration), [Entreprises publiques](#g-entreprises-publiques), [Régime conventionnel public](#g-regime-conventionnel-public), [Régime de marché contrôlé](#g-regime-marche-controle)
+
+*Références :* [@decret2015-2217] [@decret2015-968] [@decret2014-12] [@decret90-1855] [@decret-78-885]
+
+## Retenue à la source {#g-retenue-a-la-source}
+
+[العربية → الخصم من المورد](../../ar/remunerations_publiques/_glossaire.html#g-retenue-a-la-source)
+
+Prélèvement de l'impôt opéré par celui qui paie une somme, pour le compte de celui qui la reçoit ; le montant retenu est reversé au Trésor et imputé sur l'impôt dû par ce dernier, sauf quand la loi la rend libératoire ou définitive et non restituable (code, art. 52 et 54). En matière d'impôt sur le revenu des personnes physiques, l'employeur l'opère lors du paiement du traitement et des indemnités imposables (code de l'IRPP et de l'IS, loi n°89-114). En matière de taxe sur la valeur ajoutée, l'État, les collectivités locales, les entreprises et les établissements publics retiennent une part de la taxe facturée par leurs fournisseurs : 50 % à compter de 1998, 25 % à compter de 2016.
+
+*Source de la définition :* [@loi-irpp-is-1989]
+
+*Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Contribution sociale de solidarité](#g-css), [Traitement de base](#g-traitement-de-base)
+
+*Références :* [@loi-irpp-is-1989] [@lf-2016] [@code-irpp-is-1990]
+
+## Salaire d'efficience {#g-salaire-d-efficience}
+
+[العربية → أجر الكفاءة](../../ar/remunerations_publiques/_glossaire.html#g-salaire-d-efficience)
+
+Salaire fixé au-dessus de celui qui suffirait à pourvoir l'emploi, pour accroître l'effort ou l'intégrité de l'agent : plus le salaire est élevé, plus l'agent perd s'il est révoqué, et plus une faute ou un pot-de-vin lui coûte. L'effet dépend de la probabilité de détection et de la sanction ; quand la détection est rare ou les pots-de-vin élevés, le salaire qui élimine la corruption devient très élevé.
+
+*Source de la définition :* [@vanrijckeghem-weder-2001-corruption]
+
+## Service fait {#g-service-fait}
+
+[العربية → قاعدة الخدمة المنجزة](../../ar/remunerations_publiques/_glossaire.html#g-service-fait)
+
+Règle selon laquelle le droit à rémunération de l'agent public naît de l'exécution effective du service, et non de sa seule qualité d'agent. Posée par le statut général — les agents « ont droit, après service fait, à une rémunération » (loi n°83-112, art. 13) —, elle prolonge un principe général des finances publiques : aucun paiement ne peut être effectué qu'au véritable créancier justifiant de ses droits et pour l'acquittement d'un service fait (Code de la comptabilité publique, art. 41).
+
+*Source de la définition :* [@loi83-112, art. 13]
+
+*Terme officiel :* [@loi83-112]
+
+*Voir aussi :* [Traitement de base](#g-traitement-de-base), [Régime indiciaire](#g-regime-indiciaire)
+
+*Références :* [@loi83-112] [@loi73-81]
+
+## Service national {#g-service-national}
+
+[العربية → الخدمة الوطنية](../../ar/remunerations_publiques/_glossaire.html#g-service-national)
+
+Obligation de tout citoyen âgé de vingt ans, qui y demeure tenu jusqu'à trente-cinq ans, ayant pour but la préparation du citoyen à la défense de la patrie et sa participation au développement global du pays (loi n° 2004-1, art. 1er et 2). Il revêt l'une de deux formes : le service militaire actif, ou le service national en dehors des unités des forces armées, auprès des forces de sécurité intérieure, par affectation individuelle dans les administrations et les entreprises ou dans la coopération technique (art. 3 et 4). Il succède au service militaire de la loi n° 67-19.
+
+*Source de la définition :* [@loi2004-1, art. 1er à 4]
+
+*Terme officiel :* [@loi2004-1, art. 1er]
+
+*Voir aussi :* [Solde (militaire)](#g-solde-militaire)
+
+*Références :* [@loi67-19]
+
+## Solde (militaire) {#g-solde-militaire}
+
+[العربية → أجور العسكريين](../../ar/remunerations_publiques/_glossaire.html#g-solde-militaire)
+
+Rémunération des militaires. Les officiers, sous-officiers et caporaux perçoivent une solde de base placée sur une grille : indiciaire jusqu'en 1997, puis, depuis 1999, une grille de niveaux de rémunération propre aux militaires et aux forces de sécurité intérieure. Les militaires non classés dans la grille de la fonction publique — soldats servant au-delà de la durée légale et appelés — ont reçu une solde journalière fixée par décret (décret n° 75-590, puis décret n° 79-96 du 11 janvier 1979) : les appelés jusqu'en 2011, où elle devient une indemnité mensuelle ; les soldats engagés et les soldats de 1re classe jusqu'en 2023, où ils entrent dans la grille. À la solde s'ajoutent des indemnités, dont l'indemnité pour charges militaires.
+
+*Source de la définition :* [@decret-79-96]
+
+*Terme officiel :* [@decret-79-96]
+
+*Voir aussi :* [Régime statutaire autonome](#g-regime-statutaire-autonome), [Traitement de base](#g-traitement-de-base), [Régime indiciaire](#g-regime-indiciaire), [Indemnité pour charges militaires](#g-indemnite-charges-militaires)
+
+*Références :* [@decret-79-96] [@decret-75-590] [@decret-99-1208] [@decret2011-626] [@decret2023-740] [@decret-67-158]
+
+## Statut particulier {#g-statut-particulier}
+
+[العربية → النظام الأساسي الخصوصي](../../ar/remunerations_publiques/_glossaire.html#g-statut-particulier)
+
+Texte, pris ou approuvé par décret, qui fixe les règles propres à un corps ou au personnel d'un organisme. Dans la fonction publique, les statuts particuliers déclinent corps par corps le statut général (loi n°83-112) : conditions de recrutement, d'avancement et obligations ; les statuts particuliers dérogatoires de son article 2 dérogent à certaines de ses dispositions sans en sortir. Dans les entreprises publiques, la loi n°85-78 régit les agents permanents des offices, des établissements industriels et commerciaux et des sociétés à capital entièrement public par des statuts particuliers approuvés par décret. Le personnel des organismes de sécurité sociale relève d'un statut approuvé par décret en 1999, puis d'un statut particulier approuvé par le décret présidentiel n°2022-76, qui abroge le précédent.
+
+*Voir aussi :* [Régime statutaire autonome](#g-regime-statutaire-autonome), [Régime conventionnel public](#g-regime-conventionnel-public), [Caisse nationale de sécurité sociale](#g-cnss), [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps), [Caisse nationale d'assurance maladie](#g-cnam)
+
+*Références :* [@loi83-112] [@loi85-78] [@decret-statut-caisses-1999] [@decret-statut-caisses-2022]
+
+## Traitement de base {#g-traitement-de-base}
+
+[العربية → المرتب الأساسي](../../ar/remunerations_publiques/_glossaire.html#g-traitement-de-base)
+
+Part principale de la rémunération d'un agent public du régime indiciaire, avant indemnités et primes. Depuis le 1er janvier 1998, son montant mensuel est fixé directement en dinars, pour chaque couple grade × échelon, par la grille des salaires annexée au décret n°97-1832, et non calculé à partir d'une valeur du point d'indice. Depuis le 1er avril 2007, une partie des indemnités spécifiques de corps y est intégrée (décret n°2007-268, art. 2 bis).
+
+*Source de la définition :* [@decret-2007-268, art. 2 bis]
+
+*Terme officiel :* [@decret-2007-268]
+
+*Voir aussi :* [Régime indiciaire](#g-regime-indiciaire), [Grille des salaires](#g-grille-des-salaires), [Valeur du point d'indice](#g-point-indice), [Grade](#g-grade), [Échelon](#g-echelon)
+
+*Références :* [@decret-97-1832] [@decret-2007-268]
+
+## Valeur du point d'indice {#g-point-indice}
+
+[العربية → قيمة النقطة الاستدلالية](../../ar/remunerations_publiques/_glossaire.html#g-point-indice)
+
+Notion héritée du modèle français de carrière, qui n'opère pas en Tunisie depuis le 1er janvier 1998. Jusqu'au 31 décembre 1997, des décrets « fixant le traitement global annuel » tenaient ce rôle, en donnant sa valeur en dinars au chiffre indiciaire de chaque emploi. Depuis, aucun texte ne publie de « valeur du point » qui, appliquée à un indice, déterminerait le traitement de base : la grille annexée au décret n°97-1832 fixe les montants directement en dinars (art. 2 bis, inséré par le décret n°2007-268). Le terme subsiste dans le vocabulaire et dans certains décrets de classement des corps.
+
+*Voir aussi :* [Régime indiciaire](#g-regime-indiciaire), [Traitement de base](#g-traitement-de-base), [Grille des salaires](#g-grille-des-salaires), [Chiffre indiciaire](#g-chiffre-indiciaire)
+
+*Références :* [@decret-97-1832] [@decret-2007-268]

@@ -1,0 +1,85 @@
+# Présentation {#sec-prest-presentation}
+
+Les pensions sont l'objet du volume [« Retraites »](../retraites/index.html) ; les cotisations qui financent les régimes, du volume [« Cotisations sociales »](../cotisations_sociales/index.html) ; les organismes, leurs comptes et leur budget, du volume [« Les caisses de sécurité sociale »](../caisses/index.html) ; les subventions aux prix des produits de base, des carburants et du transport, du volume [« La compensation »](../compensation/index.html) ; la contribution au Fonds national d'amélioration de l'habitat, adossée à la taxe sur les immeubles bâtis, du volume [« Les finances locales »](../finances_locales/_impots_immeubles.html#sec-fl-immeubles-fnah).
+
+Ce volume traite des prestations sociales autres que les pensions. Il réunit celles que les caisses de sécurité sociale servent à leurs affiliés en contrepartie de cotisations — [prestations familiales](#g-prestations-familiales), indemnités de maladie et de maternité, soins et assurance maladie, [capital décès](#g-capital-deces), réparation des [accidents du travail](#g-accident-du-travail), protection des travailleurs ayant cessé leur travail pour des raisons économiques — et celles que l'État sert sans cotisation, sous [condition de ressources](#g-condition-de-ressources) : l'assistance sociale, du [programme national d'aide aux familles nécessiteuses](#g-pnafn) à l'[Amen social](#g-amen-social). Il présente aussi les aides au [logement social](#g-logement-social) : les prêts du [fonds de promotion du logement pour les salariés](#g-fonds-foprolos), financés par une contribution sur les salaires, et les programmes de logement financés par le budget de l'État. Il prend les régimes du côté de ce qu'ils servent, et non de ce qu'ils prélèvent.
+
+## Vue d'ensemble {#sec-prest-vue-ensemble}
+
+Les prestations sociales forment deux ensembles : des prestations ouvertes par l'affiliation à un régime, financées par des cotisations et servies par les caisses ; une assistance sous condition de ressources, financée par le budget de l'État et gérée par le ministère des Affaires sociales.
+
+Le tableau donne les dispositifs dans l'ordre de leur naissance. La colonne « Forme » dit ce qui est servi : une somme — prestation monétaire —, un soin, un bien ou l'accès à un service — prestation non monétaire —, ou les deux — prestation mixte.
+
+| Depuis | Dispositif | Qui y a droit | Financé par | Forme | Où lire |
+|:---|:---|:---|:---|:---|:---|
+| 1951 ; texte en vigueur depuis le [1^er^ juillet 1993]{.insecable} | capital-décès du secteur public | ayants droit des agents publics et des retraités | cotisation propre | monétaire | @sec-ar-deces-public |
+| [1^er^ avril 1961]{.insecable} | allocations familiales, après les caisses d'allocations familiales de 1944 | salariés non agricoles ; salariés de certaines entreprises agricoles depuis le [1^er^ octobre 1989]{.insecable} | cotisations | monétaire | @sec-prest-familiales |
+| [1^er^ avril 1961]{.insecable} | indemnités de maladie, de couches et de décès ; soins | salariés non agricoles du secteur privé et leur famille | cotisations | monétaire ; soins non monétaires | @sec-ar-mise-en-place |
+| [1^er^ décembre 1977]{.insecable} | prêts du fonds de promotion du logement pour les salariés | salariés de 1 à 3 SMIG à l'origine, jusqu'à 6 SMIG depuis 2023 | contribution des employeurs sur les salaires | monétaire : prêt à taux réduit ; don depuis 2016 | @sec-log-1977 |
+| [1^er^ mai 1980]{.insecable} | majoration pour salaire unique | foyers d'allocataires dont le conjoint n'a pas d'activité | cotisations | monétaire | @sec-pf-salaire-unique |
+| 1986 | aide permanente du programme national d'aide aux familles nécessiteuses | familles inscrites au programme | budget de l'État ; les caisses y contribuent à l'origine | monétaire | @sec-nc-mise-en-place |
+| [1^er^ janvier 1988]{.insecable} | assistance médicale gratuite : livrets, puis cartes de soins en 1998 | familles dont le revenu annuel ne dépasse pas le salaire minimum, à l'origine | budget de l'État | non monétaire | @sec-nc-aide-medicale |
+| [1^er^ octobre 1994]{.insecable} | contribution aux frais de crèche | enfants des mères salariées, sous plafond de salaire | cotisations | non monétaire : versée à la crèche | @sec-pf-creche |
+| [1^er^ janvier 1995]{.insecable} ; [1^er^ janvier 1996]{.insecable} au secteur public | réparation des accidents du travail et des maladies professionnelles par un régime légal | tous les travailleurs ou assimilés ; agents publics | cotisation propre au régime ; employeur public | mixte | @sec-ar-atmp |
+| loi du [18 novembre 1996]{.insecable} | protection sociale des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques | salariés licenciés pour ces raisons | cotisations | mixte | @sec-perte-emploi |
+| [1^er^ juillet 2007]{.insecable} | régime de base d'assurance maladie | assurés sociaux des deux secteurs et leurs ayants droit | cotisations | non monétaire | @sec-prest-soins |
+| mai 2012 | programme spécifique pour le logement social | familles sans logement jusqu'à 3 SMIG, salariées ou non | budget de l'État | mixte : subvention, crédit sans intérêt, logement | @sec-log-psls |
+| 2017 | programme du premier logement | familles sans logement de 4,5 à 10 SMIG | budget de l'État | monétaire : prêt bonifié | @sec-log-premier-logement |
+| [25 mai 2020]{.insecable} | Amen social : transfert monétaire mensuel, appui occasionnel, soins | catégories pauvres ; catégories à revenu limité pour les soins et les aides de rentrée | budget de l'État ; prêts et dons depuis 2021 | mixte | @sec-nc-amen-2019 |
+| 2022 ; [1^er^ janvier 2025]{.insecable} pour les 6 à 18 ans | allocation familiale de l'Amen social | enfants des catégories pauvres, et des catégories à revenu limité non affiliées à un régime de sécurité sociale | budget de l'État, prêts et dons | monétaire | @sec-af-non-contributive |
+| loi du [12 août 2024]{.insecable} | congés de maternité et de paternité communs aux deux secteurs | agents publics ; salariés et non-salariés du secteur privé | cotisations ; employeur public | monétaire | @sec-ar-conges-2024 |
+
+: Les prestations sociales dans l'ordre de leur naissance, 1951-2025 : public, financement, forme {#tbl-prest-naissances .sm tbl-colwidths="[14,24,22,14,14,12]"}
+
+- **Le partage entre prestations contributives et assistance commande le droit, le financeur et le gestionnaire.** D'un côté l'affiliation et la cotisation, les caisses de sécurité sociale et leurs régimes ; de l'autre la condition de ressources, le budget de l'État et le ministère des Affaires sociales. Ce partage ne recoupe pas celui du secteur privé et du secteur public.
+- **La couverture dépend du régime, ou des ressources.** Un affilié n'a droit qu'aux prestations que son régime ouvre ; un ménage sans cotisation, qu'à celles de la catégorie où l'Amen social le classe. La matrice du volume croise les deux (@tbl-matrice-regimes).
+- **Pour chaque prestation, cinq réponses.** Qui y a droit, pour quel montant, financé par qui, et, quand une série existe, combien de bénéficiaires et quelle dépense. L'état du droit en 2026 tient en trois tableaux pour les prestations : les prestations familiales (@sec-pf-etat-du-droit), les autres risques (@tbl-ar-etat-2026), l'assistance sociale (@tbl-nc-etat-2026) ; les prêts du fonds de logement des salariés ont le leur (@tbl-log-etat-2026).
+
+:::: {.chronologie-repliable titre="Classement des prestations selon l'ouverture du droit et la forme : textes et articles par dispositif, 1960-2025"}
+
+| Dispositif | Ouverture | Forme | Contenu |
+|---|---|---|---|
+| Prestations familiales | Contributive par l'affiliation aux régimes qui les ouvrent ; non contributive, pour l'allocation familiale de l'Amen social, selon les catégories admises au programme [@loi60-30, art. 51-67 ; @loi88-39 ; @loi94-88, art. 2-4 ; @decret-loi-2022-8-allocation-familiale] | Mixte | Allocations familiales, majoration pour salaire unique et allocation familiale non contributive, monétaires ; contribution aux frais de crèche, non monétaire |
+| Indemnités de maladie et de maternité | Contributive, sous conditions d'affiliation, de stage et d'interruption d'activité [@loi60-30, art. 68 et 71-82 ; @loi2024-44, art. 1 et 9] | Monétaire | Indemnités remplaçant une partie du revenu pendant la maladie, la grossesse ou les couches |
+| Assurance maladie et soins contributifs | Contributive, par l'affiliation à un régime auquel les soins ou l'assurance maladie sont ouverts [@loi60-30, art. 68 et 91 ; @loi2004-71, art. 1-5 ; @decret2007-1366, art. 1-2] | Non monétaire | Octroi ou prise en charge de soins au bénéfice de l'assuré et de ses ayants droit |
+| Capital ou indemnité de décès | Contributive, selon le régime du défunt ou de l'assuré et les ayants droit désignés [@loi60-30, art. 83-87 ; @decret93-308, art. 1-9] | Monétaire | Indemnité du secteur privé ou capital-décès du secteur public |
+| Accidents du travail et maladies professionnelles | Contributive, par l'exercice d'une activité couverte et la réalisation du risque professionnel [@loi94-28, art. 3-5 et 33-49 ; @loi95-56, art. 2 et 5] | Mixte | Soins, indemnités ou maintien du traitement, capitaux et rentes |
+| Protection des travailleurs ayant cessé leur travail pour des raisons économiques ou technologiques | Contributive, pour les travailleurs compris dans le champ de la loi n° 96-101 et dont la cessation du travail répond aux conditions prévues [@loi96-101, art. 2-9] | Mixte | Prise en charge de sommes dues et maintien temporaire des prestations familiales et du droit aux soins |
+| Allocation du programme national d'aide aux familles nécessiteuses et transferts de l'Amen social | Non contributive ; pour l'Amen social, appartenance aux catégories pauvres et classement selon les ressources et le score [@loi-86-83-lfr-1986, art. 13 ; @loi-amen-social-2019, art. 2 et 11 ; @decret-gouv-2020-317-amen, art. 4-9 ; @arrete-2024-07-10-allocation-pauvres, art. 1 ; @arrete-2025-08-29-allocation-pauvres, art. 1-2] | Monétaire | Allocation du programme et transferts monétaires mensuels de l'Amen social |
+| Aide médicale et soins de l'Amen social | Non contributive, selon l'indigence ou les ressources, le contingentement des cartes et l'admission à l'Amen social [@loi-87-29-amg, art. 1-4 ; @decret-98-1812-amg1, art. 2-4 ; @decret-98-409-amg2, art. 2 et 14 ; @loi-amen-social-2019, art. 13 ; @decret-2022-919-soins-amen, art. 1-6] | Non monétaire | Accès gratuit ou à tarif réduit aux soins, puis support de soins électronique |
+| Aides occasionnelles et autonomisation | Non contributive, au bénéfice des catégories admises à l'Amen social et, pour l'autonomisation, des personnes handicapées [@loi-amen-social-2019, art. 12 ; @arrete-2022-12-08-appui-occasionnel, art. 2-4 ; @decret-2022-715-autonomisation, art. 1-5] | Mixte | Sommes occasionnelles, prise en charge d'abonnements de transport et financement de projets d'autonomisation |
+
+: Ouverture du droit et forme des prestations : textes par dispositif {#tbl-prest-classement}
+
+::::
+
+:::: {.chronologie-repliable titre="Vocabulaire des textes : « indemnités en espèces », « transferts financiers directs », prestation monétaire, non monétaire, mixte"}
+
+Une [prestation monétaire](#g-prestation-monetaire) sert une somme ; une [prestation non monétaire](#g-prestation-non-monetaire) fournit un soin, un bien, un service ou l'accès à un service ; une prestation est mixte lorsqu'un même dispositif combine ces deux formes. La législation sociale emploie d'autres termes : l'article 68 de la loi n° 60-30 parle d'« indemnités en espèces » et les distingue de l'octroi des soins ; la loi organique qui crée l'Amen social parle de « transferts financiers directs » et de « prestations de soins » [@loi60-30, art. 68 ; @loi-amen-social-2019, art. 11 à 13]. Ces qualifications légales sont conservées dans l'exposé de chaque dispositif ; le volume dit « transferts monétaires mensuels » pour les premiers.
+
+La forme qualifie ce qui est servi au bénéficiaire, non son financement. La contribution aux frais de crèche est versée directement à la crèche pour la prise en charge de l'enfant : elle est ici une prestation non monétaire, même si son montant est fixé en argent [@loi94-88, art. 2-4].
+
+::::
+
+## Les chapitres du volume {#sec-prest-chapitres}
+
+Le volume compte sept chapitres ; six suivent cette présentation.
+
+- **Qui est couvert : les régimes et les prestations** (@sec-matrice-regimes) : la matrice des régimes de sécurité sociale et de l'assistance sociale — qui reçoit quoi, à quel titre —, la frontière que les textes tracent entre les deux, et la manière dont un droit s'ouvre.
+- **Les prestations familiales** (@sec-prest-familiales) : les allocations familiales du secteur privé depuis 1961, la majoration pour salaire unique, la contribution aux frais de crèche et les indemnités à caractère familial du secteur public.
+- **Maladie, maternité, décès, accidents du travail, cessation d'activité pour raisons économiques** (@sec-prest-autres-risques) : pour chacun de ces risques, qui est couvert, à quelles conditions, pour quel montant et pendant combien de temps .
+- **Le droit aux soins : l'assurance maladie et l'assistance médicale** (@sec-prest-soins) : qui est couvert, par quelle voie (le régime de base de 2004, les soins d'un régime distinct, l'assistance médicale et l'Amen social, les couvertures complémentaires), à quel prix, et les textes article par article.
+- **L'assistance sociale : du programme d'aide aux familles nécessiteuses à l'Amen social** (@sec-prest-non-contributives) : le transfert monétaire mensuel, l'aide médicale, les allocations pour enfants et les aides ponctuelles ; puis ce que l'administration constate — allocataires et crédits — et, à part, ce que les études estiment.
+- **Le logement social : le fonds de promotion du logement pour les salariés et les programmes publics** (@sec-logement-social) : les prêts du fonds aux salariés depuis 1977, la résorption des logements rudimentaires et le Fonds national d'amélioration de l'habitat, le programme spécifique pour le logement social, le premier logement, le financement des opérateurs publics et la location-vente ; puis les prévisions et le suivi des ressources du fonds et, à part, les estimations d'une étude.
+
+Le glossaire complète le volume en annexe.
+
+## Comment lire le volume {#sec-prest-guide-lecture}
+
+Le chapitre des régimes et des prestations se lit d'abord : il dit qui est couvert, et renvoie pour chaque case à la section qui détaille. Les quatre chapitres suivants ont le même ordre : une vue d'ensemble, la mise en place, les grandes réformes dans l'ordre des dates avec ce que la loi cherche dans ses propres mots, l'état du droit en 2026, une section par prestation, puis la longue période ; celui de l'assistance donne l'état du droit en 2026 avant la mise en place. Dans chaque section, l'essentiel est au premier plan ; les longs tableaux de textes, article par article et date par date, sont dans des blocs repliés dont le titre dit le contenu, et que « Tout déplier » ouvre d'un geste. Le nom d'une loi ou sa date est un lien vers la ligne du registre qui porte sa référence complète. Les montants sont en dinars (D) courants, sauf quand ils sont dits « de 2025 » : ils sont alors ramenés aux prix de 2025 par l'indice des prix à la consommation. Les décomptes de l'administration et les estimations des études sont tenus séparés (@sec-nc-administration, @sec-nc-etudes).
+
+## Les organismes {#sec-prest-organismes}
+
+{{< include _encadre_caisses.qmd >}}
+
+La [Caisse nationale d'assurance maladie](#g-cnam) (CNAM) n'a pas seulement reçu l'assurance maladie créée en 2004. La loi lui confie aussi la gestion des régimes de réparation des accidents du travail des secteurs public et privé et le service des indemnités de maladie et de couches des régimes antérieurs [@loi2004-71, art. 8]. Ces prestations ont donc changé de gestionnaire sans changer de contenu : les lois n° 60-30, n° 94-28 et n° 95-56 continuent de fixer les droits (@sec-ar-reforme-2007).

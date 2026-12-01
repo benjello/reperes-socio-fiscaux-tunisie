@@ -1,0 +1,615 @@
+{
+  "items": [
+    {
+      "id": "cnam-statistiques-atmp-2023",
+      "type": "report",
+      "title": "الإحصائيات العامة لحوادث الشغل والأمراض المهنية 2023 [Statistiques générales des accidents du travail et des maladies professionnelles, 2023]",
+      "title-short": "CNAM, statistiques AT/MP 2023",
+      "author": [
+        {
+          "literal": "Caisse nationale d'assurance maladie"
+        }
+      ],
+      "publisher": "Caisse nationale d'assurance maladie",
+      "URL": "http://www.cnam.nat.tn/doc/upload/statistiquesAccidentDeTravail2023.pdf",
+      "note": "citation-key: cnam-statistiques-atmp-2023\nDocument arabe reçu sur le site CNAM, 39 pages PDF. Tableaux utilisés : accidents déclarés par activité p. PDF 13, fréquence des accidents avec arrêt pour 1 000 assujettis p. PDF 15, accidents mortels par activité p. PDF 26. Année d'édition 2023 ; date de publication non établie. Données arrêtées au premier trimestre 2024, sujettes à révision."
+    },
+    {
+      "id": "decret2003-1544",
+      "type": "legislation",
+      "title": "Décret n° 2003-1544 du 2 juillet 2003, modifiant le décret n° 92-631 du 23 mars 1992, fixant les conditions de bénéfice du régime de sécurité sociale des étudiants",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "55",
+      "page": "2132",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            7,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2003/2003F/Jo0552003.pdf",
+      "note": "citation-key: decret2003-1544\nJORT n° 55 du 11 juillet 2003, p. 2132. Abroge l'art. 2 du décret n° 92-631 et fixe la cotisation forfaitaire des étudiants « à cinq dinars par an ». S'achève sur une clause d'exécution : la date du 2 juillet 2003 retenue par le modèle openfisca-tunisia est celle de la signature, non d'une entrée en vigueur énoncée. Texte lu.",
+      "title-short": "Décret n° 2003-1544 du 2 juillet 2003"
+    },
+    {
+      "id": "decret2014-2919",
+      "type": "legislation",
+      "title": "Décret n° 2014-2919 du 15 août 2014, portant remise totale et automatique des pénalités de retard exigées au titre des régimes de sécurité sociale et du régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "67",
+      "page": "2073-2074",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            8,
+            15
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2014/2014F/Jo0672014.pdf",
+      "note": "citation-key: decret2014-2919\nJORT n° 67 du 19 août 2014. Exemple canonique des remises périodiques de pénalités. Article premier : remise « au titre des trimestres écoulés et dans la limite du deuxième trimestre de l'année 2014 », visant aussi les pénalités pour non-déclaration de la totalité des salaires — confirme la maille trimestrielle du recouvrement CNSS. Texte lu.",
+      "title-short": "Décret n° 2014-2919 du 15 août 2014"
+    },
+    {
+      "id": "decret92-631",
+      "type": "legislation",
+      "title": "Décret n° 92-631 du 23 mars 1992, fixant les conditions de bénéfice du régime de sécurité sociale des étudiants",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "21",
+      "page": "426-427",
+      "issued": {
+        "date-parts": [
+          [
+            1992,
+            3,
+            23
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1992/1992F/Jo02192.pdf",
+      "note": "citation-key: decret92-631\nJORT n° 21 du 31 mars 1992, pp. 426-427. Pris pour l'application de la loi n° 65-17 du 28 juin 1965. Couvre les étudiants régulièrement inscrits et poursuivant effectivement des études supérieures dans un établissement de la liste annexée. Cotisation forfaitaire payable à l'inscription. S'achève sur une clause d'exécution, sans article d'entrée en vigueur. Le décret n'énonce pas les risques couverts : il renvoie à la loi n° 65-17, qui n'a pas été ouverte. Lu à l'image.",
+      "title-short": "Décret n° 92-631 du 23 mars 1992"
+    },
+    {
+      "id": "decret99-1010",
+      "type": "legislation",
+      "title": "Décret n° 99-1010 du 10 mai 1999, modifiant et complétant le décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "40",
+      "page": "732-734",
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            5,
+            10
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1999/1999F/Jo04099.pdf",
+      "note": "citation-key: decret99-1010\nJORT n° 40 du 18 mai 1999, pp. 732-734 (édition française), pp. 896-898 (édition arabe). Art. 1er : abroge et remplace les articles 1er, 2 et 4, paragraphe 2, du décret n° 95-538. Article premier nouveau : taux de cotisation au régime par 37 secteurs d'activité (82 taux), de 0,50 % à 6 %. Article 2 nouveau : taux des employeurs affiliés à la CNSS après transfert d'un point du régime général, de 0,40 % à 4 %. Article 4, paragraphe 2 nouveau : cotisation forfaitaire agricole ramenée de 1 % à 0,80 % du SMAG journalier × 1,5 × journées de travail, tableau des journées révisé. Art. 2 : entrée en vigueur à compter du 1er avril 1999. Pour le reste de l'assiette (art. 3, 5 à 8) et pour la majoration et la réduction (art. 10 à 27), il ne change rien. Lu à l'image dans les deux éditions ; le point 14-3 vise « l'industrie du cuir » en français, « صناعة الأحذية » (industrie de la chaussure) en arabe.",
+      "title-short": "Décret n° 99-1010 du 10 mai 1999"
+    },
+    {
+      "id": "loi2007-51",
+      "type": "legislation",
+      "title": "Loi n° 2007-51 du 23 juillet 2007, modifiant et complétant la loi n° 60-30 du 14 décembre 1960, relative à l'organisation des régimes de sécurité sociale",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "60",
+      "page": "2581",
+      "issued": {
+        "date-parts": [
+          [
+            2007,
+            7,
+            23
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2007/2007F/Jo0602007.pdf",
+      "note": "citation-key: loi2007-51\nJORT n° 60 du 27 juillet 2007, p. 2581. Art. premier : nouveau premier paragraphe de l'art. 105 de la loi n° 60-30 — pénalité de retard de 1 % par mois ou fraction de mois pour non-paiement, majorée de 0,5 % par mois en cas de non-déclaration de la totalité des salaires. Art. 2 : nouveau paragraphe à l'art. 45 — les cotisations peuvent être versées mensuellement. Texte lu.",
+      "title-short": "Loi n° 2007-51 du 23 juillet 2007"
+    },
+    {
+      "id": "dgi-nc-5-2015",
+      "type": "report",
+      "title": "Note commune n° 5/2015 — La taxe de formation professionnelle",
+      "title-short": "Note commune n° 5/2015",
+      "author": [
+        {
+          "literal": "Ministère des Finances, direction générale des études et de la législation fiscales"
+        }
+      ],
+      "publisher": "Ministère des finances",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2015
+          ]
+        ]
+      },
+      "note": "citation-key: dgi-nc-5-2015\nDoctrine administrative : redevables, exonérations, assiette, taux de 1 % (industries manufacturières) et 2 % (autres secteurs), avance et droits de tirage. Exclut de l'assiette les rémunérations des handicapés et celles de l'emploi à l'étranger, sans citer de texte. Copie locale : PDFs-legislation-tunisie/PDFs/Notes_Communes/Note_Commune_numéro 5  La_taxe_de_formation_professionnelle.pdf. Numéro et date de bulletin à relever sur la pièce ; pas d'URL vérifiée."
+    },
+    {
+      "id": "decret94-492",
+      "type": "legislation",
+      "title": "Décret n° 94-492 du 28 février 1994, portant fixation des listes des activités relevant des secteurs prévus par les articles 1, 2, 3 et 27 du code d'incitations aux investissements",
+      "title-short": "Décret n° 94-492 du 28 février 1994",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "21",
+      "page": "444-454",
+      "issued": {
+        "date-parts": [
+          [
+            1994,
+            2,
+            28
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1994/1994F/Jo02194.pdf",
+      "note": "citation-key: decret94-492\nJORT n° 21 du 18 mars 1994, pp. 444-454. Couche texte. Annexe, II (pp. 448-452) : « Les industries manufacturières », par secteurs (six secteurs : agricole et alimentaire, matériaux de construction-céramique-verre, industries diverses, chimiques, textiles-habillement-cuir, mécaniques et métalliques). Défini pour le code d'incitations aux investissements (loi n° 93-120) ; la note commune n° 5/2015 s'y réfère pour le taux de 1 % de la TFP. Pas de clause d'effet ; fascicule déposé au gouvernorat de Tunis le 22 mars 1994, exécutoire le 27 mars 1994."
+    },
+    {
+      "id": "decret96-341",
+      "type": "legislation",
+      "title": "Décret n° 96-341 du 6 mars 1996, fixant la liste des avantages exclus de l'assiette de cotisation au titre des régimes de sécurité sociale",
+      "title-short": "Décret n° 96-341 du 6 mars 1996",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "22",
+      "page": "536-537",
+      "issued": {
+        "date-parts": [
+          [
+            1996,
+            3,
+            6
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1996/1996F/Jo02296.pdf",
+      "note": "citation-key: decret96-341\nJORT n° 22 du 15 mars 1996, pp. 536-537. Couche texte (édition française ; édition arabe non lue). Art. 1 : 24 avantages exclus, avec plafonds chiffrés ; art. 2 : le reste du salaire et des primes demeure soumis à cotisation ; art. 3 : plafond global de 5 % des salaires, hors dommages-intérêts judiciaires et gratifications de fin de service. Pas de clause d'effet : fascicule déposé au gouvernorat de Tunis le 18 mars 1996, exécutoire le 23 mars 1996. Les art. 1 et 3 sont remplacés par le décret n° 99-1011 ; le décret est abrogé par le décret n° 2003-1098."
+    },
+    {
+      "id": "decret99-1011",
+      "type": "legislation",
+      "title": "Décret n° 99-1011 du 10 mai 1999, modifiant le décret n° 96-341 du 6 mars 1996, fixant la liste des avantages exclus de l'assiette de cotisation au titre des régimes de sécurité sociale",
+      "title-short": "Décret n° 99-1011 du 10 mai 1999",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "40",
+      "page": "735-736",
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            5,
+            10
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1999/1999F/Jo04099.pdf",
+      "note": "citation-key: decret99-1011\nJORT n° 40 du 18 mai 1999, pp. 735-736. Lu à l'image (OCR, 1er novembre 2026 ; la couche texte du fichier est codée). Art. 1 : art. 1 et 3 du décret n° 96-341 remplacés — 28 avantages exclus, plafonds exprimés en SMIG ; plafond global de 5 % des salaires, hors dommages-intérêts, gratifications de fin de service et primes d'assurance-groupe. Art. 2 : « entre en vigueur à compter du 1er avril 1999 ». Fascicule déposé au gouvernorat de Tunis le 18 mai 1999."
+    },
+    {
+      "id": "decret2003-1098",
+      "type": "legislation",
+      "title": "Décret n° 2003-1098 du 19 mai 2003, fixant la liste des avantages exclus de l'assiette de cotisation au titre des régimes de sécurité sociale",
+      "title-short": "Décret n° 2003-1098 du 19 mai 2003",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "41",
+      "page": "1663-1664",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            5,
+            19
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2003/2003F/Jo0412003.pdf",
+      "note": "citation-key: decret2003-1098\nJORT n° 41 du 23 mai 2003, pp. 1663-1664. Lu à l'image (OCR, 1er novembre 2026 ; la couche texte du fichier est codée). Art. 1 : 24 avantages exclus ; art. 2 : ne sont pas pris en considération les montants sans nature de salaire, qui sont des charges imposées par le travail, payées par l'entreprise ou remboursées sur justificatifs ; art. 3 : plafond global de 5 % des salaires, hors rubriques 16, 17, 18, 19, 23 et 24 ; art. 4 : abroge le décret n° 96-341 modifié par le décret n° 99-1011. Pas de clause d'effet : fascicule déposé au gouvernorat de Tunis le 24 mai 2003, exécutoire le 29 mai 2003."
+    },
+    {
+      "id": "decret2008-173",
+      "type": "legislation",
+      "title": "Décret n° 2008-173 du 22 janvier 2008, modifiant le décret n° 2003-1098 du 19 mai 2003, fixant la liste des avantages exclus de l'assiette de cotisation au titre des régimes de sécurité sociale",
+      "title-short": "Décret n° 2008-173 du 22 janvier 2008",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "8",
+      "page": "550",
+      "issued": {
+        "date-parts": [
+          [
+            2008,
+            1,
+            22
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2008/2008F/Jo0082008.pdf",
+      "note": "citation-key: decret2008-173\nJORT n° 8 du 25 janvier 2008, p. 550. Couche texte (édition française ; édition arabe non lue). Art. 1 : remplace le paragraphe 17 de l'art. 1 (indemnités des agents commis à l'étranger, y compris formation et recyclage) et le second alinéa de l'art. 3 du décret n° 2003-1098 (hors plafond : rubriques 12, 16, 17, 18, 19, 23 et 24). Pas de clause d'effet : fascicule déposé au gouvernorat de Tunis le 26 janvier 2008, exécutoire le 31 janvier 2008."
+    },
+    {
+      "id": "decret2000-1439",
+      "type": "legislation",
+      "title": "Décret n° 2000-1439 du 27 juin 2000, relatif à la détermination de l'assiette des cotisations aux régimes de sécurité sociale et au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles concernant les travailleurs du secteur de transport public des personnes par taxi, louage et transport rural",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "52",
+      "page": "1541",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            6,
+            27
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2000/2000F/Jo0522000.pdf",
+      "note": "citation-key: decret2000-1439\nJORT n° 52 du 30 juin 2000, p. 1541 (édition française), p. 1569 (édition arabe). Salaire forfaitaire soumis à retenue, pour les régimes de sécurité sociale et pour le régime AT/MP, des travailleurs du transport public de personnes par taxi, louage et transport rural : SMIG (régime de 48 heures) rapporté à 2 400 heures par an (art. 1er). Cotisations, prestations et réparations calculées sur cette même base (art. 2). Art. 3 : « toutes dispositions antérieures contraires » abrogées ; art. 4 : entrée en vigueur le 1er juillet 2000. Le décret ne nomme pas l'article 5 du décret n° 95-538 : son effet sur le forfait de cet article (coefficient 1,5 pour les chauffeurs de taxi et de louage) est une lecture, non un énoncé du texte. Il vise la loi n° 60-30 (art. 42) et la loi n° 94-28 (art. 17). Lu à l'image dans les deux éditions.",
+      "title-short": "Décret n° 2000-1439 du 27 juin 2000"
+    },
+    {
+      "id": "decret96-1050",
+      "type": "legislation",
+      "title": "Décret n° 96-1050 du 3 juin 1996, relatif au financement par la caisse nationale de sécurité sociale des projets de santé et de sécurité au travail",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "47",
+      "issued": {
+        "date-parts": [
+          [
+            1996,
+            6,
+            3
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1996/1996F/Jo04796.pdf",
+      "note": "citation-key: decret96-1050\nJORT n° 47 du 11 juin 1996, pp. 1157-1158 (édition française ; pagination arabe non relevée). Pris pour l'application de l'art. 89 de la loi n° 94-28. Art. 1er : la CNSS peut accorder aux entreprises des prêts et primes d'investissement pour des projets de santé et de sécurité au travail. Art. 9 : demandes examinées par une commission auprès de la CNSS. Art. 13 : abroge le décret n° 91-1936. Modifié par les décrets n° 2002-583 et n° 2009-2344. Texte français lu sur la couche texte.",
+      "title-short": "Décret n° 96-1050 du 3 juin 1996",
+      "page": "1157-1158"
+    },
+    {
+      "id": "decret2002-583",
+      "type": "legislation",
+      "title": "Décret n° 2002-583 du 12 mars 2002, portant modification du décret n° 96-1050 du 3 juin 1996, relatif au financement par la caisse nationale de sécurité sociale des projets de santé et de sécurité au travail",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "24",
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            3,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2002/2002F/Jo0242002.pdf",
+      "note": "citation-key: decret2002-583\nJORT n° 24 du 22 mars 2002, pp. 645-646 (édition française ; pagination arabe non relevée). Deux articles. Art. 1er : art. 5 (nouveau) du décret n° 96-1050, prime d'investissement de 20 % du coût du projet approuvé par la commission de l'art. 9 ; art. 6 (nouveau), prêt au plus égal à 70 % du coût dans la limite de 300 000 dinars, autofinancement de 30 % au moins prime comprise, hypothèque de premier rang ou à égalité avec un autre établissement bancaire, caution bancaire ou toute autre garantie possible. Aucune clause d'entrée en vigueur. Fascicule déposé le 23 mars 2002 : exécutoire le 28 mars 2002. Lu à l'image le 1er novembre 2026 ; texte repris et modifié par le décret n° 2009-2344.",
+      "title-short": "Décret n° 2002-583 du 12 mars 2002",
+      "page": "645-646"
+    },
+    {
+      "id": "decret2008-3707",
+      "type": "legislation",
+      "title": "Décret n° 2008-3707 du 2 décembre 2008, fixant l'organigramme de la caisse nationale d'assurance maladie",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "99",
+      "issued": {
+        "date-parts": [
+          [
+            2008,
+            12,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2008/2008F/Jo0992008.pdf",
+      "note": "citation-key: decret2008-3707\nJORT n° 99 du 9 décembre 2008, pp. 4092-4093 (édition française ; édition arabe pp. 4581-4582). Quatre articles. Art. 1er : organigramme fixé « conformément au schéma et à l'annexe joints » ; art. 2 : fiches décrivant les attributions de chaque poste, nominations aux emplois fonctionnels selon l'art. 10 bis de la loi n° 89-9 ; art. 3 : manuel de procédures. Le schéma et l'annexe ne figurent pas dans les deux éditions du fascicule. Aucune clause d'entrée en vigueur. Fascicule déposé le 11 décembre 2008 (couche texte) : exécutoire le 16 décembre 2008. Abrogé par le décret gouvernemental n° 2018-747 (art. 4).",
+      "title-short": "Décret n° 2008-3707 du 2 décembre 2008",
+      "page": "4092-4093"
+    },
+    {
+      "id": "decret2018-747",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2018-747 du 7 septembre 2018, fixant l'organigramme de la caisse nationale d'assurance maladie",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "73-74",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            7
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2018/2018F/Jo0742018.pdf",
+      "note": "citation-key: decret2018-747\nJORT n° 73-74 des 11 et 14 septembre 2018, pp. 3039-3040 (édition française ; édition arabe pp. 3926-3927). Cinq articles. Art. 1er : organigramme fixé « conformément au schéma et à l'annexe joints » ; art. 2 : fiches de fonctions, emplois fonctionnels selon le décret qui en règle l'attribution à la CNAM ; art. 3 : manuel de procédures ; art. 4 : abroge le décret n° 2008-3707. Le schéma et l'annexe ne figurent pas dans les deux éditions du fascicule. Aucune clause d'entrée en vigueur. Fascicule déposé le 14 septembre 2018 : exécutoire le 19 septembre 2018. Lu à l'image le 1er novembre 2026.",
+      "title-short": "Décret gouvernemental n° 2018-747 du 7 septembre 2018",
+      "page": "3039-3040"
+    },
+    {
+      "id": "decret2009-2344",
+      "type": "legislation",
+      "title": "Décret n° 2009-2344 du 12 août 2009, modifiant et complétant le décret n° 96-1050 du 3 juin 1996, relatif au financement par la caisse nationale de sécurité sociale des projets de santé et de sécurité au travail",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "67",
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            8,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2009/2009F/Jo0672009.pdf",
+      "note": "citation-key: decret2009-2344\nJORT n° 67 du 21 août 2009, pp. 2450-2452 (édition française ; pagination arabe non relevée). Fascicule déposé au siège du gouvernorat de Tunis le 22 août 2009 (mention relue à l'image le 1er novembre 2026) ; exécutoire le 27 août 2009. Art. 3 : l'expression « caisse nationale de sécurité sociale » est abrogée et remplacée par « caisse nationale d'assurance maladie » dans le décret n° 96-1050 (titre et art. 1er, 4, 6 nouveau et 12). Art. 9 nouveau : commission créée auprès de la CNAM, avec un représentant de la CNSS. Art. 3 nouveau : bénéficiaires, entreprises affiliées à la CNSS depuis au moins un an. Art. 1er : art. 5 (nouveau), prime de 25 % du coût ; art. 6 (nouveau), prêt de 65 % au plus du coût dans la limite de 300 000 dinars, autofinancement de 35 % au moins ; art. 2 : art. 6 bis (prêts aux entreprises de moins de 10 travailleurs, plafonnés à 5 000 dinars, prime de 50 % du prêt). Aucune clause d'entrée en vigueur ; fascicule déposé le 22 août 2009 : exécutoire le 27 août 2009. Vise la loi n° 2004-71, notamment son art. 8. Texte français lu sur la couche texte.",
+      "title-short": "Décret n° 2009-2344 du 12 août 2009",
+      "page": "2450-2452"
+    },
+    {
+      "id": "mas2023-profil-sst",
+      "type": "report",
+      "title": "Profil national de la sécurité et de la santé au travail en Tunisie",
+      "title-short": "Ministère des Affaires sociales, profil national SST, 2023",
+      "author": [
+        {
+          "literal": "Ministère des Affaires sociales"
+        }
+      ],
+      "publisher": "Ministère des Affaires sociales",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "URL": "https://web.archive.org/web/20250514145640/https://www.social.gov.tn/sites/default/files/2024-01/Profil%20National%20de%20la%20S%C3%A9curit%C3%A9%20et%20de%20la%20Sant%C3%A9%20au%20Travail%20en%20Tunisie%20%28VF%29_0.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            6
+          ]
+        ]
+      },
+      "note": "citation-key: mas2023-profil-sst\nRapport de diagnostic de 110 pages, élaboré avec l'appui du BIT pour l'application de la convention n° 187 ; consultant non nommé dans les pages lues ; méthode pp. 6-8. Les chiffres qu'il donne (par exemple p. 49) le sont sans source ni série. Empreinte SHA-256 du fichier consulté : cab06473950148a96d35b73a15f2fafa9de2c1610adb5168cc58edd5ffc2e594. Lien : la chaîne de certificat du site d'origine est incomplète (avertissement du navigateur, constaté le 3 novembre 2026) ; le lien mène à la capture de l'Internet Archive du 14/05/2025, testée le 3 novembre 2026 : un PDF de la même taille que la copie locale.",
+      "archive": "Internet Archive (Wayback Machine)",
+      "archive_location": "https://www.social.gov.tn/sites/default/files/2024-01/Profil%20National%20de%20la%20S%C3%A9curit%C3%A9%20et%20de%20la%20Sant%C3%A9%20au%20Travail%20en%20Tunisie%20(VF)_0.pdf"
+    },
+    {
+      "id": "courdescomptes2021-rapport32",
+      "type": "report",
+      "title": "التقرير السنوي العام الثاني والثلاثون",
+      "title-short": "Cour des comptes, 32e rapport annuel général",
+      "author": [
+        {
+          "literal": "Cour des comptes (Tunisie)"
+        }
+      ],
+      "publisher": "محكمة المحاسبات",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            2
+          ]
+        ]
+      },
+      "language": "ar",
+      "URL": "https://www.courdescomptes.nat.tn/wp-content/uploads/pdf_rapport/rapport32.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            7
+          ]
+        ]
+      },
+      "note": "citation-key: courdescomptes2021-rapport32\nRapport de 879 pages, en arabe, mis en ligne en février 2021. Chapitre « حوادث الشغل والأمراض المهنية » : pp. 2-46 ; réponses du ministère des affaires sociales pp. 47-50 et de la CNAM pp. 51-57 (page du fichier = page imprimée + 8). Contrôle du secteur privé, période 2015-2019 prolongée à avril 2020 ; aucun tableau ni graphique dans le chapitre. Lu à l'image : la couche texte arabe est lacunaire. Le chapitre est aussi servi à part par le site de la Cour (56 pages). La synthèse du rapport (« أبرز ملاحظات », décembre 2020) arrondit et regroupe certains chiffres : citer le rapport. Empreinte SHA-256 du fichier consulté : cafd3c9372b0fa0a2a3f84b7ddeca9397d3d99d0c3e2b8b6d899f939ad9b660e."
+    },
+    {
+      "id": "loi81-5",
+      "type": "legislation",
+      "title": "Loi n° 81-5 du 12 février 1981, modifiant la loi n° 60-30 du 14 décembre 1960, relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 81-5 du 12 février 1981",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "9",
+      "page": "263-265",
+      "issued": {
+        "date-parts": [
+          [
+            1981,
+            2,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1981/1981F/Jo00981.pdf",
+      "note": "citation-key: loi81-5\nJORT n° 9 du 13 février 1981, pp. 263-265. Lu à l'image en entier le 1er novembre 2026. Art. 1 : remplace les art. 34 1°, 66, 67, 77, 82, 83, 84, 85, 86, 87 et 93 al. 4 de la loi n° 60-30 et ajoute les art. 84 bis, 87 bis, 87 ter et 87 quater : art. 77 et 82, indemnité journalière de maladie et de couches aux 2/3 du salaire journalier moyen (prolongations de longue maladie : 2/3 pendant trois ans, puis 50 %) ; art. 83, indemnité de décès après 50 jours de travail dans les deux trimestres ou 80 jours dans les quatre ; art. 84, multiples de 90, 45, 30 et 10 indemnités journalières ; art. 85-87 ter, capital décès des ayants droit (une annuité de salaire, plafond de 6 SMIG sur 2 400 heures, majoration d'un douzième par période de 12 mois de cotisation, 10 % par enfant à charge, minimum d'un SMIG sur 2 400 heures ; réduction de 50 à 10 % pour les bénéficiaires d'une pension, selon l'âge) ; art. 93 al. 4, validité du carnet de soins. Art. 2 : art. 24 bis (fonds spécial de prêts) et art. 91 4° (ascendants à charge de 60 ans au moins, sans autre couverture de soins). Pas de clause d'effet : exécutoire le 15 février 1981 (un jour franc après la publication du 13 février). Art. 34 1°, 66 et 67 : champ des salariés (organismes internationaux) et remboursement à l'employeur des congés payés à la naissance et des congés des jeunes travailleurs."
+    },
+    {
+      "id": "loi86-75",
+      "type": "legislation",
+      "container-title": "Journal officiel de la République tunisienne",
+      "note": "citation-key: loi86-75\nissue: 43\nJORT n° 43 des 1er-5 août 1986, p. 843. Article premier : art. 61 alinéa 2 nouveau — plafond de la rémunération globale trimestrielle porté de 72,000 à 122,000 dinars, taux 18/16/14/12 % inchangés. C'est CE TEXTE, et non la loi n° 88-38, qui fixe le plafond de 122 D. Art. 2 : prend effet à partir du 1er mai 1986. Lu à l'image. URL vérifiée (HTTP 200).",
+      "page": "843",
+      "title": "Loi n° 86-75 du 28 juillet 1986, modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "URL": "https://www.pist.tn/jort/1986/1986F/Jo04386.pdf",
+      "issued": {
+        "date-parts": [
+          [
+            1986,
+            7,
+            28
+          ]
+        ]
+      },
+      "issue": "43",
+      "title-short": "Loi n° 86-75 du 28 juillet 1986"
+    },
+    {
+      "id": "loi82-71",
+      "type": "legislation",
+      "container-title": "Journal officiel de la République tunisienne",
+      "note": "citation-key: loi82-71\nissue: 55\nevent-date: 1982-08-15\nJORT n° 55, p. 1737 de l'édition française. Fascicule daté « Mardi 17 — Vendredi 20 août 1982 » ; l'index retient le 17. Article unique : ajoute à la loi n° 60-30 un article 65 ter — maintien des allocations familiales et de la majoration pour salaire unique pour le trimestre suivant celui de la cessation d'activité, en cas de perte d'emploi pour une raison non imputable à l'assuré ; pas de reprise d'activité assujettie ; situation constatée par la commission de contrôle des licenciements ou par l'inspection du travail ; taux plafond. Aucune date d'effet énoncée : exécutoire un jour franc après la publication, soit entre le 19 et le 22 août 1982 selon la date retenue pour le fascicule. Lu à l'image (fascicule sans couche texte). Adresses pist.tn des deux éditions vérifiées le 10 octobre 2026 (réponse 206 à une requête partielle).",
+      "page": "1737",
+      "title": "Loi n° 82-71 du 15 août 1982, complétant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "URL": "https://www.pist.tn/jort/1982/1982F/Jo05582.pdf",
+      "issued": {
+        "date-parts": [
+          [
+            1982,
+            8,
+            17
+          ]
+        ]
+      },
+      "issue": "55",
+      "authority": "République tunisienne",
+      "event-date": {
+        "date-parts": [
+          [
+            1982,
+            8,
+            15
+          ]
+        ]
+      },
+      "title-short": "Loi n° 82-71 du 15 août 1982"
+    },
+    {
+      "id": "loi80-36",
+      "type": "legislation",
+      "container-title": "Journal officiel de la République tunisienne",
+      "note": "citation-key: loi80-36\nissue: 32\nJORT n° 32 des 27-30 mai 1980, p. 1478. TEXTE FONDATEUR DE LA MAJORATION POUR SALAIRE UNIQUE dans le secteur privé : ajoute au chapitre 1er du titre II de la loi n° 60-30 une section I bis et un article 65 bis. Conditions cumulatives : enfants à charge au sens de l'art. 53, droit ouvert aux allocations familiales, conjoint sans activité professionnelle. Montants trimestriels 9,375 D / 18,750 D / 23,475 D pour un, deux, trois enfants ou plus. La CNSS se substitue aux employeurs servant déjà une indemnité de même nature, dans la limite de ces taux. Art. 2 : prend effet à compter du 1er mai 1980. Aucune recherche par titre ne pouvait trouver ce texte : son intitulé ne porte pas l'expression. Lu à l'image. URL vérifiée (HTTP 200).",
+      "page": "1478",
+      "title": "Loi n° 80-36 du 28 mai 1980, complétant la loi n° 60-30 du 14 décembre 1960 organisant les régimes de sécurité sociale",
+      "URL": "https://www.pist.tn/jort/1980/1980F/Jo03280.pdf",
+      "issued": {
+        "date-parts": [
+          [
+            1980,
+            5,
+            28
+          ]
+        ]
+      },
+      "issue": "32",
+      "title-short": "Loi n° 80-36 du 28 mai 1980"
+    },
+    {
+      "id": "loi75-82",
+      "type": "legislation",
+      "container-title": "Journal officiel de la République tunisienne",
+      "note": "citation-key: loi75-82\nissue: 87\nJORT n° 87 des 30-31 décembre 1975, p. 2852. Article premier : art. 61 alinéa 2 nouveau — le montant trimestriel de l'allocation familiale devient 18 % pour le premier enfant, 16 % pour le deuxième, 14 % pour le troisième, 12 % pour le quatrième, d'une rémunération globale trimestrielle plafonnée à 72,000 D. Remplace le taux unique de 15 % et le plafond de 52,500 D par trimestre de la loi n° 60-30 (art. 61). Art. 2 : prend effet à compter du 1er janvier 1976. Lu à l'image. URL vérifiée (HTTP 200).",
+      "page": "2852",
+      "title": "Loi n° 75-82 du 30 décembre 1975, modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "URL": "https://www.pist.tn/jort/1975/1975F/Jo08775.pdf",
+      "issued": {
+        "date-parts": [
+          [
+            1975,
+            12,
+            30
+          ]
+        ]
+      },
+      "issue": "87",
+      "title-short": "Loi n° 75-82 du 30 décembre 1975"
+    },
+    {
+      "id": "loi70-34",
+      "type": "legislation",
+      "title": "Loi n° 70-34 du 9 juillet 1970, modifiant et complétant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 70-34 du 9 juillet 1970",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "34",
+      "page": "894-897",
+      "issued": {
+        "date-parts": [
+          [
+            1970,
+            7,
+            9
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1970/1970F/Jo03470.pdf",
+      "note": "citation-key: loi70-34\nJORT n° 34 des 10-14 juillet 1970, pp. 894-897. OCR complet le 14 octobre 2026 ; art. 18 lu à l'image (p. 896). Art. 10 : art. 72 nouveau (longue durée, commission médicale) ; art. 18 : art. 93 nouveau (consultations sur immatriculation ; hospitalisation : 50 jours sur deux trimestres ou 80 sur quatre ; validité du carnet de soins) ; art. 19 : titre II bis, assurances sociales agricoles. Art. 1er : article 6, alinéa 2 nouveau (le président-directeur général est nommé par décret ; il est assisté d'un directeur général adjoint et de directeurs nommés dans les mêmes conditions). Art. 2 : article 14, alinéa 7 (intérim du président-directeur général par le directeur général adjoint). Art. 3 : article 34, alinéa 6 (gardiens et concierges d'immeubles de location). Aucun des articles 18 à 33 n'est modifié. Exécutoire entre le 12 et le 16 juillet 1970."
+    },
+    {
+      "id": "loi64-31",
+      "type": "legislation",
+      "title": "Loi n° 64-31 du 2 juillet 1964, portant modification de la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 64-31 du 2 juillet 1964",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "33",
+      "page": "817",
+      "issued": {
+        "date-parts": [
+          [
+            1964,
+            7,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1964/1964F/Jo03364.pdf",
+      "note": "citation-key: loi64-31\nJORT n° 33 des 3-7 juillet 1964, p. 817. Article unique : article 69 nouveau (exclusion du bénéfice des régimes pour les travailleurs étrangers qui cessent de résider en Tunisie, sauf accord de réciprocité ; définition des enfants de l'assuré par renvoi à l'article 58). Ne touche pas les articles 18 à 33. Fascicule sans couche texte, lu à l'image (OCR) le 31 octobre 2026. URL d'après pdf_fr de jort_cache.db, non testée en ligne."
+    },
+    {
+      "id": "loi63-26",
+      "type": "legislation",
+      "title": "Loi n° 63-26 du 15 juillet 1963, portant modification de la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 63-26 du 15 juillet 1963",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "33",
+      "page": "977-981",
+      "issued": {
+        "date-parts": [
+          [
+            1963,
+            7,
+            15
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1963/1963F/Jo03363.pdf",
+      "note": "citation-key: loi63-26\nJORT n° 33 des 12-16 juillet 1963, pp. 977-981. Art. 1er : article 11 nouveau (le conseil décide à la majorité des voix, voix prépondérante du président-directeur général en cas de partage ; quorum de la moitié des membres, sauf seconde convocation sur le même ordre du jour). Art. 2 à 8 : articles 35, 37, 38, 48 (alinéa 1), 49, 50 et 52 ; la suite récrit notamment les articles 62, 69, 71, 72, 88, 98, 99 et 105. Aucun des articles 12 à 34 n'est modifié (l'article 1er vise l'article 11, l'article 2 l'article 35). Rectificatif au JORT n° 35 des 26-30 juillet 1963, p. 1036 : corrige le texte de l'article 16 de la loi (p. 979). Fascicule sans couche texte, pages 977 à 981 lues à l'image le 31 octobre 2026 ; art. 8 à 14, lus à l'image le 2 novembre 2026 (pp. 977-979 de l'édition française) : art. 52 (quatre premiers enfants, enfants pris en garde, substitution en cas de décès), art. 53 (allocataires, dernier alinéa de l'attributaire), art. 56, art. 57 dernier alinéa, art. 59 (la personne qui recueille la garde), art. 61 (montant uniforme de 7,875 D à partir de 52,500 D de rémunération), art. 62 ; art. 15 : art. 69 complété (enfants de l'assuré). Aucune clause d'effet propre à ces articles : exécutoire un jour franc après la publication ; loi du 15 juillet, fascicule daté des 12 et 16 juillet, soit au plus tôt le 17 juillet 1963. Article transitoire (« à titre transitoire ») : l'effet pécuniaire de la substitution d'un enfant décédé commence au premier jour du trimestre civil suivant la publication. URL d'après pdf_fr de jort_cache.db, non testée en ligne."
+    },
+    {
+      "id": "loi61-9",
+      "type": "legislation",
+      "title": "Loi n° 61-9 du 29 avril 1961, modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 61-9 du 29 avril 1961",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "17",
+      "page": "592",
+      "issued": {
+        "date-parts": [
+          [
+            1961,
+            4,
+            29
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1961/1961F/Jo01761.pdf",
+      "note": "citation-key: loi61-9\nJORT n° 17 des 28 avril-2 mai 1961, p. 592. Art. 1er : abroge l'alinéa 2 de l'article 123 de la loi n° 60-30. Art. 2 : effet au 1er avril 1961. Ne touche pas les articles 18 à 33. Fascicule sans couche texte, lu à l'image le 31 octobre 2026. URL d'après pdf_fr de jort_cache.db, non testée en ligne."
+    }
+  ]
+}

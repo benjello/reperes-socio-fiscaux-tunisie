@@ -1,0 +1,89 @@
+---
+title: "À propos du précis"
+subtitle: "Ce qu'il est, à qui il s'adresse, comment y contribuer"
+format:
+  html:
+    include-in-header: ../accueil.html
+---
+
+[← Retour à l'accueil](index.html)
+
+## Ce qu'est le précis
+
+*Les politiques publiques de la Tunisie*, précis historique, juridique et économique, retrace, règle par règle, l'évolution de la législation sociale et fiscale tunisienne depuis l'indépendance : qui est couvert, à quel taux, sur quelle assiette, depuis quand, et en vertu de quel texte. Chaque dispositif y est présenté dans son histoire, réforme par réforme, avec des tableaux datés et des renvois au *Journal officiel de la République tunisienne*.
+
+Il réunit ainsi ce qui est d'ordinaire dispersé entre des décennies de textes, de rapports et d'annuaires. Il se lit en ligne ou en PDF, en français et en arabe.
+
+C'est un travail en cours. Certains chapitres sont complets, d'autres sont encore des ébauches ; aucune valeur ni aucune date n'y est retenue sans source vérifiée, et une case laissée vide signale ce qui reste à établir.
+
+## À qui il s'adresse
+
+- aux **cadres des caisses et des administrations**, qui y retrouvent d'un coup l'historique d'un taux, d'un plafond ou d'un régime, avec le texte qui le fonde ;
+- aux **enseignants, chercheurs et étudiants**, qui y trouvent une source citable, une bibliographie et des séries longues ;
+- aux **économistes et chargés d'études**, pour qui il tient lieu de socle commun et évite de reconstituer le droit à chaque étude ;
+- à **toute personne** qui veut comprendre d'où viennent les règles qui s'appliquent à elle.
+
+## Comment réagir
+
+Le précis s'améliore par ceux qui connaissent le terrain. **Aucune compétence technique n'est nécessaire.**
+
+Les principes et la structure d'ensemble du précis sont encore à l'état d'ébauche : la page [Principes et structure](principes-structure.html) les expose et dit quels retours nous attendons.
+
+- Si vous avez reçu un message de l'auteur, **répondez-y simplement** : votre remarque sera consignée dans le suivi public du projet.
+- Sur chaque page d'un volume, le lien **« Faire part d'un problème »** ouvre un formulaire. Il demande un compte gratuit sur GitHub, le site qui héberge le projet ; on y écrit en français ou en arabe. Trois formulaires sont proposés : [signaler une erreur](https://github.com/benjello/precis-socio-fiscal-tunisie/issues/new?template=erratum.yml), [signaler ou transmettre un document](https://github.com/benjello/precis-socio-fiscal-tunisie/issues/new?template=document.yml), [donner son avis sur la forme](https://github.com/benjello/precis-socio-fiscal-tunisie/issues/new?template=forme.yml).
+- Toutes les remarques déjà déposées se consultent sur [la page de suivi](https://github.com/benjello/precis-socio-fiscal-tunisie/issues).
+
+## Ce que nous cherchons
+
+Tout document publié qui contient des données ou qui éclaire l'histoire d'un dispositif, et qui ne se trouve pas au *Journal officiel* :
+
+- les **annuaires et bulletins statistiques** des caisses, anciens ou récents ;
+- les **rapports d'activité** et les **états financiers** des caisses et des administrations ;
+- les **circulaires**, **notes communes** et **instructions** ;
+- les **études**, **rapports**, **thèses** et **mémoires**.
+
+Il suffit de signaler qu'un document existe et où il se trouve : nous nous chargeons de le numériser. Une simple indication est déjà précieuse.
+
+## Remerciements
+
+Le précis doit beaucoup à celles et ceux qui l'ont relu, corrigé et complété, et qui ont transmis des documents. Chacun figure ici **avec son accord**, sous le nom et dans les termes qu'il a choisis ; un retour donné à titre personnel n'est jamais présenté comme la position d'une institution.
+
+**Toutes les erreurs sont celles de l'auteur, et de lui seul.** Les personnes nommées ici ont relu, signalé ou transmis ; elles n'ont ni validé l'ensemble ni choisi ce qui est écrit. Figurer dans ces remerciements n'engage en rien leur responsabilité, ni celle de leur institution, sur le contenu du précis.
+
+Les contributions sont de trois sortes :
+
+- **relire** un chapitre et signaler ce qui est inexact, daté ou obscur ;
+- **vérifier** des références et compléter le texte ;
+- **transmettre** des documents — annuaires statistiques, rapports d'activité, états financiers, circulaires.
+
+Les noms sont donnés par ordre alphabétique, chacun avec ce qu'il a apporté ; d'autres seront inscrits à mesure que les accords seront reçus.
+
+- **Abir Belloussaief** (CRES) : relecture du chapitre sur les accidents du travail et les maladies professionnelles.
+
+<!-- TODO (rédacteur) : inscrire les noms au fur et à mesure des accords reçus. AUCUN nom avant
+     accord écrit, consigné dans la fiche du contact (accord, date, nom à afficher, graphie arabe).
+
+     Gabarit d'une entrée — une ligne par personne, par ordre alphabétique du nom, sans adresse mail :
+
+     - **Prénom Nom**, qualité, institution : nature de la contribution, en une phrase factuelle.
+
+     La qualité et l'institution ne figurent que si la personne le demande ; sinon, le nom seul.
+     Pas d'adjectif : on dit ce qui a été fait — « relecture du chapitre sur… », « transmission de
+     l'annuaire statistique de… ». Quand des lecteurs ont préféré ne pas être nommés, clore la liste
+     par : « D'autres lecteurs ont préféré ne pas être nommés ; qu'ils soient remerciés de même. » -->
+
+## Licence et citation
+
+Le texte, les tableaux et les figures du précis sont mis à disposition selon les termes de la licence [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) : vous pouvez les reproduire, les diffuser et les adapter, à condition d'en citer l'auteur et de diffuser vos adaptations sous la même licence. Les textes officiels cités restent soumis à leur propre régime.
+
+Pour citer l'ouvrage :
+
+> Mahdi Ben Jelloul, *Les politiques publiques de la Tunisie. Précis historique, juridique et économique*, <https://benjello.github.io/precis-socio-fiscal-tunisie/>, consulté le [date].
+
+**Pourquoi un seul nom.** La citation ne porte aujourd'hui qu'un nom parce qu'une seule personne répond de l'ensemble, et d'abord de ses erreurs. Ce n'est pas un titre de propriété : la licence garantit que le précis reste un bien commun, que chacun peut reprendre, compléter et rediffuser.
+
+**Un ouvrage appelé à devenir collectif.** Le précis a vocation à être écrit à plusieurs. Toute personne qui relit, corrige ou transmet des documents est nommée dans les [remerciements](#remerciements), avec son accord et pour ce qu'elle a fait. Celle qui rédige ou prend en charge un chapitre ou un volume en est l'auteur : son nom figure en tête de ce chapitre et dans la manière de le citer. La citation de l'ensemble s'élargira à mesure que ces contributions le justifieront.
+
+## Comment il est produit
+
+Le précis est écrit avec un recours massif à l'intelligence artificielle. La page [Comment ce précis est constitué](comment-constitue.html) décrit ses sources, son entrepôt de données et la chaîne de rédaction.

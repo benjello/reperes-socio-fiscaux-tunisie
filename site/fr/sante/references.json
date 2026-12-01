@@ -1,0 +1,1147 @@
+{
+  "items": [
+    {
+      "id": "cnam-etats-financiers-2016-2018",
+      "type": "report",
+      "title": "États financiers de la Caisse nationale d'assurance maladie, exercices 2016 à 2018",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/BILAN2016_2018.pdf",
+      "note": "citation-key: cnam-etats-financiers-2016-2018\nCompte de résultat p. 3 et flux de trésorerie p. 4, en milliers de dinars, exercices 2016-2018. Document récupéré et catalogué dans tunisia-data."
+    },
+    {
+      "id": "cnam-etats-financiers-2018-2019",
+      "type": "report",
+      "title": "États financiers de la Caisse nationale d'assurance maladie, exercices 2018 et 2019",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/BILAN2019_2018.pdf",
+      "note": "citation-key: cnam-etats-financiers-2018-2019\nCompte de résultat p. 3 et flux de trésorerie p. 4, en milliers de dinars. Les valeurs 2018 recoupent le document 2016-2018."
+    },
+    {
+      "id": "cnam-etats-financiers-2020-2021",
+      "type": "report",
+      "title": "États financiers de la Caisse nationale d'assurance maladie, exercices 2020 et 2021",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/BILAN_2020-2021.pdf",
+      "note": "citation-key: cnam-etats-financiers-2020-2021\nCompte de résultat p. 3 et flux de trésorerie p. 4, en milliers de dinars, exercices 2020-2021."
+    },
+    {
+      "id": "cnam-prestations-sanitaires-2021",
+      "type": "report",
+      "title": "Données sur les prestations sanitaires dans le cadre du régime de base de l'assurance maladie, 2007-2021",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/assurance_maladie_fr_2021.pdf",
+      "note": "citation-key: cnam-prestations-sanitaires-2021\nP. 2 : hospitalisations en clinique privée, opérations chirurgicales et accouchements ; p. 3 : facturation des hospitalisations et consultations externes dans les établissements publics de santé et hôpitaux régionaux, montants en millions de dinars, 2007-2021. Copie cataloguée dans tunisia-data."
+    },
+    {
+      "id": "cnam-prestations-sanitaires-2018",
+      "type": "report",
+      "title": "Données sur les prestations sanitaires dans le cadre du régime de base de l'assurance maladie, 2007-2018",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/AssuranceMaladie2018.pdf",
+      "note": "citation-key: cnam-prestations-sanitaires-2018\nP. 2-3 : mêmes rubriques que l'édition 2021, avec des révisions des montants des cliniques privées de 2018 ; copie cataloguée dans tunisia-data."
+    },
+    {
+      "id": "oms-couverture-services-essentiels-tunisie",
+      "type": "dataset",
+      "title": "Indice de couverture des services de santé essentiels (ODD 3.8.1), Tunisie",
+      "author": [{"literal": "Organisation mondiale de la santé"}],
+      "URL": "https://ghoapi.azureedge.net/api/UHC_INDEX_REPORTED?$filter=SpatialDim%20eq%20'TUN'&$select=TimeDim,Value&$orderby=TimeDim",
+      "accessed": {"date-parts": [[2026, 10, 12]]},
+      "note": "citation-key: oms-couverture-services-essentiels-tunisie\nIndice composite de 14 indicateurs traceurs, moyenne géométrique pondérée, échelle 0-100 ; série 2000-2023, API OMS. Méthode : https://www.who.int/data/gho/data/themes/topics/service-coverage."
+    },
+    {
+      "id": "oms-difficultes-financieres-soins-tunisie",
+      "type": "dataset",
+      "title": "Difficulté financière liée aux dépenses directes de santé (ODD 3.8.2, définition de 2025), Tunisie",
+      "author": [{"literal": "Organisation mondiale de la santé"}],
+      "URL": "https://ghoapi.azureedge.net/api/FINANCIALHARDSHIP_PROPORTIONOFPOP?$filter=SpatialDim%20eq%20'TUN'%20and%20Dim1%20eq%20'RESIDENCEAREATYPE_TOTL'&$select=TimeDim,Value,Dim1&$orderby=TimeDim",
+      "accessed": {"date-parts": [[2026, 10, 12]]},
+      "note": "citation-key: oms-difficultes-financieres-soins-tunisie\nSix enquêtes 1995-2021, population totale. Définition révisée en 2025 : dépense directe positive supérieure à 40 % du budget discrétionnaire du ménage. https://www.who.int/data/gho/data/themes/topics/financial-protection. À ne pas confondre avec l'ancien seuil de 10 % du budget total."
+    },
+    {
+      "id": "cnam-indicateurs-globaux-2021",
+      "type": "report",
+      "title": "Données relatives à l'activité de la CNAM : les indicateurs globaux, 2007-2021",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/indicateurs_globaux_2021_fr.pdf",
+      "note": "citation-key: cnam-indicateurs-globaux-2021\nP. 4 : assurés sociaux par filière, 2008-2021 (définition modifiée en 2019 ; étudiants décomptés autrement à partir de 2010). P. 5 : prestataires conventionnés, 2007-2021. Copie et vérification de l'adresse documentées dans tunisia-data, sources/cnam-statistiques.md."
+    },
+    {
+      "id": "ins-annuaire-2017-2021-sante",
+      "type": "report",
+      "title": "Annuaire statistique de la Tunisie, 2017-2021",
+      "author": [{"literal": "Institut national de la statistique"}],
+      "URL": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2021avec%20lien_3.pdf",
+      "note": "citation-key: ins-annuaire-2017-2021-sante\nChapitre 16, tableaux 16.8 et 16.10, pp. 267 et 269 : dépenses du département Santé publique, 2018-2020, en milliers de dinars ; source des chiffres : ministère des Finances."
+    },
+    {
+      "id": "ins-annuaire-2019-2023-sante",
+      "type": "report",
+      "title": "Annuaire statistique de la Tunisie, 2019-2023",
+      "author": [{"literal": "Institut national de la statistique"}],
+      "URL": "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2023avec%20lien.pdf",
+      "note": "citation-key: ins-annuaire-2019-2023-sante\nChapitre 16, tableaux 16.8 et 16.10, pp. 269 et 271 : dépenses du département Santé publique, 2021-2023, en milliers de dinars ; source des chiffres : ministère des Finances."
+    },
+    {
+      "id": "oms-ghed-paiements-directs-tunisie",
+      "type": "dataset",
+      "title": "Global Health Expenditure Database : paiements directs des ménages, Tunisie",
+      "author": [{"literal": "Organisation mondiale de la santé"}],
+      "URL": "https://ghoapi.azureedge.net/api/GHED_OOPSCHE_SHA2011?$filter=SpatialDim%20eq%20'TUN'%20and%20TimeDim%20ge%202018&$select=TimeDim,NumericValue,Value,SpatialDim&$orderby=TimeDim",
+      "accessed": {"date-parts": [[2026, 10, 12]]},
+      "note": "citation-key: oms-ghed-paiements-directs-tunisie\nSéries GHED_OOPSCHE_SHA2011 (part des dépenses courantes de santé) et GHED_OOP_pc_US_SHA2011 (dollars courants par habitant) ; données 2018-2023 consultées le 12 octobre 2026."
+    },
+    {
+      "id": "oms-ghed-comptes-sante-tunisie",
+      "type": "dataset",
+      "title": "Global Health Expenditure Database : dépense courante et financement de la santé, Tunisie",
+      "author": [{"literal": "Organisation mondiale de la santé"}],
+      "URL": "https://ghoapi.azureedge.net/api/GHED_CHEGDP_SHA2011?$filter=SpatialDim%20eq%20'TUN'%20and%20TimeDim%20ge%202018&$select=TimeDim,Value&$orderby=TimeDim",
+      "accessed": {"date-parts": [[2026, 10, 12]]},
+      "note": "citation-key: oms-ghed-comptes-sante-tunisie\nIndicateurs GHED_CHEGDP_SHA2011, GHED_GGHE-DCHE_SHA2011, GHED_GGHE-DGDP_SHA2011, GHED_GGHE-DGGE_SHA2011, GHED_PVT-DCHE_SHA2011, GHED_EXTCHE_SHA2011, GHED_CHE_pc_US_SHA2011 ; données 2018-2023 consultées par API GHO le 12 octobre 2026."
+    },
+    {
+      "id": "bm-taux-change-officiel-tunisie",
+      "type": "dataset",
+      "title": "Tunisie : taux de change officiel moyen annuel (dinars par dollar des États-Unis)",
+      "author": [{"literal": "Banque mondiale"}],
+      "URL": "https://api.worldbank.org/v2/country/TUN/indicator/PA.NUS.FCRF?format=json&date=2018:2023",
+      "accessed": {"date-parts": [[2026, 10, 12]]},
+      "note": "citation-key: bm-taux-change-officiel-tunisie\nIndicateur PA.NUS.FCRF, taux officiel moyen annuel en unités monétaires locales par dollar ; source de la Banque mondiale : FMI, International Financial Statistics. Employé uniquement pour la conversion indicative de la dépense directe OMS par habitant, 2018-2023."
+    },
+    {
+      "id": "bct-ra-ipc-sante",
+      "type": "dataset",
+      "title": "Rapports annuels, indices des prix à la consommation, base 100 en 2015, éditions 2018 à 2025",
+      "author": [{"literal": "Banque centrale de Tunisie"}],
+      "URL": "https://www.bct.gov.tn/bct/siteprod/page.jsp?id=77",
+      "note": "citation-key: bct-ra-ipc-sante\nSérie bct-ipc-base2015 du catalogue tunisia-data, tirée des tableaux des rapports annuels 2018-2025 ; valeurs 2018-2023 et indice moyen 2025 de 186,3 (rapport annuel 2025, tableau 2-1, p. 57)."
+    },
+    {
+      "id": "minfin-ep-plf2020-cnam",
+      "type": "report",
+      "title": "Rapport sur les entreprises publiques, annexé au projet de loi de finances pour 2020",
+      "author": [{"literal": "Ministère des Finances de la Tunisie"}],
+      "URL": "http://www.gbo.tn/sites/default/files/2021-02/Annexe_9_LF2020-Entreprises_publiques.pdf",
+      "note": "citation-key: minfin-ep-plf2020-cnam\nP. 45-46 : charges techniques de la CNAM, 2016 et 2017 constatées, 2018 prévue. PDF récupéré et catalogué dans tunisia-data."
+    },
+    {
+      "id": "minfin-ep-plf2021-cnam",
+      "type": "report",
+      "title": "Rapport sur les entreprises publiques, annexé au projet de loi de finances pour 2021",
+      "author": [{"literal": "Ministère des Finances de la Tunisie"}],
+      "URL": "http://www.gbo.tn/sites/default/files/2021-04/Annexe%209%20LF2021%20Entreprises%20Publiques.pdf",
+      "note": "citation-key: minfin-ep-plf2021-cnam\nP. 52 : charges techniques de la CNAM en 2017 et 2018, chiffres rétrospectifs. PDF récupéré et catalogué dans tunisia-data."
+    },
+    {
+      "id": "decret2000-1690",
+      "type": "legislation",
+      "title": "Décret n° 2000-1690 du 17 juillet 2000, fixant le statut particulier du corps des infirmiers de la santé publique",
+      "title-short": "Décret n° 2000-1690 du 17 juillet 2000",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "59",
+      "page": "1778-1781",
+      "issued": {"date-parts": [[2000, 7, 17]]},
+      "URL": "https://www.pist.tn/jort/2000/2000F/Jo0592000.pdf",
+      "note": "citation-key: decret2000-1690\nJORT n° 59 du 25 juillet 2000, pp. 1778-1781. Art. 1-4, 8 et 11 lus à l'image le 12 octobre 2026. Modificatifs lus le 31 octobre 2026 : décrets n° 2011-919, 2015-58 et 2016-572 ; le décret n° 2024-498 étend le statut aux agents civils paramédicaux de la défense nationale. Date de dépôt du JORT n° 59 non relevée."
+    },
+    {
+      "id": "decret2011-919",
+      "type": "legislation",
+      "title": "Décret n° 2011-919 du 7 juillet 2011, modifiant et complétant le décret n° 2000-1690 du 17 juillet 2000, fixant le statut particulier du corps des infirmiers de la santé publique",
+      "title-short": "Décret n° 2011-919 du 7 juillet 2011",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "51",
+      "page": "1232-1233",
+      "issued": {"date-parts": [[2011, 7, 7]]},
+      "URL": "https://www.pist.tn/jort/2011/2011F/Jo0512011.pdf",
+      "note": "citation-key: decret2011-919\nJORT n° 51 du 12 juillet 2011, pp. 1232-1233 (le titre est à la p. 1232, les articles 1 à 4 à la p. 1233 : l'en-tête de page est imprimé en bas de page). Déposé au siège du gouvernorat de Tunis le 13 juillet 2011 : exécutoire le 18 juillet 2011. Articles 1 à 4 lus le 31 octobre 2026 (couche texte de l'édition française)."
+    },
+    {
+      "id": "decret2011-920",
+      "type": "legislation",
+      "title": "Décret n° 2011-920 du 7 juillet 2011, modifiant et complétant le décret n° 2000-1691 du 17 juillet 2000, fixant la concordance entre l'échelonnement des grades du corps des infirmiers de la santé publique et les niveaux de rémunération",
+      "title-short": "Décret n° 2011-920 du 7 juillet 2011",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "51",
+      "page": "1233-1234",
+      "issued": {"date-parts": [[2011, 7, 7]]},
+      "URL": "https://www.pist.tn/jort/2011/2011F/Jo0512011.pdf",
+      "note": "citation-key: decret2011-920\nJORT n° 51 du 12 juillet 2011, pp. 1233-1234 (titre et article 1er à la p. 1233, tableau et article 3 nouveau à la p. 1234 : l'en-tête de page est imprimé en bas de page). Déposé le 13 juillet 2011 : exécutoire le 18 juillet 2011. Articles 1 et 3 du décret n° 2000-1691 remplacés ; lus le 31 octobre 2026 (couche texte de l'édition française)."
+    },
+    {
+      "id": "decret2015-58",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2015-58 du 27 avril 2015, modifiant et complétant le décret n° 2000-1690 du 17 juillet 2000, fixant le statut particulier du corps des infirmiers de la santé publique",
+      "title-short": "Décret gouvernemental n° 2015-58 du 27 avril 2015",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "34",
+      "page": "859-861",
+      "issued": {"date-parts": [[2015, 4, 27]]},
+      "URL": "https://www.pist.tn/jort/2015/2015F/Jo0342015.pdf",
+      "note": "citation-key: decret2015-58\nJORT n° 34 du 28 avril 2015, pp. 859-861 (titre et visas p. 859, articles 1 et 2 p. 860, articles 3 et 4 p. 861 : en-tête imprimé en bas de page). Déposé au siège du gouvernorat de Tunis le 29 avril 2015 : exécutoire le 4 mai 2015. Lu le 31 octobre 2026 (couche texte de l'édition française)."
+    },
+    {
+      "id": "decret2015-59",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2015-59 du 27 avril 2015, modifiant et complétant le décret n° 2000-1691 du 17 juillet 2000, fixant la concordance entre l'échelonnement des grades du corps des infirmiers de la santé publique et les niveaux de rémunération",
+      "title-short": "Décret gouvernemental n° 2015-59 du 27 avril 2015",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "34",
+      "page": "861-862",
+      "issued": {"date-parts": [[2015, 4, 27]]},
+      "URL": "https://www.pist.tn/jort/2015/2015F/Jo0342015.pdf",
+      "note": "citation-key: decret2015-59\nJORT n° 34 du 28 avril 2015, pp. 861-862 (titre p. 861, article 1er et tableau p. 862 : en-tête imprimé en bas de page). Déposé le 29 avril 2015 : exécutoire le 4 mai 2015. Lu le 31 octobre 2026."
+    },
+    {
+      "id": "decret2015-60",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2015-60 du 27 avril 2015, portant augmentation des montants de l'indemnité de risque de contagion au profit des agents bénéficiaires de cette indemnité appartenant à la sous-catégorie A1",
+      "title-short": "Décret gouvernemental n° 2015-60 du 27 avril 2015",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "34",
+      "page": "863",
+      "issued": {"date-parts": [[2015, 4, 27]]},
+      "URL": "https://www.pist.tn/jort/2015/2015F/Jo0342015.pdf",
+      "note": "citation-key: decret2015-60\nJORT n° 34 du 28 avril 2015, p. 863 (page lue à l'image le 31 octobre 2026 : l'en-tête « Page 863 » est imprimé en bas de la page qui porte le texte). Montants à compter du 1er janvier 2015, énoncés par l'article 1er."
+    },
+    {
+      "id": "decret2015-61",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2015-61 du 27 avril 2015, modifiant le décret n° 93-1725 du 16 août 1993, portant création, rémunération et conditions d'attribution des emplois fonctionnels du personnel para-médical exerçant dans les structures sanitaires publiques",
+      "title-short": "Décret gouvernemental n° 2015-61 du 27 avril 2015",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "34",
+      "page": "864",
+      "issued": {"date-parts": [[2015, 4, 27]]},
+      "URL": "https://www.pist.tn/jort/2015/2015F/Jo0342015.pdf",
+      "note": "citation-key: decret2015-61\nJORT n° 34 du 28 avril 2015, p. 864 (en-tête imprimé en bas de page). Article 8 du décret n° 93-1725 remplacé ; article 2 : entrée en vigueur au 1er janvier 2015. Lu le 31 octobre 2026."
+    },
+    {
+      "id": "decret2016-572",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2016-572 du 13 mai 2016, modifiant et complétant le décret n° 2000-1690 du 17 juillet 2000, fixant le statut particulier du corps des infirmiers de la santé publique",
+      "title-short": "Décret gouvernemental n° 2016-572 du 13 mai 2016",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "40",
+      "page": "1580-1581",
+      "issued": {"date-parts": [[2016, 5, 13]]},
+      "URL": "https://www.pist.tn/jort/2016/2016F/Jo0402016.pdf",
+      "note": "citation-key: decret2016-572\nJORT n° 40 du 17 mai 2016, pp. 1580-1581 (titre, visas et formule de l'article 1er p. 1580 ; articles nouveaux et articles 2 à 5 p. 1581 : en-tête imprimé en bas de page ; le sommaire place le titre à la p. 1580). Déposé au siège du gouvernorat de Tunis le 18 mai 2016 : exécutoire le 23 mai 2016. Lu le 31 octobre 2026."
+    },
+    {
+      "id": "decret2016-573",
+      "type": "legislation",
+      "title": "Décret gouvernemental n° 2016-573 du 13 mai 2016, modifiant le décret n° 2000-1691 du 17 juillet 2000, fixant la concordance entre l'échelonnement des grades du corps des infirmiers de la santé publique et les niveaux de rémunération",
+      "title-short": "Décret gouvernemental n° 2016-573 du 13 mai 2016",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "40",
+      "page": "1581-1582",
+      "issued": {"date-parts": [[2016, 5, 13]]},
+      "URL": "https://www.pist.tn/jort/2016/2016F/Jo0402016.pdf",
+      "note": "citation-key: decret2016-573\nJORT n° 40 du 17 mai 2016, pp. 1581-1582 (titre p. 1581, article 1er et tableau p. 1582). Déposé le 18 mai 2016 : exécutoire le 23 mai 2016. Lu le 31 octobre 2026."
+    },
+    {
+      "id": "decret2024-498",
+      "type": "legislation",
+      "title": "Décret n° 2024-498 du 24 octobre 2024, complétant le décret n° 2000-2352 du 17 octobre 2000, étendant les dispositions du décret n° 2000-1690 du 17 juillet 2000, fixant le statut particulier du corps des infirmiers de la santé publique, au personnel civil para-médical du ministère de la défense nationale",
+      "title-short": "Décret n° 2024-498 du 24 octobre 2024",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "130",
+      "page": "5303",
+      "issued": {"date-parts": [[2024, 10, 24]]},
+      "URL": "https://www.pist.tn/jort/2024/2024A/Ja1302024.pdf",
+      "note": "citation-key: decret2024-498\nJORT n° 130 du 25 octobre 2024, p. 5303 (sommaire et en-tête concordants). Déposé au siège du gouvernorat de Tunis le 25 octobre 2024 : exécutoire le 26 octobre 2024 (décret-loi n° 2020-1, art. 2). Lu le 31 octobre 2026 dans l'édition arabe : le fichier `Jo1302024.pdf` du corpus porte le texte arabe. Ajoute un second alinéa à l'article 1er du décret n° 2000-2352."
+    },
+    {
+      "id": "loi91-63",
+      "type": "legislation",
+      "title": "Loi n° 91-63 du 29 juillet 1991, relative à l'organisation sanitaire",
+      "title-short": "Loi n° 91-63 du 29 juillet 1991",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "55",
+      "page": "1390-1393",
+      "issued": {"date-parts": [[1991, 7, 29]]},
+      "URL": "https://www.pist.tn/jort/1991/1991F/Jo05591.pdf",
+      "note": "citation-key: loi91-63\nJORT n° 55 du 6 août 1991, pp. 1390-1393. Articles 1-6, 10-29, 32-40 et 63 lus à l'image le 12 octobre 2026 ; dossier : docs/notes/sante-hopital-ville-lectures-2026-10-12.md."
+    },
+    {
+      "id": "decret91-1844",
+      "type": "legislation",
+      "title": "Décret n° 91-1844 du 2 décembre 1991, fixant l'organisation administrative et financière ainsi que les modalités de fonctionnement des établissements publics de santé",
+      "title-short": "Décret n° 91-1844 du 2 décembre 1991",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "86",
+      "page": "2009-2011",
+      "issued": {"date-parts": [[1991, 12, 2]]},
+      "URL": "https://www.pist.tn/jort/1991/1991F/Jo08691.pdf",
+      "note": "citation-key: decret91-1844\nJORT n° 86 du 17 décembre 1991, pp. 2009-2011. Articles 2-3, 7, 9-21 lus à l'image le 12 octobre 2026 ; dossier : docs/notes/sante-hopital-ville-lectures-2026-10-12.md."
+    },
+    {
+      "id": "decret89-296",
+      "type": "legislation",
+      "title": "Décret n° 89-296 du 15 février 1989, fixant le statut du corps médical des hôpitaux",
+      "title-short": "Décret n° 89-296 du 15 février 1989",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "17",
+      "page": "382-383",
+      "issued": {"date-parts": [[1989, 2, 15]]},
+      "URL": "https://www.pist.tn/jort/1989/1989F/Jo01789.pdf",
+      "note": "citation-key: decret89-296\nJORT n° 17 du 7 mars 1989, pp. 382-383. Articles 1-7 lus à l'image le 12 octobre 2026 ; texte modifié depuis 1989, état actuel à établir."
+    },
+    {
+      "id": "decret89-298",
+      "type": "legislation",
+      "title": "Décret n° 89-298 du 15 février 1989, instituant une prime de rendement et de recherche pour le corps médical des hôpitaux",
+      "title-short": "Décret n° 89-298 du 15 février 1989",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "17",
+      "page": "384",
+      "issued": {"date-parts": [[1989, 2, 15]]},
+      "URL": "https://www.pist.tn/jort/1989/1989F/Jo01789.pdf",
+      "note": "citation-key: decret89-298\nJORT n° 17 du 7 mars 1989, p. 384. Articles 1-2 lus à l'image le 12 octobre 2026 ; valeurs historiques non reprises isolément."
+    },
+    {
+      "id": "decret89-299",
+      "type": "legislation",
+      "title": "Décret n° 89-299 du 15 février 1989, relatif aux indemnités particulières du corps médical des hôpitaux",
+      "title-short": "Décret n° 89-299 du 15 février 1989",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "17",
+      "page": "384",
+      "issued": {"date-parts": [[1989, 2, 15]]},
+      "URL": "https://www.pist.tn/jort/1989/1989F/Jo01789.pdf",
+      "note": "citation-key: decret89-299\nJORT n° 17 du 7 mars 1989, p. 384. Article premier lu à l'image le 12 octobre 2026 ; montants postérieurs à dépouiller."
+    },
+    {
+      "id": "arrete-2007-02-06-medecins-liberaux",
+      "type": "legislation",
+      "title": "Arrêté du ministre des affaires sociales, de la solidarité et des Tunisiens à l'étranger du 6 février 2007, portant approbation de la convention sectorielle des médecins de libre pratique conclue entre la caisse nationale d'assurance maladie et le syndicat tunisien des médecins libéraux",
+      "title-short": "Arrêté du 6 février 2007 (médecins de libre pratique)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "13",
+      "page": "385-423",
+      "issued": {"date-parts": [[2007, 2, 6]]},
+      "URL": "https://www.pist.tn/jort/2007/2007F/Jo0132007.pdf",
+      "note": "citation-key: arrete-2007-02-06-medecins-liberaux\nJORT n° 13 du 13 février 2007, pp. 385-423 ; arrêté p. 385, convention pp. 387, 389-397, 400-404 et 406 lus à l'image le 12 octobre 2026. Avenants postérieurs à lire ; dossier : docs/notes/sante-hopital-ville-lectures-2026-10-12.md."
+    },
+    {"id": "loi58-67", "type": "legislation", "title": "Loi n° 58-67 du 26 juin 1958, portant organisation des consultations externes et des soins ambulatoires dans les formations hospitalières et sanitaires de Tunisie", "title-short": "Loi n° 58-67 du 26 juin 1958", "container-title": "Journal officiel de la République tunisienne", "issue": "51", "page": "686", "issued": {"date-parts": [[1958, 6, 26]]}, "URL": "https://www.pist.tn/jort/1958/1958F/Jo05158.pdf", "note": "citation-key: loi58-67\nJORT n° 51 du 27 juin 1958, p. 686. Lu à l'image le 14 octobre 2026. Art. 1-4 : soins ambulatoires des indigents ; carte de soins annuelle et familiale ; gratuité absolue sous 100 000 F de revenu net, 50 F par consultation de 100 001 à 180 000 F. Exécutoire le 29 juin 1958. Abrogée par la loi n° 69-2, art. 33."},
+    {"id": "loi60-13", "type": "legislation", "title": "Loi n° 60-13 du 26 juillet 1960, fixant les conditions d'admission dans les établissements hospitaliers publics", "title-short": "Loi n° 60-13 du 26 juillet 1960", "container-title": "Journal officiel de la République tunisienne", "issue": "36", "page": "1006", "issued": {"date-parts": [[1960, 7, 26]]}, "URL": "https://www.pist.tn/jort/1960/1960F/Jo03660.pdf", "note": "citation-key: loi60-13\nJORT n° 36, fascicule daté 29 juillet - 2 août 1960, p. 1006. Lu à l'image le 14 octobre 2026. Art. 1-2 : carte de soins de 1958 étendue à l'hospitalisation ; affiliés à un organisme de prévoyance admis à titre payant. Art. 6 : abroge le décret du 23 décembre 1939 fixant les conditions d'admission. Abrogée par la loi n° 69-2, art. 33."},
+    {"id": "decret69-399", "type": "legislation", "title": "Décret n° 69-399 du 31 octobre 1969, fixant le taux et les modalités de perception de la contribution aux frais médicaux et à la fourniture de médicaments dans les formations hospitalières et sanitaires dépendant du secrétariat d'État à la santé publique et aux affaires sociales", "title-short": "Décret n° 69-399 du 31 octobre 1969", "container-title": "Journal officiel de la République tunisienne", "issue": "45", "page": "1277", "issued": {"date-parts": [[1969, 10, 31]]}, "URL": "https://www.pist.tn/jort/1969/1969F/Jo04569.pdf", "note": "citation-key: decret69-399\nJORT n° 45, fascicule daté 31 octobre - 4 novembre 1969, p. 1277. Lu à l'image le 14 octobre 2026. Art. 1 : 50 millimes par acte médical et 50 millimes pour les médicaments, à chaque consultation externe, pour les bénéficiaires de la gratuité (art. 30 de la loi n° 69-2)."},
+    {"id": "decret73-90", "type": "legislation", "title": "Décret n° 73-90 du 8 mars 1973, étendant aux personnels militaires le bénéfice du capital-décès prévu par le décret du 12 avril 1951, instituant un régime de prévoyance sociale en faveur des personnels de l'État et des collectivités publiques", "title-short": "Décret n° 73-90 du 8 mars 1973", "container-title": "Journal officiel de la République tunisienne", "issue": "10", "page": "355", "issued": {"date-parts": [[1973, 3, 8]]}, "URL": "https://www.pist.tn/jort/1973/1973F/Jo01073.pdf", "note": "citation-key: decret73-90\nJORT n° 10, fascicule daté 9-13-16 mars 1973, p. 355. Titre et pagination d'après jort_cache.db ; texte non relu pour cette référence. Exécutoire entre le 14 et le 18 mars 1973 (aucune clause d'effet relevée)."},
+    {"id": "arrete-1973-03-12-application-73-91", "type": "legislation", "title": "Arrêté du ministre des finances du 12 mars 1973, relatif à l'application du décret n° 73-91 du 12 mars 1973, portant organisation des régimes de prévoyance sociale", "title-short": "Arrêté du 12 mars 1973 (application du décret n° 73-91)", "container-title": "Journal officiel de la République tunisienne", "issue": "10", "page": "357-358", "issued": {"date-parts": [[1973, 3, 12]]}, "URL": "https://www.pist.tn/jort/1973/1973F/Jo01073.pdf", "note": "citation-key: arrete-1973-03-12-application-73-91\nJORT n° 10, fascicule daté 9-13-16 mars 1973, pp. 357-358. Lu à l'image le 14 octobre 2026. Pas de clause d'effet propre : exécutoire entre le 14 et le 18 mars 1973, valable au plus tôt à la date d'effet du décret (1er avril 1973). Art. 2-3 : option au plus tard le 30 juin de chaque année ; régime de 1951 par défaut. Art. 12, 14, 15, 21 : libre choix du praticien, remboursement à 80 %, allocation de naissance de 15 D."},
+    {"id": "arrete-1973-03-12-prevoyance-1952", "type": "legislation", "title": "Arrêté des ministres des finances et de la santé publique du 12 mars 1973, modifiant l'arrêté du 10 octobre 1952, relatif à l'application du décret sur le régime de prévoyance des personnels de l'État et des collectivités publiques", "title-short": "Arrêté du 12 mars 1973 (modifiant l'arrêté du 10 octobre 1952)", "container-title": "Journal officiel de la République tunisienne", "issue": "10", "page": "358", "issued": {"date-parts": [[1973, 3, 12]]}, "URL": "https://www.pist.tn/jort/1973/1973F/Jo01073.pdf", "note": "citation-key: arrete-1973-03-12-prevoyance-1952\nJORT n° 10, fascicule daté 9-13-16 mars 1973, p. 358. Lu à l'image le 14 octobre 2026. Effet : 1er avril 1973 (art. 4). Art. 2, 6, 24, 27 nouveaux : remboursement à 100 % des tarifs forfaitaires, longue maladie, tarif de responsabilité à l'hôpital public et en clinique, frais de transport. Intitulé d'après la note de lecture du 14 octobre 2026 (absent de jort_cache.db)."},
+    {"id": "decret74-899", "type": "legislation", "title": "Décret n° 74-899 du 5 octobre 1974, portant approbation de la convention conclue entre le ministre de la santé publique et la caisse de prévoyance sociale relative à l'octroi de soins gratuits et à l'hospitalisation gratuite dans les formations sanitaires et hospitalières relevant du ministère de la santé publique au profit des affiliés au régime de prévoyance sociale ayant opté pour le régime des prestations en nature", "title-short": "Décret n° 74-899 du 5 octobre 1974", "container-title": "Journal officiel de la République tunisienne", "issue": "61", "page": "2212", "issued": {"date-parts": [[1974, 10, 5]]}, "URL": "https://www.pist.tn/jort/1974/1974F/Jo06174.pdf", "note": "citation-key: decret74-899\nJORT n° 61 du 11 octobre 1974, p. 2212. Lu à l'image le 14 octobre 2026. Art. 1 : approuve la convention du 10 octobre 1973 (art. 4 du décret n° 73-91) ; art. 2 : entrée en vigueur le 1er octobre 1973 (date énoncée par le décret, reprise telle quelle)."},
+    {"id": "decret96-1018", "type": "legislation", "title": "Décret n° 96-1018 du 27 mai 1996, portant institution et organisation de la commission nationale de l'assurance maladie", "title-short": "Décret n° 96-1018 du 27 mai 1996", "container-title": "Journal officiel de la République tunisienne", "issue": "45", "page": "1111-1112", "issued": {"date-parts": [[1996, 5, 27]]}, "URL": "https://www.pist.tn/jort/1996/1996F/Jo04596.pdf", "note": "citation-key: decret96-1018\nJORT n° 45 du 4 juin 1996, pp. 1111-1112 (couche texte). Dépôt au gouvernorat de Tunis le 6 juin 1996 ; exécutoire le 11 juin 1996. Art. 1-5 : commission consultative auprès du ministre des affaires sociales, composition, fonctionnement. Seul visa : décret n° 75-775."},
+    {"id": "best-1952-regime-prevoyance-1", "type": "article-journal", "title": "Le régime de prévoyance des agents de l'État et des collectivités publiques", "title-short": "Bertrand, Le régime de prévoyance (BEST, 1952, I)", "container-title": "Bulletin économique et social de la Tunisie", "issue": "71", "page": "50-57", "publisher": "Résidence générale de France à Tunis, direction de l'information", "issued": {"date-parts": [[1952, 12]]}, "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1952-071-1519.pdf", "note": "citation-key: best-1952-regime-prevoyance-1\nArticle signé Lucien Bertrand (docteur en droit, administrateur civil au ministère des Finances). Première partie, n° 71 de décembre 1952 (mois d'après la note 1 de la seconde partie), 8 pages, pp. 50-57 (p. 51 et 57 imprimées lues). Copie locale dans tunisia-data (hors git).", "author": [{"family": "Bertrand", "given": "Lucien"}]},
+    {"id": "best-1953-regime-prevoyance-2", "type": "article-journal", "title": "Le régime de prévoyance des agents de l'État et des collectivités publiques (fin)", "title-short": "Bertrand, Le régime de prévoyance (BEST, 1953, II)", "container-title": "Bulletin économique et social de la Tunisie", "issue": "72", "page": "70-80", "publisher": "Résidence générale de France à Tunis, direction de l'information", "issued": {"date-parts": [[1953, 1]]}, "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1953-072-1543.pdf", "note": "citation-key: best-1953-regime-prevoyance-2\nArticle signé Lucien Bertrand. Seconde partie, n° 72, 11 pages, pp. 70-80 (p. 72, 73, 75 et 77 imprimées lues ; p. 70 déduite). Mois (janvier 1953) fourni par le coordinateur, non lu dans le PDF. Copie locale dans tunisia-data (hors git).", "author": [{"family": "Bertrand", "given": "Lucien"}]},
+    {"id": "best-1952-chronique-decembre-1951", "type": "article-journal", "title": "Chronique du mois de décembre 1951", "title-short": "Bulletin économique et social de la Tunisie, n° 60, « Chronique du mois de décembre 1951 » (1952)", "container-title": "Bulletin économique et social de la Tunisie", "issue": "60", "page": "8-11", "publisher": "Résidence générale de France à Tunis, direction de l'information", "issued": {"date-parts": [[1952]]}, "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1952-060-1280.pdf", "note": "citation-key: best-1952-chronique-decembre-1951\nChronique non signée. P. 9 imprimée : « Un décret du 13 décembre 1951 a institué un régime obligatoire de prévoyance au profit du personnel des entreprises concessionnaires de production, transport et distribution de gaz et d'électricité » ; régime défini par une convention conclue à la Commission d'études sociales des services concédés (décret du 23 juin 1949), approuvée par arrêté du 14 décembre 1951, publiée au J.O.T. du 18 décembre 1951 ; « L'institution couvre les risques d'intervention chirurgicale, de longue maladie et de décès ». 4 pages ; p. 9 et 10 imprimées lues, bornes déduites. Copie locale dans tunisia-data (hors git)."},
+    {"id": "best-1952-legislation-decembre-1951", "type": "article-journal", "title": "Législation", "title-short": "Bulletin économique et social de la Tunisie, n° 60, rubrique « Législation » (1952)", "container-title": "Bulletin économique et social de la Tunisie", "issue": "60", "page": "118-120", "publisher": "Résidence générale de France à Tunis, direction de l'information", "issued": {"date-parts": [[1952]]}, "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1952-060-1300.pdf", "note": "citation-key: best-1952-legislation-decembre-1951\nRubrique non signée : textes de décembre 1951. P. 119 imprimée : « Décret du 13 décembre 1951 (J.O.T. du 18 décembre 1951). Institue un régime de prévoyance en faveur du personnel des entreprises concessionnaires de production, transport et distribution de gaz et d'électricité » ; arrêté du 14 décembre 1951 (même J.O.T.) approuvant la convention. 3 pages ; p. 119 et 120 lues, p. 118 déduite. Copie locale dans tunisia-data (hors git)."},
+    {"id": "best-1951-legislation-avril", "type": "article-journal", "title": "Législation", "title-short": "Bulletin économique et social de la Tunisie, n° 52, rubrique « Législation » (1951)", "container-title": "Bulletin économique et social de la Tunisie", "issue": "52", "page": "106-108", "publisher": "Résidence générale de France à Tunis, direction de l'information", "issued": {"date-parts": [[1951]]}, "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1951-052-1127.pdf", "note": "citation-key: best-1951-legislation-avril\nRubrique non signée (pas d'auteur) : liste des textes d'avril 1951, dont le « Décret du 12 avril 1951 (J.O.T. du 17 avril 1951). Institue un régime de prévoyance en faveur des personnels de l'État et des collectivités publiques ». 3 pages ; p. 107 imprimée lue, pp. 106 et 108 déduites. Mois de parution du n° 52 non relevé. Copie locale dans tunisia-data (hors git)."},
+    {
+      "id": "decret61-354",
+      "type": "legislation",
+      "title": "Décret n° 61-354 du 23 octobre 1961, portant approbation de la convention conclue entre le secrétariat d'État à la santé publique et aux affaires sociales et la Caisse nationale de sécurité sociale, relative à l'octroi de soins gratuits aux assurés sociaux par les formations sanitaires et hospitalières relevant du secrétariat d'État à la santé publique et aux affaires sociales",
+      "title-short": "Décret n° 61-354 du 23 octobre 1961",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "45",
+      "page": "1363-1364",
+      "issued": {
+        "date-parts": [
+          [
+            1961,
+            10,
+            23
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1961/1961F/Jo04561.pdf",
+      "note": "citation-key: decret61-354\nJORT n° 45 du 24 octobre 1961, pp. 1363-1364. Lu à l'image le 14 octobre 2026. Convention du 26 juin 1961 (art. 95 de la loi n° 60-30), en vigueur le 1er juillet 1961 (décret, art. 2). Art. 3 : forfait annuel de 300 000 D ; art. 4 : sectorisation ; art. 6-7 : carnet de soins familial ; art. 14 : hospitalisation complète."
+    },
+    {
+      "id": "loi70-34",
+      "type": "legislation",
+      "title": "Loi n° 70-34 du 9 juillet 1970, modifiant et complétant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 70-34 du 9 juillet 1970",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "34",
+      "page": "894-897",
+      "issued": {
+        "date-parts": [
+          [
+            1970,
+            7,
+            9
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1970/1970F/Jo03470.pdf",
+      "note": "citation-key: loi70-34\nJORT n° 34 des 10-14 juillet 1970, pp. 894-897. OCR complet le 14 octobre 2026 ; art. 18 lu à l'image (p. 896). Art. 10 : art. 72 nouveau (longue durée, commission médicale) ; art. 18 : art. 93 nouveau (consultations sur immatriculation ; hospitalisation : 50 jours sur deux trimestres ou 80 sur quatre ; validité du carnet de soins) ; art. 19 : titre II bis, assurances sociales agricoles. Exécutoire entre le 12 et le 16 juillet 1970."
+    },
+    {
+      "id": "decret74-796",
+      "type": "legislation",
+      "title": "Décret n° 74-796 du 20 août 1974, réglant les modalités de la prise en charge par la sécurité sociale des maladies de longue durée",
+      "title-short": "Décret n° 74-796 du 20 août 1974",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "54",
+      "page": "1890-1891",
+      "issued": {
+        "date-parts": [
+          [
+            1974,
+            8,
+            20
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1974/1974F/Jo05474.pdf",
+      "note": "citation-key: decret74-796\nJORT n° 54 des 23-27 août 1974, pp. 1890-1891. Lu à l'image le 14 octobre 2026. Art. 1er : maladie de longue durée = traitement de plus de six mois, liste ; art. 2-7 : commission médicale de la CNSS ; art. 8 : droit aux prestations en nature maintenu. Exécutoire entre le 25 et le 29 août 1974."
+    },
+    {
+      "id": "arrete-1965-10-04-reglement-interieur-cnss",
+      "type": "legislation",
+      "title": "Arrêté du secrétaire d'État à la jeunesse, aux sports et aux affaires sociales du 4 octobre 1965, portant établissement du règlement intérieur de la Caisse nationale de sécurité sociale",
+      "title-short": "Règlement intérieur de la CNSS (1965)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "52",
+      "page": "1286-1304",
+      "issued": {
+        "date-parts": [
+          [
+            1965,
+            10,
+            4
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1965/1965F/Jo05265.pdf",
+      "note": "citation-key: arrete-1965-10-04-reglement-interieur-cnss\nJORT n° 52 des 8-12 octobre 1965, pp. 1286-1304 ; rectificatif au JORT n° 62 des 3-7 décembre 1965, pp. 1592-1593 (clé `arrete-1965-10-04-reglement-interieur-cnss-rect`, lu). Art. 4 lu à l'image (p. 1286) : prestations supplémentaires et secours dans le cadre de l'action sanitaire et sociale (art. 5 de la loi n° 60-30) ; art. 102-109 lus à l'image (p. 1303) : soins gratuits, action sanitaire et sociale, prestations supplémentaires par décisions individuelles, secours."
+    },
+    {
+      "id": "arrete-1965-10-04-reglement-interieur-cnss-rect",
+      "type": "legislation",
+      "title": "Rectificatif à l'arrêté du secrétaire d'État à la jeunesse, aux sports et aux affaires sociales du 4 octobre 1965, portant établissement du règlement intérieur de la Caisse nationale de sécurité sociale",
+      "title-short": "Rectificatif au règlement intérieur de la CNSS (1965)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "62",
+      "page": "1592-1593",
+      "issued": {
+        "date-parts": [
+          [
+            1965,
+            12,
+            3
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1965/1965F/Jo06265.pdf",
+      "note": "citation-key: arrete-1965-10-04-reglement-interieur-cnss-rect\nJORT n° 62 des 3-7 décembre 1965, pp. 1592-1593 (rectificatif au JORT n° 52 des 8-12 octobre 1965). Lu à l'image le 1er novembre 2026. Corrections de rédaction (« au lieu de », « lire ») portant sur des articles des pp. 1286-1301 (art. 5, 8, 9, 19, 54, 57, 58, 75, 76, 92 et un article de la p. 1301) ; le 1er paragraphe de l'art. 92 est rétabli (indemnité de décès aux ayants droit de l'assuré décédé). Ne touche ni l'art. 4 ni les art. 102 à 109 (p. 1303)."
+    },
+    {
+      "id": "decret79-509",
+      "type": "legislation",
+      "title": "Décret n° 79-509 du 23 mai 1979, fixant les conditions d'extension du régime de prévoyance sociale aux ascendants des affiliés à la Caisse nationale de retraite et de prévoyance sociale",
+      "title-short": "Décret n° 79-509 du 23 mai 1979",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "36",
+      "page": "1598",
+      "issued": {
+        "date-parts": [
+          [
+            1979,
+            5,
+            23
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1979/1979F/Jo03679.pdf",
+      "note": "citation-key: decret79-509\nJORT n° 36 des 29 mai - 1er juin 1979, p. 1598. Lu à l'image le 14 octobre 2026. Application de l'art. 22 de la loi n° 75-83 (art. 2 c de la loi n° 72-2). Ascendants à charge, 60 ans au moins sauf veuves et infirmes ; art. 6 : cotisation supplémentaire de 400 millimes par ascendant au facultatif ; remboursements limités à 40 D par ascendant et par an. Exécutoire entre le 31 mai et le 3 juin 1979."
+    },
+    {
+      "id": "loi81-5",
+      "type": "legislation",
+      "title": "Loi n° 81-5 du 12 février 1981, modifiant la loi n° 60-30 du 14 décembre 1960, relative à l'organisation des régimes de sécurité sociale",
+      "title-short": "Loi n° 81-5 du 12 février 1981",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "9",
+      "page": "263-265",
+      "issued": {
+        "date-parts": [
+          [
+            1981,
+            2,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1981/1981F/Jo00981.pdf",
+      "note": "citation-key: loi81-5\nJORT n° 9 du 13 février 1981, pp. 263-265. Lu à l'image en entier le 1er novembre 2026. Art. 1 : remplace les art. 34 1°, 66, 67, 77, 82, 83, 84, 85, 86, 87 et 93 al. 4 de la loi n° 60-30 et ajoute les art. 84 bis, 87 bis, 87 ter et 87 quater : art. 77 et 82, indemnité journalière de maladie et de couches aux 2/3 du salaire journalier moyen (prolongations de longue maladie : 2/3 pendant trois ans, puis 50 %) ; art. 83, indemnité de décès après 50 jours de travail dans les deux trimestres ou 80 jours dans les quatre ; art. 84, multiples de 90, 45, 30 et 10 indemnités journalières ; art. 85-87 ter, capital décès des ayants droit (une annuité de salaire, plafond de 6 SMIG sur 2 400 heures, majoration d'un douzième par période de 12 mois de cotisation, 10 % par enfant à charge, minimum d'un SMIG sur 2 400 heures ; réduction de 50 à 10 % pour les bénéficiaires d'une pension, selon l'âge) ; art. 93 al. 4, validité du carnet de soins. Art. 2 : art. 24 bis (fonds spécial de prêts) et art. 91 4° (ascendants à charge de 60 ans au moins, sans autre couverture de soins). Pas de clause d'effet : exécutoire le 15 février 1981 (un jour franc après la publication du 13 février). Art. 34 1°, 66 et 67 : champ des salariés (organismes internationaux) et remboursement à l'employeur des congés payés à la naissance et des congés des jeunes travailleurs."
+    },
+    {
+      "id": "decret77-732",
+      "type": "legislation",
+      "title": "Décret n° 77-732 du 9 septembre 1977, portant statut du personnel médical hospitalo-universitaire",
+      "title-short": "Décret n° 77-732 du 9 septembre 1977",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "63",
+      "page": "2535-2539",
+      "issued": {
+        "date-parts": [
+          [
+            1977,
+            9,
+            9
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1977/1977F/Jo06377.pdf",
+      "note": "citation-key: decret77-732\nJORT n° 63 du 30 septembre 1977, pp. 2535-2539. Lu à l'image le 1er novembre 2026 (art. 1-9 ; reste du décret, art. 10-30, parcouru). Art. 1 : champ ; art. 2 : quatre grades ; art. 3 : plein temps, 36 heures par semaine ; art. 4 : consultations privées des professeurs et maîtres de conférences agrégés (deux séances par semaine, six heures au plus) ; art. 8 : traitement, indemnité de service hospitalier, indemnité de non-clientèle, prime de rendement et de recherche ; art. 9-23 : recrutement et nomination par grade ; art. 24-27 : emplois fonctionnels (doyen, directeur d'institut, chef de département) et conseil consultatif ; art. 29 : abroge les dispositions contraires. Pas de clause d'effet : exécutoire le 2 octobre 1977 (un jour franc après la publication du 30 septembre)."
+    },
+    {
+      "id": "decret62-350",
+      "type": "legislation",
+      "title": "Décret n° 62-350 du 19 octobre 1962, fixant le taux et les modalités de perception de la contribution aux frais médicaux et para-médicaux dans les formations sanitaires du secrétariat d'État à la santé publique et aux affaires sociales",
+      "title-short": "Décret n° 62-350 du 19 octobre 1962",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "54",
+      "page": "1263",
+      "issued": {
+        "date-parts": [
+          [
+            1962,
+            10,
+            19
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1962/1962F/Jo05462.pdf",
+      "note": "citation-key: decret62-350\nJORT n° 54 des 19-23 octobre 1962, p. 1263. Lu à l'image le 1er novembre 2026. Art. 1 : 50 millimes à chaque consultation externe du titulaire de la carte de soins annuelle et familiale ; art. 2 : paiement par timbre mobile ; art. 3 : effet au 1er novembre 1962 (date énoncée par le décret, reprise telle quelle). Visa : décret-loi n° 62-13 du 31 juillet 1962."
+    },
+    {
+      "id": "decret57-39",
+      "type": "legislation",
+      "title": "Décret n° 57-39 du 31 octobre 1957, relatif aux soins gratuits et à l'hospitalisation gratuite du personnel des formations sanitaires et hospitalières de Tunisie",
+      "title-short": "Décret n° 57-39 du 31 octobre 1957",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "29",
+      "page": "319",
+      "issued": {
+        "date-parts": [
+          [
+            1957,
+            10,
+            31
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1957/1957F/Jo02957.pdf",
+      "note": "citation-key: decret57-39\nJORT n° 29 du 1er novembre 1957, p. 319. Lu à l'image le 1er novembre 2026. Art. 1 : soins gratuits et, le cas échéant, hospitalisation gratuite du personnel secondaire des formations du secrétariat d'État à la santé publique ; pour le personnel du régime de prévoyance sociale, gratuité limitée aux frais non couverts par ce régime. Pas de clause d'effet : exécutoire le 3 novembre 1957 (un jour franc après la publication du 1er novembre)."
+    },
+    {
+      "id": "arrete-1981-10-02-longues-maladies",
+      "type": "legislation",
+      "title": "Arrêté du ministre de la santé publique du 2 octobre 1981, fixant la liste des longues maladies et le coefficient des interventions chirurgicales conférant la gratuité des soins et de l'hospitalisation dans les établissements hospitaliers",
+      "title-short": "Arrêté du 2 octobre 1981 (longues maladies)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "62",
+      "page": "2373",
+      "issued": {
+        "date-parts": [
+          [
+            1981,
+            10,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1981/1981F/Jo06281.pdf",
+      "note": "citation-key: arrete-1981-10-02-longues-maladies\nJORT n° 62 du 13 octobre 1981, p. 2373. Lu à l'image le 1er novembre 2026. Art. 1 : treize groupes de longues maladies (art. 27 de la loi n° 69-2 modifiée par la loi n° 81-12) ; art. 2 : interventions dont le coût égale ou dépasse la valeur K 100 de la nomenclature générale des actes professionnels. Pas de clause d'effet : exécutoire le 15 octobre 1981 (un jour franc après la publication du 13 octobre)."
+    },
+    {
+      "id": "arrete-1981-10-02-livrets",
+      "type": "legislation",
+      "title": "Arrêté du ministre de la santé publique du 2 octobre 1981, relatif aux conditions et modalités d'attribution des livrets de soins",
+      "title-short": "Arrêté du 2 octobre 1981 (livrets de soins)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "62",
+      "page": "2374-2375",
+      "issued": {
+        "date-parts": [
+          [
+            1981,
+            10,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1981/1981F/Jo06281.pdf",
+      "note": "citation-key: arrete-1981-10-02-livrets\nJORT n° 62 du 13 octobre 1981, pp. 2374-2375. Lu à l'image le 1er novembre 2026. Art. 3 : livrets rouge, jaune, blanc ; art. 4 : revenu annuel mesuré en SMIG (au plus 1 ; de 1 à 2 ; de 2 à 3) majoré de 100 D par enfant à charge, quatre au plus ; art. 5-9 : commissions locale et régionale ; art. 11 : validité de cinq ans, validation annuelle par la quittance du décret n° 81-1294 ; art. 12 : commission nationale de l'aide médicale gratuite. Pas de clause d'effet : exécutoire le 15 octobre 1981 (un jour franc après la publication du 13 octobre)."
+    },
+    {
+      "id": "decret81-1294",
+      "type": "legislation",
+      "title": "Décret n° 81-1294 du 2 octobre 1981, fixant le taux et les modalités de perception de la contribution forfaitaire de santé",
+      "title-short": "Décret n° 81-1294 du 2 octobre 1981",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "62",
+      "page": "2372-2373",
+      "issued": {
+        "date-parts": [
+          [
+            1981,
+            10,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1981/1981F/Jo06281.pdf",
+      "note": "citation-key: decret81-1294\nJORT n° 62 du 13 octobre 1981, pp. 2372-2373. Lu à l'image le 1er novembre 2026 (art. 1-4, p. 2373). Art. 1-2 : contribution forfaitaire annuelle de 2, 3 et 5 D pour les livrets de 1re, 2e et 3e catégorie ; paiement d'avance à la recette de l'hôpital du gouvernorat de résidence ; étalement en quatre tranches égales au plus pour la 1re catégorie ; art. 3 : abroge le décret n° 69-399 du 31 octobre 1969. Pas de clause d'effet : exécutoire le 15 octobre 1981 (un jour franc après la publication du 13 octobre)."
+    },
+    {
+      "id": "arrete-1979-04-02-longue-maladie",
+      "type": "legislation",
+      "title": "Arrêté des ministres des finances et de la santé publique du 2 avril 1979, relatif à la durée de prise en charge en matière de longue maladie",
+      "title-short": "Arrêté du 2 avril 1979 (longue maladie)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "25",
+      "page": "983",
+      "issued": {
+        "date-parts": [
+          [
+            1979,
+            4,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1979/1979F/Jo02579.pdf",
+      "note": "citation-key: arrete-1979-04-02-longue-maladie\nJORT n° 25 du 6 avril 1979, p. 983. Lu à l'image le 1er novembre 2026. Art. 1 : art. 6 nouveau de l'arrêté du 10 octobre 1952 (décision de la CNRPS après avis du médecin-conseil, sans recours ; point de départ et durée ; prolongation ; suspension, réduction ou suppression après contrôle médical) ; art. 2 : abroge l'art. 8 de l'arrêté de 1952. Pas de clause d'effet : exécutoire le 8 avril 1979 (un jour franc après la publication du 6 avril)."
+    },
+    {
+      "id": "decret88-186",
+      "type": "legislation",
+      "title": "Décret n° 88-186 du 6 février 1988, amendant le décret n° 73-91 du 12 mars 1973 portant organisation des régimes de prévoyance sociale",
+      "title-short": "Décret n° 88-186 du 6 février 1988",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "14",
+      "page": "284-285",
+      "issued": {
+        "date-parts": [
+          [
+            1988,
+            2,
+            6
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1988/1988F/Jo01488.pdf",
+      "note": "citation-key: decret88-186\nJORT n° 14 des 23-26 février 1988, pp. 284-285. Lu à l'image le 14 octobre 2026. Art. 1er : art. 5, 7, 8, 9 nouveaux du décret n° 73-91 (remboursement ou prise en charge, barèmes par arrêté, service par la CNRPS, plafond global supprimé) ; art. 2 : abroge l'art. 15, al. 3 et 4 (contributions par personne à charge) ; art. 3 : art. 16, al. 3 (contribution supplémentaire de l'État au facultatif, 1,5 %, 3 % à l'étranger). Effet au 1er janvier 1988 (art. 4)."
+    },
+    {
+      "id": "decret92-575",
+      "type": "legislation",
+      "title": "Décret n° 92-575 du 16 mars 1992, fixant le régime de prévoyance sociale des agents relevant du ministère des affaires étrangères adhérents à la Caisse nationale de retraite et de prévoyance sociale et exerçant leurs fonctions à l'étranger",
+      "title-short": "Décret n° 92-575 du 16 mars 1992",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "19",
+      "page": "374",
+      "issued": {
+        "date-parts": [
+          [
+            1992,
+            3,
+            16
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1992/1992F/Jo01992.pdf",
+      "note": "citation-key: decret92-575\nJORT n° 19 du 27 mars 1992, p. 374. Lu à l'image le 20 octobre 2026. Art. 3 : obligatoire, 90 % des frais de longue maladie ou de chirurgie (art. 6 du décret du 12 avril 1951), avis d'une commission à Tunis ; art. 4 : facultatif, 80 % des frais de soins ; art. 5 : 2 % de la rémunération brute servie à l'étranger à la charge de l'agent plus une cotisation égale de l'État (obligatoire), 3 % et contribution égale de l'État (facultatif) ; art. 8 : convention d'application ; art. 9 : extension par convention aux agents CNRPS à l'étranger hors affaires étrangères ; art. 10 : abroge le décret n° 60-91 du 17 mars 1960 ; art. 11 : effet au 1er mars 1992."
+    },
+    {
+      "id": "circulaire1988-044-13",
+      "type": "report",
+      "title": "Circulaire du Premier ministre n° 044/13 du 1er juin 1988, relative à la mise en application du nouveau régime d'assurance maladie dans le secteur public",
+      "title-short": "Circulaire n° 044/13 du 1er juin 1988",
+      "author": [{"literal": "Premier ministère"}],
+      "issued": {"date-parts": [[1988, 6, 1]]},
+      "note": "citation-key: circulaire1988-044-13\nNon publiée au Journal officiel ; texte reçu du CRES le 20 octobre 2026 (fichier intitulé « du premier janvier 1988 », corps daté du 1er juin 1988). Applique le décret n° 88-186 du 6 février 1988 et l'arrêté du 14 mars 1988 : financement (1 % + 1 %, 3 % + 1,5 %, 6 % + 3 % à l'étranger), renonciation, état nominatif mensuel."
+    },
+    {
+      "id": "arrete-1988-03-14-prevoyance",
+      "type": "legislation",
+      "title": "Arrêté du ministre des affaires sociales du 14 mars 1988, relatif à l'application du décret n° 88-186 du 6 février 1988 portant organisation du régime de prévoyance sociale",
+      "title-short": "Arrêté du 14 mars 1988",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "20",
+      "page": "442-443",
+      "issued": {
+        "date-parts": [
+          [
+            1988,
+            3,
+            14
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1988/1988F/Jo02088.pdf",
+      "note": "citation-key: arrete-1988-03-14-prevoyance\nJORT n° 20 des 22-25 mars 1988, pp. 442-443. Lu à l'image le 14 octobre 2026. Ch. I : option pour les prestations en nature, ascendants à charge (art. 6), convention Santé publique - CNRPS (art. 7). Ch. II : régime facultatif, libre choix du praticien et des établissements publics, para-publics ou privés (art. 15), barème des taux et plafonds (art. 16), conventions avec les établissements publics ou privés (art. 19), option transitoire jusqu'au 31 décembre 1988 (art. 20), abrogation de l'arrêté du 12 mars 1973 (art. 22). Exécutoire entre le 24 et le 27 mars 1988. Délai de l'art. 20 prorogé au 31 décembre 1989 par l'arrêté du 1er juillet 1989 (JORT n° 50 de 1989, p. 1105)."
+    },
+    {
+      "id": "arrete-1982-04-01-soins-thermaux",
+      "type": "legislation",
+      "title": "Arrêté des ministres du plan et des finances, de la santé publique et des affaires sociales du 1er avril 1982, relatif à la prise en charge des soins thermaux par les organismes de sécurité sociale",
+      "title-short": "Arrêté du 1er avril 1982 (soins thermaux)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "26",
+      "page": "885-886",
+      "issued": {
+        "date-parts": [
+          [
+            1982,
+            4,
+            1
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1982/1982F/Jo02682.pdf",
+      "note": "citation-key: arrete-1982-04-01-soins-thermaux\nJORT n° 26 du 13 avril 1982, pp. 885-886. Lu à l'image le 14 octobre 2026. Accord préalable de l'organisme ; art. 5 : 85 % des frais de surveillance, de traitement et de séjour, 15 % à l'assuré, prise en charge totale de certaines affections chroniques. Art. 5 remplacé par l'arrêté du 30 mars 1991 (JORT n° 26 de 1991, p. 894, OCR) : hébergement à 75 % / 25 %. Exécutoire le 15 avril 1982."
+    },
+    {
+      "id": "decret91-487",
+      "type": "legislation",
+      "title": "Décret n° 91-487 du 1er avril 1991, portant réorganisation de la commission médicale auprès de la caisse nationale de sécurité sociale",
+      "title-short": "Décret n° 91-487 du 1er avril 1991",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "26",
+      "page": "893-894",
+      "issued": {
+        "date-parts": [
+          [
+            1991,
+            4,
+            1
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1991/1991F/Jo02691.pdf",
+      "note": "citation-key: decret91-487\nJORT n° 26 du 19 avril 1991, pp. 893-894. Lu à l'image (OCR, 1er novembre 2026). Art. 1-9 : commission médicale de la CNSS et formations régionales ; art. 10 : abroge les art. 2, 4, 5, 6 et 7 du décret n° 74-796. Pas de clause d'effet : exécutoire le 21 avril 1991 (un jour franc après la publication du 19 avril)."
+    },
+    {
+      "id": "arrete-1991-03-30-soins-thermaux",
+      "type": "legislation",
+      "title": "Arrêté des ministres des finances, du tourisme et de l'artisanat et des affaires sociales du 30 mars 1991, amendant l'arrêté du 1er avril 1982 relatif à la prise en charge des soins thermaux par les organismes de sécurité sociale",
+      "title-short": "Arrêté du 30 mars 1991 (soins thermaux)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "26",
+      "page": "894",
+      "issued": {
+        "date-parts": [
+          [
+            1991,
+            3,
+            30
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1991/1991F/Jo02691.pdf",
+      "note": "citation-key: arrete-1991-03-30-soins-thermaux\nJORT n° 26 du 19 avril 1991, p. 894. Lu à l'image (OCR, 1er novembre 2026). Remplace l'art. 5 de l'arrêté du 1er avril 1982 : 85 % / 15 % ; hébergement 75 % / 25 % ; prise en charge totale des affections chroniques. Pas de clause d'effet : exécutoire le 21 avril 1991 (un jour franc après la publication du 19 avril)."
+    },
+    {
+      "id": "arrete-1982-04-07-tarifs-actes",
+      "type": "legislation",
+      "title": "Arrêté des ministres du plan et des finances, de l'économie nationale et de la santé publique du 7 avril 1982, fixant les tarifs et la nomenclature des actes professionnels des médecins, pharmaciens-biologistes, chirurgiens-dentistes, sages-femmes et auxiliaires médicaux",
+      "title-short": "Arrêté du 7 avril 1982 (tarifs des actes)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "26",
+      "page": "886",
+      "issued": {
+        "date-parts": [
+          [
+            1982,
+            4,
+            7
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1982/1982F/Jo02682.pdf",
+      "note": "citation-key: arrete-1982-04-07-tarifs-actes\nJORT n° 26 du 13 avril 1982, p. 886 et suivantes (fin non relevée). Art. 2 lu à l'image : consultations de 3,500 D (omnipraticien, chirurgien-dentiste) et 5 D (spécialiste), consultations hospitalières, lettres clés (PC 0,400 D ; K 0,700 D ; B 0,130 D…). Tarif officiel de référence du facultatif de la CNRPS (1988) et du décret n° 97-1645."
+    },
+    {
+      "id": "decret93-529",
+      "type": "legislation",
+      "title": "Décret n° 93-529 du 1er mars 1993, fixant les tarifs réduits de soins et d'hospitalisation institués au profit des structures sanitaires publiques relevant du ministère de la santé publique",
+      "title-short": "Décret n° 93-529 du 1er mars 1993",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "19",
+      "page": "361-362",
+      "issued": {
+        "date-parts": [
+          [
+            1993,
+            3,
+            1
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1993/1993F/Jo01993.pdf",
+      "note": "citation-key: decret93-529\nJORT n° 19 du 9 mars 1993, pp. 361-362. OCR le 14 octobre 2026. Art. 1er : tarifs réduits (consultations de 0,600 D à 2 D ; hospitalisations de 7 D à 18 D) ; art. 3 : applicables aux titulaires de livrets d'AMG de 2e catégorie et des régimes de gratuité légaux et conventionnels. Effet au 1er janvier 1993 (art. 5)."
+    },
+    {
+      "id": "decret94-1738",
+      "type": "legislation",
+      "title": "Décret n° 94-1738 du 22 août 1994, fixant les tarifs réduits et les contributions aux frais de soins et d'hospitalisation institués au profit des structures sanitaires publiques relevant du ministère de la santé publique",
+      "title-short": "Décret n° 94-1738 du 22 août 1994",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "68",
+      "page": "1385",
+      "issued": {
+        "date-parts": [
+          [
+            1994,
+            8,
+            22
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1994/1994F/Jo06894.pdf",
+      "note": "citation-key: decret94-1738\nJORT n° 68 du 30 août 1994, p. 1385. Couche texte lue le 14 octobre 2026. Art. 1er : contributions directes des affiliés des caisses et des régimes conventionnels ; art. 2-3 : consultations de 1 D à 3 D, hospitalisations de 8 D à 30 D ; art. 4 : examens et actes payés en sus dans la limite de 10 % des tarifs. Dépôt au gouvernorat de Tunis le 1er septembre 1994 (OCR de la dernière page) : exécutoire le 6 septembre 1994. Abrogé par le décret n° 98-409, art. 25."
+    },
+    {
+      "id": "loi92-24-code-assurances",
+      "type": "legislation",
+      "title": "Loi n° 92-24 du 9 mars 1992, portant promulgation du code des assurances",
+      "title-short": "Code des assurances (1992)",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "17",
+      "page": "314-325",
+      "issued": {
+        "date-parts": [
+          [
+            1992,
+            3,
+            9
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1992/1992F/Jo01792.pdf",
+      "note": "citation-key: loi92-24-code-assurances\nJORT n° 17 du 17 mars 1992, pp. 314-325. Art. 31-32 du code (pp. 318-319) lus par OCR le 14 octobre 2026 : définition du contrat d'assurance de groupe (maladie, atteintes à l'intégrité physique, maternité) ; exclusion d'un adhérent ; notice. Aucun taux."
+    },
+    {
+      "id": "arrete-1984-09-17-statuts-mutualistes",
+      "type": "legislation",
+      "title": "Arrêté des ministres des finances et des affaires sociales du 17 septembre 1984, portant amendement des statuts-type des sociétés mutualistes",
+      "title-short": "Arrêté du 17 septembre 1984",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "54",
+      "page": "2131",
+      "issued": {
+        "date-parts": [
+          [
+            1984,
+            9,
+            17
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1984/1984F/Jo05484.pdf",
+      "note": "citation-key: arrete-1984-09-17-statuts-mutualistes\nJORT n° 54 de 1984 (25 septembre selon l'index), p. 2131. OCR le 14 octobre 2026. Visa : décret du 18 février 1954 « sur les Sociétés Mutualistes », notamment ses articles 5 et 9 ; arrêté du 26 mai 1961. Art. 1er-3 : assemblée de délégués élus par sections de vote (plus de 500 adhérents ou membres hors du gouvernorat du siège)."
+    },
+    {
+      "id": "decret2000-1985",
+      "type": "legislation",
+      "title": "Décret n° 2000-1985 du 12 septembre 2000, portant organisation et fonctionnement des services de médecine du travail",
+      "title-short": "Décret n° 2000-1985 du 12 septembre 2000",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "76",
+      "page": "2250-2253",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            9,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2000/2000F/Jo0762000.pdf",
+      "note": "citation-key: decret2000-1985\nJORT n° 76 du 22 septembre 2000, pp. 2250-2253. Couche texte (police décalée) lue le 14 octobre 2026. Art. 7 : examens d'embauche, périodiques, de reprise ; art. 28 (p. 2252) : rôle essentiellement préventif, pas de médecine curative sauf urgence."
+    },
+    {
+      "id": "bm-2006-health-sector-study",
+      "type": "report",
+      "title": "Republic of Tunisia. Health Sector Study",
+      "author": [
+        {
+          "literal": "World Bank, Human Development Group, Middle East and North Africa Region"
+        }
+      ],
+      "publisher": "Banque mondiale",
+      "publisher-place": "Washington, D.C.",
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            5
+          ]
+        ]
+      },
+      "URL": "https://documents1.worldbank.org/curated/en/201241468312891649/pdf/410180ENGLISH010Sector0Study10Final.pdf",
+      "note": "citation-key: bm-2006-health-sector-study\nRapport extérieur. 86 pages. Utilisé : pp. 27-28 (régimes, cotisations, polycliniques, tableau 4.1) ; p. 29 (assurance privée « 4 and 7 percent of the wage bill », 1 500 contrats et 220 000 assurés en 1996, plus de 60 mutuelles, 130 000 bénéficiaires) ; p. 62 (historique, note 45 : conseils des ministres des 16 février 1996, 15 février 2000, 2 juin 2004) ; p. 63 (tableau 6.1, six polycliniques). Erreurs historiques p. 62 (CNRPS « established in 1951 »). PDF : tunisia-data, data/raw/caisses/sante-avant-2004/ (SHA-256 7de6e283…)."
+    },
+    {
+      "id": "bm-2006-etude-secteur-sante",
+      "type": "report",
+      "title": "République tunisienne. Étude du secteur de la santé",
+      "author": [
+        {
+          "literal": "Banque mondiale, département du développement humain, région Moyen-Orient et Afrique du Nord"
+        }
+      ],
+      "publisher": "Banque mondiale",
+      "publisher-place": "Washington, D.C.",
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            5
+          ]
+        ]
+      },
+      "genre": "Rapport n° 41018",
+      "URL": "https://documents1.worldbank.org/curated/en/592671468120536211/pdf/410180TN0P08701ector0optmzd1PUBLIC1.pdf",
+      "note": "citation-key: bm-2006-etude-secteur-sante\nRapport extérieur, version française du Health Sector Study (« World Bank 2006b » dans Arfa et Achouri 2008, p. 437). 94 pages. Utilisé : p. 39 (assurance privée « en moyenne de 4 à 7% du salaire », 1 500 contrats et 220 000 assurés en 1996, plus de 60 mutuelles et 130 000 affiliés ; pas de taux pour les mutuelles). Pagination imprimée, relue le 21 octobre 2026 sur l'exemplaire reçu du CRES (même empreinte) : p. 77 (approbation par le conseil des ministres le 2 juin 2004, par le parlement en juillet 2004) ; p. 78 (conseil ministériel du 16 février 1996 : principes de la réforme, assurance sociale) ; p. 78-79 (principes de la réforme d'après un rapport du ministère des affaires sociales, régime de base géré par la CNAM) ; p. 94 (taux de cotisation de 6,75 % prévu, équilibre sur 15 ans d'après des études actuarielles, impact macroéconomique à étudier). Le IXe Plan (1997-2001, p. 75-76) n'y est pas lié à la réforme de l'assurance maladie. Numéro de rapport et date d'après l'API documents.worldbank.org. PDF : tunisia-data, data/raw/caisses/sante-avant-2004/ (SHA-256 313e923a…)."
+    },
+    {
+      "id": "arfa-achouri-2008-tunisie",
+      "type": "chapter",
+      "title": "Tunisia: “Good Practice” in Expanding Health Care Coverage. Lessons from Reforms in a Country in Transition",
+      "author": [
+        {
+          "family": "Arfa",
+          "given": "Chokri"
+        },
+        {
+          "family": "Achouri",
+          "given": "Hédi"
+        }
+      ],
+      "container-title": "Good Practices in Health Financing: Lessons from Reforms in Low- and Middle-Income Countries",
+      "editor": [
+        {
+          "family": "Gottret",
+          "given": "Pablo"
+        },
+        {
+          "family": "Schieber",
+          "given": "George J."
+        },
+        {
+          "family": "Waters",
+          "given": "Hugh R."
+        }
+      ],
+      "publisher": "Banque mondiale",
+      "publisher-place": "Washington, D.C.",
+      "issued": {
+        "date-parts": [
+          [
+            2008
+          ]
+        ]
+      },
+      "page": "385-437",
+      "DOI": "10.1596/978-0-8213-7511-2",
+      "URL": "https://documents1.worldbank.org/curated/en/987711468315362167/pdf/446440PUB0Heal101OFFICIAL0USE0ONLY1.pdf",
+      "note": "citation-key: arfa-achouri-2008-tunisie\nÉtude publiée par la Banque mondiale. Utilisé : pp. 394-397 (régimes avant la réforme), tableau 13.10 p. 402 (financement : CNRPS facultatif 2,5 % employeur + 4 % salarié ; assurance groupe 4 à 7 % ; mutuelles 1 à 7 %, 2 % au plus pour le salarié ; « adapted from World Bank 2006b »), pp. 401 et 405-407 (paiements, tickets modérateurs dans les polycliniques). PDF : tunisia-data, data/raw/caisses/sante-avant-2004/ (SHA-256 83e5aa5f…)."
+    },
+    {
+      "id": "ismail-2015-these",
+      "type": "report",
+      "title": "Évaluation économique de la réforme de l'assurance maladie en Tunisie",
+      "author": [
+        {
+          "family": "Ismail",
+          "given": "Safa"
+        }
+      ],
+      "genre": "Thèse de doctorat en sciences économiques",
+      "publisher": "Université Paris-Dauphine",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            12,
+            18
+          ]
+        ]
+      },
+      "URL": "https://theses.hal.science/tel-01300569",
+      "note": "citation-key: ismail-2015-these\nÉtude (thèse, HAL tel-01300569 ; type « report » avec genre « thèse », le convertisseur Zotero ne prenant pas en charge « thesis »). Utilisé : pp. 32-37 (système d'avant 2007 : régimes CNSS et CNRPS, prestations communes dont soins à l'étranger, AMG, assurance groupe 4-7 %, 45 mutuelles, cotisations de 1 à 7 %). Sources déclarées de ces pages : www.Maghrebmed.tn (note 24), Ordre national des médecins (note 30) ; elles sont de seconde main. Thèse soutenue à l'Université Paris-Dauphine. PDF : tunisia-data, data/raw/caisses/sante-avant-2004/ (SHA-256 8fe95b4f…)."
+    },
+    {
+      "id": "loi97-60",
+      "type": "legislation",
+      "title": "Loi n° 97-60 du 28 juillet 1997, amendant la loi n° 72-2 du 15 février 1972, portant réforme du régime de prévoyance sociale des fonctionnaires",
+      "title-short": "Loi n° 97-60 du 28 juillet 1997",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "61",
+      "page": "1359-1360",
+      "issued": {
+        "date-parts": [
+          [
+            1997,
+            7,
+            28
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1997/1997F/Jo06197.pdf",
+      "note": "citation-key: loi97-60\nJORT n° 61 du 1er août 1997, pp. 1359-1360. Art. 1er : remplace l'alinéa c de l'art. 2 de la loi n° 72-2 (enfants mineurs à charge et non assurés ; droit ouvert au-delà de 20 ans pour les enfants infirmes ou atteints de maladie incurable, et pour la fille sans ressources). Art. 2 : effet au 1er mai 1997. Mesure jumelle de la loi n° 97-58 (CNSS). Lu à l'image le 14 octobre 2026."
+    },
+    {
+      "id": "cnam-etats-financiers-2011-2015",
+      "type": "report",
+      "title": "États financiers de la Caisse nationale d'assurance maladie, exercices 2011 à 2015",
+      "author": [{"literal": "Caisse nationale d'assurance maladie"}],
+      "URL": "http://www.cnam.nat.tn/doc/upload/fr_etat_fin_11_15.pdf",
+      "note": "citation-key: cnam-etats-financiers-2011-2015\nDocument scanné, lu à l'image le 15 octobre 2026 : état du résultat p. 3 et flux de trésorerie p. 4, en milliers de dinars, exercices 2011-2015. Produits − charges techniques = marge brute imprimée pour les cinq années. Copie archivée dans tunisia-data (data/raw/caisses/cnam/, SHA-256 2db9a7ee…)."
+    },
+    {
+      "id": "blel-chahed2014-depenses-cnam",
+      "type": "article-journal",
+      "title": "L'évolution des dépenses de la CNAM en assurance maladie",
+      "title-short": "Blel et Chahed, Lettre du CRES n° 5, 2014",
+      "author": [{"family": "Blel", "given": "Imen"}, {"family": "Chahed", "given": "Houda"}],
+      "container-title": "La Lettre du CRES",
+      "issue": "5",
+      "publisher": "Centre de recherches et d'études sociales",
+      "issued": {"date-parts": [[2014, 12]]},
+      "URL": "http://www.cres.tn/uploads/tx_wdbiblio/Lettre__5.pdf",
+      "note": "citation-key: blel-chahed2014-depenses-cnam\nNote d'étude, 4 p., sans méthode déclarée ; relaie les comptes nationaux de santé (2002, 2007), le rapport OASIS 2013, l'OMS (2013), les rapports d'activité de la CNAM et le rapport du Conseil national de l'assurance maladie de mai 2014. P. 3, graphe 4 : bénéficiaires 2008-2013 ; p. 4 : dépenses CNAM par secteur 2007 et 2012. Graphes 1, 2, 5, 6, 7 sans valeurs. Copie archivée dans tunisia-data (data/raw/caisses/cres/, SHA-256 9c3a145c…)."
+    },
+    {
+      "id": "benabdelaziz2018-financement",
+      "type": "article-journal",
+      "title": "Le financement des soins de santé en Tunisie. État actuel des dépenses de soins et perspectives de socialisation, sur le chemin de la couverture santé universelle",
+      "author": [{"family": "Ben Abdelaziz", "given": "Ahmed"}, {"family": "Haj Amor", "given": "Sina"}, {"family": "Ayadi", "given": "Ines"}, {"family": "Khelil", "given": "Mohamed"}, {"family": "Zoghlami", "given": "Chokri"}, {"family": "Ben Abdelfattah", "given": "Sami"}],
+      "container-title": "La Tunisie médicale",
+      "volume": "96",
+      "issue": "10",
+      "page": "789-807",
+      "issued": {"date-parts": [[2018]]},
+      "URL": "https://latunisiemedicale.com/pdf/Vol%2096-10-N27.pdf",
+      "note": "citation-key: benabdelaziz2018-financement\nSynthèse des comptes de la santé 2012-2014 (méthode OMS/SHA, groupe multisectoriel du ministère de la Santé). Tableaux 1-2 p. 794 (DTS, sources de financement), tableau 4 p. 795 (dépenses de la CNAM par secteur et fonction), tableau 8 p. 797 (indicateurs comparés à des seuils fixés par les auteurs). DTS investissement compris. Copie archivée dans tunisia-data (data/raw/caisses/sante-etudes/, SHA-256 23a22da3…)."
+    },
+    {
+      "id": "ismail-zaouali2022-reforme",
+      "type": "article-journal",
+      "title": "Santé et assurance maladie en Tunisie : les enjeux de la réforme de 2004",
+      "author": [{"family": "Ismaïl", "given": "Safa"}, {"family": "Zaouali", "given": "Nejia"}],
+      "container-title": "Eastern Mediterranean Health Journal",
+      "volume": "28",
+      "issue": "6",
+      "page": "444-453",
+      "issued": {"date-parts": [[2022]]},
+      "DOI": "10.26719/emhj.22.040",
+      "URL": "https://applications.emro.who.int/EMHJ/V28/06/1020-3397-2022-2806-444-453-fre.pdf",
+      "note": "citation-key: ismail-zaouali2022-reforme\nÉvaluation qualitative, sans données propres ; chiffres relayés (Banque mondiale, INS 2015, CRES). Copie archivée dans tunisia-data (data/raw/caisses/sante-etudes/, SHA-256 73abe859…)."
+    },
+    {
+      "id": "bencheikh-achour2006-indicateurs",
+      "type": "article-journal",
+      "title": "Les indicateurs de la santé en Tunisie",
+      "author": [{"family": "Ben Cheikh", "given": "S."}, {"family": "Achour", "given": "N."}],
+      "container-title": "Revue tunisienne de biologie clinique",
+      "issue": "19",
+      "page": "6-12",
+      "issued": {"date-parts": [[2006, 10]]},
+      "URL": "https://rtbc.org.tn/ojs/index.php/rtbc/article/download/228/204/482",
+      "note": "citation-key: bencheikh-achour2006-indicateurs\nDossier spécial ; auteurs : ministère de la Santé publique, direction des études et de la planification. Pp. 11-12 : couverture du risque maladie (CNSS, CNRPS, AMG 2005) et financement de la santé en 2004. Copie archivée dans tunisia-data (data/raw/caisses/sante-etudes/, SHA-256 49e4025c…)."
+    },
+    {
+      "id": "cres2015-lettre7-socles",
+      "type": "article-journal",
+      "title": "Les socles nationaux de protection sociale : émergence du concept, meilleures pratiques internationales et pertinence pour la Tunisie",
+      "author": [{"family": "Belhaj Hammada", "given": "Mohamed"}, {"family": "Ben Sassi", "given": "Haythem"}, {"family": "Derouiche", "given": "Amen Allah"}],
+      "container-title": "La Lettre du CRES",
+      "issue": "7",
+      "publisher": "Centre de recherches et d'études sociales",
+      "issued": {"date-parts": [[2015, 12, 31]]},
+      "URL": "http://www.cres.tn/uploads/tx_wdbiblio/lettre_7_du_31_d%C3%A9cembre_2015_01.pdf",
+      "note": "citation-key: cres2015-lettre7-socles\nP. 3 : couverture santé tunisienne (AMG I, AMG II, sécurité sociale), dépense publique de santé 2013, part des ménages 2013 ; chiffres relayés. Titre repris du descriptif de la page « Lettre du CRES » du site. Copie archivée dans tunisia-data (data/raw/caisses/cres/, SHA-256 1c1834b1…)."
+    },
+    {
+      "id": "cres-unicef2019-socle-garanties",
+      "type": "report",
+      "title": "Les garanties du socle national de la protection sociale : faisabilité, coût et financement. Note d'orientation",
+      "author": [{"literal": "Centre de recherches et d'études sociales"}],
+      "publisher": "CRES ; UNICEF",
+      "issued": {"date-parts": [[2019, 8]]},
+      "URL": "http://www.cres.tn/uploads/tx_wdbiblio/note-dorientation-les-garanties-du-socle-national-de-la-protection-sociale-2019.pdf",
+      "note": "citation-key: cres-unicef2019-socle-garanties\nP. 14, tableau 1 : population couverte et non couverte par l'assurance maladie et l'AMG en 2016, d'après l'étude de faisabilité du CRES (avril 2019). Copie archivée dans tunisia-data (data/raw/caisses/cres/, SHA-256 34c090c4…)."
+    },
+    {
+      "id": "ladhari1996-recueil-securite-sociale",
+      "type": "book",
+      "title": "Recueil de sécurité sociale",
+      "author": [
+        {
+          "family": "Ladhari",
+          "given": "Noë"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1996
+          ]
+        ]
+      },
+      "note": "citation-key: ladhari1996-recueil-securite-sociale\nNotice établie d'après la couverture de l'ouvrage (photographie transmise par une relecture, 16/10/2026) ; l'éditeur et le lieu d'édition n'y figurent pas. Aucun exemplaire en ligne identifié."
+    },
+    {
+      "id": "essoussi1994-securite-sociale-public",
+      "type": "book",
+      "title": "La sécurité sociale dans le secteur public tunisien",
+      "author": [
+        {
+          "family": "Essoussi",
+          "given": "Kamel"
+        }
+      ],
+      "publisher": "École nationale d'administration, Centre d'études et de recherches administratives",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            1994
+          ]
+        ]
+      },
+      "note": "citation-key: essoussi1994-securite-sociale-public\nNotice établie d'après la couverture de l'ouvrage (photographie transmise par une relecture, 16/10/2026). Aucun exemplaire en ligne identifié."
+    },
+    {"id": "arrete-1993-01-25-tarifs", "type": "legislation", "title": "Arrêté des ministres des finances et de la santé publique du 25 janvier 1993, fixant les tarifs des consultations et des hospitalisations dans les établissements sanitaires publics relevant du ministère de la santé publique", "title-short": "Arrêté du 25 janvier 1993", "container-title": "Journal officiel de la République tunisienne", "issue": "10", "page": "201-202", "issued": {"date-parts": [[1993, 1, 25]]}, "URL": "https://www.pist.tn/jort/1993/1993F/Jo01093.pdf", "note": "citation-key: arrete-1993-01-25-tarifs\nJORT n° 10 du 5 février 1993, pp. 201-202. Fascicule sans couche texte, lu à l'image le 23 octobre 2026. Art. 2 : consultations de 5 D à 12 D ; art. 4 : forfait d'une journée d'hospitalisation de 12 D à 30 D selon l'établissement et le service ; art. 8 : abroge l'arrêté du 13 décembre 1990. Date d'effet non établie (aucune mention de dépôt relevée sur la dernière page du fascicule)."},
+    {"id": "arrete-1996-12-19-tarifs", "type": "legislation", "title": "Arrêté des ministres des finances et de la santé publique du 19 décembre 1996, fixant les tarifs de prise en charge des malades payants dans les structures sanitaires publiques relevant du ministère de la santé publique", "title-short": "Arrêté du 19 décembre 1996", "container-title": "Journal officiel de la République tunisienne", "issue": "104", "page": "2553-2555", "issued": {"date-parts": [[1996, 12, 19]]}, "URL": "https://www.pist.tn/jort/1996/1996F/Jo10496.pdf", "note": "citation-key: arrete-1996-12-19-tarifs\nJORT n° 104 du 27 décembre 1996, pp. 2553-2555. Couche texte lue le 23 octobre 2026 ; dépôt du fascicule au gouvernorat de Tunis le 30 décembre 1996 (lu à l'image de la dernière page) : exécutoire le 4 janvier 1997. Art. 2 : consultations ; art. 4 : forfait d'hospitalisation ; art. 10 : lettres clés ; art. 11 : forfaits d'actes ; art. 14 : réductions conventionnelles jusqu'à 15 % ; art. 16 : tarifs non opposables comme base de remboursement. Abroge l'arrêté du 25 janvier 1993 (art. 17, formule générale)."},
+    {"id": "arrete-1998-04-17-tarifs", "type": "legislation", "title": "Arrêté des ministres des finances et de la santé publique du 17 avril 1998, modifiant l'arrêté du 19 décembre 1996, fixant les tarifs de prise en charge des malades payants dans les structures sanitaires publiques relevant du ministère de la santé publique", "title-short": "Arrêté du 17 avril 1998", "container-title": "Journal officiel de la République tunisienne", "issue": "33", "page": "874", "issued": {"date-parts": [[1998, 4, 17]]}, "URL": "https://www.pist.tn/jort/1998/1998F/Jo03398.pdf", "note": "citation-key: arrete-1998-04-17-tarifs\nJORT n° 33 du 24 avril 1998, pp. 874. Couche texte lue le 23 octobre 2026. Article unique : art. 11 nouveau de l'arrêté de 1996, qui ajoute les forfaits de la procréation médicalement assistée. Dépôt du fascicule non relevé : date d'effet non établie."},
+    {"id": "arrete-2003-01-29-tarifs", "type": "legislation", "title": "Arrêté des ministres des finances et de la santé publique du 29 janvier 2003, modifiant l'arrêté du 19 décembre 1996, fixant les tarifs de prise en charge des malades payants dans les structures sanitaires publiques relevant du ministère de la santé publique", "title-short": "Arrêté du 29 janvier 2003", "container-title": "Journal officiel de la République tunisienne", "issue": "10", "page": "330-331", "issued": {"date-parts": [[2003, 1, 29]]}, "URL": "https://www.pist.tn/jort/2003/2003F/Jo0102003.pdf", "note": "citation-key: arrete-2003-01-29-tarifs\nJORT n° 10 du 4 février 2003, pp. 330-331. Couche texte décalée de 29 points de code, lue le 23 octobre 2026. Article unique : alinéa 7 ajouté à l'art. 11 de l'arrêté de 1996 (correction des troubles réfractifs au laser). Dépôt du fascicule non relevé : date d'effet non établie."},
+    {"id": "arrete-2008-07-07-tarifs", "type": "legislation", "title": "Arrêté du ministre des finances et du ministre de la santé publique du 7 juillet 2008, portant modification de l'arrêté du 19 décembre 1996, fixant les tarifs de prise en charge des malades payants dans les structures sanitaires publiques relevant du ministère de la santé publique", "title-short": "Arrêté du 7 juillet 2008", "container-title": "Journal officiel de la République tunisienne", "issue": "56", "page": "2077-2078", "issued": {"date-parts": [[2008, 7, 7]]}, "URL": "https://www.pist.tn/jort/2008/2008F/Jo0562008.pdf", "note": "citation-key: arrete-2008-07-07-tarifs\nJORT n° 56 du 11 juillet 2008, pp. 2077-2078. Couche texte lue le 23 octobre 2026. Art. 1er : alinéa 2 de l'art. 1er, art. 10 et art. 12 de l'arrêté de 1996 remplacés (nomenclature du 1er juin 2006, nouvelles lettres clés) ; art. 2 : alinéa 3 de l'art. 11 abrogé. Dépôt du fascicule non relevé : date d'effet non établie."},
+    {"id": "avenant1-2007-medecins-liberaux", "type": "legislation", "title": "Arrêté du ministre des affaires sociales, de la solidarité et des Tunisiens à l'étranger du 15 août 2007, portant approbation de l'avenant n° 1 à la convention sectorielle des médecins de libre pratique", "title-short": "Arrêté du 15 août 2007 (avenant n° 1, médecins de libre pratique)", "container-title": "Journal officiel de la République tunisienne", "issue": "68", "page": "3027-3034", "issued": {"date-parts": [[2007, 8, 15]]}, "URL": "https://www.pist.tn/jort/2007/2007F/Jo0682007.pdf", "note": "citation-key: avenant1-2007-medecins-liberaux\nJORT n° 68 du 24 août 2007, pp. 3027-3034. Avenant conclu le 6 juin 2007, effet 1er juillet 2007 (forfaits de spécialité, accouchement, imagerie). Arrêté à couche texte ; annexes de forfaits lues à l'image le 10 novembre 2026. recid jort_cache.db 54899. Dossier : docs/notes/sante-ville-avenants-convention-2026-11-10.md."},
+    {"id": "avenants2-3-4-2008-medecins-liberaux", "type": "legislation", "title": "Arrêté du ministre des affaires sociales, de la solidarité et des Tunisiens à l'étranger du 7 août 2008, portant approbation des avenants n° 2, n° 3 et n° 4 à la convention sectorielle des médecins de libre pratique", "title-short": "Arrêté du 7 août 2008 (avenants n° 2, 3 et 4, médecins de libre pratique)", "container-title": "Journal officiel de la République tunisienne", "issue": "66", "page": "2541-2543", "issued": {"date-parts": [[2008, 8, 7]]}, "URL": "https://www.pist.tn/jort/2008/2008F/Jo0662008.pdf", "note": "citation-key: avenants2-3-4-2008-medecins-liberaux\nJORT n° 66 du 15 août 2008, pp. 2541-2543. Un seul arrêté approuve les avenants n° 2 (conclu 29 oct. 2007, commission paritaire régionale de Gafsa), n° 3 (conclu 2 janv. 2008, nomenclature d'imagerie) et n° 4 (conclu 14 févr. 2008, radiothérapie, consultation CNPSY). Couche texte lue le 10 novembre 2026. recid jort_cache.db 54234."},
+    {"id": "avenant5-2008-medecins-liberaux", "type": "legislation", "title": "Arrêté du ministre des affaires sociales, de la solidarité et des Tunisiens à l'étranger du 7 août 2008, portant approbation de l'avenant n° 5 à la convention sectorielle des médecins de libre pratique", "title-short": "Arrêté du 7 août 2008 (avenant n° 5, médecins de libre pratique)", "container-title": "Journal officiel de la République tunisienne", "issue": "66", "page": "2544", "issued": {"date-parts": [[2008, 8, 7]]}, "URL": "https://www.pist.tn/jort/2008/2008F/Jo0662008.pdf", "note": "citation-key: avenant5-2008-medecins-liberaux\nJORT n° 66 du 15 août 2008, p. 2544. Arrêté distinct de celui des avenants n° 2-3-4 (même fascicule). Avenant conclu 30 juin 2008, effet 1er juillet 2008 : consultation C 18 D, Cs 30 D, Cnpsy 35 D, césarienne 500 D. Couche texte lue le 10 novembre 2026. recid jort_cache.db 54235."},
+    {"id": "avenant6-2008-medecins-liberaux", "type": "legislation", "title": "Arrêté du ministre des affaires sociales, de la solidarité et des Tunisiens à l'étranger du 8 octobre 2008, portant approbation de l'avenant n° 6 à la convention sectorielle des médecins de libre pratique", "title-short": "Arrêté du 8 octobre 2008 (avenant n° 6, médecins de libre pratique)", "container-title": "Journal officiel de la République tunisienne", "issue": "83", "page": "3185-3186", "issued": {"date-parts": [[2008, 10, 8]]}, "URL": "https://www.pist.tn/jort/2008/2008F/Jo0832008.pdf", "note": "citation-key: avenant6-2008-medecins-liberaux\nJORT n° 83 du 14 octobre 2008, pp. 3185-3186. Avenant conclu 30 juil. 2008 : création de trois commissions paritaires régionales (Bizerte, Médenine, Nabeul), refixe la compétence territoriale (administratif). Couche texte lue le 10 novembre 2026. recid jort_cache.db 54150."},
+    {"id": "avenant7-2012-medecins-liberaux", "type": "legislation", "title": "Arrêté du ministre des affaires sociales du 13 juin 2012, portant approbation de l'avenant n° 7 à la convention sectorielle des médecins de libre pratique", "title-short": "Arrêté du 13 juin 2012 (avenant n° 7, médecins de libre pratique)", "container-title": "Journal officiel de la République tunisienne", "issue": "49", "page": "1502", "issued": {"date-parts": [[2012, 6, 13]]}, "URL": "https://www.pist.tn/jort/2012/2012F/Jo0492012.pdf", "note": "citation-key: avenant7-2012-medecins-liberaux\nJORT n° 49 du 22 juin 2012, p. 1502. Avenant conclu le 4 avril 2012. Seul l'arrêté d'approbation est publié ; le contenu de l'avenant (« annexé ») n'est pas reproduit au fascicule (vérifié à l'image le 10 novembre 2026). Objet et honoraires inconnus depuis le JORT. recid jort_cache.db 52059."},
+    {"id": "avenant9-2020-medecins-liberaux", "type": "legislation", "title": "Arrêté du ministre des affaires sociales du 22 mai 2020, portant approbation de l'avenant n° 9 à la convention sectorielle des médecins de libre pratique", "title-short": "Arrêté du 22 mai 2020 (avenant n° 9, médecins de libre pratique)", "container-title": "Journal officiel de la République tunisienne", "issue": "48", "page": "1139-1141", "issued": {"date-parts": [[2020, 5, 22]]}, "URL": "https://www.pist.tn/jort/2020/2020F/Jo0482020.pdf", "note": "citation-key: avenant9-2020-medecins-liberaux\nJORT n° 48 du 22 mai 2020, pp. 1139-1141 (titre et pagination d'après jort_cache.db, recid 144205 ; texte non lu). Intitulé exact du ministre signataire à confirmer à la lecture du fascicule. Hors période 2007-2012 du dossier des avenants."},
+    {"id": "decret97-1832", "type": "legislation", "title": "Décret n° 97-1832 du 16 septembre 1997, fixant le traitement de base des personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif", "title-short": "Décret n° 97-1832 du 16 septembre 1997", "container-title": "Journal officiel de la République tunisienne", "issue": "76", "page": "1771-1780", "issued": {"date-parts": [[1997, 9, 16]]}, "URL": "https://www.pist.tn/jort/1997/1997F/Jo07697.pdf", "note": "citation-key: decret97-1832\nJORT n° 76 du 23 septembre 1997, pp. 1771-1780. Grille des salaires de la fonction publique (25 niveaux), effet 1er janvier 1998. Lu à l'image le 10 novembre 2026 (niveaux 1 et 25 transcrits ; grille complète à transcrire). recid jort_cache.db 89811."},
+    {"id": "decret2008-3449", "type": "legislation", "title": "Décret n° 2008-3449 du 10 novembre 2008, portant statut particulier du corps médical hospitalo-sanitaire", "title-short": "Décret n° 2008-3449 du 10 novembre 2008", "container-title": "Journal officiel de la République tunisienne", "issue": "92", "page": "3505-3510", "issued": {"date-parts": [[2008, 11, 10]]}, "URL": "https://www.pist.tn/jort/2008/2008F/Jo0922008.pdf", "note": "citation-key: decret2008-3449\nJORT n° 92 du 14 novembre 2008, pp. 3505-3510. Art. 17-18 : rémunération du corps médical hospitalo-sanitaire. Lu le 10 novembre 2026. recid jort_cache.db 82400."},
+    {"id": "decret2008-3450", "type": "legislation", "title": "Décret n° 2008-3450 du 10 novembre 2008, fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération", "title-short": "Décret n° 2008-3450 du 10 novembre 2008", "container-title": "Journal officiel de la République tunisienne", "issue": "92", "page": "3510-3513", "issued": {"date-parts": [[2008, 11, 10]]}, "URL": "https://www.pist.tn/jort/2008/2008F/Jo0922008.pdf", "note": "citation-key: decret2008-3450\nJORT n° 92 du 14 novembre 2008, pp. 3510-3513 (pagination d'après jort_cache.db, recid 82401). Repéré, non lu au fond."},
+    {"id": "decret93-1725", "type": "legislation", "title": "Décret n° 93-1725 du 16 août 1993, portant création, rémunération et conditions d'attribution des emplois fonctionnels du personnel para-médical exerçant dans les structures sanitaires publiques", "title-short": "Décret n° 93-1725 du 16 août 1993", "container-title": "Journal officiel de la République tunisienne", "issue": "65", "page": "1400-1401", "issued": {"date-parts": [[1993, 8, 16]]}, "URL": "https://www.pist.tn/jort/1993/1993F/Jo06593.pdf", "note": "citation-key: decret93-1725\nJORT n° 65 de 1993, pp. 1400-1401 (titre et pagination d'après jort_cache.db, recid 91832). Contenu de 1993 non lu. Modifié par le décret n° 2015-61."},
+    {"id": "decret2015-56", "type": "legislation", "title": "Décret gouvernemental n° 2015-56 du 27 avril 2015, modifiant et complétant le décret n° 2000-1688 du 17 juillet 2000, fixant le statut particulier du corps des techniciens supérieurs de la santé publique", "title-short": "Décret gouvernemental n° 2015-56 du 27 avril 2015", "container-title": "Journal officiel de la République tunisienne", "issue": "34", "page": "854-857", "issued": {"date-parts": [[2015, 4, 27]]}, "URL": "https://www.pist.tn/jort/2015/2015F/Jo0342015.pdf", "note": "citation-key: decret2015-56\nJORT n° 34 du 28 avril 2015, pp. 854-857 (titre et pagination d'après jort_cache.db, recid 78586). Non lu au fond."},
+    {"id": "decret2015-57", "type": "legislation", "title": "Décret gouvernemental n° 2015-57 du 27 avril 2015, modifiant et complétant le décret n° 2000-1689 du 17 juillet 2000, fixant le statut particulier du corps des techniciens de la santé publique", "title-short": "Décret gouvernemental n° 2015-57 du 27 avril 2015", "container-title": "Journal officiel de la République tunisienne", "issue": "34", "page": "857-858", "issued": {"date-parts": [[2015, 4, 27]]}, "URL": "https://www.pist.tn/jort/2015/2015F/Jo0342015.pdf", "note": "citation-key: decret2015-57\nJORT n° 34 du 28 avril 2015, pp. 857-858 (titre et pagination d'après jort_cache.db, recid 78587). Non lu au fond."},
+    {"id": "decret2007-267", "type": "legislation", "title": "Décret n° 2007-267 du 12 février 2007, portant transfert d'une partie des indemnités spécifiques allouées aux agents publics au traitement de base fixé par leur grille des salaires", "title-short": "Décret n° 2007-267 du 12 février 2007", "container-title": "Journal officiel de la République tunisienne", "issue": "14", "page": "497-499", "issued": {"date-parts": [[2007, 2, 12]]}, "URL": "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf", "note": "citation-key: decret2007-267\nJORT n° 14 de 2007, pp. 497-499 (titre et pagination d'après jort_cache.db, recid 83723). Texte non lu."},
+    {"id": "decret2007-268", "type": "legislation", "title": "Décret n° 2007-268 du 12 février 2007, modifiant et complétant le décret n° 97-1832 du 16 septembre 1997, fixant le traitement de base des personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif", "title-short": "Décret n° 2007-268 du 12 février 2007", "container-title": "Journal officiel de la République tunisienne", "issue": "14", "page": "500-503", "issued": {"date-parts": [[2007, 2, 12]]}, "URL": "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf", "note": "citation-key: decret2007-268\nJORT n° 14 de 2007, pp. 500-503 (titre et pagination d'après jort_cache.db, recid 83724). Texte non lu ; intitulé complété d'après le visa du décret n° 97-1832."},
+    {"id": "decret2000-2352", "type": "legislation", "title": "Décret n° 2000-2352 du 17 octobre 2000, étendant les dispositions du décret n° 2000-1690 du 17 juillet 2000, fixant le statut particulier du corps des infirmiers de la santé publique, au personnel civil para-médical du ministère de la défense nationale", "title-short": "Décret n° 2000-2352 du 17 octobre 2000", "container-title": "Journal officiel de la République tunisienne", "issue": "86", "page": "2581", "issued": {"date-parts": [[2000, 10, 17]]}, "URL": "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf", "note": "citation-key: decret2000-2352\nJORT n° 86 de 2000, p. 2581 (titre et pagination d'après jort_cache.db, recid 87847). Non lu au fond. Complété par le décret n° 2024-498."},
+    {"id": "cour-comptes-aziza-othmana-2018", "type": "report", "title": "Rapport de contrôle de l'hôpital Aziza Othmana", "title-short": "Cour des comptes, hôpital Aziza Othmana", "author": [{"literal": "Cour des comptes"}], "publisher-place": "Tunis", "issued": {"date-parts": [[2018]]}, "URL": "https://www.courdescomptes.nat.tn/wp-content/uploads/pdf_rapport/Rapport_76_2019-03-04-01-14-19.pdf", "note": "citation-key: cour-comptes-aziza-othmana-2018\nRapport particulier de la rubrique 76. Référence versée depuis docs/notes/sante-hopital-remunerations-budgets-2026-11-10.md ; document non encore téléchargé ni lu, URL et année à vérifier à la lecture. Budget/ressources de l'EPS par financeur."},
+    {"id": "cour-comptes-chu-sahloul-2014", "type": "report", "title": "Rapport de contrôle du CHU Sahloul de Sousse", "title-short": "Cour des comptes, CHU Sahloul", "author": [{"literal": "Cour des comptes"}], "publisher-place": "Tunis", "issued": {"date-parts": [[2014]]}, "URL": "https://www.courdescomptes.nat.tn/wp-content/uploads/pdf_rapport/Rapport_76_2018-08-16-09-38-41.pdf", "note": "citation-key: cour-comptes-chu-sahloul-2014\nRapport particulier de la rubrique 76. Référence versée depuis docs/notes/sante-hopital-remunerations-budgets-2026-11-10.md ; document non encore téléchargé ni lu, URL et année à vérifier à la lecture."}
+  ]
+}

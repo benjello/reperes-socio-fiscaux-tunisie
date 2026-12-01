@@ -1,0 +1,325 @@
+# Engendré depuis le précis — relire.
+site:
+  titre: Repères socio-fiscaux — Tunisie
+  sous_titre: Recueil historique, juridique et économique
+  auteur: Mahdi Ben Jelloul
+  langue: fr
+  langues:
+  - fr
+  - ar
+  langue_defaut: fr
+  csl: precis.csl
+  filtres:
+  - filtres/insecables.lua
+  theme:
+  - cosmo
+  - legendes.scss
+  crossref:
+    fig: Figure
+    tbl: Tableau
+  include_after_body:
+  - _glossaire.infobulles.html
+  - legendes.html
+  pied_de_page: '[Accueil](../index.html) · [À propos](../a-propos.html) · [Le PIB](../annexe-pib.html)
+    · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
+  bibliography:
+  - references.json
+  - ../references.json
+  - ../references.bib
+  objet: 'Ce recueil analyse les politiques publiques de la Tunisie, principalement depuis l''indépendance,
+    en 1956, sous quatre angles : leur histoire ; les textes qui les mettent en œuvre, chacun rattaché
+    à sa source au *Journal officiel* ; les chiffres et les faits qui les caractérisent, quand des séries
+    existent ; et ce qu''en disent les enseignements de l''économie publique. Il s''adresse aux juristes,
+    aux économistes et aux responsables de politiques publiques.'
+  pages_generales:
+  - index
+  - a-propos
+  - annexe-pib
+  - annexe-comptes-nation
+  - comment-constitue
+  number_depth: 4
+  toc_depth: 4
+  freeze: true
+parties:
+- titre: I. Les revenus primaires
+  resume: 'Ce que gagnent ceux qui travaillent : le salaire minimum et la négociation salariale dans le
+    secteur privé, la rémunération des agents de l''État.'
+  volumes:
+  - slug: marche_travail
+    titre: Le marché du travail
+    resume: 'Le salaire minimum, les conventions collectives et les négociations salariales du secteur
+      privé : leurs institutions, leurs textes et leur évolution sur la longue période.'
+    chapitres:
+    - index.qmd
+    - _notions.qmd
+    - _employeurs.qmd
+    - _institutions.qmd
+    - _salaire_minimum.qmd
+    - _conventions.qmd
+    - _negociations.qmd
+    - _temps_travail.qmd
+    - _rupture_contrat.qmd
+    - _politiques_emploi.qmd
+    annexes:
+    - _annexe_conventions.qmd
+    - _annexe_repertoire.qmd
+    - _glossaire.qmd
+  - slug: remunerations_publiques
+    titre: Les rémunérations dans le secteur public
+    resume: Le périmètre du secteur public, puis, régime par régime, la construction de la rémunération
+      des agents et les prélèvements qui la frappent.
+    chapitres:
+    - index.qmd
+    - _regime_indiciaire.qmd
+    - _regime_statutaire_autonome.qmd
+    - _fonctions_politiques.qmd
+    - _regime_conventionnel.qmd
+    - _regime_marche_controle.qmd
+    annexes:
+    - _glossaire.qmd
+    - _references.qmd
+  - slug: informel
+    titre: 'L''informel : définitions et mesures'
+    resume: Le secteur informel, l'emploi informel et l'économie informelle selon la statistique internationale,
+      les manières de les mesurer et les estimations publiées pour la Tunisie. Ce volume, une ébauche,
+      n'existe pour l'instant qu'en français.
+    chapitres:
+    - index.qmd
+    - _definitions.qmd
+    - _mesures.qmd
+    - _estimations.qmd
+    - _couverture.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: II. Les prélèvements
+  resume: 'Ce que l''État et les collectivités prélèvent, et ce qui finance la protection sociale : les
+    impôts, les budgets locaux, les cotisations.'
+  volumes:
+  - slug: fiscalite
+    titre: Fiscalité
+    resume: 'L''impôt sur le revenu des personnes physiques, l''impôt sur les sociétés, l''impôt sur la
+      fortune, la taxe sur la valeur ajoutée et les droits de consommation : ce qui les précédait, leur
+      institution et leurs réformes ; puis les régimes d''incitation et les dépenses fiscales, ce qu''ils
+      coûtent et qui en bénéficie.'
+    chapitres:
+    - index.qmd
+    - _impot_revenu.qmd
+    - _impot_societes.qmd
+    - _impot_fortune.qmd
+    - _contributions_conjoncturelles.qmd
+    - _patrimoine_immobilier.qmd
+    - _timbre_enregistrement.qmd
+    - _tva.qmd
+    - _droits_consommation.qmd
+    - _droits_douane.qmd
+    - _taxes_fonds_speciaux.qmd
+    - _regimes_incitation.qmd
+    - _depenses_fiscales.qmd
+    annexes:
+    - _tva_tableaux.qmd
+    - _glossaire.qmd
+  - slug: finances_locales
+    titre: Les finances locales
+    resume: 'Les collectivités locales et ce qui les finance : les notions d''abord, puis les institutions,
+      les impôts locaux et les transferts de l''État, et leur évolution sur la longue période.'
+    chapitres:
+    - index.qmd
+    - _notions.qmd
+    - _histoire.qmd
+    - _competences.qmd
+    - _budgets.qmd
+    - _impots_immeubles.qmd
+    - _impots_activite.qmd
+    - _taxes_redevances.qmd
+    - _transferts.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: cotisations_sociales
+    titre: Cotisations sociales
+    resume: 'Qui cotise, sur quelle assiette et à quel taux : le cadre commun, chaque branche des origines
+      à l''état actuel, et ce qui distingue les régimes.'
+    chapitres:
+    - index.qmd
+    - _assiette.qmd
+    - _taux_global.qmd
+    - _prelevements_salaires.qmd
+    - _pensions.qmd
+    - _maladie.qmd
+    - _accidents_travail.qmd
+    - _autres_branches.qmd
+    - _regimes.qmd
+    - _bilan.qmd
+    annexes:
+    - _notations.qmd
+    - _textes_modificatifs.qmd
+    - _glossaire.qmd
+- titre: 'III. Les transferts sociaux : prestations en espèces et prestations en nature'
+  resume: 'Ce que l''État et les caisses servent aux ménages, en argent ou en nature : les pensions, les
+    prestations sociales et le droit aux soins.'
+  volumes:
+  - slug: retraites
+    titre: Retraites
+    resume: 'La pension, dans le secteur public et dans le secteur privé : qui y a droit, comment elle
+      se calcule, ce qu''elle devient au décès de son titulaire et comment elle évolue.'
+    chapitres:
+    - index.qmd
+    - _secteur_public.qmd
+    - _secteur_prive.qmd
+    - _regard_banque_mondiale.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: prestations_sociales
+    titre: Prestations sociales
+    resume: 'Les prestations autres que les pensions, en espèces et en nature : celles que servent les
+      caisses de sécurité sociale, le droit aux soins et sa construction de 1951 à 2004 (assurance maladie,
+      assistance médicale), et celles de l''assistance sociale, attribuées sous condition de ressources.'
+    chapitres:
+    - index.qmd
+    - _matrice.qmd
+    - _prestations_familiales.qmd
+    - _autres_risques.qmd
+    - _soins.qmd
+    - _non_contributives.qmd
+    - _logement_social.qmd
+    annexes:
+    - _annexe_circulaire_42.qmd
+    - _glossaire.qmd
+- titre: IV. Les politiques sectorielles
+  resume: 'Les politiques d''un secteur : la santé, la compensation des prix, l''éducation et la formation,
+    le soutien à l''agriculture.'
+  volumes:
+  - slug: sante
+    titre: La santé
+    resume: L'évolution de la politique sanitaire et de la couverture ; l'étendue de la couverture et
+      la dépense de soins ; l'hôpital public, la médecine de ville et la rémunération des soignants. Le
+      droit aux soins et son histoire (assurance maladie, assistance médicale) sont dans les prestations
+      sociales.
+    chapitres:
+    - index.qmd
+    - _histoire.qmd
+    - _couverture.qmd
+    - _hopital.qmd
+    - _medecine_ville.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: compensation
+    titre: La compensation
+    resume: 'La Caisse générale de compensation et les subventions aux prix — produits de base, carburants,
+      transport : les mécanismes d''avant 1970, la Caisse et son compte, les réformes, la dépense budgétaire
+      sur la longue période, les carburants et leurs prix à la pompe, les tarifs de l''électricité et
+      du gaz, les rapports extérieurs et la répartition entre les ménages.'
+    chapitres:
+    - index.qmd
+    - _institution.qmd
+    - _reformes.qmd
+    - _depense.qmd
+    - _produits_base.qmd
+    - _carburants.qmd
+    - _electricite_gaz.qmd
+    - _transport.qmd
+    - _exterieurs.qmd
+    - _incidence.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: education
+    titre: L'éducation et la formation
+    resume: 'L''enseignement public comme dépense de l''État et comme droit : l''histoire des lois du
+      système éducatif, les aides aux élèves et aux étudiants (bourses, prêts, restauration, hébergement)
+      et la dépense publique d''éducation. Ce volume, un premier jet, n''existe pour l''instant qu''en
+      français.'
+    chapitres:
+    - index.qmd
+    - _histoire.qmd
+    - _scolaire.qmd
+    - _formation_professionnelle.qmd
+    - _superieur.qmd
+    - _aides.qmd
+    - _depense.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: transport
+    titre: Le transport
+    resume: 'Ce que l''État paie pour que les personnes et les marchandises circulent : l''infrastructure
+      qu''il finance (routes, autoroutes concédées, rail, ports, aéroports), les contrats-programmes et
+      subventions qu''il passe avec les opérateurs publics, et la dépense des missions « Transport » et
+      « Équipement » sur la longue période. Ce volume, un premier jet, n''existe pour l''instant qu''en
+      français.'
+    chapitres:
+    - index.qmd
+    - _institution.qmd
+    - _depense.qmd
+    - _infrastructure.qmd
+    - _ferroviaire.qmd
+    - _urbain.qmd
+    - _aerien_maritime.qmd
+    - _rapports.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: environnement
+    titre: L'environnement
+    resume: 'Ce que l''État dépense, prélève et tarifie pour l''assainissement des eaux usées, la gestion
+      des déchets et la dépollution industrielle : les institutions sous tutelle de l''environnement,
+      la dépense publique sur la longue période, et ce qu''en disent les rapports. Ce volume, une ébauche,
+      n''existe pour l''instant qu''en français.'
+    chapitres:
+    - index.qmd
+    - _institutions.qmd
+    - _depense.qmd
+    - _assainissement.qmd
+    - _dechets.qmd
+    - _depollution.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: agriculture
+    titre: L'agriculture
+    resume: 'Ce que l''État verse, prête, garantit ou abandonne au producteur agricole : le crédit bonifié
+      et les abandons de créances, les encouragements à l''investissement, l''eau d''irrigation, les calamités
+      et l''assurance, les intrants, et la dépense du ministère de l''Agriculture sur la longue période.
+      Les prix des produits de base sont à la compensation, les régimes agricoles aux retraites et aux
+      cotisations, les offices aux entreprises publiques. Volume en cours de constitution, rattaché pour
+      l''instant à cette partie IV.'
+    chapitres:
+    - index.qmd
+    - _institution.qmd
+    - _depense.qmd
+    - _credit.qmd
+    - _investissement.qmd
+    - _eau.qmd
+    - _calamites.qmd
+    - _etudes.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: V. Les institutions
+  resume: 'Les entités publiques elles-mêmes : les caisses de sécurité sociale et les entreprises publiques,
+    leur statut, leurs comptes et leur relation financière avec l''État.'
+  volumes:
+  - slug: caisses
+    titre: Les caisses de sécurité sociale
+    resume: 'La CNSS, la CNRPS et la CNAM : les caisses dont elles procèdent depuis le Protectorat, leur
+      statut commun, leurs comptes par régime et leurs relations avec l''État.'
+    chapitres:
+    - index.qmd
+    - _histoire.qmd
+    - _statut_cadre.qmd
+    - _comptes_regimes.qmd
+    - _etat_caisses.qmd
+    - _comptes_longue_periode.qmd
+    annexes:
+    - _chronologie.qmd
+    - _glossaire.qmd
+  - slug: entreprises_publiques
+    titre: Les entreprises publiques
+    resume: 'La relation financière entre l''État et les entreprises publiques : ce que le budget leur
+      verse, ce que l''État garantit de leur dette, ce que l''État et elles se doivent, ce qu''elles lui
+      versent, et ce que l''État a tiré de leur cession. Ce volume, un premier jet, n''existe pour l''instant
+      qu''en français. <!-- TODO (rédacteur) : rétablir la partie VI quand ses volumes existent.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _annexe_liste.qmd
+    - _annexe_registre.qmd
+    - _annexe_couverture.qmd
+    - _glossaire.qmd
+- titre: VI. La synthèse
+  resume: ''
+  volumes: []

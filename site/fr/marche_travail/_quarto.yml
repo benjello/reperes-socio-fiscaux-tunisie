@@ -1,0 +1,54 @@
+# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: fr
+filters:
+- filtres/insecables.lua
+book:
+  title: Le marché du travail
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[Accueil](../index.html) · [À propos](../a-propos.html) · [Le PIB](../annexe-pib.html)
+      · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
+  chapters:
+  - index.qmd
+  - _notions.qmd
+  - _employeurs.qmd
+  - _institutions.qmd
+  - _salaire_minimum.qmd
+  - _conventions.qmd
+  - _negociations.qmd
+  - _temps_travail.qmd
+  - _rupture_contrat.qmd
+  - _politiques_emploi.qmd
+  appendices:
+  - _annexe_conventions.qmd
+  - _annexe_repertoire.qmd
+  - _glossaire.qmd
+bibliography:
+- references.json
+- ../references.json
+- ../references.bib
+csl: precis.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - legendes.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - legendes.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: Figure
+  tbl-title: Tableau
+  fig-prefix: figure
+  tbl-prefix: tableau
+  title-delim:  —
+execute:
+  freeze: auto

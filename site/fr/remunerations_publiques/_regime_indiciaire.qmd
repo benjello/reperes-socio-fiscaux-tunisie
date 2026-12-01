@@ -1,0 +1,1245 @@
+# Le régime indiciaire {#sec-regime-indiciaire .domicile-unique}
+
+Le [régime indiciaire](#g-regime-indiciaire) est le régime de rémunération des agents de l'État, des collectivités locales et des [établissements publics à caractère administratif](#g-epa). Un [grade](#g-grade) et un [échelon](#g-echelon) y donnent un **traitement de base mensuel fixé en dinars**, complété d'indemnités et de primes, et relevé par des [augmentations générales](#g-augmentation-generale-des-salaires) elles aussi fixées en dinars.
+
+## Vue d'ensemble {#sec-ri-vue-ensemble}
+
+**Qui en relève.** Trois **sous-secteurs juridiques**, tous régis par le [statut général de 1983](#r-ri-statut-1983) : la fonction publique de l'État, les collectivités locales et les établissements publics à caractère administratif (@sec-ri-champ).
+
+**Un nom hérité.** Le régime est l'héritier direct du modèle français de carrière. Son nom vient du mécanisme en vigueur jusqu'au 31 décembre 1997 : un chiffre indiciaire attaché à l'emploi, converti en dinars par un décret distinct (@sec-ancien-systeme-indiciaire). Depuis le 1^er^ janvier 1998, aucune [« valeur du point »](#g-point-indice) n'opère : les grilles annexées aux décrets fixent directement les montants. Le point d'indice ne subsiste que dans le vocabulaire et dans certains décrets de classement des corps.
+
+**Trois textes en fixent la structure** : le statut général de 1983 et deux réformes de la grille, en 1998 et en 2007.
+
+| Réforme | Date d'effet | Avant → après | Section |
+|---|---|---|---|
+| [Statut général de 1983](#r-ri-s-1983) | — | statut général de 1968 → statut général en vigueur, qui définit le champ du régime | @sec-ri-statuts-generaux |
+| [Grille en dinars de 1998](#r-ri-g-1998) | [1^er^ janvier 1998]{.insecable} | chiffre indiciaire converti en dinars, complété de deux indemnités → traitement de base lu sur une grille en dinars | @sec-ri-reforme-1998 |
+| [Intégration de 2007](#r-ri-g-2007) | [1^er^ avril 2007]{.insecable} | indemnités spécifiques de corps hors du traitement de base → une partie intégrée au traitement de base | @sec-ri-reforme-2007 |
+
+: Les trois textes qui fixent la structure du régime indiciaire, 1983-2007 {#tbl-ri-reformes}
+
+Un tiret dans la colonne « Date d'effet » signale une date qui n'est pas établie ici ; 1983 est l'année de la loi.
+
+<!-- TODO (documentaliste) : relever la date d'effet de la loi n° 83-112 (et celle de la loi n° 97-83), absentes du chapitre. -->
+
+**Ce qui fait évoluer le niveau.** Les deux réformes modifient la structure de la rémunération davantage que son niveau. Celui-ci évolue par les augmentations générales des salaires : négociées par cycles entre l'UGTT et le gouvernement, fixées par décret en dinars, elles sont servies par corps, sur l'indemnité propre à chacun, puis par catégorie (@sec-cycles-revalorisation).
+
+**Son poids.** Le régime porte l'essentiel des effectifs et de la masse salariale du budget de l'État (@fig-effectifs-fp ; @fig-masse-salariale-ratios).
+
+**Comment le chapitre se lit.** D'abord l'état du droit : champ (@sec-ri-champ), construction de la rémunération (@sec-ri-construction), avec les indemnités propres aux diplomates, aux enseignants-chercheurs et aux emplois fonctionnels (@sec-ri-diplomates ; @sec-ri-enseignants-chercheurs ; @sec-ri-emplois-fonctionnels), prélèvements (@sec-ri-prelevements). Puis l'histoire, dans l'ordre des dates (@sec-reperes-historiques-indiciaire), dont le recrutement et les départs des agents depuis 1983 (@sec-ri-recruter-partir). Enfin les salaires et les effectifs, de 2010 à 2025 (@sec-ri-reperes-budgetaires).
+
+## Champ d'application {#sec-ri-champ}
+
+Relèvent du régime indiciaire les agents que désigne l'[article premier du statut général de 1983](#r-ri-champ-art1) : ceux de l'État, des collectivités publiques locales et des établissements publics à caractère administratif, à l'exclusion des établissements industriels et commerciaux. Leurs grades sont classés en six catégories, de A1 à D (@sec-ri-categories).
+
+### L'État {#sec-ri-etat}
+
+La fonction publique de l'État est le premier des trois sous-secteurs. Le statut général y est décliné, corps par corps, par des [statuts particuliers](#g-statut-particulier) pris par décret, qui précisent les conditions de recrutement, d'avancement et les obligations propres à chaque corps.
+
+### Les collectivités locales {#sec-ri-collectivites}
+
+Les agents des communes et des régions relèvent du **même** statut général que les agents de l'État : son [article premier](#r-ri-champ-art1) vise expressément les « collectivités publiques locales ». Ils n'ont pas de statut général propre ; comme pour l'État, seuls existent des **statuts particuliers de corps**. Leur rémunération se construit sur la même [grille des salaires](#r-ri-champ-grille) et sur la même [structure de catégories](#r-ri-cat-1999) que celle des agents de l'État.
+
+Le [Code des collectivités locales de 2018](#r-ri-champ-ccl) organise la **gouvernance** et la libre administration des communes et des régions. Ce qu'il dispose de la rémunération de leurs agents n'est pas établi ici.
+
+<!-- TODO : confirmer, par une lecture des passages pertinents du Code des collectivités
+locales (loi organique n° 2018-29), l'absence de grille ou de statut de rémunération propre au
+personnel communal.
+
+Reconnaissance faite le 20 septembre 2026, qui resserre la tâche et signale un risque :
+
+- l'édition FRANÇAISE du JORT n° 39 de 2018 est ABSENTE du corpus local ; l'édition ARABE y est,
+  et sa couche texte s'extrait intégralement (740 000 caractères). La lecture est donc possible,
+  mais elle se fera en arabe ;
+- un balayage lexical de cette édition arabe montre que le code n'est PAS muet sur la
+  rémunération : seize occurrences de « مرتب », quatorze de « تأجير », onze de « منحة ». Ces
+  termes visent vraisemblablement les indemnités des ÉLUS et non la paie des agents, mais cela
+  reste à établir en lisant les passages, article par article ;
+- conséquence : l'affirmation du texte ci-dessus — le code « ne substitue pas un régime de
+  rémunération propre » — ne peut PAS être confirmée par une recherche par mots-clés, qui donne
+  au contraire des occurrences. Ne pas conclure d'un décompte. -->
+
+<!-- TODO (documentaliste) : le texte rendu n'affirme plus que le code de 2018 « ne substitue pas un régime de rémunération propre » (décision du 8 octobre 2026 : ne pas affirmer ce que la consigne ci-dessus dit non confirmé). La phrase « n'est pas établi ici » tombe dès que les passages du code sont lus. -->
+
+### Les établissements publics à caractère administratif {#sec-ri-epa}
+
+Les établissements publics à caractère industriel et commercial ont leur chapitre : [Le régime conventionnel public](_regime_conventionnel.qmd).
+
+L'[article premier](#r-ri-champ-art1) du statut général inclut dans son champ l'ensemble des « établissements publics à caractère administratif ». Le rattachement repose donc sur un **critère légal — la nature administrative de l'établissement** —, et non sur une liste nominative annexée à un décret : le caractère administratif d'un établissement résulte de son propre texte de création. Le même article exclut expressément les personnels des **établissements publics à caractère industriel et commercial**, « régis par des textes particuliers ».
+
+Aucun établissement public à caractère administratif dont le personnel serait régi par un régime entièrement propre, hors du statut général, n'est identifié ici. Les **statuts particuliers dérogatoires**, pris par décret pour certains corps de ces établissements, sont autre chose : ils dérogent à des dispositions du statut général sans en sortir ([article 2](#r-ri-champ-art2)).
+
+<!-- RECHERCHE r-epa-regime-propre : établissement public à caractère administratif dont le personnel est régi par un régime entièrement propre, hors du statut général (voir docs/recherches.yml) -->
+
+<!-- TODO : investiguer, sur source primaire, l'existence éventuelle d'EPA dont le personnel relèverait d'un régime entièrement propre (hors statut général) ; non établie à ce stade. -->
+
+### Les catégories de grades, de A1 à D {#sec-ri-categories}
+
+Les grades des trois sous-secteurs sont répartis en [catégories](#g-categorie-de-grade) depuis le [décret du 4 janvier 1999](#r-ri-cat-1999) : **quatre catégories — A, B, C et D**, la catégorie A étant elle-même subdivisée en trois sous-catégories (A1, A2, A3). Le critère de classement est le **niveau de diplôme exigé au recrutement par concours externe**, qui situe chaque grade dans la hiérarchie et, par là, sur la grille des traitements de base (@sec-ri-traitement-base).
+
+| Catégorie | Diplôme minimal exigé au recrutement par concours externe | Niveau de fonction (désignation usuelle) |
+|-----------|------------------------------------------------------------------------------|-------------------------------------------|
+| **A1** | Mastère au moins, ou diplôme national d'ingénieur, ou diplôme équivalent (les anciens diplômes d'études approfondies et de troisième cycle antérieurs à la réforme LMD restent admis) — [rédaction de 2003](#r-ri-cat-2003) | Conception (cadres supérieurs) |
+| **A2** | Maîtrise au moins, ou diplôme équivalent — [article 2](#r-ri-cat-art2) | Encadrement |
+| **A3** | Diplôme du premier cycle de l'enseignement supérieur au moins, ou équivalent — [article 2](#r-ri-cat-art2) | Encadrement |
+| **B** | Baccalauréat au moins, ou diplôme équivalent — [article 3](#r-ri-cat-bcd) | Maîtrise |
+| **C** | Cycle primaire achevé et 6^e^ année secondaire au moins, ou diplôme de fin d'études de l'enseignement de base et 3^e^ année secondaire — [article 4](#r-ri-cat-bcd) | Exécution qualifiée |
+| **D** | Cycle primaire achevé et 3^e^ année secondaire au moins, ou diplôme de fin d'études de l'enseignement de base — [article 5](#r-ri-cat-bcd) | Exécution |
+
+: Catégories hiérarchiques des grades de la fonction publique et niveau de recrutement correspondant (décret n°99-12 du 4 janvier 1999). {#tbl-categories-grades}
+
+Les libellés de la dernière colonne — conception, encadrement, maîtrise, exécution — sont la désignation usuelle des niveaux de fonction ; le décret, lui, ne fixe que le niveau de diplôme requis.
+
+La statistique de la fonction publique ventile les fonctionnaires de l'État par **catégorie statutaire**, de la catégorie A1 (cadres supérieurs et conception) à la catégorie D (exécution) (@fig-categories-statutaires). La hiérarchie des qualifications y pèse lourd : en 2025, la catégorie **A** (A1, A2 et A3) regroupe à elle seule près des **trois quarts** des fonctionnaires, la seule catégorie **A1** en représentant environ **37 %** [@ins-fonction-publique-2025]. La période 2015-2025 est en outre marquée par une recomposition : les effectifs de catégorie **A1** doublent entre 2015 et 2021 (d'environ 99 000 à 198 000) puis se stabilisent autour de 195 000, tandis que la catégorie **A3** recule d'environ 78 000 à 33 000, sous l'effet conjugué des recrutements de cadres et des reclassements. En 2024, la catégorie **D** passe brusquement d'environ 28 400 à 39 800 agents, l'année même où la première des trois unités d'ouvriers recule d'environ 48 900 à 35 400 agents ; la source n'explique ni l'un ni l'autre mouvement.
+
+```{python}
+#| label: fig-categories-statutaires
+#| fig-cap: "Fonctionnaires de l'État par catégorie statutaire, 2015-2025 (source INS)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import categories_statutaires as cs
+import figtools
+figtools.figure_tabs(
+    cs.fig_structure(), cs.structure_table(), "fonction-publique-categories",
+    "fonction-publique-categories-2018-2025", "fonction-publique-ouvriers-unite-2018-2025",
+    slug="fig_categories_statutaires",
+    caption="Fonctionnaires de l'État par catégorie statutaire, 2015-2025",
+    note_lecture=(
+        "Chaque barre empile les effectifs des six catégories statutaires pour une "
+        "année donnée : la hauteur totale donne l'effectif des fonctionnaires, et "
+        "l'épaisseur de chaque segment la part de la catégorie. Les catégories **A1 à "
+        "A3** correspondent aux agents de conception et d'encadrement, **B** à la "
+        "maîtrise, **C** et **D** à l'exécution. Le champ couvre les seuls "
+        "fonctionnaires (hors ouvriers et contractuels), d'où un total inférieur à "
+        "l'effectif global de la fonction publique.\n\n"
+        "**Deux publications raccordées.** Les années 2015-2017 viennent de l'enquête "
+        "2010-2021, les années 2018-2025 du rapport 2018-2025 ; les deux sont identiques "
+        "au dixième de millier sur 2018-2020, et la plus récente fait foi sur les années "
+        "communes. L'onglet Données indique la source de chaque ligne et porte, en "
+        "regard, l'effectif de la première unité d'ouvriers, dont le recul de 2024 est "
+        "contemporain du saut de la catégorie **D**."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+:::: {.chronologie-repliable titre="Champ du statut général et catégories de grades A1 à D : textes et articles, 1983-2018"}
+
+| Texte et articles | Portée | Ce que le texte dispose |
+|---|---|---|
+| []{#r-ri-statut-1983}loi n° 83-112 du 12 décembre 1983 [@loi83-112] | texte fondateur | statut général des personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif, décliné pour chaque corps par des statuts particuliers pris par décret |
+| []{#r-ri-champ-art1}loi n° 83-112 [@loi83-112, art. 1er] | texte fondateur | champ : personnels de l'État, des « collectivités publiques locales » et des « établissements publics à caractère administratif » ; les personnels des établissements publics à caractère industriel et commercial, « régis par des textes particuliers », en sont exclus |
+| []{#r-ri-champ-art2}loi n° 83-112 [@loi83-112, art. 2] | texte fondateur | des statuts particuliers pris par décret peuvent déroger à des dispositions du statut général |
+| []{#r-ri-cat-1999}décret n° 99-12 du 4 janvier 1999 [@decret-99-12] | étape | définition des catégories de grades : A (A1, A2, A3), B, C et D, selon le diplôme exigé au concours externe (articles 1 à 5) ; recrutement ouvert, pour chaque catégorie, aux titulaires d'un diplôme de formation homologué au niveau correspondant |
+| []{#r-ri-cat-art2}décret n° 99-12 [@decret-99-12, art. 2] | étape | A2 : maîtrise au moins ; A3 : diplôme du premier cycle de l'enseignement supérieur au moins |
+| []{#r-ri-cat-bcd}décret n° 99-12 [@decret-99-12, art. 3] ; [@decret-99-12, art. 4] ; [@decret-99-12, art. 5] | étape | B : baccalauréat au moins (article 3) ; C : cycle primaire achevé et 6^e^ année secondaire, ou diplôme de fin d'études de l'enseignement de base et 3^e^ année secondaire (article 4) ; D : cycle primaire achevé et 3^e^ année secondaire, ou diplôme de fin d'études de l'enseignement de base (article 5) |
+| []{#r-ri-cat-art6-7}décret n° 99-12 [@decret-99-12, art. 6] ; [@decret-99-12, art. 7] | étape | les grades non accessibles par concours externe sont répartis entre les catégories par les statuts particuliers (article 6) ; la liste des grades de chaque catégorie est arrêtée par le Premier ministre (article 7) |
+| []{#r-ri-cat-2003}décret n° 2003-2338 du 11 novembre 2003 [@decret-2003-2338, art. 2] | ajustement | sous-catégorie A1 : le mastère figure à côté du diplôme national d'ingénieur ; les anciens diplômes de troisième cycle demeurent admis |
+| []{#r-ri-champ-grille}décret n° 97-1832 du 16 septembre 1997 [@decret-97-1832] | renvoi | grille des salaires commune aux personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif (@tbl-ri-grille-textes) |
+| []{#r-ri-champ-ccl}loi organique n° 2018-29 du 9 mai 2018, Code des collectivités locales [@loi-org-2018-29-ccl] | hors de la rémunération | gouvernance et libre administration des communes et des régions |
+
+: Le champ du statut général et les catégories de grades, texte par texte, 1983-2018 {#tbl-ri-champ-textes}
+
+Le niveau de recrutement de la sous-catégorie A1 a été **réécrit par le décret n°2003-2338 du 11 novembre 2003** pour tenir compte de la réforme des diplômes universitaires (système LMD) : le **mastère** y figure désormais à côté du diplôme national d'ingénieur, les anciens diplômes de troisième cycle demeurant admis. Les sous-catégories A2 et A3 ainsi que les catégories B, C et D conservent, quant à elles, la rédaction de 1999.
+
+Pour chaque catégorie, le recrutement est également ouvert, en alternative au diplôme académique, aux titulaires d'un **diplôme de formation homologué** au niveau correspondant. Les grades non accessibles par concours externe sont répartis entre ces catégories par les statuts particuliers, la liste des grades de chaque catégorie étant arrêtée par le Premier ministre.
+
+::::
+
+## La construction de la rémunération {#sec-ri-construction}
+
+L'ancien système indiciaire et les deux réformes de la grille, en 1998 et en 2007, sont racontés aux repères historiques (@sec-reperes-historiques-indiciaire) ; les augmentations générales des salaires y ont leur section (@sec-cycles-revalorisation).
+
+La rémunération est due après service fait et fixée par décret. Elle se compose d'un traitement de base, lu sur une grille en dinars selon le grade et l'échelon, d'indemnités et de primes, dont aucune n'est accordée sans décret, et des augmentations générales des salaires.
+
+### Le droit à rémunération : service fait et fixation par décret {#sec-ri-droit-remuneration}
+
+Le statut général énonce dans un même [article](#r-ri-art13) la condition et l'acte : les agents de l'État, des collectivités publiques locales ou des établissements publics à caractère administratif « ont droit, après [service fait](#g-service-fait), à une rémunération », laquelle « est fixée par décret pris sur avis du ministre des finances ».
+
+La première règle est celle du **service fait** : le droit à rémunération naît de l'exécution effective du service, et non de la seule qualité d'agent. Elle prolonge un principe général des finances publiques, énoncé par le [Code de la comptabilité publique](#r-ri-ccp41) : « Aucun paiement ne peut être effectué qu'au véritable créancier justifiant de ses droits et **pour l'acquittement d'un service fait** ».
+
+La seconde est la **légalité de la rémunération** : fixée par décret, elle ne peut être instituée ni modifiée par un autre acte. Il en va de même de ses accessoires : aucune indemnité ou allocation « de quelque nature que ce soit » ne peut être accordée sans un décret pris après avis du ministre des finances ([article 14](#r-ri-art14)). Le décret publié au *Journal officiel* est donc la source opposable d'un montant de rémunération, et un accord salarial n'a d'effet qu'une fois repris par décret (@sec-cycles-revalorisation).
+
+<!-- TODO : la doctrine signale des exceptions jurisprudentielles au service fait (interruption d'activité pour motifs de sécurité, suspension conservatoire ordonnée par le juge, annulation juridictionnelle d'un licenciement) ; aucune décision n'ayant été identifiée, ces exceptions ne sont pas rapportées ici. À sourcer sur la jurisprudence du Tribunal administratif. -->
+
+### Le traitement de base : une grille en dinars {#sec-ri-traitement-base}
+
+À chaque couple **grade × échelon** correspond un **[traitement de base](#g-traitement-de-base) mensuel libellé directement en dinars**, lu sur la [grille des salaires](#g-grille-des-salaires) annexée au [décret du 16 septembre 1997](#r-ri-c-grille). La grille couvre plusieurs centaines de grades, chacun déployé sur ses échelons d'ancienneté, en **trois tableaux distincts** — fonctionnaires, agents temporaires et ouvriers ([article 2 bis](#r-ri-c-2bis)).
+
+Aucun indice n'entre dans ce calcul : aucun texte en vigueur ne publie de « valeur du point » qui, appliquée à un indice, déterminerait le traitement. Le régime doit son nom au mécanisme en vigueur jusqu'au 31 décembre 1997, où un chiffre indiciaire était converti en dinars (@sec-ancien-systeme-indiciaire).
+
+La composition de la grille est celle du 1^er^ avril 2007 (@sec-ri-reforme-2007). Le chapitre en donne la structure — trois tableaux, un montant par niveau de rémunération — et les montants du premier niveau de chaque catégorie (@tbl-ri-grille-reperes).
+
+<!-- TODO (documentaliste) : établir si un texte postérieur au 1er avril 2007 modifie la grille des traitements de base, et sur quel élément de la rémunération les augmentations générales sont servies depuis 2016 ; le chapitre ne cite aucun texte postérieur. Tant que ce n'est pas fait, l'état du droit se date « au 1er avril 2007 » sans dire qu'il est inchangé ; si une recherche est menée sans résultat, créer la fiche RECHERCHE correspondante (fiche de plan de l'architecte, § 10, Q3). -->
+<!-- TODO (rédacteur) : le chapitre ne montre que le premier niveau de chaque catégorie (@tbl-ri-grille-reperes) ; les niveaux suivants et le dernier niveau de chaque sous-catégorie restent à engendrer des annexes des décrets n° 97-1832 et n° 2007-268. -->
+### L'avancement d'échelon et la promotion {#sec-ri-avancement-promotion}
+
+La progression de la rémunération dans la carrière emprunte **deux mécanismes distincts**, que le statut général traite séparément.
+
+Le premier est l'[avancement d'échelon](#g-avancement-echelon), qui fait progresser l'agent *à l'intérieur* de son grade. Il a lieu d'un échelon à l'échelon immédiatement supérieur et s'opère **automatiquement, selon les cadences déterminées par les statuts particuliers** de chaque corps ([articles 23 et 24](#r-ri-art23-24)). Le statut général ne fixe donc pas de cadence chiffrée unique : la durée de passage est arrêtée corps par corps.
+
+Le second est la **[promotion](#g-promotion)**, qui fait changer l'agent *de* grade : elle est « l'accession du fonctionnaire au grade immédiatement supérieur à celui dont il est titulaire », par concours, examen ou cycle de formation, ou au choix sur une liste d'aptitude ([article 28](#r-ri-art28)).
+
+Le **reclassement** consécutif à une promotion est régi par une règle protectrice du statut général : l'agent promu est rangé à l'échelon correspondant au traitement de base d'origine immédiatement supérieur à celui qu'il percevait dans son ancienne position ; toutefois, « l'augmentation obtenue suite à la promotion ne peut être inférieure à l'avantage que lui aurait procuré un avancement normal dans son ancienne position » ([article 33](#r-ri-art33)). Une promotion ne peut donc jamais rapporter moins qu'un simple avancement d'échelon — garantie introduite dans sa rédaction actuelle par la [loi n°97-83 du 20 décembre 1997](#r-ri-c-loi97), et que le [décret](#r-ri-c-art10) applique sans y déroger.
+
+### Les indemnités et primes {#sec-ri-indemnites}
+
+Les augmentations générales des salaires, servies par corps sur une indemnité puis par catégorie, ont leur section : @sec-cycles-revalorisation.
+
+Au traitement de base s'ajoute un ensemble indemnitaire dont l'architecture combine principalement : des **[indemnités spécifiques](#g-indemnite-specifique)** propres à chaque corps, une **[prime de rendement](#g-prime-de-rendement)** et des **indemnités de sujétions**. Ces composantes sont souvent exclusives les unes des autres. Depuis le 1^er^ avril 2007, une fraction des indemnités spécifiques est intégrée au traitement de base (@sec-ri-reforme-2007).
+
+Aucune indemnité n'est accordée sans décret (@sec-ri-droit-remuneration). Aucun décret instituant et chiffrant une **indemnité de résidence** commune à tous les corps (taux, zones géographiques) n'est identifié ici. Le régime n'a donc, en l'état des textes identifiés, pas d'indemnité de résidence générale comparable à celle du modèle français de carrière.
+
+<!-- RECHERCHE r-indemnite-residence : décret instituant et chiffrant une indemnité de résidence commune aux agents régis par le statut général (voir docs/recherches.yml) -->
+
+<!-- TODO : vérifier l'existence éventuelle d'un décret instituant une indemnité de résidence transversale (taux/zones) ; non identifié dans le corpus à ce stade — lacune assumée, ne pas inventer de taux. -->
+
+**L'indemnité familiale** ne passe pas par la [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps) (CNRPS). Ni la [loi n° 88-39](#r-ri-c-famille), ni le [décret n° 96-1906](#r-ri-c-famille) qui en fixe les taux ne mentionnent la CNRPS. C'est une **indemnité de rémunération portée par le budget de l'employeur**, non une prestation de sécurité sociale, et son montant est fixé en dinars par décret plutôt qu'en pourcentage d'un salaire. Le livre « Prestations sociales » en donne les montants et la chronologie.
+
+Ces indemnités et primes ne comptent pas toutes pour la pension : la contribution, et avec elle la rémunération sur laquelle la pension est liquidée, ne porte que sur les éléments permanents de la rémunération, en espèces ou en nature, dont la liste est fixée par décret ([loi n° 85-12, article 10](#r-ri-c-pension)). Le livre « Retraites » en expose le contenu et l'évolution depuis 1985 : [Les éléments soumis à retenue](../retraites/_secteur_public.html#sec-cnrps-elements-retenue).
+
+:::: {.chronologie-repliable titre="Droit à rémunération, traitement de base, avancement, promotion, indemnités : textes et articles en vigueur, 1973-2007"}
+
+| Texte et articles | Portée | Ce que le texte dispose |
+|---|---|---|
+| []{#r-ri-art13}loi n° 83-112 du 12 décembre 1983, statut général [@loi83-112, art. 13] | texte fondateur | droit à rémunération « après service fait » ; rémunération « fixée par décret pris sur avis du ministre des finances » ; les agents bénéficient en outre des régimes de retraite et de prévoyance dans les conditions prévues par la loi |
+| []{#r-ri-art14}loi n° 83-112 [@loi83-112, art. 14] | texte fondateur | aucune indemnité ou allocation « de quelque nature que ce soit » ne peut être accordée à un agent régi par le statut général si elle n'a fait l'objet d'un décret pris après avis du ministre des finances |
+| []{#r-ri-ccp41}loi n° 73-81 du 31 décembre 1973, Code de la comptabilité publique [@loi73-81, art. 41] | principe antérieur | paiement au véritable créancier, « pour l'acquittement d'un service fait », sous réserve des avances et acomptes des articles 108 à 118 |
+| []{#r-ri-c-grille}décret n° 97-1832 du 16 septembre 1997 [@decret-97-1832, art. 2] | état du droit de la grille | traitement de base fixé « conformément à la grille des salaires telle que fixée par l'annexe ci-jointe » (@tbl-ri-grille-textes) |
+| []{#r-ri-c-2bis}décret n° 2007-268 du 12 février 2007 [@decret-2007-268] | état du droit de la grille | article 2 bis inséré dans le décret n° 97-1832 : la grille des salaires des fonctionnaires, des agents temporaires et des ouvriers est fixée conformément aux annexes |
+| []{#r-ri-art23-24}loi n° 83-112 [@loi83-112, art. 23] ; [@loi83-112, art. 24] | texte fondateur | avancement d'un échelon à l'échelon immédiatement supérieur (article 23), automatique, selon les cadences déterminées par les statuts particuliers (article 24) |
+| []{#r-ri-art28}loi n° 83-112 [@loi83-112, art. 28] | texte fondateur | promotion : accession au grade immédiatement supérieur, par concours interne, examen professionnel ou cycle de formation, ou au choix sur liste d'aptitude |
+| []{#r-ri-art33}loi n° 83-112 [@loi83-112, art. 33] | texte fondateur | reclassement après promotion : l'augmentation obtenue ne peut être inférieure à l'avantage d'un avancement normal dans l'ancienne position |
+| []{#r-ri-c-loi97}loi n° 97-83 du 20 décembre 1997 [@loi97-83] | étape | rédaction actuelle de la garantie de l'article 33 du statut général |
+| []{#r-ri-c-art10}décret n° 2007-268 [@decret-2007-268, art. 2] | état du droit de la grille | nouvelle rédaction de l'article 10 du décret n° 97-1832 : reclassement consécutif à une promotion, au sein d'une catégorie ou vers la catégorie immédiatement supérieure |
+| []{#r-ri-c-famille}loi n° 88-39 du 6 mai 1988 ; décret n° 96-1906 du 16 octobre 1996 [@loi88-39 ; @decret96-1906] | renvoi au livre « Prestations sociales » | la loi fait servir l'indemnité familiale aux agents publics « *autres que ceux soumis au régime de sécurité sociale institué par la loi n° 60-30* » ; le décret vise « *les indemnités familiales dues aux fonctionnaires et agents de l'État, des collectivités publiques locales et des établissements publics à caractère administratif* » ; ni l'un ni l'autre ne mentionne la CNRPS |
+| []{#r-ri-c-pension}loi n° 85-12 du 5 mars 1985 [@loi85-12, art. 8 à 10 et 13, pp. 359-360] | renvoi au livre « Retraites » | le régime des pensions de retraite et de survivants est financé par une contribution à la charge de l'agent et de l'organisme employeur (art. 8) ; celle de l'agent est de 5 % de la rémunération (art. 9), celle de l'employeur de 7 % de la même rémunération, avec en plus la contribution nécessaire aux charges des nouvelles mesures sociales (art. 13) ; la contribution porte sur les éléments permanents de la rémunération, en espèces ou en nature, dont la liste est fixée par décret ; l'avantage en nature est évalué par référence à son équivalent en espèces, et les agents en poste à l'étranger cotisent sur les montants attribués à leurs homologues en Tunisie (art. 10) ; effet au 12 septembre 1985 (art. 75) ; *JORT* n° 20 du 12 mars 1985 |
+
+: Le droit à rémunération et la construction de la rémunération, texte par texte, 1973-2007 {#tbl-ri-construction-textes}
+
+**Les deux voies de la promotion.** La promotion emprunte deux voies — d'une part le concours interne, l'examen professionnel ou le cycle de formation organisé par l'administration ; d'autre part le choix, au profit des fonctionnaires inscrits par ordre de mérite sur une liste d'aptitude établie après consultation de la commission administrative paritaire compétente. Là où l'avancement d'échelon récompense l'ancienneté de façon automatique, la promotion fait intervenir la sélection et la manière de servir.
+
+**Les avances et acomptes.** La réserve que le Code de la comptabilité publique ménage à la règle du service fait — les avances et acomptes des articles 108 à 118 — vise les marchés et conventions passés avec des entrepreneurs ou des fournisseurs, et non la rémunération des agents publics : elle ne tempère donc pas la règle pour ces derniers.
+
+**Le reclassement après promotion, selon la portée de la promotion.** L'article 10 du décret n°97-1832, dans sa rédaction issue du décret n°2007-268, distingue la promotion **au sein d'une même catégorie ou sous-catégorie** — l'agent est reclassé au traitement de base immédiatement supérieur à celui qu'il percevait, en conservant son ancienneté — et la promotion **à un grade de la catégorie immédiatement supérieure**, pour laquelle le reclassement s'opère au niveau de rémunération correspondant au traitement de base immédiatement supérieur. Dans les deux cas, l'alinéa final reprend mot pour mot la garantie de l'article 33 du statut général. La règle statutaire et sa déclinaison réglementaire disent donc la même chose, la seconde ajoutant seulement la distinction entre promotion intra-catégorielle et changement de catégorie.
+
+::::
+
+Trois groupes d'agents régis par le statut général et payés sur sa grille ont des indemnités propres, qui s'ajoutent au traitement de base de leur grade : les diplomates (@sec-ri-diplomates), les enseignants-chercheurs des universités (@sec-ri-enseignants-chercheurs) et les agents chargés d'un emploi fonctionnel ou membres d'un cabinet ministériel (@sec-ri-emplois-fonctionnels). Les corps exclus du statut général — magistrats, militaires, forces de sécurité intérieure — et les douaniers ont leur chapitre : [Le régime statutaire autonome](_regime_statutaire_autonome.qmd).
+
+#### Les diplomates {#sec-ri-diplomates}
+
+Les agents du [corps diplomatique](#g-corps-diplomatique) sont des agents du statut général, payés sur sa grille. Ce qui leur est propre est la rémunération du service à l'étranger, qui s'ajoute au traitement de base : une [indemnité de poste](#g-indemnite-de-poste) selon la zone du poste, une indemnité de logement, une majoration des indemnités familiales et, pour les chefs de mission, une [indemnité de représentation](#g-indemnite-de-representation).
+
+| Grade | Sous-catégorie | Échelons | Niveaux de<br>rémunération | Fin de l'indemnité<br>compensatrice |
+|---|---|---:|---|---|
+| Ministre plénipotentiaire<br>hors classe | A1 | 16 | 10 à 25 | échelon 3<br>(niveau 12) |
+| Ministre plénipotentiaire | A1 | 20 | 6 à 25 | échelon 5<br>(niveau 10) |
+| Conseiller des affaires<br>étrangères | A1 | 25 | 1 à 25 | échelon 10<br>(niveau 10) |
+| Secrétaire des affaires<br>étrangères | A2 | 25 | 1 à 25 | échelon 11<br>(niveau 11) |
+
+: Les grades du corps diplomatique sur la grille des salaires, depuis la concordance de 1999 {#tbl-ri-diplomates-grille}
+
+Sources : [statut de 1991](#r-ri-dip-statut-1991) pour les grades et sous-catégories ; [concordance de 1999](#r-ri-dip-concordance-1999) pour les échelons, les niveaux et la fin de l'[indemnité compensatrice](#g-indemnite-compensatrice) du passage à la grille.
+
+- **Un corps du statut général.** Le [statut particulier de 1991](#r-ri-dip-statut-1991) soumet les diplomates au statut général « en ce qui n'y est pas dérogé » et range leurs quatre grades dans la catégorie A.
+- **La grille commune depuis 1999.** Le [décret de concordance de 1999](#r-ri-dip-concordance-1999) range les échelons de chaque grade sur les [niveaux de rémunération](#g-niveau-de-remuneration) de la grille de 1997 et abroge l'ancien classement indiciaire du corps.
+- **La rémunération à l'étranger, fixée en 1973.** Le [décret du 6 avril 1973](#r-ri-dip-etranger-1973) composait la rémunération de l'agent en poste : les émoluments de son grade ; les indemnités familiales, majorées de 5 % du total des émoluments et de l'indemnité de poste par enfant à charge, dans la limite de 20 % ; l'indemnité de poste ; une indemnité de logement égale à 25 % des émoluments majorés de l'indemnité de poste et des indemnités familiales, ou 50 % dans les postes désignés par arrêté ; une indemnité de perte de change pour les agents d'indice inférieur à 300. L'indemnité de poste est un pourcentage des émoluments globaux, de 195 % à 280 % selon la [zone du poste et l'indice de l'agent](#r-ri-dip-zones-1973) (@tbl-ri-diplomates-poste).
+- **Une refonte en 1989.** Le [décret du 3 juillet 1989](#r-ri-dip-refonte-1989) abroge les dispositions de 1973 sur l'indemnité de poste, les zones, l'indemnité de représentation, l'indemnité de logement à 50 % et l'indemnité de perte de change, et remplace celles sur les indemnités familiales et le logement en nature. Depuis le 23 juillet 1989, la rémunération de l'agent en poste est un montant en dinars, fixé chaque année par arrêté du Premier ministre, par pays, fonction et grade, puis converti en monnaie étrangère ; elle comprend la prime de rendement. Les textes de 1990 à 1992 y ajoutent l'[indemnité forfaitaire de transport des bagages](#r-ri-dip-bagages-1990) et étendent ces règles aux [forces de sécurité intérieure et aux militaires](#r-ri-dip-fsi-1991) en poste.
+- **Un indice de référence, non rattaché à la grille de 1997.** Depuis 1989, l'impôt et les retenues de retraite de l'agent en poste sont calculés sur un traitement de référence en indice, de 155 pour le hajeb à 800 pour l'ambassadeur, selon la fonction et l'échelle de l'agent ([décret de 1989](#r-ri-dip-refonte-1989)). Le texte qui rapporte ces indices aux niveaux de rémunération de la grille de 1997 n'est pas identifié ici : ils n'ont, en l'état des textes identifiés, aucune correspondance établie avec elle.
+
+<!-- RECHERCHE r-diplomates-indemnite-poste-apres-1998 : texte rapportant à la grille en dinars les indices de référence du tableau de l'article 2 (nouveau) du décret n° 73-167 (décret n° 89-842), pour l'impôt et les retenues de retraite des agents en poste ; arrêtés annuels fixant la rémunération par pays (voir docs/recherches.yml) -->
+
+<!-- TODO (documentaliste) : relever les arrêtés annuels du Premier ministre qui fixent la rémunération par pays, fonction et grade (art. 2 nouveau du décret n° 73-167) ; établir si l'arrêté du 6 avril 1973 sur l'indemnité de représentation a survécu à l'abrogation de l'article 7 ; modificatifs du décret n° 73-167 de 1992 à 2004 ; fin du statut de 1991 (pp. 1423-1425) ; budget de la mission « Affaires étrangères » et effectif du corps diplomatique. Le décret du 13 mai 1991 étendant le décret n° 90-721 porte le n° 91-664 sur le fascicule et le n° 91-666 dans jort_cache.db (recid 92886). Clé à créer (bibliographe) pour le décret n° 91-1078 si on le cite. -->
+
+:::: {.chronologie-repliable titre="Diplomates : statut, concordance avec la grille, taux de l'indemnité de poste et indemnités du service à l'étranger — textes date par date, 1973-2013"}
+
+| Indice de l'agent | Zone I | Zone II | Zone III |
+|---|---:|---:|---:|
+| jusqu'à 300 | 280 % | 260 % | 240 % |
+| de 301 à 360 | 265 % | 245 % | 225 % |
+| de 361 à 500 | 240 % | 225 % | 205 % |
+| plus de 500 | 230 % | 215 % | 195 % |
+
+: Taux de l'indemnité de poste des agents en service à l'étranger, en pourcentage des émoluments globaux, par zone et tranche d'indice, fixés au 1^er^ janvier 1973 et abrogés le 23 juillet 1989 ([refonte de 1989](#r-ri-dip-refonte-1989)) {#tbl-ri-diplomates-poste}
+
+Zones fixées en 1973 : la zone I comprend notamment Paris, Washington, New York, Rome, Tokyo et Moscou ; la zone II, Londres, Bruxelles, Genève, Berne, La Haye, l'Algérie et la Libye ; la zone III, Rabat, Le Caire, Madrid, Ankara, Amman et Pékin. Le classement des postes peut être modifié par arrêté du ministre, selon le coût de la vie.
+
+<!-- TODO (rédacteur) : remplacer ce tableau par un tableau engendré. -->
+
+| Effet | Portée | Texte et articles | Ce que le texte dispose |
+|---|---|---|---|
+| []{#r-ri-dip-etranger-1973}[1^er^ janvier 1973]{.insecable} | texte fondateur du régime de l'étranger | décret n° 73-167 du 6 avril 1973 [@decret-73-167, art. 2-12 et 60] | éléments de la rémunération en poste : émoluments de grade, indemnités familiales majorées de 5 % par enfant à charge (au plus 20 %), indemnité de poste par zone, indemnité de logement de 25 % (50 % dans les postes listés par arrêté), indemnité de perte de change pour les indices inférieurs à 300 (25 % jusqu'à l'indice 225, 20 % de 226 à 250, 15 % de 251 à 299) ; indemnité de représentation pour les chefs de mission |
+| []{#r-ri-dip-zones-1973}[1^er^ janvier 1973]{.insecable} | texte fondateur | décret n° 73-168 du 6 avril 1973 [@decret-73-168, art. 1-3] | trois zones de postes ; taux de l'indemnité de poste par zone et tranche d'indice (@tbl-ri-diplomates-poste) |
+| []{#r-ri-dip-representation-1973}[1^er^ janvier 1973]{.insecable} | montant | arrêté du Premier ministre du 6 avril 1973 [@arrete-1973-04-06-representation] | indemnité de représentation annuelle : 600 dinars pour l'ambassadeur chef de mission, 400 pour le consul général ou le chargé d'affaires dirigeant une mission, 200 pour le consul dirigeant un consulat — soit 5 939, 3 959 et 1 980 dinars de 2015 |
+| []{#r-ri-dip-zones-1985}[1^er^ mars 1985]{.insecable} | ajustement | arrêtés du ministre des affaires étrangères du 1^er^ mars 1985 [@arrete-1985-03-01-zones, art. unique, p. 377 ; @arrete-1985-03-01-logement, art. 1 et 2, p. 377] | Libreville, Sanaa, Aden et El Manama classés en zone I pour l'indemnité de poste, et ajoutés à la liste des pays où l'indemnité de logement est de 50 % ; le second arrêté prend effet au 1^er^ mars 1985 |
+| []{#r-ri-dip-enseignement-1985}[3 octobre 1985]{.insecable} : publication au *Journal officiel* du 1^er^ octobre 1985, plus un jour franc | étape | décret n° 85-1183 du 24 septembre 1985 [@decret85-1183, art. 1^er^, p. 1256-1257] | article 33 (nouveau) du décret n° 73-167 : prise en charge à 90 % des frais d'enseignement des enfants à charge non boursiers (inscription, pension ou demi-pension) |
+| []{#r-ri-dip-refonte-1989}[23 juillet 1989]{.insecable} : publication au *Journal officiel* du 21 juillet 1989, plus un jour franc | **rupture** | décret n° 89-842 du 3 juillet 1989 [@decret89-842, art. 1^er^ et 2, p. 1091-1093] | articles 2, 4, 9, 25 et 27 du décret n° 73-167 remplacés ; articles 3, 5 (indemnité de poste), 6 (zones), 7 (indemnité de représentation), 10 (logement à 50 %), 11 et 12 (indemnité de perte de change), 18, 20, 30 et 52 abrogés : rémunération en dinars fixée chaque année, par pays, fonction et grade, par arrêté du Premier ministre, et convertie en monnaie étrangère, avec la prime de rendement ; réduite de 1/8 pour chacun de deux conjoints au même poste, d'un quart pour un logement de l'État ; indemnités familiales forfaitaires de 3,8 % du traitement mensuel par enfant ; indemnité d'installation égale à une rémunération mensuelle ; impôt et retenues de retraite calculés sur un traitement de référence en indice, de 155 (hajeb) à 800 (ambassadeur) |
+| []{#r-ri-dip-bagages-1990}[17 mai 1990]{.insecable} : publication au *Journal officiel* du 15 mai 1990, plus un jour franc | étape | décret n° 90-721 du 25 avril 1990 [@decret90-721, art. 1 à 3, p. 605] | article 31 bis : indemnité forfaitaire de transport des bagages et du mobilier au retour définitif, fixée en dinars chaque année par pays et catégorie d'agents par arrêté du Premier ministre, majorée d'un quart pour les agents mariés, non imposable, soumise aux retenues de retraite ; articles 23, 44, 45 et 46 : prise en charge du transport des bagages et du mobilier, poids maximaux de 3 000 à 6 000 kg |
+| []{#r-ri-dip-fsi-1991}[1^er^ janvier 1991]{.insecable}<br>[1^er^ septembre 1991]{.insecable} | étape | décrets n° 91-664 du 13 mai 1991 et n° 92-93 du 13 janvier 1992 [@decret91-664, art. 1^er^ et 2, p. 1059-1060 ; @decret92-93, art. 1^er^ et 2, p. 107-108] | les dispositions du décret n° 90-721 (indemnité forfaitaire de transport) sont étendues, au 1^er^ janvier 1991, aux cadres et agents des forces de sécurité intérieure en fonction auprès des ambassades ; celles du décret n° 89-842, au 1^er^ septembre 1991, à ces agents et aux personnels militaires des missions diplomatiques et consulaires |
+| []{#r-ri-dip-statut-1991}— | statut | décret n° 91-1077 du 22 juillet 1991 [@decret-91-1077, art. 2, 23 et 24] | les agents du corps diplomatique sont régis par la loi n° 83-112 « en ce qui n'y est pas dérogé » ; quatre grades, trois en A1, le secrétaire des affaires étrangères en A2 |
+| []{#r-ri-dip-echelons-1999}— | étape | décret n° 99-2357 du 27 octobre 1999 [@decret-99-2357, art. 24 bis et 24 ter] | 25 échelons par grade, 16 pour le ministre plénipotentiaire hors classe, 20 pour le ministre plénipotentiaire ; cadence d'un an pour les échelons 2 à 4, de deux ans au-delà |
+| []{#r-ri-dip-concordance-1999}— | **rupture** | décret n° 99-2358 du 27 octobre 1999 [@decret-99-2358, art. 1, 3 et 4] | classement indiciaire du corps → concordance des échelons avec les niveaux de rémunération de la grille de 1997 (@tbl-ri-diplomates-grille) ; abrogation du décret n° 91-1078 |
+| — | ajustement | décret n° 2004-1772 du 27 juillet 2004 [@decret2004-1772] | indemnité forfaitaire de transport des bagages et du mobilier, égale à 50 % de l'indemnité de l'article 31 bis |
+| — | ajustement | décret n° 2008-3481 du 10 novembre 2008 [@decret2008-3481] | enseignement des enfants : prise en charge à 75 % → prise en charge totale, contribution de l'agent de 10 %, plafond annuel par enfant fixé par arrêté |
+| — | ajustement | décret n° 2013-1391 du 10 avril 2013 [@decret2013-1391] | recrutement des conseillers des affaires étrangères |
+
+: Les diplomates, texte par texte, 1973-2013 {#tbl-ri-diplomates-textes}
+
+Un tiret dans la colonne « Effet » signale un texte dont la date d'effet n'est pas établie ici ; la date qui suit son numéro est celle du texte. Dinars de 2015 : montant × indice des prix de 2015 / indice de 1973 ; indice de l'INS en base 1970 [@ins-annuaire].
+
+<!-- TODO (rédacteur) : remplacer le registre des montants par un tableau engendré. -->
+
+::::
+
+#### Les enseignants-chercheurs {#sec-ri-enseignants-chercheurs}
+
+Les [enseignants-chercheurs](#g-enseignant-chercheur) des universités ont un statut particulier pris en application du statut général et sont payés sur sa grille. Ce qui leur est propre tient à leurs indemnités : l'[indemnité d'encadrement et de recherche](#g-indemnite-encadrement-recherche), une [indemnité spécifique](#g-indemnite-specifique), une indemnité kilométrique forfaitaire et la rémunération des heures d'enseignement complémentaires.
+
+| Élément propre | Depuis | Montants établis | Dernière date<br>de montant |
+|---|---|---|---|
+| Indemnité d'encadrement<br>et de recherche | 1985 | taux de 1985 ; majorations de 2020-2021 et de 2026-2028 | [1^er^ janvier 2028]{.insecable} |
+| Indemnité spécifique | [1^er^ janvier 2000]{.insecable} | taux de 2000 et 2001 ; augmentation de 2012-2014 | [1^er^ juillet 2014]{.insecable} |
+| Indemnité kilométrique<br>forfaitaire | [1^er^ janvier 2000]{.insecable} | taux de 2000 et 2001 | [1^er^ janvier 2001]{.insecable} |
+| Heures d'enseignement<br>complémentaires | 1992 | taux annuels de 2000, repris en 2016 | — |
+
+: Les éléments propres de la rémunération des enseignants-chercheurs, 1985-2028 {#tbl-ri-ec-elements}
+
+- **Un corps du statut général, sur sa grille.** Le [statut de 1993](#r-ri-ec-statut-1993) vise le statut général en premier ; il compte quatre grades permanents — professeur de l'enseignement supérieur, maître de conférences, maître assistant, assistant — et fixe leurs obligations de service : 4 h 30 de cours par semaine pour les professeurs et les maîtres de conférences, 12 heures de travaux pratiques ou 8 heures de travaux dirigés pour les maîtres assistants. Depuis la [concordance de 1999](#r-ri-ec-concordance-1999), le professeur est rangé aux niveaux 3 à 25 de la grille, les trois autres grades aux niveaux 1 à 25, tous en sous-catégorie A1.
+- **L'indemnité d'encadrement et de recherche porte les augmentations.** [Instituée en 1985](#r-ri-ec-ier-1985), à 529,5 dinars par mois pour le professeur et 104,5 pour l'assistant (@tbl-ri-ec-ier-1985), elle est augmentée [de 2020 à 2021](#r-ri-ec-ier-2020), en quatre tranches, de 1 000 dinars par mois au total pour le professeur à 450 dinars pour l'assistant. L'augmentation générale de 2026-2028 passe par elle : [trois tranches de 120 dinars par mois](#r-ri-ec-ier-2026), aux 1^er^ janvier 2026, 2027 et 2028, comme pour les autres agents de la sous-catégorie A1 (@sec-ri-augmentations-generales).
+- **L'indemnité spécifique de 2000.** [Instituée au 1^er^ janvier 2000](#r-ri-ec-specifique-2000), elle va de 200 dinars par mois pour le professeur à 100 pour l'assistant, puis de 280 à 150 dinars au 1^er^ janvier 2001 ; elle est soumise à l'impôt et aux retenues pour pension. Un [décret de 2013](#r-ri-ec-specifique-2013) l'augmente en trois tranches, du 1^er^ décembre 2012 au 1^er^ juillet 2014.
+- **Des heures complémentaires au même taux de 2000 à 2016.** L'heure annuelle de cours du professeur est payée [640 dinars en 2000](#r-ri-ec-heures-2000), et toujours [640 dinars en 2016](#r-ri-ec-heures-2016) ; en dinars de 2015, elle passe de 1 140 à 617 dinars (@tbl-ri-ec-heures).
+
+L'âge de la retraite des professeurs et son prolongement sont au livre « Retraites » ([2009 : les enseignants du supérieur](../retraites/_secteur_public.html#sec-cnrps-reforme-2009)) ; les effectifs d'enseignants du supérieur, au livre « Éducation ».
+
+<!-- TODO (rédacteur) : la prime de rentrée universitaire (décret gouvernemental n° 2018-904 du 9 novembre 2018, JORT n° 90, pp. 4717-4718, édition arabe : prime annuelle brute de 1 706 D pour le professeur, 1 530 D pour le maître de conférences, 1 295 D pour le maître assistant, 1 118 D pour l'assistant ; imposable, hors retenues pour pension ; effet en septembre 2018) a sa clé dans remunerations_publiques/references.json (FR et AR : decret-gouv-2018-904-prime-rentree-universitaire), comme les décrets n° 2019-1129 (enseignement supérieur agricole, decret-gouv2019-1129) et n° 2020-550 (militaire, decret-gouv2020-550) : les faire entrer au tableau tbl-ri-ec-elements et au registre (constat du 23 novembre 2026 : les trois clés existent, aucune n'est citée). -->
+<!-- TODO (documentaliste) : niveau de l'indemnité d'encadrement et de recherche — lire les majorations du décret n° 85-1405 (86-146, 90-1240, 91-516, 93-2310, 94-63 ; tranches de 1996 à 2011, dont 2011-3325) ; dire si les trois montants du décret n° 2013-1470 (280, 280 et 290 pour le professeur) sont des tranches qui se cumulent ou des montants successifs : le texte, lu à l'image en français et en arabe, parle d'un « montant mensuel de l'augmentation » à chaque date, sans dire s'il s'ajoute au précédent ; une circulaire d'application ou des bulletins de paie de 2012 à 2014 le diraient ; heures complémentaires après 2016. -->
+
+:::: {.chronologie-repliable titre="Enseignants-chercheurs : statut, concordance, montants de l'indemnité d'encadrement et de recherche, de l'indemnité spécifique, de l'indemnité kilométrique et taux des heures complémentaires — textes date par date, 1985-2028"}
+
+| Grade | Cours | Travaux dirigés | Travaux pratiques | Cours en 2000<br>(D de 2015) | Cours en 2016<br>(D de 2015) |
+|---|---:|---:|---:|---:|---:|
+| Professeur | 640 | 480 | 320 | 1 140 | 617 |
+| Maître de conférences | 608 | 456 | 304 | 1 083 | 586 |
+| Maître assistant | 544 | 408 | 272 | 969 | 524 |
+| Assistant | 532 | 400 | 266 | 948 | 513 |
+
+: Taux annuels de l'heure d'enseignement complémentaire, par grade, en dinars, du 1^er^ janvier 2000 à 2016 {#tbl-ri-ec-heures}
+
+| Grade | Indemnité spécifique<br>au 1^er^ janvier 2000<br>(D par mois) | Au 1^er^ janvier 2001<br>(D par mois) | Au 1^er^ janvier 2001<br>(D de 2015) | Augmentation de l'IER,<br>2020-2021<br>(D par mois) | Augmentation de l'IER<br>(D de 2015, prix de 2021) |
+|---|---:|---:|---:|---:|---:|
+| Professeur | 200 | 280 | 489 | 1 000 | 714 |
+| Maître de conférences | 160 | 230 | 402 | 800 | 571 |
+| Maître assistant | 130 | 195 | 341 | 650 | 464 |
+| Assistant | 100 | 150 | 262 | 450 | 321 |
+
+: Indemnité spécifique (2000-2001) et augmentation de l'indemnité d'encadrement et de recherche (IER, 2020-2021) des enseignants-chercheurs, par grade {#tbl-ri-ec-indemnites}
+
+| Grade | Taux mensuel<br>(D) | Taux mensuel<br>(D de 2015) | Taux réduit si autre<br>activité rémunérée<br>(D par mois) |
+|---|---:|---:|---:|
+| Professeur et grades équivalents | 529,500 | 2 058 | 220,000 |
+| Maître de conférences et grades équivalents | 409,500 | 1 592 | 180,000 |
+| Maître assistant et grades équivalents | 154,500 | 601 | — |
+| Assistant et grades équivalents | 104,500 | 406 | — |
+| Assistant délégué et grades équivalents | 50,000 | 194 | — |
+
+: Indemnité d'encadrement et de recherche en 1985, par grade, depuis le décret n° 85-1405 {#tbl-ri-ec-ier-1985}
+
+Note de lecture : dinars de 2015 aux prix de 1985 ; indice de l'INS en base 1970 [@ins-annuaire]. Le décret ne donne de taux réduit, à son article 4, que pour le professeur et le maître de conférences ; un tiret signale un grade sans taux réduit.
+
+<!-- TODO (rédacteur) : remplacer ces deux tableaux et le registre des montants par des tableaux engendrés. -->
+
+| Effet | Portée | Texte et articles | Ce que le texte dispose |
+|---|---|---|---|
+| []{#r-ri-ec-ier-1985}[17 novembre 1985]{.insecable} | création | décret n° 85-1405 du 8 novembre 1985 [@decret-85-1405, art. 1 à 5, p. 1551] | institution de l'indemnité d'encadrement et de recherche au profit du corps de l'enseignement supérieur (art. 1) ; taux mensuels par grade (art. 2) ; taux réduits si l'enseignant exerce légalement une autre activité rémunérée (art. 4) (@tbl-ri-ec-ier-1985) ; payable mensuellement et à terme échu, non imposable (art. 3) ; remplace l'indemnité du même nom attribuée par contrat (art. 5) ; *JORT* n° 81 du [15 novembre 1985]{.insecable} |
+| []{#r-ri-ec-statut-1993}[15 septembre 1993]{.insecable} | statut | décret n° 93-1825 du 6 septembre 1993 [@decret-93-1825, art. 1, 2, 7, 24, 33 et 65] | statut particulier pris sous la loi n° 83-112 ; hospitalo-universitaires exclus ; quatre grades permanents ; obligations de service ; abroge le statut de 1982 |
+| []{#r-ri-ec-echelons-1999}— | étape | décret n° 99-1803 du 23 août 1999 [@decret-99-1803] | échelons portés à 23 pour le professeur et à 25 pour les trois autres grades ; cadence de deux ans à partir du 4^e^ ou du 6^e^ échelon |
+| []{#r-ri-ec-concordance-1999}— | **rupture** | décret n° 99-1804 du 23 août 1999 [@decret-99-1804, art. 1, 3 et 4] | classement indiciaire des personnels de l'enseignement supérieur → concordance avec les niveaux de rémunération de la grille de 1997 : professeur, niveaux 3 à 25 ; maître de conférences, maître assistant et assistant, niveaux 1 à 25 ; l'indemnité compensatrice cesse à l'échelon 6 (professeur), 11 (maître de conférences) ou 10 ; abroge le décret n° 73-464 |
+| []{#r-ri-ec-specifique-2000}[1^er^ janvier 2000]{.insecable}<br>[1^er^ janvier 2001]{.insecable} | création | décret n° 2000-241 du 31 janvier 2000 [@decret2000-241, art. 2 et 3] | indemnité spécifique mensuelle, soumise à l'impôt et aux retenues de retraite, de prévoyance et de capital décès : 200, 160, 130 et 100 dinars, puis 280, 230, 195 et 150 dinars (@tbl-ri-ec-indemnites) |
+| [1^er^ janvier 2000]{.insecable}<br>[1^er^ janvier 2001]{.insecable} | création | décret n° 2000-242 du 31 janvier 2000 [@decret2000-242] | indemnité kilométrique forfaitaire mensuelle : professeur et maître de conférences 57 puis 85 dinars (102 puis 149 dinars de 2015) ; maître assistant et assistant 39 puis 57 dinars (69 puis 100 dinars de 2015) ; exclusive de l'indemnité kilométrique de droit commun |
+| []{#r-ri-ec-heures-2000}[1^er^ janvier 2000]{.insecable} | montant | décret n° 2000-243 du 31 janvier 2000 [@decret2000-243] | taux annuels de l'heure complémentaire de cours, de travaux dirigés et de travaux pratiques par grade (@tbl-ri-ec-heures) |
+| []{#r-ri-ec-specifique-2009}[1^er^ janvier 2009]{.insecable}<br>[1^er^ janvier 2010]{.insecable}<br>[1^er^ janvier 2011]{.insecable} | étape | décret n° 2009-910 du 4 avril 2009 [@decret2009-910, art. 1, p. 1019] | article 3 nouveau du décret de 2000 : « taux mensuel de l'indemnité spécifique » aux trois dates : professeur 321, 363 et 405 dinars ; maître de conférences 265, 300 et 335 ; maître assistant 216, 238 et 260 ; assistant 166, 183 et 200 ; *JORT* n° 29 du [10 avril 2009]{.insecable} |
+| []{#r-ri-ec-specifique-2013}[1^er^ décembre 2012]{.insecable}<br>[1^er^ décembre 2013]{.insecable}<br>[1^er^ juillet 2014]{.insecable} | étape | décret n° 2013-1470 du 6 mai 2013 [@decret2013-1470, art. 1, p. 1446] | « montant mensuel de l'augmentation » de l'indemnité spécifique, aux trois dates : professeur 280, 280 et 290 dinars ; maître de conférences 230, 230 et 240 ; maître assistant 180, 180 et 190 ; assistant 130, 130 et 140 ; *JORT* n° 38 du [10 mai 2013]{.insecable} |
+| []{#r-ri-ec-heures-2016}— | ajustement | décret gouvernemental n° 2016-399 du 16 mars 2016 [@decret-gouv2016-399] | refonte des heures complémentaires : taux des enseignants-chercheurs inchangés ; taux propres aux enseignants du secondaire affectés au supérieur |
+| []{#r-ri-ec-ier-2020}[1^er^ janvier 2020]{.insecable}<br>[1^er^ juillet 2020]{.insecable}<br>[1^er^ janvier 2021]{.insecable}<br>[1^er^ juillet 2021]{.insecable} | étape | décret gouvernemental n° 2020-142 du 25 février 2020 [@decret-gouv2020-142] | augmentation de l'IER en quatre tranches : professeur 4 × 250 dinars ; maître de conférences 4 × 200 ; maître assistant 164 + 162 + 162 + 162 ; assistant 114 + 112 + 112 + 112 (@tbl-ri-ec-indemnites) ; même jour, augmentation de l'indemnité des enseignants technologues [@decret-gouv2020-143] |
+| []{#r-ri-ec-ier-2026}[1^er^ janvier 2026]{.insecable}<br>[1^er^ janvier 2027]{.insecable}<br>[1^er^ janvier 2028]{.insecable} | étape | décret n° 2026-63 du 30 avril 2026 [@decret2026-63, art. 1 et 2] | l'augmentation générale est servie aux enseignants-chercheurs sur l'IER : 120 dinars par mois à chaque date pour la sous-catégorie A1 |
+| — | ajustement | décret n° 2023-749 du 4 décembre 2023 [@decret2023-749] | recrutement et instances : jurys, concours de maître assistant en deux étapes, mandat des commissions ; aucune règle de rémunération |
+
+: Les enseignants-chercheurs, texte par texte, 1985-2028 {#tbl-ri-ec-textes}
+
+Un tiret dans la colonne « Effet » signale un texte dont la date d'effet n'est pas établie ici ; la date qui suit son numéro est celle du texte. Dinars de 2015 : montant × indice des prix de 2015 / indice de l'année ; indice de l'INS en base 1970 [@ins-annuaire], prolongé après 2023 par l'indice en base 2015 que relaie la Banque centrale [@bct-ra].
+
+::::
+
+#### Les emplois fonctionnels et les cabinets ministériels {#sec-ri-emplois-fonctionnels}
+
+L'agent chargé d'un [emploi fonctionnel](#g-emploi-fonctionnel) d'administration centrale, de chef de service à secrétaire général de ministère, perçoit une indemnité de fonction mensuelle fixée par emploi ; le fonctionnaire membre d'un cabinet ministériel, une indemnité de cabinet. Au [1^er^ août 2009](#r-ri-ef-2009), l'indemnité de fonction va de 200 dinars pour le chef de service à 500 dinars pour le secrétaire général (@tbl-ri-emplois-fonctionnels).
+
+| Emploi | Montant au 1^er^ août 2009<br>(D par mois) | Montant au 1^er^ août 2009<br>(D de 2015) |
+|---|---:|---:|
+| Chef de service | 200 | 268 |
+| Chef de service,<br>classe exceptionnelle | 225 | 301 |
+| Sous-directeur | 250 | 334 |
+| Sous-directeur,<br>classe exceptionnelle | 275 | 368 |
+| Directeur | 300 | 401 |
+| Directeur,<br>classe exceptionnelle | 350 | 468 |
+| Directeur général | 400 | 535 |
+| Directeur général,<br>classe exceptionnelle | 450 | 602 |
+| Secrétaire général<br>de ministère | 500 | 669 |
+| Chef de cabinet ministériel<br>(fonctionnaire) | 500 | 669 |
+| Attaché de cabinet<br>(fonctionnaire) | 260 | 348 |
+
+: Indemnité de fonction des emplois fonctionnels d'administration centrale et indemnité de cabinet, au 1^er^ août 2009 {#tbl-ri-emplois-fonctionnels}
+
+Sources : [indemnité de fonction](#r-ri-ef-2009) ; [indemnité de cabinet](#r-ri-cabinet-2009). Dinars de 2015 : montant × indice des prix de 2015 / indice de 2009 ; indice de l'INS en base 1970 [@ins-annuaire].
+
+- **Une indemnité soumise aux retenues et à l'impôt.** L'indemnité de fonction supporte les retenues de retraite, de prévoyance et de capital décès, et l'impôt sur le revenu ; le [décret de 2009](#r-ri-ef-2009) abroge le régime de 1983 et ses modificatifs.
+- **Les cabinets.** Le directeur du cabinet du Premier ministre et les chefs de cabinet ministériels qui ont la qualité de fonctionnaire perçoivent 500 dinars par mois, les attachés de cabinet fonctionnaires 260 dinars ([décret de 2009](#r-ri-cabinet-2009)). L'indemnité de cabinet des premiers était de 190, 210 puis 230 dinars du 1^er^ octobre 1990 au 1^er^ juillet 1992 ([1991](#r-ri-cabinet-1991)), de 350 dinars en 2006 ([2006](#r-ri-cabinet-2006)) ; celle des attachés, de 132,500, 142,500 puis 152,500 dinars de 1990 à 1992.
+- **L'attribution et le retrait.** Un décret attribue chaque emploi, sur proposition du ministre dont l'agent relève, à des conditions de grade, d'ancienneté et de diplôme, et la classe exceptionnelle de chef de service, de sous-directeur, de directeur et de directeur général à des conditions d'exercice de la fonction ([2006](#r-ri-ef-2006)). Le décret de 2006 remplace celui de 1988, lui-même substitué à celui de 1971 ([1971](#r-ri-ef-1971) ; [1988](#r-ri-ef-1988)). Depuis le [27 septembre 2023]{.insecable}, l'article 9 du décret de 2006, qui exigeait un décret de retrait pris sur un rapport écrit du ministre, communiqué à l'agent pour observations écrites, est abrogé sans disposition de remplacement ([2023](#r-ri-ef-2023)).
+- **L'indemnité de fonction depuis 1972.** L'indemnité de fonction mensuelle du secrétaire général de ministère passe de 75 dinars en 1972 à 230 dinars en 1992, 350 dinars en 2006 et 500 dinars en 2009 (@tbl-ri-emplois-fonctionnels-evolution).
+- **Les magistrats** bénéficient des avantages d'un emploi fonctionnel attachés à leur grade (@sec-statutaire-magistrats-autres).
+
+<!-- TODO (documentaliste) : jour exact d'entrée en vigueur des décrets n° 76-843 (fascicule des 24-28 septembre 1976) et n° 88-188 (fascicule des 16-19 février 1988), donnés en fourchette (un jour franc après la parution, fascicule couvrant plusieurs jours) ; textes postérieurs au 1er août 2009 sur ces montants : aucun trouvé dans l'index ; texte qui règle la procédure de retrait depuis l'abrogation de l'article 9 du décret n° 2006-1245 par le décret n° 2023-592 (le visa du décret de 2023 ne cite aucun autre texte de retrait) ; décret n° 83-576 et ses modificatifs de 1998 (n° 98-1873) et 2003 (n° 2003-2387), qui portent les montants de 1983 à 2006 ; décrets n° 98-1872 et 2003-2386, modificatifs du décret n° 88-188 ; décrets d'application du décret n° 91-802 (n° 92-1177, 92-1488, 92-2126, 93-875 et 96-2159 à 96-2160, abrogés en 1997) ; décret n° 80-526 (chargés de mission) ; secrétaire général du gouvernement (décrets n° 71-385 à 79-931). -->
+
+| Emploi | 1^er^ janvier 1972 | 1^er^ octobre 1990 | 1^er^ juillet 1991 | 1^er^ juillet 1992 | 2006 | 1^er^ août 2009 |
+|---|---:|---:|---:|---:|---:|---:|
+| Secrétaire général de ministère | 75 | 190 | 210 | 230 | 350 | 500 |
+| Directeur général | 65 | 180 | 200 | 215 | | 400 |
+| Directeur | 60 | 165 | 180 | 195 | | 300 |
+| Sous-directeur | 35 | 122,500 | 132,500 | 142,500 | | 250 |
+| Chef de service | 25 | 100 | 110 | 120 | | 200 |
+| Directeur général, classe exceptionnelle | | | | | 300 | 450 |
+| Chef de service, classe exceptionnelle | | | | | 132 | 225 |
+
+: Indemnité de fonction mensuelle des emplois fonctionnels d'administration centrale, en dinars, 1972-2009 {#tbl-ri-emplois-fonctionnels-evolution}
+
+Sources : [1972](#r-ri-ef-1972) (taux annuels divisés par douze) ; [1990-1992](#r-ri-ef-1991) ; [2006](#r-ri-ef-2006-1719), dont le décret ne reproduit que trois lignes du tableau ; [2009](#r-ri-ef-2009). Une case vide : aucun montant n'est donné pour cet emploi à cette date.
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré, avec les montants en dinars constants de 2015. -->
+
+:::: {.chronologie-repliable titre="Emplois fonctionnels et cabinets ministériels : attribution, retrait, indemnité de fonction, indemnité de cabinet et indemnités complémentaires, textes, 1971-2023"}
+
+| Effet | Portée | Texte et articles | Ce que le texte dispose |
+|---|---|---|---|
+| []{#r-ri-ef-1971}[1^er^ janvier 1972]{.insecable} | rupture | décret n° 71-364 [@decret71-364, art. 1 à 9] | emplois fonctionnels d'administration centrale : au Premier ministère, secrétaire général du gouvernement, directeur général, directeur, sous-directeur et chef de service ; dans les départements, secrétaire général, directeur général, directeur, sous-directeur et chef de service (art. 1) ; conditions minimales de grade et d'ancienneté (art. 3) ; l'agent garde la rémunération de son grade et reçoit une indemnité de fonction fixée par décret (art. 4 et 5) ; reclassement des titulaires (art. 6) ; effet au 1^er^ janvier 1972 (art. 9) |
+| []{#r-ri-ef-1972}[1^er^ janvier 1972]{.insecable} | montant | décret n° 71-365 [@decret71-365, art. 1 à 3] | indemnité de fonction annuelle : 900 D (secrétaire général), 780 D (directeur général), 720 D (directeur), 420 D (sous-directeur), 300 D (chef de service), payable mensuellement à terme échu ; effet au 1^er^ janvier 1972 |
+| []{#r-ri-cabinet-1976}entre le [26]{.insecable} et le [30 septembre 1976]{.insecable} | rupture | décret n° 76-843 [@decret76-843, art. 1 à 14] | cabinet du Premier ministre (directeur, chef, chargés de mission, attachés) et cabinet de chaque ministre (chef, chargés de mission, attachés) (art. 1 et 2) ; les chefs de cabinet et les attachés, fonctionnaires, gardent le traitement de leur grade (art. 5) et reçoivent une indemnité de cabinet, dont les taux sont fixés par arrêté, non soumise à la retenue pour pension (art. 6, 7 et 12) ; abroge notamment le décret n° 70-37 du 27 janvier 1970 (art. 13) ; fascicule des 24-28 septembre 1976, exécutoire un jour franc après sa parution |
+| []{#r-ri-cabinet-1976-taux}entre le [26]{.insecable} et le [30 septembre 1976]{.insecable} | montant | arrêté du Premier ministre du 23 septembre 1976 [@arrete-1976-09-23-cabinets, art. 1 à 4, p. 2266-2267] | taux mensuels fixés en application des art. 6, 7 et 11 du décret n° 76-843 : indemnité de cabinet de 85 D pour le chef de cabinet, 60 D pour le chargé de mission et 50 D pour l'attaché de cabinet (art. 1) ; indemnité de logement du chef de cabinet de 45 D (art. 2) ; indemnité forfaitaire kilométrique de 39 D pour les résidents à l'intérieur du périmètre communal de Tunis et de 50,700 D pour les résidents en dehors (art. 3) ; dispositions antérieures contraires abrogées (art. 4) ; le visa cite l'arrêté du 27 janvier 1970 sur la rémunération des membres des cabinets ; fascicule des 24-28 septembre 1976, exécutoire un jour franc après sa parution |
+| []{#r-ri-ef-1988}entre le [18]{.insecable} et le [21 février 1988]{.insecable} | étape | décret n° 88-188 [@decret88-188, art. 1 à 9] | conditions d'attribution, par décret, des emplois de secrétaire général de ministère, de directeur général, de directeur, de sous-directeur et de chef de service (art. 1 et 3) : grade de la sous-catégorie A1, ou A2 depuis cinq ans, pour un chef de service ; de trois à cinq ans dans le grade ou dans la fonction inférieure pour les autres emplois ; à défaut du diplôme exigé, ancienneté de cinq à sept ans et âge minimal de 35 à 45 ans ; indemnité de fonction, voiture et, à partir de directeur, indemnité de logement (art. 4) ; retrait par décret sur rapport écrit (art. 5) ; l'agent garde ses avantages un an après le retrait s'il a exercé l'emploi deux ans (art. 6) ; intérim par arrêté du Premier ministre, un an renouvelable une fois (art. 7) ; abroge le décret n° 71-364 (art. 9) ; fascicule des 16-19 février 1988, exécutoire un jour franc après sa parution |
+| []{#r-ri-ef-1991}[1^er^ octobre 1990]{.insecable}<br>[1^er^ juillet 1991]{.insecable}<br>[1^er^ juillet 1992]{.insecable} | montant | décret n° 91-801 [@decret91-801, art. 1er] | art. 1er (nouveau) du décret n° 83-576 : indemnité de fonction mensuelle de 190 / 210 / 230 D (secrétaire général de ministère), 180 / 200 / 215 D (directeur général), 165 / 180 / 195 D (directeur), 122,500 / 132,500 / 142,500 D (sous-directeur) et 100 / 110 / 120 D (chef de service) aux trois dates (@tbl-ri-emplois-fonctionnels-evolution) ; payable mensuellement à terme échu (art. 2 nouveau) |
+| []{#r-ri-ef-1991-specifique}[1^er^ octobre 1990]{.insecable}<br>[1^er^ juillet 1991]{.insecable}<br>[1^er^ juillet 1992]{.insecable} | étape | décret n° 91-802 [@decret91-802, art. 1er] | l'attribution de 50 % des indemnités spécifiques aux agents nantis d'un emploi fonctionnel est annulée : ils reçoivent 100 % de leurs indemnités spécifiques et une majoration de ces indemnités, par augmentations aux trois dates de 20 / 20 / 20 D (secrétaire général, soit 60 D au total), 15 / 15 / 10 D (directeur général, 40 D), 10 / 10 / 5 D (directeur, 25 D), 10 / 10 / 10 D (sous-directeur, 30 D) et 12 / 12 / 11 D (chef de service, 35 D) |
+| []{#r-ri-cabinet-1991}[1^er^ octobre 1990]{.insecable}<br>[1^er^ juillet 1991]{.insecable}<br>[1^er^ juillet 1992]{.insecable} | montant | décret n° 91-800 [@decret91-800, art. 1er] | art. 6 et 7 (nouveaux) du décret n° 76-843 : directeur de cabinet du Premier ministre et chefs de cabinet fonctionnaires, majoration de l'indemnité spécifique par augmentations de 20 D à chaque date (60 D au total), indemnité mensuelle de cabinet de 190 / 210 / 230 D, indemnité de logement de 75 D par mois ; attachés de cabinet fonctionnaires, augmentations de 10 D à chaque date (30 D au total) et indemnité mensuelle de cabinet de 132,500 / 142,500 / 152,500 D |
+| []{#r-ri-ef-1997}[1^er^ juillet 1997]{.insecable} | étape | décret n° 97-1321 [@decret97-1321, art. 1 à 10] | abroge le décret n° 91-802 et les majorations des art. 6 et 7 du décret n° 76-843 (art. 1er) et les remplace par des indemnités complémentaires aux indemnités spécifiques (art. 2 à 4) : 120 D (secrétaire général de ministère, chef de cabinet) ou 100 D selon l'indemnité spécifique concernée, 100 ou 80 D (directeur général), 70 ou 55 D (directeur), 65 ou 55 D (sous-directeur, attaché de cabinet), 60 ou 55 D (chef de service, chargé de mission) (art. 6) ; soumises aux retenues de retraite, de prévoyance et de capital décès (art. 9) ; effet au 1^er^ juillet 1997 (art. 10) |
+| []{#r-ri-ef-2006}[15 mai 2006]{.insecable} | rupture | décret n° 2006-1245 [@decret2006-1245, art. 1 à 14] | emplois de chef de service, de sous-directeur, de directeur, de directeur général et de secrétaire général de ministère (art. 1) ; attribution par décret sous conditions de grade, d'ancienneté et de diplôme (art. 2) ; intérim attribué par arrêté du Premier ministre, un an renouvelable une fois (art. 3) ; classe exceptionnelle des quatre premiers emplois par décret (art. 7) ; retrait par décret sur rapport écrit communiqué à l'agent (art. 9) ; maintien des avantages un an au plus après le retrait (art. 10 et 12) ; abroge les décrets n° 88-188, 98-1872 et 2003-2386 (art. 13) ; exécutoire cinq jours après le dépôt du fascicule du 10 mai 2006 |
+| []{#r-ri-ef-2006-1719}[29 juin 2006]{.insecable} | montant | décret n° 2006-1719 [@decret2006-1719, art. 1er] | tableau de l'indemnité de fonction du décret n° 91-801 : secrétaire général de ministère 350 D, classe exceptionnelle de directeur général 300 D, classe exceptionnelle de chef de service 132 D par mois (le décret ne reproduit que les lignes modifiées) ; exécutoire cinq jours après le dépôt du fascicule du 24 juin 2006 |
+| []{#r-ri-cabinet-2006}[29 juin 2006]{.insecable} | montant | décret n° 2006-1718 [@decret2006-1718, art. 1 et 2] | art. 6 du décret n° 76-843 : indemnité de cabinet de 350 D par mois pour le directeur du cabinet du Premier ministre et les chefs de cabinet fonctionnaires ; l'intitulé du décret n° 76-843 s'étend aux indemnités ; exécutoire cinq jours après le dépôt du fascicule du 24 juin 2006 |
+| []{#r-ri-ef-2009}[1^er^ août 2009]{.insecable} | montant | décret n° 2009-2252 du 31 juillet 2009 [@decret2009-2252, art. 1 à 4] | indemnité de fonction mensuelle par emploi, de 200 dinars (chef de service) à 500 dinars (secrétaire général de ministère) (@tbl-ri-emplois-fonctionnels) ; soumise aux retenues de retraite, de prévoyance et de capital décès et à l'impôt sur le revenu ; abroge le décret n° 83-576 du 17 juin 1983 et ses modificatifs |
+| []{#r-ri-cabinet-2009}[1^er^ août 2009]{.insecable} | montant | décret n° 2009-2251 du 31 juillet 2009 [@decret2009-2251, art. 1, 2 et 4] | article 6 du décret n° 76-843 modifié : indemnité de cabinet de 500 dinars pour le directeur du cabinet du Premier ministre et les chefs de cabinet fonctionnaires, de 260 dinars pour les attachés de cabinet fonctionnaires |
+| []{#r-ri-ef-2023}[23 septembre 2023]{.insecable} | étape | décret n° 2023-592 [@decret2023-592, art. 1er] | abroge l'article 9 du décret n° 2006-1245, qui fixait le retrait des emplois fonctionnels par décret sur rapport écrit du ministre ; aucun article de remplacement ; exécutoire le lendemain de la publication électronique du fascicule du 22 septembre 2023 |
+
+: Les emplois fonctionnels et les cabinets ministériels, texte par texte, 1971-2023 {#tbl-ri-emplois-fonctionnels-textes}
+
+<!-- TODO (rédacteur) : remplacer par un tableau engendré. -->
+
+::::
+
+## Les prélèvements sur la rémunération {#sec-ri-prelevements}
+
+La rémunération brute supporte quatre prélèvements — retenue pour pension, cotisation d'assurance maladie, retenue à la source de l'impôt sur le revenu, contribution sociale de solidarité —, auxquels s'ajoute un régime d'accidents du travail propre au secteur public. L'histoire de chacun est dans un autre volume, indiqué à chaque fois.
+
+- **Retenue pour pension (CNRPS).** Les agents relèvent du régime de la [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps), organisé par la [loi n°85-12 du 5 mars 1985](#r-ri-p-1985). La retenue de l'agent est de 7 % sous la loi de 1959, de 5 % de 1975 à 1994, puis monte par paliers : 6 % en 1994, 7 % en 2004, 8,2 % en 2009, 9,2 % depuis le 1^er^ janvier 2020 (@tbl-cnrps-retraite). L'assiette et le calendrier sont au livre « Cotisations sociales » ([Le secteur public](../cotisations_sociales/_pensions.html#sec-cot-pensions-public)), la pension au livre « Retraites ».
+- **Assurance maladie (CNAM).** Depuis la [loi n°2004-71 du 2 août 2004](#r-ri-p-2004), la couverture maladie ne dépend plus de la caisse de rattachement : elle relève d'un régime unifié géré par la [Caisse nationale d'assurance maladie](#g-cnam), commun aux affiliés de la CNRPS et de la CNSS. La cotisation des agents publics est au livre « Cotisations sociales » ([L'assurance maladie, le secteur public](../cotisations_sociales/_maladie.html#sec-cot-maladie-public)).
+- **Accidents du travail et maladies professionnelles.** Le secteur public dispose d'un **régime particulier**, distinct de celui des salariés du privé ([loi n°95-56 du 28 juin 1995](#r-ri-p-1995)). La liste des entreprises et établissements publics soumis est fixée par un [décret de 1995](#r-ri-p-liste), [modifié en 2000 et en 2001](#r-ri-p-liste-modif) puis [complété en 2006 et en 2012](#r-ri-p-liste-ajouts), sans jamais être refondue.
+- **Retenue à la source de l'impôt sur le revenu (IRPP).** Le traitement et les indemnités imposables sont soumis à la retenue à la source de l'[impôt sur le revenu des personnes physiques](#g-irpp), régi par le [code de l'IRPP et de l'IS](#r-ri-p-irpp) de 1989 ; le barème est au livre consacré à la fiscalité.
+- **Contribution sociale de solidarité (CSS).** Créée par la [loi de finances pour 2018](#r-ri-p-css-2018), la [contribution sociale de solidarité](#g-css) des personnes physiques majore d'un point chaque taux de tranche du barème de l'impôt sur le revenu ; la [loi de finances pour 2023](#r-ri-p-css-2023) ramène cette majoration à un demi-point pour les revenus déclarés en 2023, 2024 et 2025, et en dispense les seuls salariés et pensionnés dont le revenu annuel net n'excède pas 5 000 dinars (@tbl-css-salarie). L'histoire de son taux et son affectation aux caisses sont au livre [« Les caisses de sécurité sociale »](../caisses/_etat_caisses.html#sec-caisses-financeur), son assiette et son calcul au livre consacré à la fiscalité.
+
+<!-- TODO : établir sur textes la liste exacte des branches financées par les cotisations
+CNRPS (retraite, prévoyance) et la ventilation des taux entre elles. La loi n° 85-12 porte la
+réponse à ses articles 8 à 10, mais son fascicule — JORT n° 76 de 1985 — est un SCAN sans
+couche texte : le décalage d'encodage n'y peut rien, il faut océriser ou lire à l'image.
+
+DEUX POINTS DE CETTE CONSIGNE SONT CLOS, vérifiés le 20 septembre 2026 :
+- les prestations familiales n'en font pas partie — elles sont une indemnité de rémunération
+  portée par le budget de l'employeur, ce que le texte ci-dessus établit désormais ;
+- la chaîne des décrets de la liste des organismes soumis à la loi n° 95-56 a été vérifiée
+  fascicule par fascicule, les cinq textes sont cités et ont leur clé dans les deux langues.
+  Piège rencontré : jort_cache.db porte DEUX enregistrements sous le numéro 95-2487 dans le
+  même fascicule ; seul celui de la page 2344 concerne la loi n° 95-56. -->
+
+<!-- TODO (rédacteur) : le tableau tbl-css-salarie, engendré, présente la CSS comme un « taux applicable aux salariés » de 1 % puis 0,5 % au 1er janvier 2023, sans dire qu'il s'agit d'une majoration en points des taux du barème, ni que le demi-point ne vaut que pour les revenus déclarés en 2023-2025 (loi de finances pour 2023, art. 22, § 2). Voir docs/notes/backlog-modele.md. -->
+
+```{python}
+#| echo: false
+#| output: asis
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path.cwd().parents[2] / "scripts"))
+import openfisca_tables as ot
+
+# Tableaux de paramètres partagés avec le livre « Cotisations sociales » : snapshots
+# versionnés dans tables/, émis par scripts/generate_cotisations_tables.py.
+TABLES = Path.cwd() / "tables"
+print(ot.markdown_avec_legende(
+    TABLES / "cnrps_retraite.md",
+    "Cotisation retraite de l'agent affilié à la CNRPS, 1959-2020", "tbl-cnrps-retraite"))
+print(ot.markdown_avec_legende(
+    TABLES / "css_salarie.md",
+    "Taux de la contribution sociale de solidarité applicable aux salariés, depuis 2018",
+    "tbl-css-salarie"))
+```
+
+La loi n° 59-18 n'énonce pas de date d'effet pour son [article 5](#r-ri-p-1959), qui fixe la première retenue pour pension.
+
+<!-- TODO (rédacteur) : le tableau tbl-cnrps-retraite, engendré, date la première retenue du 1er février 1959, alors que la loi n° 59-18 est du 5 février 1959 et n'énonce pas de date d'effet pour son article 5 : cette date ne peut pas être celle où la loi devient exécutoire. L'ancien texte la disait « une convention » ; le texte rendu ne dit plus que ce que la loi énonce. Constat porté à docs/notes/backlog-modele.md. -->
+
+:::: {.chronologie-repliable titre="Prélèvements sur la rémunération des agents publics — pension, maladie, accidents du travail, impôt, contribution sociale de solidarité : textes et articles, 1959-2023"}
+
+| Texte et articles | Portée | Ce que le texte dispose |
+|---|---|---|
+| []{#r-ri-p-1959}loi n° 59-18 du 5 février 1959 [@loi59-18, art. 5] | histoire au livre « Cotisations sociales » | première retenue pour pension de l'agent ; aucune date d'effet énoncée pour cet article |
+| []{#r-ri-p-1985}loi n° 85-12 du 5 mars 1985 [@loi85-12] | histoire au livre « Cotisations sociales » | régime des pensions civiles et militaires de retraite et des survivants dans le secteur public |
+| []{#r-ri-p-2004}loi n° 2004-71 du 2 août 2004 [@loi2004-71] | histoire au livre « Cotisations sociales » | institution d'un régime d'assurance maladie unifié, géré par la Caisse nationale d'assurance maladie |
+| []{#r-ri-p-1995}loi n° 95-56 du 28 juin 1995 [@loi95-56] | régime propre au secteur public | régime particulier de réparation des préjudices résultant des accidents du travail et des maladies professionnelles dans le secteur public |
+| []{#r-ri-p-liste}décret n° 95-2487 du 18 décembre 1995 [@decret-95-2487] | étape | liste des entreprises et établissements publics soumis à la loi n° 95-56 |
+| []{#r-ri-p-liste-modif}décret n° 2000-908 [@decret-2000-908] ; décret n° 2001-1446 [@decret-2001-1446] | ajustements du champ | des lignes de la liste sont remplacées |
+| []{#r-ri-p-liste-ajouts}décret n° 2006-2777 [@decret-2006-2777] ; décret n° 2012-2586 [@decret-2012-2586] | ajustements du champ | des lignes sont ajoutées à la liste |
+| []{#r-ri-p-irpp}loi n° 89-114 du 30 décembre 1989 [@loi-irpp-is-1989] | histoire au livre de la fiscalité | promulgation du code de l'IRPP et de l'IS |
+| []{#r-ri-p-css-2018}loi n° 2017-66 du 18 décembre 2017, loi de finances pour 2018 [@lf-2018, art. 53] | histoire au livre de la fiscalité | création de la contribution sociale de solidarité : un point de plus sur chaque taux de tranche du barème de l'impôt sur le revenu |
+| []{#r-ri-p-css-2023}décret-loi n° 2022-79 du 22 décembre 2022, loi de finances pour 2023 [@lf-2023, art. 22] | histoire au livre de la fiscalité | majoration ramenée à un demi-point pour les revenus dont la déclaration échoit en 2023, 2024 et 2025 ; dispense des salariés et pensionnés dont le revenu annuel net n'excède pas 5 000 dinars |
+
+: Les prélèvements sur la rémunération des agents publics, texte par texte, 1959-2023 {#tbl-ri-prelevements-textes}
+
+**La liste des employeurs soumis au régime des accidents du travail du secteur public.** Le champ du régime ne se déduit pas de la seule qualité d'agent public, et la liste n'est pas dans la loi : elle est fixée par le **décret n° 95-2487 du 18 décembre 1995**, puis modifiée par les décrets n° 2000-908 et n° 2001-1446, et complétée par les décrets n° 2006-2777 et n° 2012-2586. Les deux premiers modificatifs remplacent des lignes de la liste, les deux derniers y ajoutent.
+
+::::
+
+## Repères historiques {#sec-reperes-historiques-indiciaire}
+
+Après la mise en place des statuts généraux, de 1956 à 1983, deux réformes touchent la grille, au 1^er^ janvier 1998 et au 1^er^ avril 2007. Elles modifient la **structure** de la rémunération davantage que son niveau, et s'accompagnent chacune d'un dispositif destiné à préserver les situations individuelles. Le niveau, lui, évolue par les augmentations générales des salaires, suivies ici de 1993 à 2028 (@sec-cycles-revalorisation).
+
+### La mise en place : les statuts généraux, 1956-1983 {#sec-ri-statuts-generaux}
+
+Le statut général de 1983 clôt une série de textes. Un décret du 15 novembre 1956 fixe d'abord le statut général des **ouvriers permanents** employés par l'État, les collectivités publiques locales et les établissements publics ; la [loi n°59-12 du 5 février 1959](#r-ri-s-1959) fixe ensuite le statut des **fonctionnaires** de l'État. Ces deux textes sont abrogés et remplacés par un statut général unique, la [loi n°68-12 du 3 juin 1968](#r-ri-s-1968), elle-même remplacée par la [loi n°83-112 du 12 décembre 1983](#r-ri-s-1983), aujourd'hui en vigueur.
+
+De cette double origine subsiste une séparation : **ouvriers et fonctionnaires n'ont jamais été rémunérés sur la même grille**. Elle se retrouve dans les textes indiciaires des années 1970 (@tbl-chaines-indiciaires), dans les grilles distinctes annexées au décret n°97-1832 (@sec-ri-traitement-base), et jusque dans les accords salariaux contemporains, où les « ouvriers » apparaissent en catégorie propre, rattachés par unités aux sous-catégories statutaires (@tbl-ugtt-2022).
+
+<!-- TODO : retrouver le décret du 15 novembre 1956 sur les ouvriers permanents (numéro, JORT) ; l'obstacle invoqué ici a disparu : le corpus JORT local (~/projets/PDFs-legislation-tunisie/PDFs/JORT) remonte désormais à 1956, vérifié le 20 septembre 2026. Les fascicules de novembre 1956 sont donc consultables, mais ce sont des scans sans couche texte : leur lecture demande une océrisation. Référence non créée tant que le texte n'est pas identifié. -->
+
+:::: {.chronologie-repliable titre="Statuts généraux de la fonction publique : textes, 1956-1997"}
+
+| Texte | Portée | Ce que le texte dispose |
+|---|---|---|
+| décret du 15 novembre 1956 | mise en place | statut général des ouvriers permanents employés par l'État, les collectivités publiques locales et les établissements publics ; seul l'énoncé de ce texte est connu ici |
+| []{#r-ri-s-1959}loi n° 59-12 du 5 février 1959 [@loi59-12] | mise en place | statut des fonctionnaires de l'État |
+| []{#r-ri-s-1968}loi n° 68-12 du 3 juin 1968 [@loi68-12] | mise en place | statut général unique des personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif ; abroge et remplace les deux statuts précédents |
+| []{#r-ri-s-1983}loi n° 83-112 du 12 décembre 1983 [@loi83-112] | texte fondateur du droit en vigueur | statut général des personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif ; remplace le statut de 1968 |
+| []{#r-ri-s-1997}loi n° 97-83 du 20 décembre 1997 [@loi97-83] | étape | modifie plusieurs dispositions du statut général, dont celles relatives à la promotion et au reclassement |
+
+: Les statuts généraux de la fonction publique, texte par texte, 1956-1997 {#tbl-ri-statuts-textes}
+
+::::
+
+### Recruter et faire partir, 1983-2028 {#sec-ri-recruter-partir}
+
+Les pensions servies aux agents qui partent avant l'âge légal sont au livre « Retraites » ([Les départs anticipés et la jouissance différée](../retraites/_secteur_public.html#sec-cnrps-departs-anticipes)) ; la régularisation des ouvriers de chantier, au livre « Le marché du travail ».
+
+Le statut général de 1983 (@sec-ri-statuts-generaux) fixe les conditions d'accès à la fonction publique et ses voies de recrutement : l'école de formation, le concours, la promotion interne. Depuis 2011, des lois successives y dérogent pour recruter des chômeurs diplômés, sur dossier ou sans concours ; dans le même temps, l'État fait partir des agents avant l'âge légal, ou contre une prime, en 2017, en 2018 et de 2022 à 2028.
+
+| Date du texte | Recrutement | Départ |
+|---|---|---|
+| [1983](#r-ri-rec-1983) | concours et écoles de formation : la moitié au plus des emplois des catégories A à C pourvue par recrutement externe | — |
+| [1987](#r-ri-dep-1987) | — | retraite anticipée volontaire, contre un programme de recrutement en remplacement |
+| [2011](#r-ri-rec-2011) | concours externes sur dossiers, ouverts aux chômeurs, pour l'année 2011 | — |
+| [2012](#r-ri-rec-2012) | recrutement direct des familles des martyrs, des blessés de la révolution, des amnistiés, des handicapés | — |
+| [2017](#r-ri-dep-2017) | — | mise à la retraite avant l'âge légal des agents qui l'atteignent de 2018 à 2021 |
+| [2018](#r-ri-dep-2018) | — | départ volontaire contre une prime de 36 mois de salaire net |
+| [2020](#r-ri-rec-2020) | recrutement direct des chômeurs diplômés depuis dix ans et plus | — |
+| [2021-2022](#r-ri-dep-2022) | — | programme spécifique de mise à la retraite avant l'âge légal, 2022-2028 |
+| [2025](#r-ri-rec-2025) | recrutement exceptionnel des diplômés chômeurs de longue durée | — |
+
+: Recrutements dérogatoires et programmes de départ des agents publics, 1983-2025 {#tbl-ri-recruter-partir}
+
+#### Le recrutement : le concours, puis les dérogations de 2011 à 2025 {#sec-ri-recrutement}
+
+- **La règle de 1983.** Nul n'est nommé fonctionnaire s'il n'est de nationalité tunisienne, ne jouit de ses droits civiques, n'est en règle au regard du recrutement de l'armée, n'a 18 ans au moins et n'est apte physiquement et mentalement. Dans les catégories A, B et C, la moitié au plus des emplois à pourvoir va au recrutement externe — nomination des élèves d'une école de formation agréée, concours externe sur épreuves — et la moitié au plus à la promotion interne, dont 40 % par cycle de formation ou concours interne et 10 % au choix ; la catégorie D se recrute par concours sur épreuves ([statut général de 1983, art. 17 à 19](#r-ri-rec-1983)).
+- **2011 : le concours sur dossiers.** Le programme de recrutement de 2011 passe par des [concours externes sur dossiers](#g-concours-externe-sur-dossiers) « au profit des candidats en chômage », classés selon l'année du diplôme, l'âge, la situation familiale, la mention et les stages ([décret-loi de 2011](#r-ri-rec-2011)) ; un barème sur 100 points en fixe le poids, 30 points pour l'ancienneté du diplôme ([décret de 2011](#r-ri-rec-2011-bareme)).
+- **2012 : le recrutement direct.** Au moins 70 % des postes sont pourvus par des concours classés selon l'âge et l'année du diplôme, puis une épreuve ; hors concours, l'administration recrute directement un membre de chaque famille des martyrs de la révolution, les blessés de la révolution, les bénéficiaires de l'amnistie générale ou un membre de leur famille, et les handicapés ; un membre de chaque famille dont tous les membres sont chômeurs, dans la limite de 5 % ([loi de 2012](#r-ri-rec-2012)). Ces règles ne s'appliquent pas aux militaires, aux forces de sécurité intérieure, aux douaniers, aux magistrats, ni aux enseignants-chercheurs, aux corps médicaux et paramédicaux, aux enseignants et aux diplomates ([décret de 2012, art. 3](#r-ri-rec-2012-exclusions)).
+- **2016 : des concours d'exception.** Les conditions des concours externes de 2016 sont fixées par décision du ministre, nonobstant les statuts particuliers, avec deux observateurs de la société civile dans les jurys ([décret de 2016](#r-ri-rec-2016)).
+- **2020 : les chômeurs de longue durée.** La loi prévoit le [recrutement direct](#g-recrutement-direct), par tranches annuelles et en quatre ans au plus, des diplômés du supérieur au chômage depuis dix ans et plus, des diplômés chômeurs de 35 ans et plus, et d'un membre de chaque famille dont tous les membres sont chômeurs ; 5 % au moins des recrutements annuels de la fonction publique sont réservés aux handicapés ([loi de 2020](#r-ri-rec-2020)). La loi de finances pour 2021 ouvre des crédits pour recruter 10 000 diplômés à ce titre ([2021](#r-ri-rec-2021)). Les décrets d'application que la loi prévoit à ses articles 1 à 3 ne sont pas identifiés ici. Le recrutement direct n'a donc, en l'état des textes identifiés, ni procédure ni calendrier fixés par décret. Le ministère des Finances annonce dans son rapport sur le budget de 2022 la non-activation de la loi [@minfin-rapport-budget-2022, p. 21] ; la Cour des comptes note que son application est reportée pour la deuxième année [@cdc-loireg-2022, p. 70].
+- **2021 : les ouvriers de chantier.** Un article 18 bis du statut général écarte le concours pour le recrutement direct des ouvriers de chantier de plus de 45 ans ([loi de 2021](#r-ri-rec-chantiers)) ; la loi de finances pour 2024 échelonne leur régularisation en trois tranches, de 2024 à 2026 ([2024](#r-ri-rec-chantiers-2024)).
+- **2025 : le recrutement exceptionnel.** La loi organise, sur une plateforme numérique et en trois ans au plus, le recrutement des diplômés du supérieur en chômage de longue durée, par priorité ceux de plus de 40 ans et ceux dont le diplôme a plus de dix ans ; le candidat ne doit avoir bénéficié d'aucune régularisation ni être affilié de façon continue à un régime de retraite ([loi de 2025](#r-ri-rec-2025)). La loi de finances pour 2026 ouvre les crédits de la première tranche, après publication des textes d'application ([2026](#r-ri-rec-2025-credits)). Ces textes ne sont pas identifiés ici ; la première tranche n'a donc, en l'état des textes identifiés, pas de procédure fixée.
+- **2023 : l'audit des recrutements.** L'État ordonne un audit général des recrutements et des intégrations effectués du 14 janvier 2011 au 25 juillet 2021 dans la fonction publique, les établissements et entreprises publics et les sociétés à participation publique ([décret de 2023](#r-ri-rec-audit-2023)).
+
+<!-- RECHERCHE r-loi2020-38-decrets-application : décrets gouvernementaux d'application des articles 1 à 3 de la loi n° 2020-38 (voir docs/recherches.yml) -->
+<!-- RECHERCHE r-loi2025-18-application : décret ou arrêté d'application de la loi n° 2025-18 (voir docs/recherches.yml) -->
+
+Le gel des recrutements se lit dans les rapports sur le budget de l'État. Celui de 2022 annonce le gel des recrutements « dans la mesure du possible », sauf pour les diplômés des écoles de formation et les secteurs prioritaires, et le non-remplacement des départs, dans un cadre que le ministère des Finances décrit comme celui de la maîtrise de la masse salariale et de la restructuration de la fonction publique [@minfin-rapport-budget-2022, pp. 21 et 37] ; ceux de 2024 et de 2025 limitent les recrutements aux secteurs prioritaires et les promotions annuelles à 20 %, puis à 40 % [@minfin-rapport-budget-2024, pp. 48 et 70; @minfin-rapport-budget-2025, p. 72]. Les recrutements prévus pour la Défense, l'Intérieur et la Justice sont au chapitre du régime statutaire autonome (@sec-statutaire-recrutements).
+
+**Ce qu'en dit le FMI.** Dans le mémorandum de politiques économiques et financières joint à sa demande d'accord au FMI en 2016, le gouvernement prévoit de maintenir « the hiring freeze in all ministries through the next three years, with the exception of urgent needs for security and defense personnel », et de réduire les effectifs, « including by voluntary separations and no replacement of those who leave », pour ramener la masse salariale à « 12 percent of GDP in 2020 » [@imf-tunisia-eff-2016, p. 69] ; le rapport annonce des « incentives for targeted voluntary departures in 2018 » [@imf-tunisia-eff-2016, p. 16].
+
+<!-- TODO (documentaliste) : rédaction actuelle des art. 17 à 20 de la loi n° 83-112 (lois modificatives de 1997, 2003, 2007, 2011, 2021) ; antécédent des recrutements « exceptionnels et temporaires » de 1957-1969 (décret du 28 janvier 1957 et série jusqu'au décret n° 69-377), connus par leur intitulé : à lire avant d'en parler ; décret n° 2012-3256 (réintégration des amnistiés, édition arabe) et art. 32-33 de la loi de finances pour 2013 ; terme français de « آلية 16 » (art. 90 de la loi de finances pour 2026) et de « مساعد صحي » (art. 92) à établir ; textes d'application de l'art. 109 de la loi de finances pour 2026 (décret annoncé). Clé à créer (bibliographe) pour le décret n° 2025-459 si on le cite. -->
+
+#### Les départs : retraite avant l'âge légal et départ volontaire {#sec-ri-departs}
+
+- **1987 : la retraite anticipée volontaire.** Jusqu'au 31 décembre 1987, les agents publics et les salariés du privé à moins de cinq ans de l'âge normal, ou qui justifient de trente ans de cotisation, peuvent partir avec une pension immédiate, bonifiée de la période restant à courir dans la limite de cinq ans ; l'employeur présente un programme de recrutement en remplacement, faute de quoi il rembourse à la caisse les pensions servies ([loi de 1987](#r-ri-dep-1987)). Une loi du même jour interdit l'emploi de retraités dans le secteur public ([1987](#r-ri-dep-1987-retraites)).
+- **2009** : la mise à la retraite avant l'âge légal est exposée au livre « Retraites » ([La mise à la retraite avant l'âge légal de 2009](../retraites/_secteur_public.html#sec-cnrps-retraite-avant-age-2009)).
+- **2017 : avant l'âge légal, sur demande.** Les agents de la fonction publique qui atteignent l'âge légal du 1^er^ janvier 2018 au 1^er^ janvier 2021 peuvent demander à partir avant ; une commission à la Présidence du gouvernement statue selon « le maintien de l'équilibre de la structure des ressources humaines du secteur public » ; la pension immédiate, bonifiée jusqu'à l'âge légal, est à la charge de l'employeur ([loi de 2017](#r-ri-dep-2017)).
+- **2018 : le départ volontaire contre une prime.** À titre exceptionnel, tout agent de la fonction publique, des établissements et des entreprises publics qui compte cinq ans au moins d'activité soumise à retenue pour la retraite peut demander le [départ volontaire](#g-depart-volontaire). La [prime de départ volontaire](#g-prime-de-depart-volontaire) est forfaitaire : 36 mois de son dernier salaire net, versés en une fois par l'employeur, exonérés de l'impôt sur le revenu, dans la limite de 50 % des salaires nets que l'agent aurait perçus jusqu'à l'âge légal. L'agent garde un an de couverture maladie, ne peut plus être employé par l'État, les collectivités, les établissements ou les entreprises publics, et touche sa pension à l'âge légal ([loi de 2018](#r-ri-dep-2018)). Deux tours sont ouverts en 2018, les demandes étant reçues du 1^er^ mars au 30 avril puis du 2 juillet au 30 août ([2018](#r-ri-dep-2018-tours)).
+- **2022-2028 : le programme spécifique.** Les agents de 57 ans au moins qui comptent quinze ans de service peuvent partir avec une pension immédiate, bonifiée jusqu'à 62 ans et à la charge de l'employeur ; les agents des collectivités locales, des établissements et entreprises publics non administratifs et des instances constitutionnelles en sont exclus ; les agents en congé de longue maladie et ceux qui ont à charge un parent ou un enfant handicapé passent en priorité ([2022](#r-ri-dep-2022)). Le programme, ouvert pour 2022-2024, est prolongé aux mêmes conditions du 1^er^ janvier 2025 au 31 décembre 2028 ([2025](#r-ri-dep-2025)). Le livre « Retraites » en expose la pension ([2022-2023 : le départ anticipé temporaire](../retraites/_secteur_public.html#sec-cnrps-reforme-2022)).
+- **Le congé pour création d'entreprise.** Depuis 2022, l'agent peut prendre un [congé pour créer une entreprise](#g-conge-creation-entreprise) de trois ans au plus, renouvelable une fois, avec la moitié de son salaire la première année, ou les deux premières en zone de développement régional, et sa couverture sociale pendant trois ans, sans avancement ni promotion ([2022](#r-ri-dep-conge-2022)).
+
+<!-- TODO (documentaliste) : nombre de bénéficiaires et coût réalisé des départs de 2017-2021 (loi n° 2017-51), de 2018 (loi n° 2018-5) et du programme spécifique 2022-2028 — guides statistiques de la CNRPS, rapports sur le budget 2019-2021 et 2023, rapports de la Cour des comptes 2018-2021 (lecture à l'image), revues du FMI 2017-2019. Prévision du ministère des Finances pour 2022 (environ 6 000 départs ; rapport sur le budget 2022, p. 42) : ne pas la publier seule. Écart : le rapport sur le budget 2025 (p. 72) dit le programme prolongé « jusqu'à la fin de 2027 », la loi de finances jusqu'au 31 décembre 2028 ; la loi fait foi. Contexte de 1987 (plan d'ajustement, débats du 3 mars 1987) : non lu. -->
+
+:::: {.chronologie-repliable titre="Recrutement et départs des agents publics : conditions, recrutements dérogatoires, primes et programmes de départ — textes date par date, 1983-2028"}
+
+| Effet | Portée | Texte et articles | Ce que le texte dispose |
+|---|---|---|---|
+| []{#r-ri-rec-1983}— | texte fondateur | loi n° 83-112 du 12 décembre 1983 [@loi83-112, art. 17 à 20] | conditions d'accès (art. 17) ; catégories A, B et C : 50 % au plus des emplois par recrutement externe (école de formation agréée, concours externe), 50 % au plus par promotion interne, dont 40 % par cycle de formation ou concours interne et 10 % au choix (art. 18) ; catégorie D par concours (art. 19) ; radiation du candidat qui refuse son poste (art. 20) ; rédaction de 1983 |
+| []{#r-ri-dep-1987}— | antécédent | loi n° 87-7 du 6 mars 1987 [@loi87-7, art. 1 à 8] ; décret n° 87-337 [@decret-87-337] | retraite anticipée volontaire, secteurs public et privé, pour les mises à la retraite effectuées jusqu'au 31 décembre 1987 ; bonification d'au plus cinq ans ; programme de recrutement en remplacement, faute de quoi l'employeur rembourse les pensions ; critères de priorité et recrutement dans le mois (décret) |
+| []{#r-ri-dep-1987-retraites}— | antécédent | loi n° 87-8 du 6 mars 1987 [@loi87-8] | interdiction d'employer des retraités dans le secteur public |
+| []{#r-ri-rec-2011}— | **rupture** | décret-loi n° 2011-32 du 27 avril 2011 [@decretloi2011-32, art. 1 à 5] | concours externes → concours externes sur dossiers « au profit des candidats en chômage », pour le seul programme de 2011 |
+| []{#r-ri-rec-2011-bareme}— | étape | décret n° 2011-544 du 14 mai 2011 [@decret2011-544, art. 7, 9 et annexe] | barème sur 100 points : année du diplôme 30, âge 20, situation familiale 10, mention 20, stages 20 ; note du dossier 70 % et épreuve 30 % quand une épreuve est organisée |
+| []{#r-ri-rec-2012}— | étape | loi n° 2012-4 du 22 juin 2012 [@loi2012-4, art. 1 à 5] | concours sur dossiers et épreuves (70 % au moins classés sur l'âge et l'année du diplôme) ; recrutement direct des familles des martyrs, des blessés de la révolution, des amnistiés et des handicapés ; un membre par famille de chômeurs (5 %) ; dérogation d'âge de dix ans, plafond de 50 ans |
+| []{#r-ri-rec-2012-exclusions}— | étape | décret n° 2012-833 du 20 juillet 2012 [@decret2012-833, art. 2 à 4] | 1 % des postes aux handicapés ; comité pour les recrutements directs ; exclusion des corps militaires, des forces de sécurité intérieure, des douaniers, des magistrats judiciaires et militaires, de la Cour des comptes et du Tribunal administratif, des enseignants-chercheurs, des corps médicaux et paramédicaux, des enseignants et des diplomates |
+| []{#r-ri-rec-2016}— | ajustement | décret gouvernemental n° 2016-372 du 21 mars 2016 [@decret2016-372, art. 2 à 8] | concours externes de 2016 : conditions fixées par décision du ministre nonobstant les statuts particuliers ; observateurs de la société civile ; jusqu'au 31 décembre 2016 |
+| []{#r-ri-dep-2017}— | étape | loi n° 2017-51 du 28 juin 2017 [@loi2017-51, art. 1 à 6] ; décret gouvernemental n° 2017-825 [@decret2017-825] | mise à la retraite avant l'âge légal des agents qui l'atteignent du 1^er^ janvier 2018 au 1^er^ janvier 2021, sur demande et décision d'une commission ; pension bonifiée à la charge de l'employeur |
+| []{#r-ri-dep-2018}— | **rupture** | loi n° 2018-5 du 23 janvier 2018 [@loi2018-5, art. 1 à 10] ; décret gouvernemental n° 2018-205 [@decret2018-205] | départ volontaire contre une prime de 36 salaires mensuels nets, exonérée d'impôt, plafonnée à 50 % des salaires nets restant à percevoir jusqu'à l'âge légal ; interdiction de réemploi dans le secteur public ; textes cités d'après l'édition arabe du *Journal officiel* |
+| []{#r-ri-dep-2018-tours}— | ajustement | arrêtés du chef du gouvernement du 23 février et du 7 mai 2018 [@arrete2018-02-23-depart-volontaire; @arrete2018-05-07-depart-volontaire] | demandes du 1^er^ mars au 30 avril 2018, puis du 2 juillet au 30 août 2018 |
+| []{#r-ri-rec-2020}— | étape | loi n° 2020-38 du 13 août 2020 [@loi2020-38, art. 1 à 6] | recrutement direct par tranches annuelles, en quatre ans au plus : chômeurs diplômés depuis dix ans et plus, de 35 ans et plus, un membre par famille de chômeurs ; 5 % des recrutements annuels aux handicapés ; décrets d'application prévus |
+| []{#r-ri-rec-2021}— | ajustement | loi de finances pour 2021 [@lf-2021, art. 12] | crédits pour le recrutement de 10 000 chômeurs diplômés en application de la loi n° 2020-38 |
+| []{#r-ri-rec-chantiers}— | renvoi au livre « Le marché du travail » | loi n° 2021-27 du 7 juin 2021 [@loi2021-27] | article 18 bis du statut général : recrutement direct, hors concours, des ouvriers de chantier de plus de 45 ans |
+| []{#r-ri-dep-2022}[1^er^ janvier 2022]{.insecable} | étape | loi de finances pour 2022 [@dl2021-21-lf2022, art. 14] ; décret présidentiel n° 2022-542 du 13 juin 2022 [@decret2022-542, art. 2, 8, 10 et 11] ; arrêtés de délais [@arrete2022-06-16-retraite-avant-age] | programme spécifique 2022-2024 : 57 ans, quinze ans de service, pension bonifiée jusqu'à 62 ans à la charge de l'employeur ; exclusions et priorités |
+| []{#r-ri-dep-conge-2022}— | ajustement | loi de finances pour 2022 [@dl2021-21-lf2022, art. 15] | nouvel article 50 bis du statut général : congé pour création d'entreprise |
+| []{#r-ri-rec-audit-2023}— | ajustement | décret n° 2023-591 du 21 septembre 2023 [@decret2023-591, art. 1, 2 et 4] | audit général des recrutements et intégrations du 14 janvier 2011 au 25 juillet 2021 ; texte cité d'après l'édition arabe du *Journal officiel* |
+| []{#r-ri-rec-chantiers-2024}— | renvoi au livre « Le marché du travail » | loi de finances pour 2024 [@lf-2024, art. 12] | régularisation des ouvriers de chantier de 45 à 55 ans en trois tranches, de 2024 à 2026, avec une prime pour ceux qui choisissent de partir |
+| []{#r-ri-rec-audit-2024}— | ajustement | décret n° 2024-86 du 26 janvier 2024 [@decret2024-86, art. 1] | délai des comités d'audit de l'audit général des recrutements prorogé de deux mois à compter du 20 décembre 2023, pour achever leurs travaux et remettre leurs rapports au comité de pilotage |
+| []{#r-ri-dep-2025}[1^er^ janvier 2025]{.insecable} | étape | loi de finances pour 2025 [@lf-2025, art. 14] | programme spécifique prolongé aux mêmes conditions du 1^er^ janvier 2025 au 31 décembre 2028 |
+| []{#r-ri-rec-2025}— | étape | loi n° 2025-18 du 22 décembre 2025 [@loi2025-18, art. 1 à 6] | recrutement exceptionnel des diplômés chômeurs de longue durée, sur plateforme numérique, par tranches en trois ans au plus ; conditions d'inscription, d'absence de régularisation antérieure et d'affiliation |
+| []{#r-ri-rec-2025-credits}— | ajustement | loi de finances pour 2026 [@lf-2026, art. 57] | crédits de la première tranche, après publication des textes d'application de la loi n° 2025-18 |
+| []{#r-ri-rec-2026-m16}[1^er^ janvier 2026]{.insecable} | ajustement | loi de finances pour 2026 [@lf-2026, art. 90, p. 4255, et art. 110, p. 4258] | recrutement des agents de l'« آلية 16 » qui ne sont pas en exercice ; l'article tient en une phrase et ne fixe ni conditions ni calendrier |
+| []{#r-ri-rec-2026-sante}[1^er^ janvier 2026]{.insecable} | ajustement | loi de finances pour 2026 [@lf-2026, art. 92, p. 4255, art. 101, p. 4257, et art. 110, p. 4258] | recrutement de tous les inscrits sur les listes d'attente au poste d'assistant de santé (مساعد صحي) au ministère de la Santé (art. 92) ; titularisation des agents contractuels et occasionnels des hôpitaux publics (art. 101) |
+| []{#r-ri-rec-2026-educ}[1^er^ janvier 2026]{.insecable} | ajustement | loi de finances pour 2026 [@lf-2026, art. 107, p. 4258, et art. 110, p. 4258] | régularisation de la situation des instituteurs et des professeurs suppléants qui enseignaient dans les établissements éducatifs avant 2008 et avant 2006, et leur intégration au ministère de l'Éducation |
+| []{#r-ri-rec-2026-communes}[1^er^ janvier 2026]{.insecable} | ajustement | loi de finances pour 2026 [@lf-2026, art. 108, p. 4258, et art. 110, p. 4258] | titularisation des agents et des cadres des communes nouvellement créées, recrutés dans le programme spécifique de renforcement des ressources humaines des communes, d'après la circulaire n° 1 du ministre de l'Intérieur du 3 mars 2023, qui permet à ces communes de recruter des cadres diplômés du supérieur par contrat |
+| []{#r-ri-rec-2026-organismes}[1^er^ janvier 2026]{.insecable} | ajustement | loi de finances pour 2026 [@lf-2026, art. 109, p. 4258, et art. 110, p. 4258] | programme exceptionnel et provisoire de régularisation des situations professionnelles des agents des organismes publics indépendants dissous ou dont l'activité a cessé, pour quelque cause que ce soit : agents directs encore en situation légale, et agents non directs dont les contrats ou les missions ont pris fin de force, sans motif disciplinaire ou administratif légal, dans une restructuration ou une réforme institutionnelle ; la Présidence du gouvernement, avec les ministères des Finances et des Affaires sociales, prend les mesures pour les intégrer dans les parcours fonctionnels de l'État, des collectivités locales ou des établissements publics à caractère administratif, en préservant leur ancienneté et leurs droits financiers acquis ; conditions, délais et modalités fixés par décret |
+
+: Recrutement et départs des agents publics, texte par texte, 1983-2028 {#tbl-ri-recruter-partir-textes}
+
+Un tiret dans la colonne « Effet » signale un texte dont la date d'effet n'est pas établie ici ; la date qui suit son numéro est celle du texte.
+
+::::
+
+### L'ancien système indiciaire, jusqu'en 1997 {#sec-ancien-systeme-indiciaire}
+
+Jusqu'au 31 décembre 1997, la rémunération de base des agents publics est calculée à partir d'un **[chiffre indiciaire](#g-chiffre-indiciaire)** attaché à chaque emploi, converti en dinars par un texte distinct. Le régime en garde le nom, alors que plus aucun indice n'entre dans le calcul du traitement depuis le 1^er^ janvier 1998 (@sec-ri-reforme-1998).
+
+Le mécanisme comporte deux étages.
+
+- **Le classement des emplois.** Des décrets « relatifs au **[classement hiérarchique et à l'échelonnement indiciaire](#g-echelonnement-indiciaire)** » attribuent à chaque grade son indice, corps par corps. Cette série remonte au moins au [décret n°60-328 du 17 septembre 1960](#r-ri-a-1960) et se poursuit pendant plus de trente ans.
+- **La valeur de l'indice en dinars.** Ce rôle — celui de la « valeur du point » dans le modèle français — est tenu par des décrets « fixant le **traitement global annuel** », périodiquement revalorisés : six sont connus, de [1975](#r-ri-a-1975) à 1980.
+
+C'est cet instrument de conversion, et non la notion d'indice, qui disparaît au 1^er^ janvier 1998. Le dispositif couvre trois populations, dotées chacune de sa propre chaîne de textes — partition qui explique la structure des grilles postérieures :
+
+| Population | Texte de référence du classement et de la rémunération |
+|---|---|
+| **Fonctionnaires** | décrets de classement hiérarchique par corps, valorisés par les [décrets « traitement global annuel »](#r-ri-a-1979) |
+| **[Agents temporaires](#g-agent-temporaire)** | [décret n°73-316 du 27 juin 1973](#r-ri-a-temporaires), relatif au classement hiérarchique et à l'échelonnement indiciaire qui leur sont applicables |
+| **[Ouvriers de l'État](#g-ouvrier-de-l-etat)** | [décret n°73-384 du 10 août 1973](#r-ri-a-ouvriers), fixant le statut du personnel ouvrier, modifié par le [décret n°79-94 du 11 janvier 1979](#r-ri-a-ouvriers-1979) |
+
+: Les trois chaînes de textes du régime indiciaire en vigueur jusqu'au 31 décembre 1997. {#tbl-chaines-indiciaires}
+
+Ce que percevait l'agent ne se réduisait pas au produit de l'indice. L'ancienne rémunération de base des fonctionnaires et des agents temporaires se composait de trois éléments, que le [décret de 1997](#r-ri-a-elements) énumère : le **traitement indiciaire** proprement dit, une **indemnité complémentaire** et une **indemnité provisoire complémentaire**, auxquelles s'ajoutait, pour les agents rangés à un indice égal ou inférieur à 200, une exonération partielle de cotisation retraite fixée à 7 dinars.
+
+Le système procède d'un **texte budgétaire de 1949**, « le décret du 23 mai 1949, portant fixation du budget de l'exercice 1949-1950 », que le décret de 1997 [vise](#r-ri-a-1949) encore près d'un demi-siècle plus tard. Son contenu n'est pas établi ici sur le texte lui-même : selon Salah Eddine Chérif et Maher Kammoun, ses articles 103 à 105 auraient affecté à chaque emploi un indice variant de 100 à 800 et réparti les emplois en **quatre catégories**, A, B, C et D [@cherif-kammoun-tajir].
+
+<!-- TODO (bibliographe) : l'entrée cherif-kammoun-tajir n'a ni éditeur, ni année, ni ISBN, et deux notices de catalogue se contredisent — à trancher par le propriétaire sur la page de titre, sans compléter l'entrée d'ici là. Bibliothèque nationale de Tunisie (https://www.bibliotheque.nat.tn/BNTK/doc/SYRACUSE/764026) : tome 4, « أنظمة التأجير والتقاعد والحماية الاجتماعية في الوظيفة العمومية », Tunis, Dar Ishamat fi adabiyyat al-mu'assasa, 2011, ISBN 9789973450142. Bibliothèque de l'Assemblée des représentants du peuple (https://bibliotheque.arp.tn/opac_css/index.php?lvl=notice_display&id=80739) : même titre, même éditeur, 2006, 117 p., ISBN 978-9973-45-014-2. Les années diffèrent (2011, 2006), et le titre des deux notices n'est pas celui de l'entrée (« نظام التأجير بالوظيفة العمومية »). Voir docs/notes/biblio-a-rapatrier.md, versement du 08/10/2026. -->
+
+<!-- TODO : lire les articles 103 à 105 du décret du 23 mai 1949 (budget de l'exercice 1949-1950) ; le texte est identifié par le visa du décret n°97-1832 mais le corpus JORT local ne remonte pas à 1949. Seul son contenu reste attribué à la source doctrinale. -->
+<!-- TODO : compléter la série « traitement global annuel » en amont de 1975 et en aval de 1980 (recherche JORT par intitulé), afin d'en faire une véritable chronologie. -->
+
+:::: {.chronologie-repliable titre="Ancien système indiciaire : décrets de classement et de traitement global annuel, 1949-1980, et le décret de 1949 d'après la doctrine"}
+
+| Texte et articles | Portée | Ce que le texte dispose |
+|---|---|---|
+| []{#r-ri-a-1949}décret du 23 mai 1949, portant fixation du budget de l'exercice 1949-1950 [@decret-1949-budget; @decret-97-1832] | origine | texte visé en tête du décret n° 97-1832, donc encore en vigueur en 1997, puisqu'il fallait le viser pour l'abroger ; son contenu n'est connu ici que par la doctrine |
+| []{#r-ri-a-1960}décret n° 60-328 du 17 septembre 1960 [@decret-60-328] | classement | classement hiérarchique et échelonnements indiciaires de certaines catégories de fonctionnaires ; premier texte connu de la série |
+| []{#r-ri-a-temporaires}décret n° 73-316 du 27 juin 1973 [@decret-73-316] | classement — agents temporaires | classement hiérarchique et échelonnement indiciaire applicables aux agents temporaires |
+| []{#r-ri-a-ouvriers}décret n° 73-384 du 10 août 1973 [@decret-73-384] | classement — ouvriers | statut du personnel ouvrier de l'État, des collectivités publiques locales et des établissements publics à caractère administratif |
+| []{#r-ri-a-ouvriers-1979}décret n° 79-94 du 11 janvier 1979 [@decret-79-94] | ajustement — ouvriers | modifie le décret n° 73-384 |
+| []{#r-ri-a-1975}décret n° 75-353 du 3 juin 1975 [@decret-75-353] | valeur en dinars | fixe le « traitement global annuel » |
+| décrets n° 77-122 du 16 février 1977, n° 78-53 du 25 janvier 1978 et n° 78-923 du 23 octobre 1978 | ajustements | revalorisations du « traitement global annuel » ; seul l'intitulé de ces textes est connu ici |
+| []{#r-ri-a-1979}décret n° 79-93 du 11 janvier 1979 [@decret-79-93] | ajustement | fixe le « traitement global annuel » |
+| décret n° 80-128 du 12 février 1980 | ajustement | revalorisation du « traitement global annuel » ; seul l'intitulé de ce texte est connu ici |
+| []{#r-ri-a-elements}décret n° 97-1832 du 16 septembre 1997 [@decret-97-1832, art. 3 et 6] | description de l'ancien système | ancienne rémunération de base : traitement indiciaire, indemnité complémentaire, indemnité provisoire complémentaire ; exonération partielle de cotisation retraite de 7 dinars pour les indices égaux ou inférieurs à 200 |
+| décrets du 10 novembre 1997 modifiant des textes de classement | ajustements | la formule du « classement hiérarchique » est encore employée après le décret n° 97-1832 |
+
+: L'ancien système indiciaire, texte par texte, 1949-1997 {#tbl-ri-ancien-systeme-textes}
+
+**Une part seulement de la rémunération de base.** Le mécanisme indiciaire ne portait qu'une part de la rémunération de base, le reste ayant pris la forme d'indemnités venues corriger l'érosion de la grille.
+
+**Les deux séries de décrets.** La formule du classement survit au décret de 1997, puisque des décrets du 10 novembre 1997 modifient encore des textes de classement de cette famille. La série des décrets « fixant le traitement global annuel » comprend le décret n°75-353 du 3 juin 1975, puis les décrets n°77-122 du 16 février 1977, n°78-53 du 25 janvier 1978, n°78-923 du 23 octobre 1978, n°79-93 du 11 janvier 1979 et n°80-128 du 12 février 1980. Il existait donc bien, jusqu'au 31 décembre 1997, un instrument opérant de conversion de l'indice en dinars.
+
+**Le décret de 1949, d'après la doctrine.** Selon Salah Eddine Chérif et Maher Kammoun, les articles 103 à 105 du décret du 23 mai 1949 auraient affecté à chaque emploi un indice variant de 100 à 800 — certains emplois supérieurs pouvant être classés hors catégories au-delà de 800 —, réparti les emplois en **quatre catégories** correspondant aux plages d'indices 225-800 (A), 185-360 (B), 130-250 (C) et 100-195 (D), et renvoyé à des décisions du directeur des finances pour la valeur des indices [@cherif-kammoun-tajir]. Si cette description se confirmait sur le texte lui-même, la partition en quatre catégories A, B, C et D que retient aujourd'hui le décret n°99-12 [@decret-99-12] serait antérieure d'un demi-siècle à ce décret, le **critère** de classement ayant seul changé — l'indice hiérarchique cédant la place au niveau de diplôme. Ce rapprochement est présenté comme une hypothèse attribuée, et non comme un fait établi.
+
+::::
+
+### 1998 : la grille en dinars remplace l'indice {#sec-ri-reforme-1998}
+
+Au 1^er^ janvier 1998, la conversion d'un indice en dinars disparaît : la grille annexée au [décret n°97-1832 du 16 septembre 1997](#r-ri-g-1998) devient le barème lui-même. Le traitement de base est « fixé à compter du **1^er^ janvier 1998**, conformément à la grille des salaires telle que fixée par l'annexe ci-jointe » ; le décret [abroge](#r-ri-g-abrogation), à compter de cette date, toutes dispositions antérieures contraires.
+
+Le décret a pour objet, dans les termes de son intitulé, de fixer « le traitement de base des personnels de l'État, des collectivités publiques locales et des établissements publics à caractère administratif » ; le [décret n°97-2127](#r-ri-g-compensatrice), de régler le sort des « indemnités compensatrices » que le premier institue. Cinq dispositions accompagnent le passage d'un système à l'autre.
+
+- **Un champ large.** La grille s'applique aux corps que l'[article 1^er^](#r-ri-g-champ) énumère, dont les magistrats de l'ordre judiciaire, les membres du Tribunal administratif et de la Cour des comptes et les agents des services douaniers.
+- **Un traitement qui en remplace trois.** Le traitement de base mensuel remplace, pour les fonctionnaires et les agents temporaires, le traitement global annuel, l'indemnité complémentaire et l'indemnité provisoire complémentaire ; pour les ouvriers, le tableau des salaires mensuels et l'indemnité provisoire complémentaire.
+- **Un reclassement à rémunération égale.** Chaque agent en exercice est reclassé au traitement de base **égal** à la somme de son traitement indiciaire, de son indemnité complémentaire et de son indemnité provisoire complémentaire ; à défaut d'échelon correspondant exactement à ce total, il est rangé au traitement immédiatement inférieur et perçoit une **[indemnité compensatrice](#g-indemnite-compensatrice)** égale à la différence, en conservant son ancienneté d'échelon et de grade ([article 6](#r-ri-g-reclassement)).
+- **Une indemnité compensatrice appelée à se résorber.** Elle n'est pas un complément pérenne : maintenue lors des avancements d'échelon, elle cesse d'être servie dans trois cas, dont la promotion ([décret n°97-2127 du 10 novembre 1997](#r-ri-g-compensatrice), applicable depuis le 1^er^ janvier 1998).
+- **Une seconde indemnité, pour les indices jusqu'à 200.** Les agents rangés à un indice égal ou inférieur à 200 reçoivent une [seconde indemnité](#r-ri-g-seconde), destinée à compenser la perte nette résultant de l'assujettissement de leur nouveau traitement à la cotisation retraite ; elle se résorbe à hauteur de tout avancement.
+- **Une révision du statut général, la même année.** La [loi n°97-83 du 20 décembre 1997](#r-ri-g-loi97) modifie plusieurs dispositions du statut général, dont celles relatives à la promotion et au reclassement (@sec-ri-avancement-promotion).
+
+### 2007 : une part des indemnités entre dans le traitement de base {#sec-ri-reforme-2007}
+
+Au 1^er^ avril 2007, une partie des indemnités spécifiques de corps est transférée dans le traitement de base, par [deux décrets du 12 février 2007](#r-ri-g-2007) ; le décret de 1997 reste le texte de base. Le premier a pour objet, dans les termes de son intitulé, le « transfert d'une partie des indemnités spécifiques allouées aux agents publics, au traitement de base fixé par leur grille des salaires » ; le second « modifie et complète » le décret de 1997.
+
+- **Aucune grille nouvelle.** Le second de ces décrets **modifie et complète le décret n°97-1832**. Il y insère un [**article 2 bis**](#r-ri-g-2bis) : les montants transférés sont intégrés au traitement de base, et la grille des salaires est fixée conformément aux annexes — non calculée à partir d'un point d'indice.
+- **Une nouvelle rédaction du reclassement après promotion.** Le même décret **abroge et remplace l'article 10** du décret de 1997 (@sec-ri-avancement-promotion).
+- **Une recomposition, non une hausse nette de rémunération.** Pour le premier niveau de la sous-catégorie A1, le traitement de base mensuel s'établissait à 203 DT sous la [grille antérieure](#r-ri-g-exemple), puis à 611 DT à compter du 1er avril 2007 après l'intégration d'une partie de l'indemnitaire dans la base. L'écart traduit pour l'essentiel le basculement d'indemnités spécifiques vers le traitement de base — opération à somme largement constante au niveau de la rémunération globale — et non un relèvement du salaire net.
+
+Le montant transféré dépend de la catégorie, non du grade : il est de 408 DT en A1, 340 en A2, 297 en A3, 232 en B, 189,250 en C et 170 en D (@tbl-ri-grille-reperes).
+
+| Catégorie | Premier niveau<br>au 1^er^ janvier 1998 | Montant transféré<br>au 1^er^ avril 2007 | Premier niveau<br>au 1^er^ avril 2007 |
+|---|---:|---:|---:|
+| A1 | 203,000 | 408,000 | 611,000 |
+| A2 | 181,250 | 340,000 | 521,250 |
+| A3 | 146,000 | 297,000 | 443,000 |
+| B | 128,250 | 232,000 | 360,250 |
+| C | 111,500 | 189,250 | 300,750 |
+| D | 100,750 | 170,000 | 270,750 |
+
+: Traitement de base mensuel du premier niveau de rémunération des fonctionnaires, par catégorie, en dinars, 1998 et 2007 (annexes des décrets de [1997](#r-ri-g-1998) et de [2007](#r-ri-g-2bis), montants transférés par le [décret de 2007](#r-ri-g-2007)) {#tbl-ri-grille-reperes}
+
+Dans chaque catégorie, le traitement de base augmente du même montant à chaque niveau, du niveau 1 au niveau 25 ; ce montant est le même dans les annexes de 1997 et de 2007. Les trois tableaux des annexes (fonctionnaires, agents temporaires, ouvriers) se résument donc au premier niveau, au dernier et à cet écart (@tbl-ri-grille-fonctionnaires, @tbl-ri-grille-temporaires, @tbl-ri-grille-ouvriers).
+
+| Catégorie | Niveau 1, 1998 | Niveau 25, 1998 | Écart entre deux niveaux | Niveau 1, 2007 | Niveau 25, 2007 |
+|---|---:|---:|---:|---:|---:|
+| A1 | 203,000 | 479,000 | 11,500 | 611,000 | 887,000 |
+| A2 | 181,250 | 397,250 | 9,000 | 521,250 | 737,250 |
+| A3 | 146,000 | 344,000 | 8,250 | 443,000 | 641,000 |
+| B | 128,250 | 260,250 | 5,500 | 360,250 | 492,250 |
+| C | 111,500 | 207,500 | 4,000 | 300,750 | 396,750 |
+| D | 100,750 | 172,750 | 3,000 | 270,750 | 342,750 |
+
+: Traitement de base mensuel des fonctionnaires, par catégorie, en dinars, 1998 et 2007 (annexes des décrets de 1997 et de 2007, tableau n° 1) {#tbl-ri-grille-fonctionnaires}
+
+| Catégorie | Niveau 1, 1998 | Niveau 25, 1998 | Écart entre deux niveaux | Niveau 1, 2007 | Niveau 25, 2007 |
+|---|---:|---:|---:|---:|---:|
+| A1 | 183,250 | 453,250 | 11,250 | 591,250 | 861,250 |
+| A2 | 164,250 | 356,250 | 8,000 | 504,250 | 696,250 |
+| A3 | 140,500 | 308,500 | 7,000 | 437,500 | 605,500 |
+| B | 123,750 | 225,750 | 4,250 | 355,750 | 457,750 |
+| C | 108,250 | 174,250 | 2,750 | 297,500 | 363,500 |
+| D | 100,750 | 136,750 | 1,500 | 270,750 | 306,750 |
+
+: Traitement de base mensuel des agents temporaires, par catégorie, en dinars, 1998 et 2007 (tableau n° 2) {#tbl-ri-grille-temporaires}
+
+| Unité | Catégorie en 1998 | Niveau 1, 1998 | Niveau 25, 1998 | Écart entre deux niveaux | Niveau 1, 2007 | Niveau 25, 2007 |
+|---|---|---:|---:|---:|---:|---:|
+| 1^re^ unité | I (cat. 1 en 2007) | 85,500 | 127,500 | 1,750 | 255,500 | 297,500 |
+| 1^re^ unité | II (cat. 2) | 89,500 | 131,500 | 1,750 | 259,500 | 301,500 |
+| 1^re^ unité | III (cat. 3) | 94,250 | 136,250 | 1,750 | 264,250 | 306,250 |
+| 2^e^ unité | IV (cat. 4) | 102,500 | 174,500 | 3,000 | 291,750 | 363,750 |
+| 2^e^ unité | V (cat. 5) | 107,500 | 179,500 | 3,000 | 296,750 | 368,750 |
+| 2^e^ unité | VI (cat. 6) | 112,500 | 184,500 | 3,000 | 301,750 | 373,750 |
+| 2^e^ unité | VII (cat. 7) | 117,500 | 189,500 | 3,000 | 306,750 | 378,750 |
+| 3^e^ unité | VIII (cat. 8) | 129,500 | 219,500 | 3,750 | 361,500 | 451,500 |
+| 3^e^ unité | IX (cat. 9) | 134,500 | 224,500 | 3,750 | 366,500 | 456,500 |
+| 3^e^ unité | X (cat. 10) | 139,500 | 229,500 | 3,750 | 371,500 | 461,500 |
+
+: Traitement de base mensuel des ouvriers, par unité et catégorie, en dinars, 1998 et 2007 (tableau n° 3) {#tbl-ri-grille-ouvriers}
+
+Sources : annexes du [décret n° 97-1832](#r-ri-g-1998) et du [décret n° 2007-268](#r-ri-g-2bis). Les ouvriers sont rangés en trois unités et dix catégories, numérotées de I à X en 1998 et de 1 à 10 en 2007. De 1998 à 2007, le niveau 1 monte de 408,000 pour la catégorie A1, 340,000 pour A2, 297,000 pour A3, 232,000 pour B, 189,250 pour C et 170,000 pour D, pour les fonctionnaires comme pour les agents temporaires, et de 170,000, 189,250 et 232,000 pour les ouvriers des première, deuxième et troisième unités.
+
+<!-- TODO (rédacteur) : tableaux écrits à la main à partir des annexes (premier niveau, dernier niveau, écart) ; les vingt-cinq niveaux de chaque catégorie sont à engendrer quand les paramètres portent la grille complète. -->
+
+:::: {.chronologie-repliable titre="Grille des traitements de base en dinars : passage de 1998, indemnités compensatrices et intégration de 2007 — textes et articles, date par date, 1997-2007"}
+
+| Effet | Portée | Texte et articles | Avant → après |
+|---|---|---|---|
+| []{#r-ri-g-1998}[1^er^ janvier 1998]{.insecable} | **rupture** | décret n° 97-1832 du 16 septembre 1997 [@decret-97-1832, art. 2 ; annexe, pp. 1777-1780] | chiffre indiciaire converti en dinars par un décret de « traitement global annuel », complété de deux indemnités → traitement de base « fixé à compter du 1^er^ janvier 1998, conformément à la grille des salaires telle que fixée par l'annexe ci-jointe » |
+| []{#r-ri-g-abrogation}[1^er^ janvier 1998]{.insecable} | étape de 1998 | décret n° 97-1832 [@decret-97-1832, art. 11 et 12] | entrée en vigueur du décret ; abrogation, à compter de cette date, de toutes dispositions antérieures contraires |
+| []{#r-ri-g-champ}[1^er^ janvier 1998]{.insecable} | étape de 1998 | décret n° 97-1832 [@decret-97-1832, art. 1^er^, p. 1774-1775] | grille unique pour les corps de l'État, des collectivités locales et des établissements publics administratifs énumérés à l'article 1^er^, dont les magistrats de l'ordre judiciaire, les membres du Tribunal administratif et de la Cour des comptes et les agents des services douaniers |
+| []{#r-ri-g-reclassement}[1^er^ janvier 1998]{.insecable} | étape de 1998 | décret n° 97-1832 [@decret-97-1832, art. 6] | reclassement au traitement de base égal à la somme du traitement indiciaire et des deux indemnités ; à défaut, traitement immédiatement inférieur et indemnité compensatrice égale à la différence, ancienneté conservée |
+| [1^er^ janvier 1998]{.insecable} | étape de 1998 | décret n° 97-1832 [@decret-97-1832, art. 9, p. 1777] | l'indemnité compensatrice est soumise aux mêmes retenues sociales que le traitement |
+| []{#r-ri-g-compensatrice}[1^er^ janvier 1998]{.insecable} | étape de 1998 | décret n° 97-2127 du 10 novembre 1997 [@decret-97-2127, art. 1 à 4, 8 et 9, p. 2080-2081] | indemnité compensatrice maintenue lors des avancements d'échelon ; elle cesse d'être servie dans trois cas (fin de la période passée au niveau supérieur au dernier échelon, promotion dans le grade, passage à une autre grille) ; elle est servie quel qu'en soit le montant au reclassement des agents du dernier échelon (art. 3) ; ceux qui y ont cinq ans d'ancienneté sont reclassés en deux opérations (art. 4) ; le paragraphe 3 de l'article 7 du décret n° 97-1832 est abrogé (art. 8) |
+| []{#r-ri-g-seconde}[1^er^ janvier 1998]{.insecable} | étape de 1998 | décret n° 97-2127 [@decret-97-2127, art. 5 à 7 et 9, p. 2081] | seconde indemnité, pour les agents en exercice au 31 décembre 1997 rangés à un indice égal ou inférieur à 200 : différence entre le traitement net après reclassement et le traitement net d'avant ; elle cesse définitivement au niveau 2 de la catégorie B, au niveau 5 de la catégorie C et au niveau 9 de la catégorie D pour les fonctionnaires, au niveau 2 de B, 8 de C et 15 de D pour les agents temporaires |
+| — | ajustements de 1998 | textes du 10 novembre 1997, dont le décret n° 97-2127 [@decret-97-2127] | classement de plusieurs corps et divers régimes indemnitaires ajustés |
+| []{#r-ri-g-loi97}— | étape de 1998 | loi n° 97-83 du 20 décembre 1997 [@loi97-83] | plusieurs dispositions du statut général modifiées, dont la promotion et le reclassement |
+| []{#r-ri-g-2007}[1^er^ avril 2007]{.insecable} | **rupture** | décret n° 2007-267 du 12 février 2007 [@decret-2007-267, art. 1 et 2, p. 499] ; décret n° 2007-268 du 12 février 2007 [@decret-2007-268, art. 3, p. 500] | indemnités spécifiques de corps hors du traitement de base → une partie transférée dans le traitement de base, dans la limite de 408 D par mois en A1, 340 en A2, 297 en A3, 232 en B, 189,250 en C et 170 en D (ouvriers : 232 pour les unités U3, 189,250 pour U2, 170 pour U1) ; effet au 1^er^ avril 2007 (article 2 du premier décret, article 3 du second) |
+| []{#r-ri-g-2bis}[1^er^ avril 2007]{.insecable} | étape de 2007 | décret n° 2007-268 [@decret-2007-268, art. 1 et 2, p. 500-503 ; annexe, pp. 501-503] | article 2 bis inséré dans le décret n° 97-1832, avec les grilles des fonctionnaires, des agents temporaires et des ouvriers en annexe ; article 10 du même décret abrogé et remplacé : le reclassement après promotion se fait au traitement de base immédiatement supérieur, sans que l'augmentation soit inférieure à l'avantage d'un avancement normal |
+| []{#r-ri-g-exemple}[1^er^ janvier 1998]{.insecable}<br>[1^er^ avril 2007]{.insecable} | exemple | grilles annexées aux décrets n° 97-1832 [@decret-97-1832] et n° 2007-268 [@decret-2007-268] | sous-catégorie A1, premier niveau de rémunération : 203 dinars → 611 dinars par mois |
+
+: La grille des traitements de base, texte par texte, 1997-2007 {#tbl-ri-grille-textes}
+
+Un tiret dans la colonne « Effet » signale un texte dont la date d'effet n'est pas établie ici ; la date qui suit son numéro est celle du texte.
+
+**Le sort de l'indemnité compensatrice.** Le décret n°97-2127 du 10 novembre 1997 en règle le sort dans le temps. Elle est maintenue lors des avancements d'échelon, mais cesse d'être servie dans trois cas — au terme de la période passée au niveau de rémunération supérieur au dernier échelon du grade, à la suite d'une promotion, ou lors du passage d'une grille à une autre —, l'agent étant alors rangé au traitement de base immédiatement supérieur à la somme de son ancien traitement et de son indemnité. Cette indemnité est soumise aux mêmes retenues sociales que le traitement.
+
+**La seconde indemnité.** Propre aux agents rangés à un indice égal ou inférieur à 200, elle compense la perte nette résultant de l'assujettissement de leur nouveau traitement à la cotisation retraite ; elle se résorbe à hauteur de tout avancement et s'éteint définitivement à des niveaux de rémunération fixés catégorie par catégorie.
+
+**Les textes du 10 novembre 1997.** Le décret n°97-2127 appartient à un lot de textes du 10 novembre 1997 consacrés à l'accompagnement de la réforme, qui ajustent au même moment le classement de plusieurs corps et divers régimes indemnitaires.
+
+::::
+
+### Les augmentations générales des salaires, 1993-2028 {#sec-cycles-revalorisation}
+
+La rémunération des agents est relevée par **cycles de négociation** entre l'UGTT et le gouvernement, traduits, lorsqu'ils aboutissent, par des **décrets d'augmentation** publiés au *Journal officiel*, qui fixent le programme et les montants, en dinars par mois. De 1993 à 2013, la majoration porte sur l'indemnité propre à chaque corps (@sec-ri-augmentations-ige) ; à compter du 1^er^ janvier 2016, une augmentation générale est fixée par catégorie statutaire (@sec-ri-augmentations-generales).
+
+Les tranches de 2016 à 2028 — celles de 2026 à 2028 sont programmées — se cumulent ainsi par catégorie ; l'écart entre le haut et le bas de la grille y est un écart en dinars par mois, non un rapport entre salaires (@sec-ri-salaires-categories).
+
+```{python}
+#| label: fig-augmentations
+#| fig-cap: "Augmentations générales cumulées par catégorie statutaire, 2016-2028."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import augmentations as fa
+import figtools
+figtools.figure_tabs(
+    fa.fig_augmentations(), fa.table(), "augmentations-fonction-publique",
+    slug="fig_augmentations",
+    caption="Augmentations générales cumulées par catégorie statutaire, 2016-2028",
+    note_lecture=(
+        "Chaque marche est une **tranche** servie à une date d'effet ; la courbe donne "
+        "le **cumul** acquis depuis 2016, en dinars par mois. Ce cumul est calculé, et "
+        "ne figure comme tel dans aucun texte. Le décret n°2015-462 n'énonçant aucune "
+        "date d'effet, il reste hors de la série. Les courbes s'arrêtent en 2028, terme "
+        "du programme fixé par le dernier décret, et non parce que les revalorisations "
+        "cesseraient."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+Ces montants étant nominaux, ils ne disent pas ce qu'ils valent. Rapportés à l'indice des prix, ils racontent une autre histoire.
+
+```{python}
+#| label: fig-augmentations-reel
+#| fig-cap: "Augmentations cumulées par catégorie, en dinars constants de 2015 (sources JORT et BCT)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import augmentations as fa
+import figtools
+figtools.figure_tabs(
+    fa.fig_augmentations_reel(), fa.table_reel(),
+    "augmentations-fonction-publique", "bct-ipc-base2015",
+    slug="fig_augmentations_reel",
+    caption="Augmentations générales cumulées par catégorie, en dinars constants de 2015",
+    note_lecture=(
+        "**La même chose que @fig-augmentations, déflatée.** En dinars courants le cumul "
+        "ne fait que monter ; en pouvoir d'achat il **recule entre octobre 2022 et "
+        "janvier 2024, puis remonte au 1^er^ janvier 2025**. Pour la catégorie A1, le cumul "
+        "atteint **423,6 dinars constants au 1^er^ octobre 2022**, retombe à **418,6 au "
+        "1^er^ janvier 2024** — alors que le cumul nominal, lui, passe de 640 à 740 "
+        "dinars —, puis s'établit à **450,9 au 1^er^ janvier 2025**, pour un cumul nominal "
+        "de 840 dinars. Toutes les catégories reculent entre les deux premières dates et "
+        "remontent à la troisième.\n\n"
+        "**Trois réserves.** La courbe **s'arrête en 2025** : l'indice des prix n'existe "
+        "pas pour les années à venir, si bien que les tranches programmées de 2026 à 2028 "
+        "n'ont pas d'équivalent réel — elles ne sont pas omises, elles sont "
+        "**indéterminées**. Les dates en cours d'année sont déflatées par l'indice "
+        "**annuel moyen**, ce qui est une approximation. Enfin l'année 2015 vaut 100 "
+        "**par définition** de la base de l'indice, aucune publication ne la tabulant."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+- **Un accord n'a pas d'effet de droit sans décret.** La rémunération étant fixée par décret (@sec-ri-droit-remuneration), un accord salarial, si complet et si solennel soit-il, **ne produit par lui-même aucun effet de droit** sur la rémunération des agents : un texte réglementaire en reprend le contenu, seul à même de lui conférer force exécutoire. Les accords sont connus par des communiqués, des procès-verbaux syndicaux et la presse, non par le *Journal officiel*.
+- **Des montants en dinars, jamais en pourcentage.** Les montants sont ceux que fixent les décrets, en dinars par mois et par catégorie ; aucun des décrets cités n'exprime l'augmentation en pourcentage.
+- **En pouvoir d'achat, un recul puis une reprise.** En dinars constants de 2015, le cumul des augmentations recule entre octobre 2022 et janvier 2024, puis remonte au 1^er^ janvier 2025 (@fig-augmentations-reel).
+- **Un programme en cours jusqu'en 2028, étendu aux pensions.** Le [décret n°2026-63](#r-ri-aug-2026) est le premier de la série à déclarer son augmentation « applicable aux pensions des retraités conformément à la législation en vigueur » ; le livre « Retraites » expose la péréquation qui transmet ces augmentations aux pensions.
+
+#### De 1993 à 2013 : la majoration de l'indemnité de chaque corps {#sec-ri-augmentations-ige}
+
+Avant 2015, les augmentations sont accordées par corps, sur l'indemnité propre à chacun. Elles se lisent ici dans l'**[indemnité de gestion et d'exécution](#g-indemnite-de-gestion-et-d-execution)**, celle du corps administratif commun et des grades équivalents. De 1993 à 2010, les cycles durent trois ans : le décret qui ouvre un cycle fixe le montant global de la majoration et en alloue la première tranche ; un décret annuel sert chacune des deux suivantes. Le [décret n°93-2062](#r-ri-ige-1993) fixe à lui seul les trois tranches de 1993-1995 ; le schéma vaut ensuite pour [1996-1998](#r-ri-ige-1996), [1999-2001](#r-ri-ige-1999), [2002-2004](#r-ri-ige-2002), [2005-2007](#r-ri-ige-2005) et [2008-2010](#r-ri-ige-2008) (@tbl-augmentations-ige) ; en [2011](#r-ri-ige-2011) puis en [2012](#r-ri-ige-2012), un décret fixe la majoration d'une seule année. Chaque tranche prend effet au 1^er^ juillet, quelle que soit la date de signature du décret : celui du 30 décembre 2008 alloue la première tranche « à compter du 1^er^ juillet 2008 ».
+
+: Cycles de majoration de l'indemnité de gestion et d'exécution, 1993-2013. Chaque décret est désigné par sa forme abrégée ; son intitulé officiel complet apparaît au survol. La majoration du 1^er^ juillet 2011 est donnée au @tbl-ri-ige-textes. {#tbl-augmentations-ige}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import augmentations
+augmentations.imprime("augmentations/augmentations-ige.csv", "cycles")
+```
+
+Comme après 2015, les montants décroissent du haut au bas de la grille. Sur le cycle 1993-1995, la majoration globale va de 95 dinars pour les grades de la sous-catégorie A1 à 40 dinars pour la catégorie D. Sur le [cycle 2008-2010](#r-ri-ige-2008), elle va de 226 dinars pour l'administrateur général à 66 dinars pour la catégorie D ; les trois grades de A1 y reçoivent des montants distincts. Il en va de même de la [majoration de 2011](#r-ri-ige-2011), servie en une tranche au 1^er^ juillet 2011 : 91, 79 et 68 dinars pour les trois grades de A1, 50 dinars pour A2, 44 pour A3, 35 pour B, 30 pour C et 27 dinars pour la catégorie D (@tbl-ri-ige-textes). L'[augmentation de 2012](#r-ri-ige-2012) rompt avec cette progression : deux tranches de 35 dinars, au 1^er^ juillet 2012 et au 1^er^ janvier 2013, identiques pour toutes les catégories et pour les ouvriers.
+
+Avant 1993, deux décrets fixent déjà des taux mensuels de cette indemnité à trois dates, du 1^er^ juillet ou du 1^er^ octobre 1990 au 1^er^ juillet 1992 ([1990](#r-ri-ige-1990), [1991](#r-ri-ige-1991)) ; ce sont des niveaux de l'indemnité, non des majorations, et les tableaux engendrés, qui portent sur les majorations, ne les reprennent pas.
+
+Ces montants ne valent que pour les bénéficiaires de l'indemnité de gestion et d'exécution : les autres corps recevaient leur majoration par des décrets parallèles, chacun sur son indemnité propre et avec ses propres montants. Ils ne sont donc pas ceux de toute la fonction publique, et ne se raccordent pas aux augmentations générales servies depuis 2015. Les entreprises publiques suivent les mêmes cycles par un autre circuit, décrit à la @sec-augmentations-ep.
+
+<!-- TODO (modéliste) : la majoration de 2011 (décret n° 2011-2281, effet au 1er juillet 2011 ; montants à la ligne du registre tbl-ri-ige-textes et dans la note de la clé decret2011-2281) manque au relevé augmentations/augmentations-ige.csv et à la table DECRETS de scripts/augmentations.py : les deux tableaux engendrés (tbl-augmentations-ige, tbl-augmentations-ige-montants) passent de 2010 à 2012 sans elle. À verser, avec l'intitulé français une fois l'édition française du JORT n° 73 de 2011 obtenue. Voir docs/notes/backlog-modele.md. -->
+
+<!-- TODO (documentaliste) : les décrets des cycles 2015-2028 sont identifiés et lus (docs/notes/retraites-revalorisation.md, § 6.2) ; ceux de l'indemnité de gestion et d'exécution, de 1993 à 2013, aussi (docs/notes/remunerations-accords-salariaux-publics.md). Restent à lire les décrets parallèles des autres corps, et à confirmer l'effet du décret n°2015-462, qui n'énonce pas de date. -->
+
+:::: {.chronologie-repliable titre="Indemnité de gestion et d'exécution : montants de la majoration par grade et décrets, date par date, 1993-2013"}
+
+: Montants mensuels de la majoration de l'indemnité de gestion et d'exécution, par grade ou catégorie et par date d'effet, en dinars. La majoration du 1^er^ juillet 2011 est donnée au tableau des textes, qui suit. {#tbl-augmentations-ige-montants}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import augmentations
+augmentations.imprime("augmentations/augmentations-ige.csv", "montants")
+```
+
+| Effet | Portée | Texte et articles | Ce qui change |
+|---|---|---|---|
+| — | antérieur | décret n° 82-505 du 16 mars 1982 | institue l'indemnité de gestion et d'exécution ; ce texte n'est connu ici que par l'intitulé des décrets qui le majorent |
+| []{#r-ri-ige-1990}[1^er^ juillet 1990]{.insecable}<br>[1^er^ juillet 1991]{.insecable}<br>[1^er^ juillet 1992]{.insecable} | étape — avant 1993 | décret n° 90-1001 du 11 juin 1990 [@decret90-1001, art. 1 et 2, p. 807-808] | articles 3 (nouveau) et 4 du décret n° 82-505 remplacés ; taux mensuels de l'indemnité aux trois dates : 58,500 / 93,500 / 128,500 D (A1), 51,500 / 81,500 / 111,500 (A2), 46,500 / 71,500 / 96,500 (A3), 37 / 56 / 75 (B), 30,750 / 45,750 / 60,750 (C), 29,250 / 42,750 / 55,750 (D) ; ouvriers : mêmes montants que B, C et D pour les troisième, deuxième et première unités ; agents nommés à un emploi fonctionnel : 50 % de l'indemnité ; non cumulable avec la prime de résultat et d'exploitation du ministère des communications |
+| []{#r-ri-ige-1991}[1^er^ octobre 1990]{.insecable}<br>[1^er^ juillet 1991]{.insecable}<br>[1^er^ juillet 1992]{.insecable} | étape — avant 1993 | décret n° 91-803 du 25 mai 1991 [@decret91-803, art. 1 et 2, p. 1071-1072] | annule le décret n° 90-1001 à compter du 1^er^ octobre 1990 et pose de nouveaux taux mensuels : A1 en trois grades, 81,500 / 139,500 / 198,500 D (administrateur général), 74,500 / 126,500 / 178,500 (administrateur en chef), 68,500 / 113,500 / 158,500 (administrateur conseiller) ; A2 à D comme en 1990 ; ouvriers aux 1^er^ juillet 1990, 1991 et 1992 ; agents nommés à un emploi fonctionnel : 100 % de l'indemnité et une majoration de 20 / 20 / 20 D (secrétaire général de ministère), 15 / 15 / 10 (directeur général), 10 / 10 / 5 (directeur), 10 / 10 / 10 (sous-directeur), 12 / 12 / 11 (chef de service) |
+| []{#r-ri-ige-1993}[1^er^ juillet 1993]{.insecable}<br>[1^er^ juillet 1994]{.insecable}<br>[1^er^ juillet 1995]{.insecable} | point de départ | décret n° 93-2062 du 11 octobre 1993 [@decret93-2062, art. 1] | trois tranches fixées par un seul décret ; majoration globale de 95 dinars (sous-catégorie A1) à 40 dinars (catégorie D) |
+| []{#r-ri-ige-1996}[1^er^ juillet 1996]{.insecable}<br>[1^er^ juillet 1997]{.insecable}<br>[1^er^ juillet 1998]{.insecable} | étapes | décret n° 96-1907 du 16 octobre 1996 [@decret96-1907, art. 2] ; décrets n° 97-1174 et n° 98-1292 [@decret97-1174, art. 1; @decret98-1292, art. 1] | le premier décret fixe « l'augmentation globale des salaires durant la période 1996-1998 » et sert la première tranche ; un décret annuel sert chacune des deux suivantes |
+| []{#r-ri-ige-1999}[1^er^ juillet 1999]{.insecable}<br>[1^er^ juillet 2000]{.insecable}<br>[1^er^ juillet 2001]{.insecable} | étapes | décrets n° 99-2015, n° 2000-1199 et n° 2001-1557 [@decret99-2015; @decret2000-1199; @decret2001-1557] | cycle 1999-2001, même schéma |
+| []{#r-ri-ige-2002}[1^er^ juillet 2002]{.insecable}<br>[1^er^ juillet 2003]{.insecable}<br>[1^er^ juillet 2004]{.insecable} | étapes | décrets n° 2002-2672, n° 2003-1568 et n° 2004-1538 [@decret2002-2672; @decret2003-1568; @decret2004-1538] | cycle 2002-2004, même schéma |
+| []{#r-ri-ige-2005}[1^er^ juillet 2005]{.insecable}<br>[1^er^ juillet 2006]{.insecable}<br>[1^er^ juillet 2007]{.insecable} | étapes | décrets n° 2005-3137, n° 2006-2182 et n° 2007-1671 [@decret2005-3137; @decret2006-2182; @decret2007-1671] | cycle 2005-2007, même schéma |
+| []{#r-ri-ige-2008}[1^er^ juillet 2008]{.insecable}<br>[1^er^ juillet 2009]{.insecable}<br>[1^er^ juillet 2010]{.insecable} | étapes | décrets n° 2008-4047, n° 2009-2145 et n° 2010-1973 [@decret2008-4047; @decret2009-2145; @decret2010-1973] ; pour le premier, montants [@decret2008-4047, art. 1] et date d'effet [@decret2008-4047, art. 2] | cycle 2008-2010 ; majoration globale de 226 dinars (administrateur général) à 66 dinars (catégorie D), trois montants distincts dans A1 ; décret signé le 30 décembre 2008, première tranche « à compter du 1^er^ juillet 2008 » |
+| []{#r-ri-ige-2011}[1^er^ juillet 2011]{.insecable} | étape — une seule tranche | décret n° 2011-2281 du 21 septembre 2011 [@decret2011-2281, art. 1] | majoration au titre de l'année 2011 : 91 dinars (administrateur général), 79 (administrateur en chef) et 68 (administrateur conseiller) dans A1 ; 50 (A2) ; 44 (A3) ; 35 (B) ; 30 (C) ; 27 (D) ; ouvriers : 35, 30 et 27 dinars pour les troisième, deuxième et première unités ; texte lu dans l'édition arabe du *Journal officiel* |
+| []{#r-ri-ige-2012}[1^er^ juillet 2012]{.insecable}<br>[1^er^ janvier 2013]{.insecable} | ajustement | décret n° 2012-2959 du 29 novembre 2012 [@decret2012-2959, art. 1] | deux tranches de 35 dinars, identiques pour toutes les catégories et pour les ouvriers |
+
+: Les majorations de l'indemnité de gestion et d'exécution, cycle par cycle, 1993-2013 {#tbl-ri-ige-textes}
+
+<!-- TODO (rédacteur) : registre fait main en attendant un outillage — un rendu « registre » de scripts/augmentations.py (ancres et citations tirées du CSV) et un rendu « total par cycle et par catégorie », en dinars courants et constants, qui remplacerait la grille à treize colonnes. Voir docs/notes/backlog-precis.md. -->
+
+::::
+
+#### Depuis 2016 : une augmentation générale par catégorie {#sec-ri-augmentations-generales}
+
+À compter du [1^er^ janvier 2016](#r-ri-aug-2016), l'augmentation est fixée par catégorie statutaire, de A1 à D, et pour les ouvriers. Quatre cycles se succèdent jusqu'en 2028 (@tbl-augmentations).
+
+: Cycles de revalorisation salariale dans la fonction publique et décrets d'augmentation correspondants. Chaque décret est désigné par sa forme abrégée ; son intitulé officiel complet apparaît au survol. {#tbl-augmentations}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import augmentations
+augmentations.imprime("augmentations/augmentations-fonction-publique.csv", "cycles")
+```
+
+Le cycle 2015-2018 comprend aussi une majoration des indemnités spécifiques au titre de l'année 2014, dont le [décret](#r-ri-aug-2015) n'énonce aucune date d'effet. Pour le cycle 2023-2025, le [décret n°2022-797](#r-ri-aug-2022) fixe trois tranches : au total, de 300 dinars par mois pour la sous-catégorie A1 à 195 dinars pour les catégories C et D. Le procès-verbal d'accord publié par l'UGTT donne la même ventilation [@ugtt-pv-augmentation-2022] ; le décret demeure la source juridique opposable. Le programme 2026-2028 fixe trois tranches, aux 1^er^ janvier 2026, 2027 et 2028.
+
+:::: {.chronologie-repliable titre="Augmentations générales des salaires : montants par catégorie et décrets, date par date, 2015-2028"}
+
+: Montants mensuels de l'augmentation, par catégorie statutaire et par date d'effet, en dinars. Une case vide : le décret ne vise pas cette catégorie à cette date. {#tbl-augmentations-montants}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import augmentations
+augmentations.imprime("augmentations/augmentations-fonction-publique.csv", "montants")
+```
+
+| Effet | Portée | Texte et articles | Ce qui change |
+|---|---|---|---|
+| []{#r-ri-aug-2015}— | transition | décret gouvernemental n° 2015-462 du 24 juin 2015 [@decret2015-462] | majoration des indemnités spécifiques au titre de l'année 2014 ; aucune date d'effet énoncée |
+| []{#r-ri-aug-2016}[1^er^ janvier 2016]{.insecable}<br>[1^er^ juillet 2016]{.insecable}<br>[1^er^ janvier 2017]{.insecable}<br>[1^er^ avril 2017]{.insecable}<br>[1^er^ avril 2018]{.insecable} | étape — changement d'instrument | décret gouvernemental n° 2016-1 du 5 janvier 2016 [@decret2016-1, art. 1 à 5] | majoration de l'indemnité propre à chaque corps → augmentation générale (art. 2) et augmentation spécifique (art. 3), fixées par catégorie statutaire et ajoutées aux indemnités spécifiques énumérées à l'article 1 ; l'augmentation spécifique ne se cumule pas avec la majoration de l'indemnité spécifique mensuelle des enseignants des écoles préparatoires et des lycées, prévue par le décret gouvernemental n° 2015-1162 (art. 4) |
+| [1^er^ mars 2019]{.insecable} | étape | décret gouvernemental n° 2019-209 du 5 mars 2019 [@decret2019-209] | première tranche du cycle 2019-2020 ; décret cité d'après l'édition arabe du *Journal officiel* |
+| [1^er^ juillet 2019]{.insecable}<br>[1^er^ janvier 2020]{.insecable} | étape | décret gouvernemental n° 2019-1133 du 12 décembre 2019 [@decret2019-1133] | deuxième et troisième tranches |
+| [1^er^ août 2020]{.insecable} | étape | décret gouvernemental n° 2020-767 du 18 septembre 2020 [@decret2020-767] | augmentation des salaires et fixation de ses montants |
+| []{#r-ri-aug-2022}[1^er^ octobre 2022]{.insecable}<br>[1^er^ janvier 2024]{.insecable}<br>[1^er^ janvier 2025]{.insecable} | étape | décret n° 2022-797 du 8 novembre 2022 [@decret-2022-797] | trois tranches ; au total, de 300 dinars (A1) à 195 dinars (C et D) par mois |
+| []{#r-ri-aug-2026}[1^er^ janvier 2026]{.insecable}<br>[1^er^ janvier 2027]{.insecable}<br>[1^er^ janvier 2028]{.insecable} | étape | décret n° 2026-63 du 30 avril 2026 [@decret2026-63, art. 4] | programme 2026-2028 ; premier décret de la série à déclarer son augmentation « applicable aux pensions des retraités conformément à la législation en vigueur » |
+| — | étape | loi n° 2025-17 du 12 décembre 2025, loi de finances pour 2026 [@lf-2026, art. 15] | augmentation des salaires et traitements des secteurs public et privé au titre de 2026, 2027 et 2028, étendue aux pensions des retraités ; les montants sont fixés par décret ; d'après l'édition arabe du *Journal officiel* |
+
+: Les augmentations générales des salaires, décret par décret, 2015-2028 {#tbl-ri-augmentations-textes}
+
+Un tiret dans la colonne « Effet » signale un texte dont la date d'effet n'est pas établie ici ; la date qui suit son numéro est celle du texte.
+
+<!-- TODO (architecte) : l'article 2 du décret gouvernemental n° 2016-1 fixe l'augmentation générale par catégorie (A1 et A2 : 60 D, A3 : 55 D, B, C, D et ouvriers : 50 D, au 1er janvier 2016 et au 1er janvier 2017) et l'article 3 l'augmentation spécifique (1er juillet 2016, 1er avril 2017, 1er avril 2018) ; reste à trancher si 2016 est une étape (rangement actuel) ou une rupture (fiche de plan de l'architecte, § 10, Q0). -->
+<!-- TODO (rédacteur) : registre fait main en attendant un outillage — voir le TODO du registre de l'indemnité de gestion et d'exécution. -->
+
+::::
+
+:::: {.chronologie-repliable titre="Accord UGTT-gouvernement de septembre 2022 : montants par tranche et par sous-catégorie, 2022-2025"}
+
+L'UGTT, **partie à la négociation**, a publié le procès-verbal d'accord fixant la ventilation de l'augmentation générale des salaires de la fonction publique au titre de 2023, 2024 et 2025. L'augmentation est servie en **trois tranches** et croît avec la catégorie statutaire. Les montants ci-dessous sont rapportés *selon l'UGTT* ; ils recoupent le programme fixé par le décret n°2022-797 [@decret-2022-797], qui demeure la **source juridique opposable** — le PV n'en constituant que le cadre de dialogue social.
+
+| Sous-catégorie | Tranche 1, octobre 2022<br>(D par mois) | Tranche 2, janvier 2024<br>(D par mois) | Tranche 3, janvier 2025<br>(D par mois) | Total<br>(D par mois) |
+|----------------|-----------------------|------------------------|------------------------|---------------|
+| **A1** | 100 | 100 | 100 | **300** |
+| **A2** | 90 | 90 | 90 | **270** |
+| **A3** | 73 | 73 | 74 | **220** |
+| **B** (et ouvriers de la 3^e^ unité) | 70 | 70 | 70 | **210** |
+| **C et D** (et reste des ouvriers) | 65 | 65 | 65 | **195** |
+
+: Augmentation générale des salaires de la fonction publique, cycle 2023-2025, par tranche et sous-catégorie — montants en dinars par mois, *selon le PV publié par l'UGTT* [@ugtt-pv-augmentation-2022]. {#tbl-ugtt-2022}
+
+**Réserve de date.** Le PV publié par l'UGTT date la séance de négociation du **14 septembre 2022**, là où d'autres sources mentionnent le 15 septembre ; l'écart est rapporté sans être tranché.
+
+::::
+
+Au-delà de ces textes, les cycles de gel et de revalorisation salariale font l'objet d'appréciations divergentes. Le Fonds monétaire international et la Banque mondiale mettent en avant l'enjeu de **soutenabilité budgétaire** de la masse salariale de l'administration centrale [@imf-tunisia-art4-2020; @wb-tunisia-per-2020] ; le gouvernement justifie les arbitrages successifs au regard des contraintes des finances publiques ; les organisations syndicales, au premier rang desquelles l'UGTT, mettent en avant le pouvoir d'achat des agents.
+
+## Repères budgétaires et statistiques {#sec-ri-reperes-budgetaires}
+
+Aucune source ne ventile les effectifs ni la masse salariale par régime de rémunération. Deux sources situent le régime indiciaire, chacune sur son champ.
+
+- **La masse salariale** est celle du budget de l'État entier, rapportée au PIB et aux dépenses de l'État (@fig-masse-salariale-ratios), d'après les séries du ministère des Finances [@minfin-remunerations; @minfin-indicateurs-fp].
+- **Les effectifs et les salaires** sont ceux de la fonction publique que publie l'INS [@ins-fonction-publique-2021; @ins-fonction-publique-2025] (@fig-effectifs-fp ; @fig-categories-statutaires) : des fonctionnaires classés de A1 à D, des ouvriers et des contractuels. Le rapport de l'INS ne définit pas le champ statutaire de sa base administrative : il ne dit pas s'il compte les militaires, les agents des forces de sécurité intérieure, les magistrats et les douaniers (@sec-ventilation-ministere).
+
+Les rapports extérieurs sont d'un autre ordre : ceux du Fonds monétaire international et de la Banque mondiale [@imf-tunisia-art4-2020; @wb-tunisia-per-2020] portent sur la masse salariale de l'administration ; l'introduction du volume en donne le périmètre.
+
+Sur ce champ, trois constats : le rapport entre les salaires de A1 et de D se resserre en 2018-2019 ; en pouvoir d'achat, toutes les catégories finissent 2025 sous leur niveau de 2018 (@sec-ri-salaires-categories) ; les fonctionnaires forment de 76 à 80 % des agents (@sec-ri-emploi).
+
+<!-- TODO : construire, si des données ventilées par régime deviennent disponibles, une série propre au régime indiciaire (effectifs, masse salariale). -->
+
+### Le salaire moyen {#sec-ri-salaire-moyen}
+
+Le salaire moyen de l'ensemble des agents donne d'abord le niveau. L'INS le publie sous trois notions, explicitement nommées dans les tableaux d'ensemble : le **salaire brut + contributions** (« Sal brut + contrib. » dans le tableau par ministère de 2020 ; « salaire mensuel brut avec contributions » dans les tableaux d'évolution), le **salaire brut** (« Sal brut », ou « sans contributions » dans les tableaux d'évolution) et le **salaire net** (« Sal net ») [@ins-fonction-publique-2021; @ins-fonction-publique-2025]. La première notion peut être suivie depuis 2010 à travers les rapports successifs de l'INS ; les deux autres ne sont reprises ici qu'à partir de 2015. La source ne ventile pas ces contributions ; les trois libellés statistiques de l'INS sont donc repris tels quels, sans être requalifiés en cotisations salariales ou patronales.
+
+```{python}
+#| label: fig-salaire-moyen
+#| fig-cap: "Salaire mensuel moyen dans la fonction publique, 2010-2025 (source INS)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import effectifs_fonction_publique as efp
+import figtools
+figtools.figure_tabs(
+    efp.fig_salaire(), efp.salaire_table(),
+    "fonction-publique-brut-contributions-2010-2025", "fonction-publique-salaires-2015-2025",
+    slug="fig_salaire_moyen",
+    caption="Salaire mensuel moyen dans la fonction publique, 2010-2025",
+    note_lecture=(
+        "**Trois notions de salaire**, telles que l'INS les publie : le **salaire "
+        "brut + contributions**, le **salaire brut** et le **salaire net**. Les tableaux "
+        "d'évolution appellent aussi le salaire brut « sans contributions ». Le **brut + "
+        "contributions** est suivi depuis 2010 ; le brut et le net sont affichés à partir "
+        "de 2015 seulement. La source ne ventile pas ces contributions ; elles ne sont donc pas requalifiées ici. "
+        "Montants en **dinars courants**, non déflatés.\n\n"
+        "**Une série raccordée.** Pour le brut + contributions, les années 2010-2014 "
+        "viennent des anciens rapports INS, 2015-2017 de l'enquête 2010-2021, "
+        "et 2018-2025 du rapport 2018-2025, qui fait foi sur les années communes. "
+        "Sur 2018-2020, les deux publications diffèrent d'environ un dinar sur les deux "
+        "bruts ; le net de 2018 passe de 1 130,3 à 1 133,3 dinars, valeur que corrobore "
+        "le taux d'accroissement publié par l'enquête elle-même. Chaque notion n'est "
+        "raccordée qu'à elle-même, et il reste entre 2017 et 2018 une marche d'environ "
+        "un dinar, sans portée sur la lecture. L'onglet Données indique la source de "
+        "chaque ligne."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+### La hiérarchie des salaires par catégorie {#sec-ri-salaires-categories}
+
+Les deux publications de l'INS suivent le salaire brut effectivement perçu dans les six catégories de grades (@tbl-categories-grades), mais dans deux notions : le **salaire brut + contributions** pour l'enquête 2010-2021, le **salaire brut sans contributions** pour le rapport 2018-2025. Sur 2018-2020, à effectifs identiques, les montants de la première dépassent ceux de la seconde de 14 à 20 % selon la catégorie et l'année : aucun coefficient ne passe de l'une à l'autre, et les deux séries sont présentées côte à côte, sans raccord.
+
+```{python}
+#| label: fig-salaires-categories
+#| fig-cap: "Salaire mensuel brut sans contributions des fonctionnaires par catégorie statutaire, 2018-2025, et pour mémoire brut avec contributions, 2015-2020 (source INS)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import salaires_categories as sc
+import figtools
+figtools.figure_tabs(
+    sc.fig_salaires(), sc.salaires_table(),
+    "ins-salaire-par-categorie-hors-contributions-2018-2025", "ins-salaire-par-categorie",
+    slug="fig_salaires_categories",
+    caption=("Salaire mensuel brut sans contributions des fonctionnaires par catégorie "
+             "statutaire, 2018-2025, et pour mémoire brut avec contributions, 2015-2020"),
+    note_lecture=(
+        "**Les six catégories** sont celles du décret n°99-12, définies par le diplôme "
+        "exigé au concours externe (@tbl-categories-grades) : **A1** conception — mastère "
+        "ou diplôme d'ingénieur ; **A2** encadrement — maîtrise ; **A3** encadrement — "
+        "premier cycle de l'enseignement supérieur ; **B** maîtrise — baccalauréat ; "
+        "**C** exécution qualifiée ; **D** exécution. Elles ordonnent la grille du haut "
+        "vers le bas.\n\n"
+        "**Deux panneaux, deux notions.** Le panneau principal, à droite, donne le "
+        "salaire brut **sans contributions** (rapport 2018-2025) ; celui de gauche, pour "
+        "mémoire, le brut **avec contributions** de l'enquête précédente (2015-2020). "
+        "Leurs niveaux ne se comparent pas : sur les années communes, le second dépasse "
+        "le premier de 14 à 20 % selon la catégorie. Le rapport entre catégories, lui, "
+        "se lit dans chaque panneau.\n\n"
+        "La figure montre le **resserrement** de la hiérarchie, mesuré dans chaque "
+        "notion séparément. Brut avec contributions, le rapport entre A1 et D revient de "
+        "**2,14 en 2015 à 1,73 en 2020** ; brut sans contributions, de **1,92 en 2018 à "
+        "1,67 en 2019**, avant de remonter lentement jusqu'à **1,77 de 2023 à 2025**. "
+        "L'essentiel du resserrement se situe en 2018-2019, non parce que le haut "
+        "recule, mais parce que le bas progresse plus vite — les augmentations générales "
+        "étant servies en **dinars** et non en pourcentage (@tbl-augmentations-montants). "
+        "Aucune des deux séries ne le montre se poursuivre après 2020. L'onglet Données "
+        "donne le rapport A1/D de chaque année, dans chaque notion.\n\n"
+        "**Trois réserves.** Ce sont des salaires bruts **constatés**, indemnités "
+        "comprises, et non le traitement de base que fixent les décrets. Les montants "
+        "sont en **dinars courants**, non déflatés : le rapport entre catégories se lit, "
+        "l'évolution de niveau exige un indice de prix. Enfin chaque catégorie est une "
+        "**moyenne** recouvrant des corps très hétérogènes."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+Ces montants sont nominaux. Déflatés par l'indice des prix, publié jusqu'en 2025, ils changent la lecture.
+
+```{python}
+#| label: fig-salaires-categories-reel
+#| fig-cap: "Salaire brut par catégorie statutaire, en dinars constants de 2015 : sans contributions 2018-2025, et pour mémoire avec contributions 2015-2020 (sources INS et BCT)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import salaires_categories as sc
+import figtools
+figtools.figure_tabs(
+    sc.fig_salaires_reel(), sc.salaires_reel_table(),
+    "ins-salaire-par-categorie-hors-contributions-2018-2025", "ins-salaire-par-categorie",
+    "bct-ipc-base2015",
+    slug="fig_salaires_categories_reel",
+    caption=("Salaire mensuel brut par catégorie statutaire, en dinars constants de 2015 : "
+             "sans contributions 2018-2025, et pour mémoire avec contributions 2015-2020"),
+    note_lecture=(
+        "**La même grille que @fig-salaires-categories, déflatée.** En dinars courants "
+        "toutes les catégories progressent ; en pouvoir d'achat, la série sans "
+        "contributions dessine deux temps :\n\n"
+        "- de **2018 à 2020**, toutes les catégories gagnent, le bas davantage que le "
+        "haut : **D +20,3 %**, A3 +18,4 %, B +17,8 %, A2 +14,3 %, C +13,2 %, "
+        "**A1 +6,6 %** ;\n"
+        "- de **2020 à 2025**, toutes reculent, chaque année, de **−15,8 % (A1)** à "
+        "**−21,0 % (C)**.\n\n"
+        "Sur l'ensemble de la période 2018-2025, toutes finissent **sous** leur pouvoir "
+        "d'achat de 2018, de **−2,7 % (D)** à **−10,6 % (C)** ; A1 perd 10,2 %.\n\n"
+        "Le panneau de gauche garde, pour mémoire, la lecture de l'enquête précédente, "
+        "dans la notion avec contributions : entre 2015 et 2020, **A1 −3,2 %** quand "
+        "**B +30,7 %**. Le resserrement de la grille n'y est pas un simple rattrapage "
+        "nominal du bas : c'est un **déclassement réel du haut**, mécanique dès lors que "
+        "les augmentations sont servies en dinars et non en pourcentage "
+        "(@tbl-augmentations-montants).\n\n"
+        "**Réserves.** Déflateur : indice des prix à la consommation familiale, base 100 "
+        "en 2015, publié par la Banque centrale ; l'année de base vaut 100 **par "
+        "définition**, aucune publication ne la tabulant. L'indice est publié jusqu'en **2025**, "
+        "dernière année de la série des salaires. Les salaires restent "
+        "des **moyennes** par catégorie, recouvrant des corps hétérogènes."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+:::: {.chronologie-repliable titre="Salaire brut par catégorie : les deux notions publiées par l'INS et leur rapprochement, 2015-2025"}
+
+Les tableaux par catégorie des deux publications de l'INS ne portent que l'intitulé général « salaire mensuel brut ». Les effectifs par catégorie sont identiques dans les deux publications sur 2018-2020. Le rapprochement avec les tableaux d'ensemble permet de préciser la notion : pondérés par les effectifs de chaque catégorie, les montants de l'enquête 2010-2021 redonnent, de proche en proche, le **salaire brut + contributions** qu'elle publie pour l'ensemble des agents ; ceux du rapport 2018-2025 redonnent le **salaire brut sans contributions** du tableau 10.
+
+::::
+
+### Le poids dans l'emploi {#sec-ri-emploi}
+
+Rapportés à la population active occupée, les effectifs de la fonction publique que publie l'INS donnent la mesure de son poids dans l'emploi total (@fig-emploi-public). Deux effectifs s'y lisent : tous les agents — fonctionnaires, ouvriers et contractuels — et les seuls fonctionnaires, qui en forment de 76 à 79 % de 2015 à 2023, puis 80 % en 2024.
+
+```{python}
+#| label: fig-emploi-public
+#| fig-cap: "Poids de la fonction publique dans la population active occupée, 2015-2024 (sources INS et BCT)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import emploi_public as ep
+import figtools
+figtools.figure_tabs(
+    ep.fig_part(), ep.part_table(), "fonction-publique-effectifs",
+    "fonction-publique-categories", "fonction-publique-effectifs-2018-2025",
+    "fonction-publique-categories-2018-2025", "bct-emploi-occupe",
+    slug="fig_emploi_public",
+    caption="Poids de la fonction publique dans la population active occupée, 2015-2024",
+    note_lecture=(
+        "**Deux numérateurs, et l'écart entre eux est le sujet.** La courbe bleue compte "
+        "tous les **agents** de la fonction publique — fonctionnaires, **ouvriers** et "
+        "**contractuels** ; la courbe ambrée les seuls **fonctionnaires**, c'est-à-dire "
+        "les agents titulaires classés dans les six catégories **A1 à D** du statut "
+        "général (@tbl-categories-grades), à l'exclusion des ouvriers et des "
+        "contractuels. Les fonctionnaires forment de 76 à 79 % des agents de 2015 à "
+        "2023, puis **80 %** en 2024.\n\n"
+        "Le dénominateur est la **population active occupée** publiée par la Banque "
+        "centrale : l'emploi total, salarié **et non salarié**, dans une économie où "
+        "l'emploi informel pèse lourd.\n\n"
+        "**Ce ratio n'est donc pas « la part des fonctionnaires dans l'emploi ».** Le "
+        "rapport annuel de 2015 énonce que « les fonctionnaires représentent 18,5 % de "
+        "la population active occupée » : ce chiffre s'obtient avec le numérateur "
+        "**large**, quand les fonctionnaires au sens strict donnent 14,6 %. Le mot y est "
+        "employé dans son acception large.\n\n"
+        "**Trois réserves de lecture.** La source ne dit pas si le numérateur compte les "
+        "militaires, les agents des forces de sécurité intérieure et les magistrats. En **2020**, la hausse "
+        "du ratio vient du dénominateur, qui recule de 3 566 à 3 433 milliers : aucun "
+        "recrutement n'y correspond ; il en va de même, en moindre ampleur, en 2023 "
+        "(3 500 → 3 416 milliers). Enfin, la population active occupée n'est publiée "
+        "que jusqu'en **2024** : le ratio s'arrête un an avant les effectifs, qui "
+        "proviennent de l'enquête 2010-2021 pour 2015-2017 et du rapport 2018-2025 "
+        "ensuite, les deux concordant sur les années communes."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+### La ventilation par ministère {#sec-ventilation-ministere}
+
+L'enquête de l'INS sur les agents de la fonction publique [@ins-fonction-publique-2021] ventile les effectifs par ministère, sur la période 2015-2021, ainsi que les salaires moyens ; le rapport qui la prolonge en donne une nouvelle ventilation pour 2018-2025 [@ins-fonction-publique-2025]. Elle porte sur la fonction publique, dont les fonctionnaires sont classés dans les catégories statutaires A1 à D, et se lit sous trois réserves.
+
+```{python}
+#| label: fig-ministeres
+#| fig-cap: "Effectifs de la fonction publique par ministère, 2015-2021 et 2018-2025 : deux publications non raccordées (source INS)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import ministeres as mi
+import figtools
+figtools.figure_tabs(
+    mi.fig_ministeres(), mi.ministeres_table(), "ins-ministere-effectifs",
+    "ins-ministere-effectifs-2018-2025",
+    slug="fig_ministeres",
+    caption=("Effectifs de la fonction publique par ministère, 2015-2021 et 2018-2025 : "
+             "deux publications non raccordées"),
+    note_lecture=(
+        "Sept courbes seulement sur quatorze entités : l'Éducation compte près de 200 "
+        "milliers d'agents, la Présidence du gouvernement moins de 2, et tracer les "
+        "quatorze écraserait les plus petites sur l'axe. **Les quatorze figurent dans "
+        "l'onglet Données**, pour les deux publications.\n\n"
+        "**Les tirets et le trait plein ne se prolongent pas.** Les tirets donnent "
+        "l'enquête 2010-2021, le trait plein le rapport 2018-2025, qui répartit autrement "
+        "le même total : l'écart entre les deux sur 2018-2021, net pour l'Intérieur et "
+        "les autres établissements, est une révision de la source, non une évolution.\n\n"
+        "La bande grisée signale la **rupture de périmètre** des collectivités locales "
+        "entre 2016 et 2017 : le saut n'y traduit pas un recrutement réel ; au-delà, leur "
+        "progression mêle recrutements et extension de la couverture de la base "
+        "administrative. Enfin, l'enquête 2010-2021 ne donne qu'**une décimale** de 2015 "
+        "à 2020 et **trois** en 2021 : les très petits mouvements des tirets entre ces "
+        "deux années sont des artefacts d'arrondi, non des évolutions."
+    ),
+    generated="{{< meta date >}}",
+)
+```
+
+**Les corps à statut propre : un champ que la source ne définit pas.** Plusieurs ministères emploient, à côté des agents régis par le statut général, des corps à statut propre : militaires à la Défense, agents des forces de sécurité intérieure à l'Intérieur et, pour les prisons, à la Justice, magistrats à la Justice, agents des douanes aux Finances (voir [le régime statutaire autonome](_regime_statutaire_autonome.qmd)). Ces corps ne sont pas tous hors des catégories A1 à D : depuis 1999, les magistrats judiciaires sont rangés dans la sous-catégorie A1 de la grille civile et les douaniers sur cette même grille ; seuls les militaires et les forces de sécurité intérieure ont une grille propre. Le rapport de l'INS ne définit pas le champ statutaire de sa base [@ins-fonction-publique-2025] : il ne dit pas lesquels de ces corps il compte. Les effectifs qu'il rattache à ces ministères ne se lisent donc ni comme ceux de leur seul personnel civil, ni comme ceux des corps. Les effectifs que la loi de finances autorise par mission, eux, comprennent tous les agents de la mission (@sec-statutaire-budget).
+
+<!-- TODO (documentaliste) : obtenir de l'INS la définition statutaire de la base administrative INSAF (militaires, forces de sécurité intérieure, magistrats, douaniers comptés ou non). Rapprochement à ne pas publier comme preuve : pour 2021, INS Intérieur 99 826, Défense 86 446, Justice 19 300 ; effectifs autorisés par la loi de finances 98 362, 91 365, 18 878 (docs/notes/regimes-speciaux-recrutement-departs-effectifs-2026-10-23.md, § 0.2 et 4.3). La fiche de source de tunisia-data (sources/ins-fonction-publique-salaires-2010-2021.md, l. 30) affirme sans source que l'enquête exclut les militaires de carrière : à corriger ou à sourcer. -->
+
+**La série 2015-2021 est une reconstitution de l'INS.** Les annexes annuelles ne retiennent pas d'une année sur l'autre la même nomenclature ministérielle : la série est fiable sur les ordres de grandeur et les tendances longues, non pour la comparaison fine d'une année à l'autre.
+
+**Les deux publications ne se joignent pas.** Sur les années qu'elles ont en commun, 2018-2021, le rapport 2018-2025 répartit autrement un total inchangé, au profit surtout du ministère de l'Intérieur [@ins-fonction-publique-2021; @ins-fonction-publique-2025]. Les deux séries sont donc présentées l'une et l'autre, sans être jointes, et l'évolution d'un ministère ne se lit qu'à l'intérieur de chacune.
+
+Les effectifs rattachés au ministère de la Défense progressent de près de 35 % entre 2015 et 2018, passant d'environ 63 000 à près de 85 000 agents. Cette progression est corroborée par deux publications distinctes de l'INS, les annexes annuelles et la série d'ensemble [@ins-fonction-publique-2021], et le rapport 2018-2025 en retrouve le point d'arrivée (84 971 agents en 2018), suivi d'une quasi-stabilité jusqu'en 2025 (87 765 agents) [@ins-fonction-publique-2025]. Le rapport ne dit pas si ce mouvement porte sur le seul personnel civil du ministère ou aussi sur les militaires.
+
+<!-- TODO (rédacteur) : documenter, avant toute explication dans le texte visible, le lien éventuel entre cette hausse des effectifs de la Défense et le renforcement des moyens de sécurité après les attentats de 2015 : source budgétaire, rapport administratif ou texte d'organisation, en distinguant recrutements, transferts et couverture statistique. -->
+
+<!-- TODO (documentaliste) : chercher ce qui explique la hausse des effectifs de la Défense entre 2015 et 2018 (+35 %) — rapports d'activité du ministère, lois de finances, transferts de personnel depuis un autre ministère. Réserve écrite en attendant. -->
+
+:::: {.chronologie-repliable titre="Effectifs par ministère : nomenclatures annuelles et écarts entre les deux publications de l'INS, 2015-2025"}
+
+**Le champ statutaire.** Pour le ministère de la Défense, la somme des agents classés de A1 à D coïncide avec le total des fonctionnaires que l'enquête lui rattache. Ce recoupement ne tranche pas la question du champ : les catégories A1 à D ne sont pas propres au statut général, puisque les magistrats et les douaniers sont rangés sur la grille civile, et le rapport 2018-2025 range la sécurité, la justice et la défense parmi les secteurs où se concentrent les effectifs de la fonction publique [@ins-fonction-publique-2025, pp. 3 et 11], sans dire quels corps il y compte (voir [le régime statutaire autonome](_regime_statutaire_autonome.qmd)).
+
+**Les nomenclatures annuelles.** Les annexes annuelles de l'enquête ne retiennent pas d'une année sur l'autre la même nomenclature ministérielle : celle de 2017 ne compte que douze postes et regroupe la Défense, l'Intérieur et les collectivités locales dans une rubrique « autres ministères », tandis que celle de 2018 désigne les collectivités locales sous le nom de « communes » et que les intitulés composites — agriculture et ressources hydrauliques, équipement et habitat — apparaissent puis disparaissent au gré des remaniements. La série 2015-2021 de l'enquête est la **reconstitution que l'INS établit par-dessus ces variations**, et non la juxtaposition des décomptes annuels tels qu'ils ont été publiés. Elle se recoupe avec les annexes partout où les deux se laissent comparer, mais elle ne doit pas être lue comme une suite de relevés homogènes : la ventilation par ministère supporte mal la comparaison fine d'une année à l'autre, et c'est sur les ordres de grandeur et les tendances longues qu'elle est fiable.
+
+**Les écarts entre les deux publications.** Sur les années qu'elles ont en commun, 2018-2021, le rapport 2018-2025 répartit autrement un total inchangé : environ 9 000 agents que l'enquête rangeait parmi les « autres établissements » y sont rattachés au ministère de l'Intérieur — en 2018, 96 286 agents à l'Intérieur au lieu d'environ 87 300, et 46 892 dans les autres établissements au lieu d'environ 55 600 —, tandis que de moindres déplacements touchent la Présidence du gouvernement, la Justice, les Finances et la Santé [@ins-fonction-publique-2021; @ins-fonction-publique-2025]. La Défense, l'Éducation, l'Agriculture et les collectivités locales concordent. Ce reclassement ressort de la comparaison des deux publications.
+
+::::
