@@ -1,0 +1,57 @@
+# Vérification des textes cités contre le corpus JORT local (métadonnées).
+# Engendré par scripts/verifier_citations_jort.py — lecture seule sur la base.
+confirmes: 1806
+absents_base: 52
+details_absents:
+  - {numero: '2011-384', type: décret, ref: decret2011-384}
+  - {numero: '2019-351', type: décret gouvernemental, ref: decret-gouv2019-351}
+  - {numero: '2019-41', type: loi organique, ref: loi-org-2019-41-cour-comptes}
+  - {numero: '2019-455', type: décret gouvernemental, ref: decret2019-455}
+  - {numero: '2019-456', type: décret gouvernemental, ref: decret2019-456}
+  - {numero: '2020-1052', type: décret gouvernemental, ref: decret2020-1052}
+  - {numero: '2020-768', type: décret gouvernemental, ref: decret2020-768}
+  - {numero: '2022-79', type: décret-loi, ref: dgi-nc-1-2023}
+  - {numero: '2022-79', type: décret-loi, ref: dgi-nc-15-2023}
+  - {numero: '2022-79', type: décret-loi, ref: dgi-nc-2-2023}
+  - {numero: '2022-79', type: décret-loi, ref: dgi-nc-3-2023}
+  - {numero: '2022-79', type: décret-loi, ref: dgi-nc-5-2023}
+  - {numero: '2022-79', type: décret-loi, ref: dl2022-79-lf2023-art15}
+  - {numero: '2022-798', type: décret, ref: decret2022-798}
+  - {numero: '2022-802', type: décret, ref: decret-2022-802}
+  - {numero: '2023-13', type: décret-loi, ref: dl2023-13-transtu}
+  - {numero: '2023-13', type: loi, ref: loi2023-13-lf2024}
+  - {numero: '2023-19', type: décret-loi, ref: dl2023-19-stir}
+  - {numero: '2023-20', type: décret-loi, ref: decret-loi2023-20-gct}
+  - {numero: '2023-294', type: décret, ref: decret2023-294}
+  - {numero: '2023-452', type: décret, ref: decret2023-452}
+  - {numero: '2023-456', type: décret, ref: decret2023-456-transport-dr}
+  - {numero: '2023-461', type: décret, ref: decret2023-461}
+  - {numero: '2023-527', type: décret, ref: TnDecret2023-527}
+  - {numero: '2023-529', type: décret, ref: decret2023-529-oc}
+  - {numero: '2023-538', type: décret, ref: decret2023-538}
+  - {numero: '2023-545', type: décret, ref: decret2023-545-bonification-cerealiculture}
+  - {numero: '2023-584', type: décret, ref: decret2023-584}
+  - {numero: '2023-584', type: décret, ref: decret2023-584-afh}
+  - {numero: '2023-588', type: décret, ref: decret2023-588}
+  - {numero: '2023-589', type: décret, ref: decret2023-589}
+  - {numero: '2023-591', type: décret, ref: decret2023-591}
+  - {numero: '2023-592', type: décret, ref: decret2023-592}
+  - {numero: '2023-613', type: décret, ref: decret2023-613-afi}
+  - {numero: '2023-614', type: décret, ref: decret2023-614-afi}
+  - {numero: '2023-615', type: décret, ref: TnDecret2023-615}
+  - {numero: '2023-659', type: décret, ref: decret2023-659-afi}
+  - {numero: '2023-660', type: décret, ref: decret2023-660-afi}
+  - {numero: '2023-738', type: décret, ref: decret2023-738}
+  - {numero: '2023-739', type: décret, ref: decret2023-739}
+  - {numero: '2023-740', type: décret, ref: decret2023-740}
+  - {numero: '2023-749', type: décret, ref: decret2023-749}
+  - {numero: '2023-771', type: décret, ref: decret2023-771-afi}
+  - {numero: '2023-772', type: décret, ref: decret2023-772-afi}
+  - {numero: '2023-9', type: décret-loi, ref: decretloi2023-9}
+  - {numero: '2024-31', type: loi, ref: loi2024-31-phosphate}
+  - {numero: '2025-213', type: décret, ref: TnDecret2025-213}
+  - {numero: '2025-361', type: décret, ref: decret2025-361-phosphate}
+  - {numero: '2026-192', type: décret, ref: decret-2026-192-autisme-jardins-enfants}
+  - {numero: '88-733', type: décret, ref: decret88-733}
+  - {numero: '91-664', type: décret, ref: decret91-664}
+  - {numero: '97-1339', type: décret, ref: decret-97-1339-tva-carburants}
