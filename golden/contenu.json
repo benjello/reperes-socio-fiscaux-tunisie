@@ -127,9 +127,9 @@
    ]
   },
   "ar/caisses/_comptes_longue_periode.html": {
-   "empreinte": "d2834b848f7bd2ed637e92394033a3a0d6d2e7e8",
+   "empreinte": "db1ec81781124df0a551f6e548b8a741e6b731ae",
    "figures": 0,
-   "n_cellules": 2050,
+   "n_cellules": 1968,
    "titres": [
     "Table of contents",
     "6 الفترة الطويلة",
@@ -438,9 +438,9 @@
    ]
   },
   "ar/cotisations_sociales/_bilan.html": {
-   "empreinte": "0218bebfde02e47e623933bcd01cb68430cc3ed0",
+   "empreinte": "aa1682279342b87b60b5fb8850b195f2894ae9bc",
    "figures": 6,
-   "n_cellules": 718,
+   "n_cellules": 678,
    "titres": [
     "Table of contents",
     "10 الاستخلاص، المردودية، نظرة عامة",
@@ -751,9 +751,9 @@
    ]
   },
   "ar/fiscalite/_droits_consommation.html": {
-   "empreinte": "88df989253bacbbb114ff3dd8bc5be37f172d6d7",
+   "empreinte": "91187a1607a6a6c3ff1100aa51814bc980e6af1e",
    "figures": 0,
-   "n_cellules": 1296,
+   "n_cellules": 1287,
    "titres": [
     "Table of contents",
     "9 معاليم الاستهلاك",
@@ -998,9 +998,9 @@
    ]
   },
   "ar/fiscalite/_impot_revenu.html": {
-   "empreinte": "4657fbe070841fe9c73d7c5941296b8319968d3f",
+   "empreinte": "84eaf8cf980104e46a7893f612fec2587f45b88f",
    "figures": 0,
-   "n_cellules": 1517,
+   "n_cellules": 1508,
    "titres": [
     "Table of contents",
     "2 الضريبة على دخل الأشخاص الطبيعيين (IRPP)",
@@ -1038,9 +1038,9 @@
    ]
   },
   "ar/fiscalite/_impot_societes.html": {
-   "empreinte": "e35bba5bfa19d048070aeb5f9fbf98561c2d97d7",
+   "empreinte": "b15678f86825e32f5a107a9a530f8d8faa065cd1",
    "figures": 0,
-   "n_cellules": 742,
+   "n_cellules": 733,
    "titres": [
     "Table of contents",
     "3 الضريبة على الشركات",
@@ -1102,9 +1102,9 @@
    ]
   },
   "ar/fiscalite/_tva.html": {
-   "empreinte": "6d7d0b59d15c4ec8253890929ad6c284903d658e",
+   "empreinte": "8c6a31917a6732367efabdb78bbfa76d50c375a9",
    "figures": 0,
-   "n_cellules": 672,
+   "n_cellules": 663,
    "titres": [
     "Table of contents",
     "8 الأداء على القيمة المضافة",
@@ -1130,9 +1130,9 @@
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "05d0e0570b039b4e35d306ec9986db5a8ee43769",
+   "empreinte": "ec8a45a2d41149685372a61ab2669011b2584ecd",
    "figures": 1,
-   "n_cellules": 313,
+   "n_cellules": 306,
    "titres": [
     "Table of contents",
     "الجباية",
@@ -1468,9 +1468,9 @@
    ]
   },
   "ar/prestations_sociales/_non_contributives.html": {
-   "empreinte": "a2389bd9cd5b4d3c6975f32d68a929d6b9ead505",
+   "empreinte": "b78d6ccfaa6bbb53504bd9f800ccf4b13538bd4a",
    "figures": 1,
-   "n_cellules": 460,
+   "n_cellules": 455,
    "titres": [
     "Table of contents",
     "6 المنافع غير المساهماتية (المساعدة الاجتماعية)",
@@ -1500,9 +1500,9 @@
    ]
   },
   "ar/prestations_sociales/_prestations_familiales.html": {
-   "empreinte": "e34ab8229e62325d04dbc8e0421b2600aac28ded",
+   "empreinte": "076b5a0c51b4dab96add05f13ca38404da115e56",
    "figures": 4,
-   "n_cellules": 513,
+   "n_cellules": 488,
    "titres": [
     "Table of contents",
     "3 المنح العائلية",
@@ -1654,9 +1654,9 @@
    ]
   },
   "ar/remunerations_publiques/_regime_indiciaire.html": {
-   "empreinte": "034d0ecc4545d8babb39a29db6a5e340eab19c46",
+   "empreinte": "7a4dd77ec7e65da978159661a89cbe683743ed22",
    "figures": 8,
-   "n_cellules": 1354,
+   "n_cellules": 1285,
    "titres": [
     "Table of contents",
     "2 النظام الاستدلالي",
@@ -1712,9 +1712,9 @@
    ]
   },
   "ar/remunerations_publiques/index.html": {
-   "empreinte": "b83064505d93d8bf008f64f836940495ee056835",
+   "empreinte": "5bb76602a0fdd263446baa13ee257b1d38c4ef1e",
    "figures": 1,
-   "n_cellules": 471,
+   "n_cellules": 456,
    "titres": [
     "Table of contents",
     "الأجور في القطاع العام",
@@ -1807,9 +1807,9 @@
    ]
   },
   "ar/retraites/_secteur_prive.html": {
-   "empreinte": "e56ac3023e8c36ae9b42aea5cdf7a35bd1e0e2b7",
+   "empreinte": "5dc56bc43e4dcc9b7fdf9e158dce124e2cc6a8cc",
    "figures": 16,
-   "n_cellules": 7650,
+   "n_cellules": 7477,
    "titres": [
     "Table of contents",
     "3 القطاع الخاص: الصندوق الوطني للضمان الاجتماعي",
@@ -1863,9 +1863,9 @@
    ]
   },
   "ar/retraites/_secteur_public.html": {
-   "empreinte": "c84d13d57432afa05ee7d8ee935d3315731291a7",
+   "empreinte": "90bbaf49dfce57a234b0a7bb2c9ae63675118232",
    "figures": 3,
-   "n_cellules": 1729,
+   "n_cellules": 1700,
    "titres": [
     "Table of contents",
     "2 القطاع العام: الصندوق الوطني للتقاعد والحيطة الاجتماعية",
@@ -1916,9 +1916,9 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "1c6ab825173a4c38b1b291d09fa3b91b826743f0",
+   "empreinte": "f83c4468bcccf5537d3a85466b9f93db7912d958",
    "figures": 5,
-   "n_cellules": 406,
+   "n_cellules": 385,
    "titres": [
     "Table of contents",
     "التقاعد",
@@ -2031,9 +2031,9 @@
    ]
   },
   "fr/agriculture/_calamites.html": {
-   "empreinte": "e2881a10ee93f40bacf721464a7800de2281b5b1",
+   "empreinte": "5d872e3e06363b5cfc6ee0e7a30c4fcf4794970e",
    "figures": 4,
-   "n_cellules": 142,
+   "n_cellules": 130,
    "titres": [
     "Table des matières",
     "7 Les calamités et l’assurance agricole",
@@ -2071,9 +2071,9 @@
    ]
   },
   "fr/agriculture/_depense.html": {
-   "empreinte": "6f5b08af2d629513b803b7d713295d3ae9cfb0d3",
+   "empreinte": "e63e39b6c486c57f1941c50ba687208048a57870",
    "figures": 7,
-   "n_cellules": 350,
+   "n_cellules": 320,
    "titres": [
     "Table des matières",
     "3 La dépense agricole sur la longue période",
@@ -2092,9 +2092,9 @@
    ]
   },
   "fr/agriculture/_eau.html": {
-   "empreinte": "e7e3dad471d8236205d8cd56e88a0cc6c50a68f6",
+   "empreinte": "56b082484e0de33a214696c48777cc1ef58f698c",
    "figures": 1,
-   "n_cellules": 78,
+   "n_cellules": 74,
    "titres": [
     "Table des matières",
     "6 L’eau d’irrigation",
@@ -2187,9 +2187,9 @@
    ]
   },
   "fr/agriculture/_investissement.html": {
-   "empreinte": "075a9c76685663fc2fef1f14abb191eb57f3061e",
+   "empreinte": "2d6267dbc08daa5ba6c29dc676911c5c88439cc8",
    "figures": 2,
-   "n_cellules": 191,
+   "n_cellules": 181,
    "titres": [
     "Table des matières",
     "5 Les encouragements à l’investissement",
@@ -2236,9 +2236,9 @@
    ]
   },
   "fr/annexe-pib.html": {
-   "empreinte": "7ccbc39517f0161e66fcdc2c2b0978e10011ff79",
+   "empreinte": "bbcb8e6cd40d3c97d4c7632fac7d4acc50ee39b0",
    "figures": 0,
-   "n_cellules": 12661,
+   "n_cellules": 12619,
    "titres": [
     "Sommaire",
     "Le PIB et ses changements de base",
@@ -2277,9 +2277,9 @@
    ]
   },
   "fr/caisses/_comptes_longue_periode.html": {
-   "empreinte": "2f20364111503e4f0d605e39210ab1e6f3cbad06",
+   "empreinte": "f453385b34200904494229243df024ac62b40e6e",
    "figures": 0,
-   "n_cellules": 2771,
+   "n_cellules": 2658,
    "titres": [
     "Table des matières",
     "6 La longue période",
@@ -2411,9 +2411,9 @@
    ]
   },
   "fr/compensation/_carburants.html": {
-   "empreinte": "e10c14f8d6edb7947bb1caa809270ad0405bb3fa",
+   "empreinte": "e5299e1bfb7bfe0b96df416d9397f9610533dbdd",
    "figures": 0,
-   "n_cellules": 12297,
+   "n_cellules": 12187,
    "titres": [
     "Table des matières",
     "6 Les carburants",
@@ -2453,9 +2453,9 @@
    ]
   },
   "fr/compensation/_depense.html": {
-   "empreinte": "3a25ec0cd91740075f1d34dc4021a633b24e16f4",
+   "empreinte": "789492d9a75587cf9c57e1d32cf3ae865be4d247",
    "figures": 0,
-   "n_cellules": 8203,
+   "n_cellules": 8104,
    "titres": [
     "Table des matières",
     "4 La dépense budgétaire",
@@ -2469,9 +2469,9 @@
    ]
   },
   "fr/compensation/_electricite_gaz.html": {
-   "empreinte": "c18765fe146010e9f9c456d5ad0267cbbdfc3b49",
+   "empreinte": "cfe4431fd0c0de309521e34bedd9120bd4fcd889",
    "figures": 0,
-   "n_cellules": 13037,
+   "n_cellules": 12889,
    "titres": [
     "Table des matières",
     "7 L’électricité et le gaz",
@@ -2504,9 +2504,9 @@
    ]
   },
   "fr/compensation/_exterieurs.html": {
-   "empreinte": "4fa046d1dcf4d734d9f34a292e79974ef9082183",
+   "empreinte": "2e8db6223e04a95db7ac831308db4579190567e1",
    "figures": 0,
-   "n_cellules": 2758,
+   "n_cellules": 2733,
    "titres": [
     "Table des matières",
     "9 Ce qu’en disent les rapports extérieurs",
@@ -2577,9 +2577,9 @@
    ]
   },
   "fr/compensation/_incidence.html": {
-   "empreinte": "4073bb6401c8e504542a1f0abe1dcbb9e7ffe0be",
+   "empreinte": "6ac097daa8d386629e66c799d68bd175edb7c481",
    "figures": 0,
-   "n_cellules": 537,
+   "n_cellules": 489,
    "titres": [
     "Table des matières",
     "10 Les études d’impact : qui bénéficie des subventions",
@@ -2591,9 +2591,9 @@
    ]
   },
   "fr/compensation/_institution.html": {
-   "empreinte": "2cb3191118e8dbf6c44ceb8fdf55729eebee14d6",
+   "empreinte": "d8f47c2ee853c6c9ce7f867ff9ec6bbbd01718c4",
    "figures": 0,
-   "n_cellules": 4638,
+   "n_cellules": 4548,
    "titres": [
     "Table des matières",
     "2 La Caisse",
@@ -2612,9 +2612,9 @@
    ]
   },
   "fr/compensation/_produits_base.html": {
-   "empreinte": "f6a3a1db7db0d5d393bd7d1723212fedfebf3cd4",
+   "empreinte": "01510f94d2249f44acd52e3ba629aba7e077521a",
    "figures": 0,
-   "n_cellules": 15413,
+   "n_cellules": 15316,
    "titres": [
     "Table des matières",
     "5 Les produits de base",
@@ -2654,9 +2654,9 @@
    ]
   },
   "fr/compensation/_transport.html": {
-   "empreinte": "f747d125c3037f9fddc560f476dcc8c84568a068",
+   "empreinte": "e46799ef781fcbf4344c7a05731d9aa5b9234837",
    "figures": 0,
-   "n_cellules": 4934,
+   "n_cellules": 4864,
    "titres": [
     "Table des matières",
     "8 Le transport public",
@@ -2701,9 +2701,9 @@
    ]
   },
   "fr/cotisations_sociales/_accidents_travail.html": {
-   "empreinte": "988ea0e5b37d26f2fc8803719aaeeb5b231e4858",
+   "empreinte": "460bc42763a21e2da834cefdcf0b051685b5ab56",
    "figures": 0,
-   "n_cellules": 1842,
+   "n_cellules": 1828,
    "titres": [
     "Table des matières",
     "7 Les accidents du travail et les maladies professionnelles",
@@ -2766,9 +2766,9 @@
    ]
   },
   "fr/cotisations_sociales/_bilan.html": {
-   "empreinte": "046c225963f4b9f36a7766641797c28bf93f4587",
+   "empreinte": "53436fb42b075a30b64bc7d0a5dd5cc4ae43c5a3",
    "figures": 6,
-   "n_cellules": 718,
+   "n_cellules": 678,
    "titres": [
     "Table des matières",
     "10 Recouvrement, rendement, vue d’ensemble",
@@ -2925,9 +2925,9 @@
    ]
   },
   "fr/education/_aides.html": {
-   "empreinte": "5ce8142d0c22479dfedfe1f38a5103d50d125571",
+   "empreinte": "aa5f2a04993c788fec7dbcc38c8a9dc72cf3e3a8",
    "figures": 0,
-   "n_cellules": 2090,
+   "n_cellules": 2073,
    "titres": [
     "Table des matières",
     "6 Les aides aux élèves et aux étudiants",
@@ -2947,9 +2947,9 @@
    ]
   },
   "fr/education/_depense.html": {
-   "empreinte": "2e58b9c6a25216374f4858ea1875f15f73757aaf",
+   "empreinte": "226940492049459ab93f8a73b9cd1451c82b16b7",
    "figures": 1,
-   "n_cellules": 7035,
+   "n_cellules": 6975,
    "titres": [
     "Table des matières",
     "7 La dépense d’éducation",
@@ -3106,9 +3106,9 @@
    ]
   },
   "fr/education/_histoire.html": {
-   "empreinte": "274f0cc7880954c8944d9598f4978b156deb1433",
+   "empreinte": "d4246324a74912bcb8601af4ec6c0dac65c3c476",
    "figures": 0,
-   "n_cellules": 1548,
+   "n_cellules": 1535,
    "titres": [
     "Table des matières",
     "2 De la loi de 1958 au Conseil supérieur de l’éducation et de l’enseignement",
@@ -3123,9 +3123,9 @@
    ]
   },
   "fr/education/_scolaire.html": {
-   "empreinte": "bb3c2963b24c79e1f1329e63dbb7518dcaa26eef",
+   "empreinte": "2ae49e7aa3203f56d503a3f634c1a23a74be8244",
    "figures": 0,
-   "n_cellules": 1059,
+   "n_cellules": 1042,
    "titres": [
     "Table des matières",
     "3 L’enseignement scolaire",
@@ -3145,9 +3145,9 @@
    ]
   },
   "fr/education/_superieur.html": {
-   "empreinte": "b58bad3208d9dd1428da882b8e3e814b2847ebbb",
+   "empreinte": "9596b9f2f02baefe94d03c5e6d2bad42f1788120",
    "figures": 0,
-   "n_cellules": 465,
+   "n_cellules": 459,
    "titres": [
     "Table des matières",
     "5 L’enseignement supérieur",
@@ -3191,9 +3191,9 @@
    ]
   },
   "fr/entreprises_publiques/_annexe_liste.html": {
-   "empreinte": "5f0ce2279a198e2ca0d07ef32d05c8e2c7f9e598",
+   "empreinte": "be301966eca54b13fec4690f87ad5948c2688a1c",
    "figures": 2,
-   "n_cellules": 2526,
+   "n_cellules": 2512,
    "titres": [
     "Table des matières",
     "Annexe A — La liste des entreprises publiques, 1997-2021",
@@ -3297,9 +3297,9 @@
    ]
   },
   "fr/entreprises_publiques/index.html": {
-   "empreinte": "f6ac447c25b3e85294c19f590267cc8eef68aeca",
+   "empreinte": "904412a5e13a0d8543b8ec3206ee6ef036334c32",
    "figures": 3,
-   "n_cellules": 267,
+   "n_cellules": 259,
    "titres": [
     "Table des matières",
     "Les entreprises publiques",
@@ -3335,9 +3335,9 @@
    ]
   },
   "fr/environnement/_depense.html": {
-   "empreinte": "f723fc81c803c5f4ebb6dff8087667dcd943a456",
+   "empreinte": "e4a3d73b839fcac252ee9efa8b38d6147c752027",
    "figures": 0,
-   "n_cellules": 133,
+   "n_cellules": 126,
    "titres": [
     "Table des matières",
     "3 La dépense publique d’environnement",
@@ -3350,9 +3350,9 @@
    ]
   },
   "fr/environnement/_depollution.html": {
-   "empreinte": "a0a289b9e6ed9a25c36912d899cd42bd0f43cf82",
+   "empreinte": "f5c12b750f883ab0fce3113e14df6c9a2783850a",
    "figures": 0,
-   "n_cellules": 103,
+   "n_cellules": 97,
    "titres": [
     "Table des matières",
     "6 La dépollution et les fonds",
@@ -3406,9 +3406,9 @@
    ]
   },
   "fr/finances_locales/_budgets.html": {
-   "empreinte": "6200a5cf7489616ce79cfa9a8b08d4ee1ac8398e",
+   "empreinte": "60171f931fb2eaac342247fed820e9e3a804b2be",
    "figures": 0,
-   "n_cellules": 2839,
+   "n_cellules": 2804,
    "titres": [
     "Table des matières",
     "5 Budgets et comptes",
@@ -3539,9 +3539,9 @@
    ]
   },
   "fr/finances_locales/_histoire.html": {
-   "empreinte": "e698a038f9ef22f8fbd8441deb965abde4443734",
+   "empreinte": "5a8039e6e59472fe26d1bd97c3e9a30092ebface",
    "figures": 2,
-   "n_cellules": 684,
+   "n_cellules": 679,
    "titres": [
     "Table des matières",
     "3 Les collectivités locales, de 1957 à 2026",
@@ -3565,9 +3565,9 @@
    ]
   },
   "fr/finances_locales/_impots_activite.html": {
-   "empreinte": "b8426a4db560ef2193bdc856674986344df9c678",
+   "empreinte": "34e4a788011810cd0a3ce8272809d22ffd96fc0f",
    "figures": 0,
-   "n_cellules": 1426,
+   "n_cellules": 1408,
    "titres": [
     "Table des matières",
     "7 Les impôts sur l’activité",
@@ -3592,9 +3592,9 @@
    ]
   },
   "fr/finances_locales/_impots_immeubles.html": {
-   "empreinte": "ef9676a8846e9662595464c671fcf7bb4f8c820b",
+   "empreinte": "81f29ddf2c598f514ba4e94beb5b540369ea4178",
    "figures": 0,
-   "n_cellules": 2431,
+   "n_cellules": 2403,
    "titres": [
     "Table des matières",
     "6 Les impôts sur les immeubles",
@@ -3653,9 +3653,9 @@
    ]
   },
   "fr/finances_locales/_taxes_redevances.html": {
-   "empreinte": "5c0ee565f854b036d6ffea6909f2d1f322bab31e",
+   "empreinte": "bb0bc5497f23e547cad7e8369544602cea0bbe2d",
    "figures": 1,
-   "n_cellules": 840,
+   "n_cellules": 835,
    "titres": [
     "Table des matières",
     "8 Taxes, redevances et autonomie fiscale",
@@ -3682,9 +3682,9 @@
    ]
   },
   "fr/finances_locales/_transferts.html": {
-   "empreinte": "ee47fd29b158c77c874a381bbf5bffb79cf18c95",
+   "empreinte": "a3985b9491df96569171117d8f25f52988148500",
    "figures": 0,
-   "n_cellules": 1402,
+   "n_cellules": 1393,
    "titres": [
     "Table des matières",
     "9 Les transferts de l’État",
@@ -3749,9 +3749,9 @@
    ]
   },
   "fr/fiscalite/_depenses_fiscales.html": {
-   "empreinte": "01821f826b238c04be15de1dc77a112cf3f79fa1",
+   "empreinte": "de60224684d22d6ef60bd6ec55bcbc6af1d0246b",
    "figures": 0,
-   "n_cellules": 495,
+   "n_cellules": 479,
    "titres": [
     "Table des matières",
     "13 Les dépenses fiscales",
@@ -3766,9 +3766,9 @@
    ]
   },
   "fr/fiscalite/_droits_consommation.html": {
-   "empreinte": "11bc495ed4d825c7df7b9a66383c079f7b92ec33",
+   "empreinte": "995c277f01d0e8f15819fe81adc9bf9f3c34417b",
    "figures": 0,
-   "n_cellules": 1730,
+   "n_cellules": 1721,
    "titres": [
     "Table des matières",
     "9 Les droits de consommation",
@@ -3810,9 +3810,9 @@
    ]
   },
   "fr/fiscalite/_droits_douane.html": {
-   "empreinte": "70072edfac59bb0cd56eb5df2fd1dc914ba30de3",
+   "empreinte": "03476eb1d9e4e497066d19e4593b3b66c1a0e8f7",
    "figures": 0,
-   "n_cellules": 6271,
+   "n_cellules": 6236,
    "titres": [
     "Table des matières",
     "10 Les droits de douane",
@@ -4056,9 +4056,9 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "f0783a3c8ef98fc06cea08e2a61c7fb12d656998",
+   "empreinte": "e43be31b10820dcfea4daaf73fded55b0bddb046",
    "figures": 2,
-   "n_cellules": 7754,
+   "n_cellules": 7693,
    "titres": [
     "Table des matières",
     "2 L’impôt sur le revenu des personnes physiques (IRPP)",
@@ -4128,9 +4128,9 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "e7f1b9fc4e356d15ebf32e43ed485478a0182cff",
+   "empreinte": "70b3bc6382f8edef7a09a4ffa2468ecb1d7f831f",
    "figures": 0,
-   "n_cellules": 742,
+   "n_cellules": 733,
    "titres": [
     "Table des matières",
     "3 L’impôt sur les sociétés",
@@ -4161,9 +4161,9 @@
    ]
   },
   "fr/fiscalite/_patrimoine_immobilier.html": {
-   "empreinte": "987ccb1d3bb08f133bb226008ef2f09e4d9a672e",
+   "empreinte": "f018b61f227ba6b0e2085ac3b9c15105e43a5592",
    "figures": 2,
-   "n_cellules": 4106,
+   "n_cellules": 4077,
    "titres": [
     "Table des matières",
     "6 Le patrimoine immobilier : mutations, plus-values, antécédents fonciers",
@@ -4193,9 +4193,9 @@
    ]
   },
   "fr/fiscalite/_regimes_incitation.html": {
-   "empreinte": "62dc3c042bc85c21e7bb3c30532ea6c230c47459",
+   "empreinte": "ce6179435d6a745535335ad4b3ae33168befbdb3",
    "figures": 3,
-   "n_cellules": 3808,
+   "n_cellules": 3746,
    "titres": [
     "Table des matières",
     "12 Les régimes d’incitation à l’investissement",
@@ -4260,9 +4260,9 @@
    ]
   },
   "fr/fiscalite/_timbre_enregistrement.html": {
-   "empreinte": "725b93ac66c5e2548aa3566507d1d7eeeb1cf002",
+   "empreinte": "0e786ba2ff56dc3b37a80aae7f4ea8f5768d2b5e",
    "figures": 12,
-   "n_cellules": 9657,
+   "n_cellules": 9602,
    "titres": [
     "Table des matières",
     "7 Le droit de timbre et les droits d’enregistrement",
@@ -4296,9 +4296,9 @@
    ]
   },
   "fr/fiscalite/_tva.html": {
-   "empreinte": "409b24a0da749e0a701a3c972439e4b1c250df0d",
+   "empreinte": "73a22a1dd88e51151efb5bb01f9aa11855e7ea10",
    "figures": 9,
-   "n_cellules": 5231,
+   "n_cellules": 5154,
    "titres": [
     "Table des matières",
     "8 La taxe sur la valeur ajoutée (TVA)",
@@ -4355,9 +4355,9 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "03e359b6ea6c2ac3ce04066ba5a812952a17e0d2",
+   "empreinte": "96b68464aff01923dbc707f8b883c04d19f0201e",
    "figures": 1,
-   "n_cellules": 322,
+   "n_cellules": 315,
    "titres": [
     "Table des matières",
     "Fiscalité",
@@ -4470,9 +4470,9 @@
    ]
   },
   "fr/marche_travail/_annexe_conventions.html": {
-   "empreinte": "1ae169615fe987e50d43dc2cb0ba8831507e028b",
+   "empreinte": "3efd8722c71fda42e5abbfd209cb022ef96eafb0",
    "figures": 5,
-   "n_cellules": 1862,
+   "n_cellules": 1837,
    "titres": [
     "Table des matières",
     "Annexe A — Les conventions collectives, branche par branche",
@@ -4509,9 +4509,9 @@
    ]
   },
   "fr/marche_travail/_conventions.html": {
-   "empreinte": "019c9bf41ff10977812c03cd0524e0d35719f4e7",
+   "empreinte": "a5b5a7812588a4d5ed4eacb80b16dd97e2ad51d9",
    "figures": 4,
-   "n_cellules": 1513,
+   "n_cellules": 1496,
    "titres": [
     "Table des matières",
     "6 Les conventions collectives",
@@ -4525,9 +4525,9 @@
    ]
   },
   "fr/marche_travail/_employeurs.html": {
-   "empreinte": "9b9d4c98f8e5b7bd841031a57c4ee5f562ae508b",
+   "empreinte": "cd182d59927abf1fa14f8a528edf0f0c50452e18",
    "figures": 4,
-   "n_cellules": 664,
+   "n_cellules": 639,
    "titres": [
     "Table des matières",
     "3 Les employeurs",
@@ -4664,9 +4664,9 @@
    ]
   },
   "fr/marche_travail/_politiques_emploi.html": {
-   "empreinte": "b31b827a897bb0de8984438e64280ebce692f427",
+   "empreinte": "8d476915f5e95b80c1b6758dd050430b703b225c",
    "figures": 2,
-   "n_cellules": 1648,
+   "n_cellules": 1637,
    "titres": [
     "Table des matières",
     "10 Les politiques de l’emploi",
@@ -4720,9 +4720,9 @@
    ]
   },
   "fr/marche_travail/_rupture_contrat.html": {
-   "empreinte": "5bb6bffa0ecedc705f50a36d84c375423d98e6b3",
+   "empreinte": "8f07973ee6f1db56a98ea0f9581628f3bcf54189",
    "figures": 5,
-   "n_cellules": 609,
+   "n_cellules": 589,
    "titres": [
     "Table des matières",
     "9 La rupture du contrat de travail",
@@ -4751,9 +4751,9 @@
    ]
   },
   "fr/marche_travail/_salaire_minimum.html": {
-   "empreinte": "24e730961fca9c806aba3168f4b0e585a497d4b8",
+   "empreinte": "af57d7b5eaaacd7796300750012cc9f638be7c7c",
    "figures": 10,
-   "n_cellules": 3344,
+   "n_cellules": 3290,
    "titres": [
     "Table des matières",
     "5 Le salaire minimum",
@@ -4785,9 +4785,9 @@
    ]
   },
   "fr/marche_travail/_temps_travail.html": {
-   "empreinte": "63c9150ebad8307c0dc724d8c90742e048edb5f5",
+   "empreinte": "2a752f38b0d70755ca937092bfdce60b47a78e56",
    "figures": 2,
-   "n_cellules": 661,
+   "n_cellules": 653,
    "titres": [
     "Table des matières",
     "8 La durée du travail et les congés",
@@ -4952,9 +4952,9 @@
    ]
   },
   "fr/prestations_sociales/_logement_social.html": {
-   "empreinte": "b22e6b3d37482a24c3d42a71f387bbc0c613f56b",
+   "empreinte": "a20831181adcdf1d89cb3577afb95ea2a0b81434",
    "figures": 0,
-   "n_cellules": 1579,
+   "n_cellules": 1563,
    "titres": [
     "Table des matières",
     "7 Le logement social : le fonds de promotion du logement pour les salariés et les programmes publics",
@@ -4999,9 +4999,9 @@
    ]
   },
   "fr/prestations_sociales/_non_contributives.html": {
-   "empreinte": "4369813d46e09d042328518f3f98b0da592ee77c",
+   "empreinte": "3446146db8b9d9096fd4efc770f64919923706c4",
    "figures": 5,
-   "n_cellules": 1926,
+   "n_cellules": 1905,
    "titres": [
     "Table des matières",
     "6 L’assistance sociale : du programme d’aide aux familles nécessiteuses à l’Amen social",
@@ -5047,9 +5047,9 @@
    ]
   },
   "fr/prestations_sociales/_prestations_familiales.html": {
-   "empreinte": "d352ac7b4d13b9de78e8aa829f0dfe8e4aa995a7",
+   "empreinte": "5493033cb5c59cea24828b97b272182b1abf2179",
    "figures": 9,
-   "n_cellules": 2896,
+   "n_cellules": 2848,
    "titres": [
     "Table des matières",
     "3 Les prestations familiales",
@@ -5246,9 +5246,9 @@
    ]
   },
   "fr/remunerations_publiques/_regime_indiciaire.html": {
-   "empreinte": "7da6940a4a49bc8484114a2375316948b7372acc",
+   "empreinte": "01cc55739b5b7ce0933349b9be70b8aaa68f115d",
    "figures": 8,
-   "n_cellules": 2710,
+   "n_cellules": 2641,
    "titres": [
     "Table des matières",
     "2 Le régime indiciaire",
@@ -5340,9 +5340,9 @@
    ]
   },
   "fr/remunerations_publiques/index.html": {
-   "empreinte": "84e18828905711c4848a6b8f1c27517b95d3aa07",
+   "empreinte": "9fa74a571d2758e60ada4ec769b7ec135e01af2f",
    "figures": 1,
-   "n_cellules": 717,
+   "n_cellules": 691,
    "titres": [
     "Table des matières",
     "Les rémunérations dans le secteur public",
@@ -5436,9 +5436,9 @@
    ]
   },
   "fr/retraites/_secteur_prive.html": {
-   "empreinte": "b4b39e2c93a28b1b96e6c80a32c6832a1c3cfa6a",
+   "empreinte": "6c92905c12c403e07d6095bc164b828c1b6ea613",
    "figures": 16,
-   "n_cellules": 7658,
+   "n_cellules": 7485,
    "titres": [
     "Table des matières",
     "3 Le secteur privé : la CNSS",
@@ -5492,9 +5492,9 @@
    ]
   },
   "fr/retraites/_secteur_public.html": {
-   "empreinte": "5f3c4b18b03fb4a6273a265ddc3a80b6aeed8240",
+   "empreinte": "ef590ab3b0772690418064971a25c06bb6765e4f",
    "figures": 3,
-   "n_cellules": 2153,
+   "n_cellules": 2118,
    "titres": [
     "Table des matières",
     "2 Le secteur public : la CNRPS",
@@ -5549,9 +5549,9 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "ab287f19cc0461f7a9ee878d495f45a611a33dd7",
+   "empreinte": "29f69752a6c3af9306bbee975f5c97bc159b0d77",
    "figures": 5,
-   "n_cellules": 406,
+   "n_cellules": 385,
    "titres": [
     "Table des matières",
     "Retraites",
@@ -5567,9 +5567,9 @@
    ]
   },
   "fr/sante/_couverture.html": {
-   "empreinte": "21b2ad4c2ada1b7a81e138a47a9534dc2b4fb7e7",
+   "empreinte": "b94b351f3f29e4c31b4f2b3566651607d2152004",
    "figures": 0,
-   "n_cellules": 1211,
+   "n_cellules": 1168,
    "titres": [
     "Table des matières",
     "3 L’étendue de la couverture et la dépense de soins",
@@ -5661,9 +5661,9 @@
    ]
   },
   "fr/sante/_medecine_ville.html": {
-   "empreinte": "c67e3ac609131ed74adc8a5712a0a6f28c688415",
+   "empreinte": "1fc26bd4a13f5c014debd38f399ec6860e17ad12",
    "figures": 0,
-   "n_cellules": 172,
+   "n_cellules": 167,
    "titres": [
     "Table des matières",
     "5 La médecine de ville : consultations et honoraires",
@@ -5810,9 +5810,9 @@
    ]
   },
   "fr/transport/index.html": {
-   "empreinte": "35c80b5c14584a0021ee75adb6a5ef98f0b81f24",
+   "empreinte": "862f8bf3e5e6ec94a100fbcb9b32bdb478a85ccd",
    "figures": 0,
-   "n_cellules": 551,
+   "n_cellules": 536,
    "titres": [
     "Table des matières",
     "Le transport",
