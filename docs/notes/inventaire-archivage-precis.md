@@ -176,6 +176,11 @@ l'archive, à son rythme.
   `docs/notes/plan-par-operations-mouvements.md` (liste de travail, état du 25/11) ; #884 fermée
   (question 9 : non). **Ne pas supprimer** les branches `rfc/plan-de-l-ouvrage`,
   `proposition/mouvements-par-operation`, `proposition/sommaire-situations` : les liens y renvoient.
-- **Reste** : commiter dans les repères les notes du précis + `docs/rfc/` (hors chantier
-  `entreprises_publiques`) ; condition 4
-  (bandeau, archivage) ; supprimer les copies `precis-wt-*`.
+- **Fait ensuite** : notes du précis et `docs/rfc/` commitées et poussées dans les repères
+  (`dd0a672`, sans le chantier `entreprises_publiques`) ; copies `precis-wt*` supprimées (notes non
+  suivies identiques à `origin/master`, le reste régénérable) et 21 branches locales sans commit
+  propre ; bandeau d'archivage (PR #958, `c715bfba`) : encadré dans le README, bandeau FR/AR injecté
+  par `deploy.yml` en haut de chaque page du site.
+- **Reste** : attendre la fin du déploiement de `c715bfba` (~20 min), vérifier le bandeau en
+  ligne, puis archiver le dépôt GitHub (un dépôt archivé ne lance plus d'Actions) ; pousser `main`
+  du socle (`3cd2f29`, entraîne `230a2f4` d'une autre session).
