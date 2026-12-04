@@ -36,6 +36,16 @@ Le barème de l'IRPP est **lu** dans le modèle OpenFisca de la Tunisie (paramè
 `impot_revenu.bareme`), mais la page publiée ne cite que la **loi** (code de l'IRPP et de l'IS,
 lois de finances), jamais le modèle.
 
+## Réserves des séries et non-régression
+
+- `uv run python scripts/reserves_lecteur.py` : réécrit pour le lecteur les « Réserves » du
+  catalogue de séries (`data/reserves-lecteur.yml`) ; à relancer après chaque rafraîchissement
+  du catalogue (`--verifier` pour contrôler).
+- `uv run --extra site python scripts/mesurer_rendu.py rendu site/_site -o mesures.json` puis
+  `… comparer avant.json apres.json` : mesures par page (mots, titres, tableaux, figures,
+  citations, renvois non résolus, liens morts) ; `sources` mesure les `.qmd` (comparaison au
+  précis). Bilan de la bascule sur le socle généraliste : `docs/notes/bascule-socle-generaliste.md`.
+
 ## Tests
 
 ```bash

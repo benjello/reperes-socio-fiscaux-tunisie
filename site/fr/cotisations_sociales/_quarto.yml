@@ -51,4 +51,6 @@ crossref:
   tbl-prefix: tableau
   title-delim:  —
 execute:
+  echo: false
+  warning: false
   freeze: auto

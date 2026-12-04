@@ -115,7 +115,7 @@ Trois grands tableaux ferment le système [@ins-scnt97-presentation, p. 1 et pp.
 
 La séquence que l'on vient de parcourir vaut pour chaque **secteur institutionnel** pris à part : les sociétés non financières, les sociétés financières, les administrations publiques, les ménages, et le reste du monde en miroir. Le navigateur ci-dessous la déroule, année par année (chacune dans sa base des comptes, la plus récente qui la couvre, étiquetée), compte par compte, secteur par secteur, dans la présentation de l'INS. On lit en italique les **soldes** — la valeur ajoutée, le revenu d'exploitation, le solde des revenus primaires, le revenu disponible brut, l'épargne, la capacité ou le besoin de financement — chacun reporté en tête du compte suivant. Les valeurs sont celles des comptes de l'INS, lues telles quelles (les soldes ne sont pas recalculés).
 
-Trois lectures que ce tableau rend immédiates : le **revenu mixte** des ménages gonfle leur revenu d'exploitation, bien au-delà des sociétés (voir l'[approche revenus](#sec-cn-approches)) ; les **administrations publiques** portent l'essentiel des prestations sociales et un besoin de financement négatif qui est le déficit public au sens des comptes, à **périmètre consolidé** (central + local + sécurité sociale), distinct des [périmètres budgétaires](#sec-cn-concordance) ; le **reste du monde** n'a que les opérations qui le lient aux résidents, d'où ses lignes vides. Le curseur ci-dessous déroule la séquence, chaque année dans sa base (les bases ne se chaînent pas : une année est un instantané). Le **revenu disponible brut** des ménages n'est pas porté pour 2020-2023 (ligne absente de l'édition INS qui couvre ces années) ; son épargne et sa consommation finale, elles, le sont.
+Trois lectures que ce tableau rend immédiates : le **revenu mixte** des ménages gonfle leur revenu d'exploitation, bien au-delà des sociétés (voir l'[approche revenus](#sec-cn-approches)) ; les **administrations publiques** portent l'essentiel des prestations sociales et un besoin de financement négatif qui est le déficit public au sens des comptes, à **périmètre consolidé** (central + local + sécurité sociale), distinct des [périmètres budgétaires](#sec-cn-concordance) ; le **reste du monde** n'a que les opérations qui le lient aux résidents, d'où ses lignes vides. Le curseur ci-dessous déroule la séquence, chaque année dans sa base (les bases ne se chaînent pas : chaque année se lit seule). Le **revenu disponible brut** des ménages n'est pas porté pour 2020-2023 (ligne absente de l'édition INS qui couvre ces années) ; son épargne et sa consommation finale, elles, le sont.
 
 ```{python}
 #| echo: false
@@ -163,7 +163,7 @@ sequenceTable = {
       Administrations publiques <b>consolidées</b> (central + local + sécurité sociale). Les lignes de distribution
       secondaire et au-delà du compte des <b>ménages</b> (revenu disponible, épargne, capacité de financement) ne sont
       pas reportées : les prestations sociales reçues n'y sont pas captées par les tables disponibles, ce qui
-      sous-estimerait le revenu disponible. Chaque année est un instantané dans <b>sa</b> base (la plus récente qui
+      sous-estimerait le revenu disponible. Chaque année se lit dans <b>sa</b> base (la plus récente qui
       la couvre, affichée ci-dessus) ; les bases 1997 et 2015 ne se chaînent pas (voir les <a href="annexe-pib.html#sec-pib-bases">bases du PIB</a>).
       Source : INS, <i>Comptes de la nation</i> [@ins-cnat-2015].</div>
   </div>`;
@@ -360,6 +360,98 @@ Trois limites bornent l'usage des comptes dans le précis.
 **Des périmètres consolidés.** Les administrations publiques des comptes consolident administration centrale, collectivités locales et organismes de sécurité sociale ; seule la formation brute de capital fixe décompose ces sous-secteurs [@ins-cnat-2015, éd. 2019-2023, p. 69]. Un agrégat comptable d'administrations publiques ne se superpose donc jamais exactement à un périmètre budgétaire d'un volume : la [concordance](#sec-cn-concordance) doit être déclarée case par case.
 
 **Des révisions et des changements de base.** Les niveaux d'une même année changent d'une édition à l'autre et, surtout, d'une base à l'autre. L'écart entre bases n'est pas constant, et aucun coefficient ne convertit proprement un niveau d'une base dans une autre : les règles de lecture sont exposées à l'annexe [Le PIB et ses changements de base](annexe-pib.html#sec-pib-bases).
+
+<!-- glossaire-local : début (engendré par socle-glossaire-local, ne pas éditer) -->
+
+## Glossaire {.unnumbered}
+
+### Capacité ou besoin de financement {#g-capacite-besoin-financement}
+
+Solde du compte de capital d'un secteur institutionnel, reporté au compte financier : capacité de financement s'il est positif (le secteur prête à d'autres), besoin de financement s'il est négatif (il emprunte).
+
+*Synonymes :* Capacité de financement, Besoin de financement.
+
+*Voir aussi :* [Formation brute de capital fixe](#g-formation-brute-capital-fixe), [Épargne nationale brute](#g-epargne-nationale-brute).
+
+### Consommation finale {#g-consommation-finale}
+
+Emploi du revenu disponible en biens et services consommés. La dépense de consommation finale rapporte la dépense à qui la paie ; la consommation finale effective la corrige des transferts sociaux en nature (santé, éducation) pour l'attribuer à qui en bénéficie.
+
+*Voir aussi :* [Revenu disponible brut](#g-revenu-disponible-brut), [Épargne nationale brute](#g-epargne-nationale-brute).
+
+### Épargne nationale brute {#g-epargne-nationale-brute}
+
+Revenu national disponible brut diminué de la consommation finale ; solde du compte d'utilisation du revenu. Notion des comptes nationaux, à distinguer de l'« épargne nette » budgétaire de la règle d'or des collectivités locales.
+
+*Synonymes :* Épargne brute.
+
+*Voir aussi :* [Revenu national disponible brut](#g-revenu-national-disponible-brut), [Consommation finale](#g-consommation-finale).
+
+### Formation brute de capital fixe (FBCF) {#g-formation-brute-capital-fixe}
+
+Acquisitions, nettes de cessions, d'actifs fixes produits (bâtiments, équipements, ouvrages) par les producteurs résidents au cours de la période ; principale composante de l'investissement au compte de capital.
+
+*Synonymes :* FBCF, Investissement.
+
+*Voir aussi :* [Capacité ou besoin de financement](#g-capacite-besoin-financement).
+
+### Impôts sur les produits nets de subventions {#g-impots-produits-nets-subventions}
+
+Impôts assis sur les produits (TVA, droits de consommation, droits de douane…) diminués des subventions sur les produits. Leur ajout à la somme des valeurs ajoutées aux prix de base fait passer au PIB aux prix du marché.
+
+*Synonymes :* Impôts nets sur les produits.
+
+*Voir aussi :* [Produit intérieur brut](#g-pib), [Valeur ajoutée (brute)](#g-valeur-ajoutee-brute).
+
+### Produit intérieur brut (PIB) {#g-pib}
+
+Valeur totale des biens et services produits sur le territoire au cours d'une période. Sert de dénominateur aux ratios de finances publiques du précis : masse salariale, rendement de l'impôt, recettes fiscales.
+
+*Synonymes :* PIB.
+
+### Revenu d'exploitation / revenu mixte {#g-revenu-exploitation-mixte}
+
+Solde du compte d'exploitation : rémunération du capital après rémunération du travail et impôts nets sur la production. On parle de revenu mixte pour l'entreprise individuelle, où travail et capital ne sont pas dissociés.
+
+*Synonymes :* Excédent brut d'exploitation.
+
+*Voir aussi :* [Valeur ajoutée (brute)](#g-valeur-ajoutee-brute).
+
+### Revenu disponible brut {#g-revenu-disponible-brut}
+
+Solde du compte de distribution secondaire du revenu d'un secteur institutionnel : revenu primaire corrigé des impôts courants, cotisations et prestations, et autres transferts courants. Il se partage entre consommation finale et épargne.
+
+*Voir aussi :* [Revenu national disponible brut](#g-revenu-national-disponible-brut), [Consommation finale](#g-consommation-finale).
+
+### Revenu national brut (RNB) {#g-revenu-national-brut}
+
+PIB augmenté des revenus des facteurs (travail et capital) reçus de l'extérieur, nets de ceux versés à l'extérieur. Solde des revenus primaires de l'économie nationale.
+
+*Synonymes :* RNB.
+
+*Voir aussi :* [Produit intérieur brut](#g-pib), [Revenu national disponible brut](#g-revenu-national-disponible-brut).
+
+### Revenu national disponible brut (RNDB) {#g-revenu-national-disponible-brut}
+
+Revenu national brut augmenté des autres transferts courants reçus de l'extérieur, nets de ceux versés. Il mesure le revenu dont dispose la nation pour la consommation finale et l'épargne.
+
+*Synonymes :* RNDB.
+
+*Voir aussi :* [Revenu national brut](#g-revenu-national-brut), [Épargne nationale brute](#g-epargne-nationale-brute).
+
+### Secteur institutionnel {#g-secteur-institutionnel}
+
+Regroupement d'unités à autonomie de décision, classées selon leur comportement économique : sociétés non financières, sociétés financières, administrations publiques, ménages (y compris ISBLSM) et reste du monde. Ossature des comptes nationaux tunisiens (SCNT97).
+
+*Voir aussi :* [Produit intérieur brut](#g-pib).
+
+### Valeur ajoutée (brute) {#g-valeur-ajoutee-brute}
+
+Solde du compte de production : production diminuée de la consommation intermédiaire. La somme des valeurs ajoutées des secteurs, augmentée des impôts nets de subventions sur les produits, donne le PIB.
+
+*Voir aussi :* [Produit intérieur brut](#g-pib), [Impôts sur les produits nets de subventions](#g-impots-produits-nets-subventions).
+
+<!-- glossaire-local : fin -->
 
 ## Références {.unnumbered}
 

@@ -1,0 +1,79 @@
+{
+ "_budgets.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
+  "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
+  "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",
+  "data/seriescache/finances-locales-bm-1997.csv": "735b1e7877764903ce1db0cf6da46a5a216f78c5",
+  "data/seriescache/finances-locales-communes-agregats.csv": "a772b46af78a37c3af1feebb4adb98c7ae6b21b8",
+  "data/seriescache/finances-locales-cpscl.csv": "9cfe7d4d8bfa8a67b5db1ea0b789039db101cab3",
+  "data/seriescache/finances-locales-fccl-lois-de-finances.csv": "c522ad7a086ca25c344521cdf721fa45ebe81d11",
+  "data/seriescache/finances-locales-ins-comptes.csv": "d5b2e3384177ac7e60beca8e29c5dc98b801dbca",
+  "site/fr/finances_locales/figures/finances_locales.py": "d5574db9ed0d080fe3c9a48f53c521098a049af5"
+ },
+ "_histoire.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/population-milieu-communal-recensements.csv": "54b5b3a126733c0551e1221ee0578d71fa63170f",
+  "site/fr/finances_locales/figures/population.py": "d397d8266216dd0e4c1774abb4ec95e4cce1241c"
+ },
+ "_impots_activite.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
+  "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
+  "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",
+  "data/seriescache/finances-locales-bm-1997.csv": "735b1e7877764903ce1db0cf6da46a5a216f78c5",
+  "data/seriescache/finances-locales-communes-agregats.csv": "a772b46af78a37c3af1feebb4adb98c7ae6b21b8",
+  "data/seriescache/finances-locales-cpscl.csv": "9cfe7d4d8bfa8a67b5db1ea0b789039db101cab3",
+  "data/seriescache/finances-locales-fccl-lois-de-finances.csv": "c522ad7a086ca25c344521cdf721fa45ebe81d11",
+  "data/seriescache/finances-locales-ins-comptes.csv": "d5b2e3384177ac7e60beca8e29c5dc98b801dbca",
+  "data/seriescache/fl-parkings.csv": "950c3c455bd96dca1034e57932172373d34e10d3",
+  "data/seriescache/fl-tcl-maximum.csv": "e31a6bd8146188983b9cb7c6800d3dd1931bfa72",
+  "data/seriescache/fl-tcl-minimum.csv": "152e1bb2aa2452383ec9c33f603fcf08dc8ffe96",
+  "data/seriescache/fl-tib-penalite-retard.csv": "bbd15e7c014891c04e02f0f257bdc8953c2ef0e3",
+  "data/seriescache/fl-tib-prix-reference.csv": "261e581f8c1dc69267ab00392d78815ad19aab52",
+  "data/seriescache/fl-tnb-tarif.csv": "0123989d2bfb28514e7b5c5f56059fcc6a101584",
+  "site/fr/finances_locales/figures/baremes.py": "8e2b8b684bc7971eb435d390906f0b5d5fe1793d",
+  "site/fr/finances_locales/figures/finances_locales.py": "d5574db9ed0d080fe3c9a48f53c521098a049af5"
+ },
+ "_impots_immeubles.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
+  "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
+  "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",
+  "data/seriescache/finances-locales-bm-1997.csv": "735b1e7877764903ce1db0cf6da46a5a216f78c5",
+  "data/seriescache/finances-locales-communes-agregats.csv": "a772b46af78a37c3af1feebb4adb98c7ae6b21b8",
+  "data/seriescache/finances-locales-cpscl.csv": "9cfe7d4d8bfa8a67b5db1ea0b789039db101cab3",
+  "data/seriescache/finances-locales-fccl-lois-de-finances.csv": "c522ad7a086ca25c344521cdf721fa45ebe81d11",
+  "data/seriescache/finances-locales-ins-comptes.csv": "d5b2e3384177ac7e60beca8e29c5dc98b801dbca",
+  "data/seriescache/fl-parkings.csv": "950c3c455bd96dca1034e57932172373d34e10d3",
+  "data/seriescache/fl-tcl-maximum.csv": "e31a6bd8146188983b9cb7c6800d3dd1931bfa72",
+  "data/seriescache/fl-tcl-minimum.csv": "152e1bb2aa2452383ec9c33f603fcf08dc8ffe96",
+  "data/seriescache/fl-tib-penalite-retard.csv": "bbd15e7c014891c04e02f0f257bdc8953c2ef0e3",
+  "data/seriescache/fl-tib-prix-reference.csv": "261e581f8c1dc69267ab00392d78815ad19aab52",
+  "data/seriescache/fl-tnb-tarif.csv": "0123989d2bfb28514e7b5c5f56059fcc6a101584",
+  "site/fr/finances_locales/figures/baremes.py": "8e2b8b684bc7971eb435d390906f0b5d5fe1793d",
+  "site/fr/finances_locales/figures/finances_locales.py": "d5574db9ed0d080fe3c9a48f53c521098a049af5"
+ },
+ "_taxes_redevances.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/fl-parkings.csv": "950c3c455bd96dca1034e57932172373d34e10d3",
+  "data/seriescache/fl-tcl-maximum.csv": "e31a6bd8146188983b9cb7c6800d3dd1931bfa72",
+  "data/seriescache/fl-tcl-minimum.csv": "152e1bb2aa2452383ec9c33f603fcf08dc8ffe96",
+  "data/seriescache/fl-tib-penalite-retard.csv": "bbd15e7c014891c04e02f0f257bdc8953c2ef0e3",
+  "data/seriescache/fl-tib-prix-reference.csv": "261e581f8c1dc69267ab00392d78815ad19aab52",
+  "data/seriescache/fl-tnb-tarif.csv": "0123989d2bfb28514e7b5c5f56059fcc6a101584",
+  "site/fr/finances_locales/figures/baremes.py": "8e2b8b684bc7971eb435d390906f0b5d5fe1793d"
+ },
+ "_transferts.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
+  "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
+  "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",
+  "data/seriescache/finances-locales-bm-1997.csv": "735b1e7877764903ce1db0cf6da46a5a216f78c5",
+  "data/seriescache/finances-locales-communes-agregats.csv": "a772b46af78a37c3af1feebb4adb98c7ae6b21b8",
+  "data/seriescache/finances-locales-cpscl.csv": "9cfe7d4d8bfa8a67b5db1ea0b789039db101cab3",
+  "data/seriescache/finances-locales-fccl-lois-de-finances.csv": "c522ad7a086ca25c344521cdf721fa45ebe81d11",
+  "data/seriescache/finances-locales-ins-comptes.csv": "d5b2e3384177ac7e60beca8e29c5dc98b801dbca",
+  "site/fr/finances_locales/figures/finances_locales.py": "d5574db9ed0d080fe3c9a48f53c521098a049af5"
+ }
+}

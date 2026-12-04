@@ -16,12 +16,13 @@ from pathlib import Path
 import pytest
 
 RACINE = Path(__file__).resolve().parents[1]
-PRECIS_FR = Path("/home/benjello/projets/precis-socio-fiscal-tunisie/precis/fr")
-FISC = PRECIS_FR / "fiscalite"
-RETR = PRECIS_FR / "retraites"
-CAISSES = PRECIS_FR / "caisses"
-# Dossiers de sections du précis dont ce dépôt reprend des tables (un volume par dossier).
-SECTIONS = [FISC, RETR, CAISSES]
+PRECIS = Path("/home/benjello/projets/precis-socio-fiscal-tunisie/precis")
+PRECIS_FR = PRECIS / "fr"
+SITE = RACINE / "site"
+LANGUES = ("fr", "ar")
+# Tables dont seul le commentaire HTML de provenance a été neutralisé (mention du modèle) :
+# données identiques, octets différents (docs/notes/backlog-bascule-12-volumes.md).
+TABLES_NEUTRALISEES = {"prestations_sociales/tables/circulaire_42_annexe_2.md"}
 
 pytestmark = pytest.mark.skipif(
     not PRECIS_FR.is_dir(), reason="précis de référence absent localement"
@@ -34,41 +35,42 @@ def _csl(chemin: Path) -> dict[str, dict]:
     return {it["id"]: it for it in items}
 
 
-def _bibliographie_precis() -> dict[str, dict]:
-    """Bibliographie de référence : maître + sections basculées (les sections surchargent)."""
-    ref = _csl(PRECIS_FR / "references.json")
-    for section in SECTIONS:
-        rj = section / "references.json"
-        if rj.is_file():
-            ref.update(_csl(rj))
-    return ref
+def _references_produites() -> list[Path]:
+    """`references.json` du multi-book : un par langue et un par volume (hors rendus)."""
+    return [rj for lg in LANGUES for rj in sorted((SITE / lg).glob("**/references.json"))
+            if not {"_site", "_freeze"} & set(rj.parts)]
 
 
 def test_references_recopiees_verbatim():
-    """Chaque entrée du references.json produit est identique à celle du précis."""
-    produit = _csl(RACINE / "site" / "references.json")
-    reference = _bibliographie_precis()
-    assert produit, "references.json produit vide"
-    differentes = [k for k, v in produit.items() if reference.get(k) != v]
-    absentes = [k for k in produit if k not in reference]
-    assert not absentes, f"entrées absentes du précis : {absentes}"
-    assert not differentes, f"entrées différentes du précis : {differentes}"
+    """Chaque entrée de chaque references.json (langue, volume) est identique à celle du
+    même fichier du précis (bibliographie de la langue, surchargée par celle du volume)."""
+    fichiers = _references_produites()
+    assert fichiers, "aucun references.json produit"
+    for rj in fichiers:
+        rel = rj.relative_to(SITE)
+        maitre = PRECIS / rel.parts[0] / "references.json"
+        reference = _csl(maitre) if maitre.is_file() else {}
+        if (PRECIS / rel).is_file():
+            reference.update(_csl(PRECIS / rel))
+        produit = _csl(rj)
+        differentes = [k for k, v in produit.items() if k in reference and reference[k] != v]
+        absentes = [k for k in produit if k not in reference]
+        assert not absentes, f"{rel} : entrées absentes du précis : {absentes[:10]}"
+        assert not differentes, f"{rel} : entrées différentes du précis : {differentes[:10]}"
 
 
 def test_tables_bareme_recopiees_verbatim():
-    """Les instantanés de barème sont octet pour octet ceux du précis."""
-    tables = sorted((RACINE / "site" / "tables").glob("*.md"))
+    """Les instantanés de tables (`<volume>/tables/*.md`) sont octet pour octet ceux du précis."""
+    tables = [t for lg in LANGUES for t in sorted((SITE / lg).glob("*/tables/*.md"))]
     assert tables, "aucun instantané de table"
-
-    def identique(t: Path) -> bool:
-        """Vrai si la table est octet pour octet celle d'une des sections basculées."""
-        for section in SECTIONS:
-            src = section / "tables" / t.name
-            if src.is_file() and src.read_bytes() == t.read_bytes():
-                return True
-        return False
-
-    ecarts = [t.name for t in tables if not identique(t)]
+    ecarts = []
+    for t in tables:
+        rel = t.relative_to(SITE)
+        if rel.relative_to(rel.parts[0]).as_posix() in TABLES_NEUTRALISEES:
+            continue
+        src = PRECIS / rel
+        if not src.is_file() or src.read_bytes() != t.read_bytes():
+            ecarts.append(rel.as_posix())
     assert not ecarts, f"tables divergentes du précis : {ecarts}"
 
 

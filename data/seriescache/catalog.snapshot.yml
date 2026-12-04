@@ -315,16 +315,13 @@
   unite: indice base 100 = 2015
   perimetre: prix à la consommation familiale, ensemble des ménages tunisiens
   caveats: 'EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l''intitulé du BSF («
-    base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015 — voir
-    docs/tables-a-extraire-pdf.md §1. L''ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION,
-    non lue : aucun rapport ne tabule son année de base, tous ne publiant que les
-    millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025
-    (ceux de 2021 et de 2025 coupent le libellé sur trois lignes ; ils sont lus depuis
-    le 2026-10-08), chacun n''en publiant que trois millésimes ; toutes les années
-    communes concordent, et le script LÈVE en cas de divergence — un indice de prix
-    ne se révise pas d''une publication à l''autre, contrairement aux effectifs. La
-    colonne `rapports_concordants` compte les rapports qui impriment la valeur : 2025
-    (186,3) n''en a qu''UN, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend
+    base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L''ANNÉE
+    DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, non lue : aucun rapport ne tabule
+    son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE
+    en recollant huit rapports, de 2018 à 2025, chacun n''en publiant que trois millésimes
+    ; toutes les années communes concordent — un indice de prix ne se révise pas d''une
+    publication à l''autre, contrairement aux effectifs. 2025 (186,3) n''est imprimé
+    que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend
     2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne
     +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d''inflation
     moyenne ; l''arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé
@@ -345,6 +342,26 @@
     فلا إمكان لأيّ تصحيح للأسعار بعدها. وتصحيح تاريخ داخل السنة بالمؤشّر السنوي المتوسّط
     تقريبٌ.'
   fiche: sources/bct-archives.md
+  _amont_caveats: 'EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l''intitulé du
+    BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015
+    — voir docs/tables-a-extraire-pdf.md §1. L''ANNÉE DE BASE 2015 = 100 EST POSÉE
+    PAR DÉFINITION, non lue : aucun rapport ne tabule son année de base, tous ne publiant
+    que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de
+    2018 à 2025 (ceux de 2021 et de 2025 coupent le libellé sur trois lignes ; ils
+    sont lus depuis le 2026-10-08), chacun n''en publiant que trois millésimes ; toutes
+    les années communes concordent, et le script LÈVE en cas de divergence — un indice
+    de prix ne se révise pas d''une publication à l''autre, contrairement aux effectifs.
+    La colonne `rapports_concordants` compte les rapports qui impriment la valeur
+    : 2025 (186,3) n''en a qu''UN, le Rapport annuel 2025 (tableau 2-1, p. 57), qui
+    reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷
+    176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 %
+    d''inflation moyenne ; l''arrondi des deux indices permet 5,32 à 5,43 %, et un
+    taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu''à la limite
+    (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart
+    signalé, non expliqué, rien n''est corrigé. S''ARRÊTE EN 2025 : aucune déflation
+    n''est possible au-delà, ce qui laisse sans équivalent réel les tranches d''augmentation
+    programmées jusqu''en 2028. Déflater une date en cours d''année par l''indice
+    ANNUEL MOYEN est une approximation.'
 - id: cnss-effectifs
   titre: 'CNSS : assurés sociaux actifs et pensionnés, tous régimes, 2000-2020'
   sources:
@@ -619,8 +636,150 @@
     ; FMI, rapport 97/57, 1989 et 1994), salaire annuel moyen des secteurs productifs
     non agricoles (BCT, taux imprimés, 1999-2007)'
   caveats: 'SÉRIE COMPOSITE DÉRIVÉE : chacune de ses sources existe aussi comme série
-    homogène, avec son entrée du catalogue, et l''inventaire indicateur → source →
-    série homogène est dans docs/croissances-revenus-prix.md, section « Séries homogènes
+    homogène. Elle sert à comparer au barème d''actualisation des salaires des pensions,
+    qui n''est pas ici (il est fixé par arrêté et publié au Journal officiel, comme
+    le SMIG). Chaque taux vient d''une seule série, édition ou rapport ; les années
+    où la mesure change sont omises (salariés 2004-2005 : recensement) ou marquées
+    (2011 : passage de l''enquête de mai à la moyenne des trimestres ; 1970 : raccord
+    des bases de l''indice des prix). La rémunération hors État par salarié hors fonction
+    publique retranche la seule masse salariale de l''État (les entreprises publiques
+    restent dedans) et s''appuie sur la part des salariés MODÉLISÉE par le BIT. BRUT
+    ET SUPERBRUT : les salaires et traitements bruts (D.11) excluent les charges sociales
+    des employeurs que la rémunération des salariés (D.1) comprend ; ils ne commencent
+    qu''en 2002, UNdata ne les portant pas. Le ministère des finances ne publie pas
+    sa masse salariale hors contributions patronales : les indicateurs bruts « hors
+    » retranchent donc l''administration centrale des comptes de la nation (État et
+    établissements publics à compétence nationale, hôpitaux compris), lue dans la
+    même édition, et non la masse salariale du ministère ; leur pendant superbrut
+    sur ce périmètre est fourni pour la comparaison. PIB NOMINAL, RUPTURES DE BASE
+    CORRIGÉES : la série de la Banque mondiale (WDI NY.GDP.MKTP.CN) accole les bases
+    des comptes de l''INS sans les raccorder, d''où « +20,33 % » en 1997 (1996 en
+    base 1983, 1997 en base 1997) et « +12,72 % » en 2010 (2009 en base 1997, 2010
+    dans une valeur rétropolée, 2010-2014 plus hauts de 4,9 à 5,5 % que la base 1997
+    des éditions INS). Le taux vient donc de la Banque mondiale de 1962 à 1992 seulement
+    ; de 1993 à 2001, d''UNdata (données INS transmises à l''ONU, tableau 4.1, compte
+    de production), dans la plus récente série SCN qui porte l''année et la précédente
+    (1993-1997 : série 30, base 1983 ; 1998-2001 : série 100, base 1997) ; de 2002
+    à 2025, des éditions INS des comptes de la nation, la plus récente qui porte l''année
+    et la précédente (2002-2005 : base 1983 ; 2006-2015 : base 1997 ; 2016-2025 :
+    base 2015 ; 2025 provisoire). 1997 passe à +9,61 %, 2010 à +7,46 % ; le taux d''origine
+    est donné en note. DEUX INDICATEURS « TELS QUE PUBLIÉS » : « PIB nominal, Banque
+    mondiale (WDI, tel que publié) » et « PIB nominal par habitant, Banque mondiale
+    (WDI, tel que publié) » donnent, pour comparaison, les taux de la série de la
+    Banque mondiale sur 1962-2025 sans aucune correction ; ils contiennent les ruptures
+    de base de 1997 et 2010 et ne doivent pas servir de mesure de la croissance ces
+    années-là. Les révisions entre éditions déplacent aussi d''autres années de quelques
+    dixièmes (2025 : +7,38 % au lieu de +7,86 %, la Banque mondiale portant pour 2025
+    un niveau que l''édition 2021-2025 n''imprime pas). Avant 1993, les bases de la
+    série de la Banque mondiale n''ont pas été vérifiées sur une source de même base.
+    Le PIB par habitant divise le taux du PIB par la croissance de la population,
+    seule à venir de la Banque mondiale (SP.POP.TOTL) avec la part des salariés. SALAIRES
+    DÉCLARÉS À LA CNSS, DEUX MESURES QUI NE SE RACCORDENT PAS : le taux de l''INS
+    (2008-2025) suit un PANEL de salariés permanents, déclarés sans interruption sur
+    cinq trimestres, avec le quatrième trimestre ajusté pour les primes et les évolutions
+    individuelles hors de [-5 % ; +10 %] exclues : c''est la progression du salaire
+    de ceux qui restent en place, qui ignore les effets d''entrée, de sortie et de
+    composition, contrairement à un salaire moyen ; son taux annuel chaîne les quatre
+    taux trimestriels (quatrième trimestre sur quatrième trimestre), définition que
+    les taux annuels publiés par l''INS en 2010-2021 confirment à 0,22 point près,
+    et chaque trimestre est pris dans l''édition la plus récente (valeurs révisées,
+    2025 provisoire). Le salaire annuel moyen de la Banque mondiale (1995-2000) est
+    une moyenne sur TOUS les salariés déclarés dans l''année, années incomplètes et
+    temps partiel compris : son niveau est inutilisable (moins que le SMIG), seule
+    sa croissance, imprimée par le rapport, l''est. PÉRIODE T1 2001 - T1 2007, PREMIER
+    PORTAIL DE L''INS (www.ins.nat.tn, indicateur 0402040, pages mises à jour le 06/10/2006
+    et le 30/06/2009, seules captures des archives du web) : (a) ces pages ne nomment
+    pas la CNSS (« Source : Institut National de la Statistique (INS) ») : l''appui
+    sur les salaires déclarés à la CNSS pour 2001-2006 est DÉDUIT de la continuité
+    de l''indicateur (même code, mêmes valeurs que le BMS sur T2 2007 - T1 2009, redressement
+    de 2009 compris), non affirmé par la source ; (b) la méthode de la période ancienne
+    n''est pas documentée : le panel de salariés permanents et les seuils viennent
+    du guide de 2026 et ne peuvent être remontés à 2001 ; le libellé de 2006 dit «
+    salaire moyen » ; (c) on ignore si l''indicateur commence en 2001 ou si l''affichage
+    était tronqué ; (d) aucune autre version archivée ; les URL d''origine ne répondent
+    plus. T2 2006 vaut 1,69 dans la mise à jour de 2006, 1,45 dans celle de 2009,
+    retenue ; T1 2007 (1,11) n''est dans aucun BMS en ligne. SALAIRES DES ANNÉES 1960
+    À 2007, SOURCES ANCIENNES, AUCUNE RACCORDÉE À UNE AUTRE : chaque taux est pris
+    entre deux années d''un même rapport. MASSE DÉCLARÉE À LA CNSS (BCT) : tous les
+    salariés déclarés, sa croissance mêle salaires et affiliation ; RUPTURE D''ASSIETTE
+    EN 1961, le plafond de 500 D par an et par salarié en deçà duquel les salaires
+    étaient déclarés jusqu''en 1960 étant supprimé (1960 : Caisse centrale des prestations
+    sociales) ; le RA 1969 imprime des taux (14,1 % et 14,8 %) que ses niveaux contredisent
+    (14,48 % et 14,34 %), taux des niveaux retenus ; 1965 et 1970 révisés par le rapport
+    suivant ; pas de taux en 1962, 1972 et 1973 (rubrique absente des RA 1962, 1972
+    et 1973) ni après 1975. SALAIRE MOYEN DÉCLARÉ (BCT) : l''effectif change quatre
+    fois de libellé, et de définition en 1971 (moyenne trimestrielle des effectifs
+    déclarés) ; c''est le salaire moyen d''une population qui s''élargit, non celui
+    d''une carrière. SALAIRE MOYEN HORS AGRICULTURE ET HORS ADMINISTRATION : deux
+    millésimes des données du Plan, Banque mondiale 1995 (salariés estimés et lissés
+    ; en 1992 et 1993, masse imprimée supérieure de 0,3 et 3,7 MD à ses composantes)
+    et FMI 97/57 (années discontinues, 1994 provisoire), divergents dès 1986, non
+    raccordés. SECTEURS PRODUCTIFS NON AGRICOLES (BCT, 1999-2007) : taux imprimés
+    seuls, les niveaux étant révisés d''un rapport à l''autre ; taux de 2006 imprimé
+    par le RA 2007 ; les rapports ne disent ni la source ni la méthode.'
+  titre_ar: النموّ السنوي للأسعار وللدخل الوطني ولمداخيل العمل، 1963-2025
+  unite_ar: '% سنوياً'
+  perimetre_ar: 'ثلاثة وعشرون مؤشراً: الأسعار، الناتج المحلي الإجمالي الاسمي (مصحَّحاً،
+    وكما نشره البنك الدولي دون تصحيح)، أجور الأجراء (بما فيها الأعباء الاجتماعية على
+    المؤجّرين)، الأجور والمرتّبات الخامّ (دون تلك الأعباء، منذ 2002)، عدد الأجراء،
+    التشغيل، كتلة أجور الدولة، معدّل أجر الوظيفة العمومية، الأجر المصرّح به لدى الصندوق
+    الوطني للضمان الاجتماعي في القطاع الخاص غير الفلاحي لعيّنة من الأجراء القارّين
+    (2008-2025؛ 2001-2007 من البوابة الأولى للمعهد)، معدّل الأجر السنوي المصرّح به
+    (1995-2000)؛ وللسنوات القديمة: كتلة الأجور المصرّح بها لدى الصندوق الوطني للضمان
+    الاجتماعي (التقارير السنوية للبنك المركزي، 1960-1971 و1974-1975) ومعدّل الأجر
+    المصرّح به (1964-1971 و1974)، ومعدّل الأجر خارج الفلاحة وخارج الإدارة حسب وزارة
+    التخطيط في إصدارين غير مترابطين (البنك الدولي 1995: 1984-1993؛ صندوق النقد الدولي
+    97/57: 1989 و1994)، ومعدّل الأجر السنوي في القطاعات المنتجة غير الفلاحية (البنك
+    المركزي، النسب المطبوعة، 1999-2007)'
+  caveats_ar: 'سلسلة مركّبة مشتقّة: لكلّ مصدر من مصادرها سلسلة متجانسة خاصّة به. وهي
+    للمقارنة مع جدول تحيين الأجور في حساب الجرايات، وهو غير موجود هنا (يُضبط بقرار
+    ويُنشر بالرائد الرسمي، مثل الأجر الأدنى). تُحسب كلّ نسبة من سلسلة أو إصدار أو
+    تقرير واحد، وتُحذف السنوات التي يتغيّر فيها القيس أو يُشار إليها. الناتج المحلي
+    الإجمالي الاسمي: تصل سلسلة البنك الدولي بين سنوات أساس مختلفة للحسابات القومية
+    دون ربطها، فتُظهر +20,33 % سنة 1997 (1996 بأساس 1983 و1997 بأساس 1997) و+12,72
+    % سنة 2010 (2009 بأساس 1997 و2010 بقيمة مُعاد تقديرها). لذلك لا تؤخذ النسبة من
+    البنك الدولي إلا من 1962 إلى 1992؛ ومن 1993 إلى 2001 من قاعدة بيانات الأمم المتحدة
+    (معطيات المعهد الوطني للإحصاء، سلسلة واحدة لكلّ نسبة)؛ ومن 2002 إلى 2025 من إصدارات
+    الحسابات القومية للمعهد، أحدث إصدار يتضمّن السنة والسنة السابقة. فتصبح نسبة 1997
+    +9,61 % ونسبة 2010 +7,46 %. ويُضاف مؤشران «كما نُشرا»: الناتج المحلي الإجمالي
+    الاسمي والناتج للفرد حسب البنك الدولي دون أيّ تصحيح (1962-2025)، للمقارنة فقط،
+    وفيهما انقطاعا الأساس سنتي 1997 و2010. الناتج للفرد: نموّ الناتج مقسوماً على نموّ
+    السكان (البنك الدولي). الأجور والمرتّبات الخامّ لا تشمل الأعباء الاجتماعية على
+    المؤجّرين، ولا تتوفّر قبل 2002. لا تنشر وزارة المالية كتلة الأجور دون المساهمات
+    المحمولة على المؤجّر، فتُطرح الإدارة المركزية كما في الحسابات القومية، من الإصدار
+    نفسه. الأجور المصرّح بها لدى الصندوق الوطني للضمان الاجتماعي: قيسان لا يُربطان.
+    نسبة المعهد الوطني للإحصاء (2008-2025) تتبع عيّنة قارّة من الأجراء المصرّح بهم
+    دون انقطاع طيلة خمسة ثلاثيات، فهي تطوّر أجر من يبقون في مواطن شغلهم لا تطوّر معدّل
+    الأجر؛ ونسبتها السنوية جداء النسب الثلاثية الأربع، وهو ما تؤكّده النسب السنوية
+    المنشورة. أمّا معدّل الأجر السنوي لدى البنك الدولي (1995-2000) فمحسوب على كلّ
+    المصرّح بهم بما في ذلك السنوات غير الكاملة، فلا يُستعمل مستواه بل نموّه فقط. الفترة
+    من الثلاثي الأول 2001 إلى الثلاثي الأول 2007، البوابة الأولى للمعهد (www.ins.nat.tn،
+    المؤشر 0402040، صفحتان حُيّنتا في 06/10/2006 و30/06/2009، وهما النسختان الوحيدتان
+    في أرشيف الواب): (أ) لا تذكر هاتان الصفحتان الصندوق الوطني للضمان الاجتماعي («المصدر:
+    المعهد الوطني للإحصاء»)، فاستناد سنوات 2001-2006 إلى الأجور المصرّح بها لدى الصندوق
+    مستنتَج من استمرارية المؤشر (الرمز نفسه والقيم نفسها في النشرية الشهرية من الثلاثي
+    الثاني 2007 إلى الثلاثي الأول 2009، بما في ذلك تعديل 2009)، لا مصرّح به في المصدر؛
+    (ب) طريقة الفترة القديمة غير موثّقة: عيّنة الأجراء القارّين وعتباتها مأخوذة من
+    دليل 2026 ولا يمكن إرجاعها إلى 2001، وعنوان صفحة 2006 يذكر «معدّل الأجر»؛ (ج)
+    لا يُعرف هل يبدأ المؤشر سنة 2001 أم كان العرض مبتوراً؛ (د) لا توجد نسخة مؤرشفة
+    أخرى، والعناوين الأصلية لم تعد تستجيب. الثلاثي الثاني 2006: 1,69 في تحيين 2006،
+    و1,45 في تحيين 2009 وهي المعتمدة؛ الثلاثي الأول 2007 (1,11) غير موجود في أيّ عدد
+    متاح من النشرية. أجور الستينات إلى 2007 من مصادر قديمة لا تُربط ببعضها: تُحسب
+    كلّ نسبة بين سنتين من التقرير نفسه. كتلة الأجور المصرّح بها لدى الصندوق تشمل كلّ
+    المصرّح بهم، فنموّها يمزج الأجور بالانخراط؛ وفي سنة 1961 انقطاع في الأساس بإلغاء
+    سقف 500 دينار سنوياً للأجير الذي كانت الأجور تُصرَّح في حدوده إلى غاية 1960. في
+    تقرير 1969 نسبتان مطبوعتان تناقضان المستويات، فاعتُمدت نسب المستويات. رُوجعت أرقام
+    1965 و1970 في التقرير اللاحق، ولا نسبة لسنوات 1962 و1972 و1973 ولا بعد 1975. تغيّر
+    تعريف عدد الأجراء سنة 1971 (معدّل ثلاثي)، ومعدّل الأجر المصرّح به معدّل فئة تتّسع
+    لا أجر مسيرة مهنية. معدّل الأجر خارج الفلاحة والإدارة في إصدارين من معطيات وزارة
+    التخطيط (البنك الدولي 1995 بعدد أجراء تقديري، وصندوق النقد الدولي 97/57 بسنوات
+    متقطّعة و1994 أوّلية) يختلفان منذ 1986 ولا يُربطان. أمّا القطاعات المنتجة غير
+    الفلاحية (1999-2007) فلا تُعتمد إلا نسبها المطبوعة لأنّ المستويات تُراجَع، ونسبة
+    2006 مأخوذة من تقرير 2007، ولا تذكر التقارير مصدر هذه المعدّلات ولا طريقتها.'
+  fiche: docs/croissances-revenus-prix.md
+  _amont_caveats: 'SÉRIE COMPOSITE DÉRIVÉE : chacune de ses sources existe aussi comme
+    série homogène, avec son entrée du catalogue, et l''inventaire indicateur → source
+    → série homogène est dans docs/croissances-revenus-prix.md, section « Séries homogènes
     sous-jacentes ». Elle sert à comparer au barème d''actualisation des salaires
     des pensions, qui n''est pas ici (il est fixé par arrêté et publié au Journal
     officiel, comme le SMIG). Chaque taux vient d''une seule série, édition ou rapport
@@ -704,22 +863,8 @@
     AGRICOLES (BCT, 1999-2007) : taux imprimés seuls, les niveaux étant révisés d''un
     rapport à l''autre ; taux de 2006 imprimé par le RA 2007 ; les rapports ne disent
     ni la source ni la méthode.'
-  titre_ar: النموّ السنوي للأسعار وللدخل الوطني ولمداخيل العمل، 1963-2025
-  unite_ar: '% سنوياً'
-  perimetre_ar: 'ثلاثة وعشرون مؤشراً: الأسعار، الناتج المحلي الإجمالي الاسمي (مصحَّحاً،
-    وكما نشره البنك الدولي دون تصحيح)، أجور الأجراء (بما فيها الأعباء الاجتماعية على
-    المؤجّرين)، الأجور والمرتّبات الخامّ (دون تلك الأعباء، منذ 2002)، عدد الأجراء،
-    التشغيل، كتلة أجور الدولة، معدّل أجر الوظيفة العمومية، الأجر المصرّح به لدى الصندوق
-    الوطني للضمان الاجتماعي في القطاع الخاص غير الفلاحي لعيّنة من الأجراء القارّين
-    (2008-2025؛ 2001-2007 من البوابة الأولى للمعهد)، معدّل الأجر السنوي المصرّح به
-    (1995-2000)؛ وللسنوات القديمة: كتلة الأجور المصرّح بها لدى الصندوق الوطني للضمان
-    الاجتماعي (التقارير السنوية للبنك المركزي، 1960-1971 و1974-1975) ومعدّل الأجر
-    المصرّح به (1964-1971 و1974)، ومعدّل الأجر خارج الفلاحة وخارج الإدارة حسب وزارة
-    التخطيط في إصدارين غير مترابطين (البنك الدولي 1995: 1984-1993؛ صندوق النقد الدولي
-    97/57: 1989 و1994)، ومعدّل الأجر السنوي في القطاعات المنتجة غير الفلاحية (البنك
-    المركزي، النسب المطبوعة، 1999-2007)'
-  caveats_ar: 'سلسلة مركّبة مشتقّة: لكلّ مصدر من مصادرها سلسلة متجانسة خاصّة به ومدخل
-    في الفهرس، وجرد المؤشرات ومصادرها وسلاسلها المتجانسة في docs/croissances-revenus-prix.md
+  _amont_caveats_ar: 'سلسلة مركّبة مشتقّة: لكلّ مصدر من مصادرها سلسلة متجانسة خاصّة
+    به ومدخل في الفهرس، وجرد المؤشرات ومصادرها وسلاسلها المتجانسة في docs/croissances-revenus-prix.md
     (قسم «السلاسل المتجانسة»). وهي للمقارنة مع جدول تحيين الأجور في حساب الجرايات،
     وهو غير موجود هنا (يُضبط بقرار ويُنشر بالرائد الرسمي، مثل الأجر الأدنى). تُحسب
     كلّ نسبة من سلسلة أو إصدار أو تقرير واحد، وتُحذف السنوات التي يتغيّر فيها القيس
@@ -766,7 +911,6 @@
     المنتجة غير الفلاحية (1999-2007) فلا تُعتمد إلا نسبها المطبوعة لأنّ المستويات
     تُراجَع، ونسبة 2006 مأخوذة من تقرير 2007، ولا تذكر التقارير مصدر هذه المعدّلات
     ولا طريقتها.'
-  fiche: docs/croissances-revenus-prix.md
 - id: cnrps-taux-equilibre
   titre: 'CNRPS : taux de cotisation d''équilibre du régime de retraite et sa décomposition,
     1980, 1985-1991 et 2000-2023 (2021-2023 estimés ; 1980-1991 sans raccord)'
@@ -976,18 +1120,19 @@
   - data/raw/ins-fonction-publique-2018-2025/La fonction publique - 2018-2025.pdf
   output: data/processed/ins-fonction-publique-2018-2025/ministere_effectifs.csv
   unite: agents
-  perimetre: mêmes quatorze entités, dans le même ordre, que `ins-ministere-effectifs`,
-    rapprochées par la position (tableau 8 du rapport) ; les quatorze lignes redonnent
-    le total du tableau 1 chaque année
-  caveats: 'EN AGENTS, non en milliers. NON RACCORDABLE à `ins-ministere-effectifs`
-    (2015-2021) : sur les années communes, le rapport 2025 RÉVISE la répartition à
-    total inchangé. Environ 9 000 agents passent des « Autres établissements » au
-    ministère de l''intérieur (intérieur 2018 : 87,3 milliers dans l''enquête, 96
-    286 agents ici ; autres établissements : 55,6 milliers contre 46 892) ; la Présidence
-    du gouvernement perd environ 500 agents (2,2 milliers contre 1 684), la Justice
-    en gagne environ 400, les Finances en perdent environ 300. L''INS ne commente
-    pas ce reclassement. Défense, Éducation, Agriculture et collectivités locales
-    concordent à l''arrondi.'
+  perimetre: mêmes quatorze entités, dans le même ordre, que la série « Effectifs
+    de la fonction publique par ministère, 2015-2021 », rapprochées par la position
+    (tableau 8 du rapport) ; les quatorze lignes redonnent le total du tableau 1 chaque
+    année
+  caveats: 'EN AGENTS, non en milliers. NON RACCORDABLE à la série « Effectifs de
+    la fonction publique par ministère, 2015-2021 » : sur les années communes, le
+    rapport 2025 RÉVISE la répartition à total inchangé. Environ 9 000 agents passent
+    des « Autres établissements » au ministère de l''intérieur (intérieur 2018 : 87,3
+    milliers dans l''enquête, 96 286 agents ici ; autres établissements : 55,6 milliers
+    contre 46 892) ; la Présidence du gouvernement perd environ 500 agents (2,2 milliers
+    contre 1 684), la Justice en gagne environ 400, les Finances en perdent environ
+    300. L''INS ne commente pas ce reclassement. Défense, Éducation, Agriculture et
+    collectivités locales concordent à l''arrondi.'
   titre_ar: أعداد أعوان الوظيفة العمومية حسب الوزارة، 2018-2025
   unite_ar: أعوان
   perimetre_ar: الوحدات الأربع عشرة نفسها وبالترتيب نفسه كما في سلسلة 2015-2021، مرتّبة
@@ -1000,6 +1145,18 @@
     وتكسب العدل نحو 400، وتفقد المالية نحو 300. لا يفسّر المعهد الوطني للإحصاء هذا
     التصنيف الجديد. الدفاع والتربية والفلاحة والجماعات المحلية متطابقة بفارق التقريب.'
   fiche: sources/ins-fonction-publique-2018-2025.md
+  _amont_perimetre: mêmes quatorze entités, dans le même ordre, que `ins-ministere-effectifs`,
+    rapprochées par la position (tableau 8 du rapport) ; les quatorze lignes redonnent
+    le total du tableau 1 chaque année
+  _amont_caveats: 'EN AGENTS, non en milliers. NON RACCORDABLE à `ins-ministere-effectifs`
+    (2015-2021) : sur les années communes, le rapport 2025 RÉVISE la répartition à
+    total inchangé. Environ 9 000 agents passent des « Autres établissements » au
+    ministère de l''intérieur (intérieur 2018 : 87,3 milliers dans l''enquête, 96
+    286 agents ici ; autres établissements : 55,6 milliers contre 46 892) ; la Présidence
+    du gouvernement perd environ 500 agents (2,2 milliers contre 1 684), la Justice
+    en gagne environ 400, les Finances en perdent environ 300. L''INS ne commente
+    pas ce reclassement. Défense, Éducation, Agriculture et collectivités locales
+    concordent à l''arrondi.'
 - id: fonction-publique-salaires-2015-2025
   titre: Salaire mensuel moyen de la fonction publique, 2015-2025 (série raccordée)
   sources:
@@ -1046,7 +1203,8 @@
   output: data/processed/ins-fonction-publique-2018-2025/salaire_par_categorie_hors_contributions.csv
   unite: dinars courants / mois
   perimetre: fonctionnaires, six catégories statutaires A1 à D (tableau 12 du rapport)
-    ; libellés A1…D comme `ins-salaire-par-categorie`
+    ; mêmes libellés A1 à D que la série « Salaire mensuel brut des fonctionnaires
+    par catégorie statutaire, 2015-2020 »
   caveats: 'BRUT SANS CONTRIBUTIONS : le tableau par catégorie est seulement étiqueté
     « salaire mensuel brut moyen ». Chaîne de preuve : pondérée par les effectifs
     du tableau 6, la série redonne les fonctionnaires du tableau 11 à 0,2 dinar près
@@ -1072,6 +1230,8 @@
     د 1,141) وحسب السنة (1,16 إلى 1,20): لا معامل يصل السلسلتين. دينار جاري؛ متوسّطات
     لأسلاك متباينة.'
   fiche: sources/ins-fonction-publique-2018-2025.md
+  _amont_perimetre: fonctionnaires, six catégories statutaires A1 à D (tableau 12
+    du rapport) ; libellés A1…D comme `ins-salaire-par-categorie`
 - id: fonction-publique-ouvriers-unite-2018-2025
   titre: Ouvriers de la fonction publique par unité, 2018-2025
   sources:
@@ -1341,28 +1501,27 @@
     (secteurs non agricole et agricole), RTTE, RTFR, artistes, AT-MP, PST, convention
     tuniso-française, et ensemble des régimes en plusieurs variantes (avec/sans CTF,
     avec/sans RC)'
-  caveats: 'SCAN SANS COUCHE TEXTE, valeurs océrisées et contrôlées par les IDENTITÉS
-    COMPTABLES (sous-totaux, totaux, résultat = ressources − emplois, ensemble = somme
-    des régimes) ; colonne `statut` sur chaque valeur (lu, lu_corrige, deduit_identite,
-    masque_reliure). LA RELIURE MASQUE une colonne d''années sur la plupart des tableaux
-    (1999 surtout, 2000 sur certains) : 430 cellules sont rétablies par une identité
-    à une seule inconnue et 68 par le solveur fragments + identités (chiffres visibles
+  caveats: 'DOCUMENT NUMÉRISÉ SANS TEXTE, valeurs lues par reconnaissance de caractères
+    et contrôlées par les IDENTITÉS COMPTABLES (sous-totaux, totaux, résultat = ressources
+    − emplois, ensemble = somme des régimes) ; chaque valeur porte son statut (lue,
+    lue et corrigée, déduite d''une identité, masquée par la reliure). LA RELIURE
+    MASQUE une colonne d''années sur la plupart des tableaux (1999 surtout, 2000 sur
+    certains) : 430 cellules sont rétablies par une identité à une seule inconnue
+    et 68 par la combinaison des fragments visibles et des identités (chiffres visibles
     lus case par case ; valeur unique compatible avec eux et avec toutes les identités
     ; validé sans erreur sur 771 valeurs connues masquées à l''identique), jamais
-    devinées dans la colonne `valeur` ; 360 y restent vides, listées avec leur fragment
-    visible dans cnss_retrospective_valeurs_a_retrouver.csv (221 à lire sur l''original,
-    le reste s''en déduit). ESTIMATIONS PROVISOIRES : en attendant l''original, ces
-    360 cellules (1999 surtout, quelques-unes de 2000) reçoivent une estimation tracée
-    (colonnes `estimation`, `methode_estimation`, `incertitude` ; tendance de la ligne,
-    candidats compatibles avec les chiffres visibles, mise en cohérence avec les identités
-    comptables), et `valeur_ou_estimation` réunit valeurs et estimations pour l''exploitation
-    directe : les valeurs 1999 — et certaines de 2000 — de cette colonne sont donc
-    pour partie des ESTIMATIONS, à ne pas citer comme données publiées. Estimations
-    publiées et versionnées dans cnss_retrospective_estimations.csv, remplacées quand
-    l''original est relu. Quatorze identités s''écartent de 2 mD entre valeurs imprimées
-    vérifiées à l''image (totaux 2004 de tableaux jumeaux, emplois 1996) : écarts
-    de la source, laissés tels quels. Unité : milliers de dinars (les cotisations
-    2000-2004 recoupent la série cnss-cotisations, en millions, à 1 % près). Comptabilité
+    devinées ; 360 restent vides (221 à lire sur l''original, le reste s''en déduit).
+    ESTIMATIONS PROVISOIRES : en attendant l''original, ces 360 cellules (1999 surtout,
+    quelques-unes de 2000) reçoivent une estimation, avec sa méthode et son incertitude
+    (tendance de la ligne, candidats compatibles avec les chiffres visibles, mise
+    en cohérence avec les identités comptables), et une colonne réunit valeurs et
+    estimations pour l''exploitation directe : ses valeurs 1999 — et certaines de
+    2000 — sont donc pour partie des ESTIMATIONS, à ne pas citer comme données publiées.
+    Les estimations sont remplacées quand l''original est relu. Quatorze identités
+    s''écartent de 2 mD entre valeurs imprimées vérifiées sur l''image du document
+    (totaux 2004 de tableaux jumeaux, emplois 1996) : écarts de la source, laissés
+    tels quels. Unité : milliers de dinars (les cotisations 2000-2004 recoupent la
+    série des cotisations encaissées par la CNSS, en millions, à 1 % près). Comptabilité
     « Bilans » (droits constatés) : ne pas confondre avec les cotisations encaissées.
     Montants courants, non déflatés.'
   titre_ar: 'الصندوق الوطني للضمان الاجتماعي: الموارد والاستعمالات ونتائج التصرّف
@@ -1390,6 +1549,30 @@
     مطبوعة تحقّقنا منها بالصورة: فروق في المصدر نفسه. الوحدة ألف دينار، والمحاسبة
     على أساس «الموازنات» لا الاشتراكات المستخلصة. مبالغ جارية.'
   fiche: sources/cnss-retrospective-financiere-1990-2004.md
+  _amont_caveats: 'SCAN SANS COUCHE TEXTE, valeurs océrisées et contrôlées par les
+    IDENTITÉS COMPTABLES (sous-totaux, totaux, résultat = ressources − emplois, ensemble
+    = somme des régimes) ; colonne `statut` sur chaque valeur (lu, lu_corrige, deduit_identite,
+    masque_reliure). LA RELIURE MASQUE une colonne d''années sur la plupart des tableaux
+    (1999 surtout, 2000 sur certains) : 430 cellules sont rétablies par une identité
+    à une seule inconnue et 68 par le solveur fragments + identités (chiffres visibles
+    lus case par case ; valeur unique compatible avec eux et avec toutes les identités
+    ; validé sans erreur sur 771 valeurs connues masquées à l''identique), jamais
+    devinées dans la colonne `valeur` ; 360 y restent vides, listées avec leur fragment
+    visible dans cnss_retrospective_valeurs_a_retrouver.csv (221 à lire sur l''original,
+    le reste s''en déduit). ESTIMATIONS PROVISOIRES : en attendant l''original, ces
+    360 cellules (1999 surtout, quelques-unes de 2000) reçoivent une estimation tracée
+    (colonnes `estimation`, `methode_estimation`, `incertitude` ; tendance de la ligne,
+    candidats compatibles avec les chiffres visibles, mise en cohérence avec les identités
+    comptables), et `valeur_ou_estimation` réunit valeurs et estimations pour l''exploitation
+    directe : les valeurs 1999 — et certaines de 2000 — de cette colonne sont donc
+    pour partie des ESTIMATIONS, à ne pas citer comme données publiées. Estimations
+    publiées et versionnées dans cnss_retrospective_estimations.csv, remplacées quand
+    l''original est relu. Quatorze identités s''écartent de 2 mD entre valeurs imprimées
+    vérifiées à l''image (totaux 2004 de tableaux jumeaux, emplois 1996) : écarts
+    de la source, laissés tels quels. Unité : milliers de dinars (les cotisations
+    2000-2004 recoupent la série cnss-cotisations, en millions, à 1 % près). Comptabilité
+    « Bilans » (droits constatés) : ne pas confondre avec les cotisations encaissées.
+    Montants courants, non déflatés.'
 - id: ins-annuaire-ipc
   titre: Indice général des prix à la consommation familiale, base 100 en 1970, lu
     dans chaque annuaire statistique de l'INS, 1976-2023
@@ -1422,11 +1605,16 @@
     العائلي حسب مختلف سنوات الأساس، في حوليّات 1995-2001 و1998-2002 و1999-2003 (الجدول
     13.7) و2019-2023 (الجدول 13.6)، سطر لكلّ حوليّة ولكلّ سنة، كما طُبع
   caveats_ar: 'سلسلة متجانسة هي مصدر الجزء 1976-2023 من السلسلة الطويلة، بكلّ القراءات
-    بما فيها المستبعدة: يبيّن العمود `retenu` القيمة المعتمدة (أحدث حوليّة هي المرجع).
-    الأخطاء المطبعية والقيم الوقتية محفوظة كما طُبعت: حوليّة 1995-2001 تطبع 108,2
-    لسنة 1985 (288,0 في الحوليّات اللاحقة) و645,4 الوقتية لسنة 2001 (ثمّ 640,5). قراءة
-    آلية مع مراقبة خمس قيم وتطابق حوليّة 2019-2023 مع سابقاتها.'
+    بما فيها المستبعدة: تُبيَّن القيمة المعتمدة (أحدث حوليّة هي المرجع). الأخطاء المطبعية
+    والقيم الوقتية محفوظة كما طُبعت: حوليّة 1995-2001 تطبع 108,2 لسنة 1985 (288,0
+    في الحوليّات اللاحقة) و645,4 الوقتية لسنة 2001 (ثمّ 640,5). قراءة آلية مع مراقبة
+    خمس قيم وتطابق حوليّة 2019-2023 مع سابقاتها.'
   fiche: sources/ins-annuaires-statistiques.md
+  _amont_caveats_ar: 'سلسلة متجانسة هي مصدر الجزء 1976-2023 من السلسلة الطويلة، بكلّ
+    القراءات بما فيها المستبعدة: يبيّن العمود `retenu` القيمة المعتمدة (أحدث حوليّة
+    هي المرجع). الأخطاء المطبعية والقيم الوقتية محفوظة كما طُبعت: حوليّة 1995-2001
+    تطبع 108,2 لسنة 1985 (288,0 في الحوليّات اللاحقة) و645,4 الوقتية لسنة 2001 (ثمّ
+    640,5). قراءة آلية مع مراقبة خمس قيم وتطابق حوليّة 2019-2023 مع سابقاتها.'
 - id: finances-locales-communes-agregats
   titre: 'Finances des communes : exécution du budget, impôts locaux, FCCL et dotations,
     2008-2023'
@@ -1608,8 +1796,7 @@
     d''environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la
     main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux
     imprimé à 0,1 point près ; chaque valeur d''UNdata de même base se retrouve dans
-    l''une des éditions à 0,1 % près. L''édition 2015-2020 porte six colonnes. Voir
-    `pib_nominal_croissance.csv` pour une série de taux.'
+    l''une des éditions à 0,1 % près. L''édition 2015-2020 porte six colonnes.'
   titre_ar: الناتج المحلي الإجمالي بالأسعار الجارية للسوق، حسب كلّ إصدار من الحسابات
     القومية، 2001-2025
   unite_ar: بملايين الدنانير الجارية
@@ -1619,6 +1806,13 @@
     تطابق النسبة المحسوبة من المستويات النسبة المطبوعة بفارق لا يتجاوز 0,1 نقطة، وتطابق
     قيم الأمم المتحدة ذات الأساس نفسه أحد الإصدارات بفارق لا يتجاوز 0,1 %.
   fiche: docs/croissances-revenus-prix.md
+  _amont_caveats: 'LES NIVEAUX NE SE COMPARENT PAS D''UNE ÉDITION À L''AUTRE : ils
+    changent de base (la base 1997 est d''environ 10 % au-dessus de la base 1983,
+    la base 2015 d''environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs
+    lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne
+    le taux imprimé à 0,1 point près ; chaque valeur d''UNdata de même base se retrouve
+    dans l''une des éditions à 0,1 % près. L''édition 2015-2020 porte six colonnes.
+    Voir `pib_nominal_croissance.csv` pour une série de taux.'
 - id: ipc-longue-periode
   titre: Indice des prix à la consommation, 1962-2003, base 100 en 1970
   sources:
@@ -1634,12 +1828,12 @@
     (INS, 1976-2003)
   caveats: 'DEUX INDICES RACCORDÉS EN 1970 : l''indice du coût de la vie en base 100
     en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont
-    RELEVÉES À LA MAIN dans les rapports de la BCT, dont la couche texte est une océrisation
-    abîmée (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée
-    en prose, et la source de chaque valeur est dans la colonne `source`. L''annuaire
-    1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise
-    dans l''annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au
-    lieu de 645,4 provisoire). Au-delà de 2003, employer `bct-ipc-base2015`.'
+    RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé
+    (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose,
+    et la source de chaque valeur est relevée. L''annuaire 1995-2001 imprime 108,2
+    pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l''annuaire 1998-2002.
+    Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà
+    de 2003, l''indice suivi est celui de base 100 en 2015.'
   titre_ar: الرقم القياسي لأسعار الاستهلاك، 1962-2003، أساس 100 سنة 1970
   unite_ar: رقم قياسي، أساس 100 سنة 1970 (معدّل سنوي)
   perimetre_ar: كلفة المعيشة (البنك المركزي، 1962-1975) ثمّ أسعار الاستهلاك العائلي
@@ -1649,6 +1843,14 @@
     النصّ. يطبع حوليّة 1995-2001 القيمة 108.2 لسنة 1985 عوض 288.0، فاعتُمدت حوليّة
     1998-2002.
   fiche: sources/bct-archives.md
+  _amont_caveats: 'DEUX INDICES RACCORDÉS EN 1970 : l''indice du coût de la vie en
+    base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975
+    sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont la couche texte est
+    une océrisation abîmée (« 12S,O » pour 125,0) ; chacune est recoupée par la variation
+    énoncée en prose, et la source de chaque valeur est dans la colonne `source`.
+    L''annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée,
+    valeur prise dans l''annuaire 1998-2002. Le plus récent annuaire fait foi (2001
+    : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, employer `bct-ipc-base2015`.'
 - id: cnam-atmp-2023-ventilations-brutes
   titre: 'CNAM : accidents et maladies professionnelles par activité et gouvernorat,
     2021-2023'
@@ -1879,7 +2081,7 @@
   fiche: docs/pib-croissance-volume.md
 - id: compensation-parts
   titre: 'Dépense de compensation par poste : niveau, part des dépenses de l''État
-    et part du PIB, 1971-2026 (fichier à tracer)'
+    et part du PIB, 1971-2026'
   sources:
   - bct-ra-1965
   - bct-ra-1971
@@ -1949,24 +2151,23 @@
   - data/processed/banque-mondiale/wdi_tunisie.csv
   output: data/processed/precis/compensation_par_poste_parts.csv
   unite: millions de dinars courants et %
-  perimetre: 'valeurs retenues de `compensation-depense`, une ligne par (année, famille,
-    poste), avec toute leur provenance (état, source, page, lecture, note) et trois
-    parts calculées : dans les dépenses de l''État hors service de la dette et dans
-    les dépenses de fonctionnement (familles budgétaires de l''État, 1986-2025), dans
-    le PIB (PIB du ministère des Finances 1986-2025, Banque mondiale avant 1986) ;
-    `base_pib` donne le segment de base, `rupture` le changement à marquer'
-  caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : tracer la part du PIB par
-    segments de `segment_pib` (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025),
-    jamais d''un trait continu ni en groupant par `base_pib` ; de 2010 à 2024 le PIB
-    est celui de l''INS en base 2015 (rétropolé pour 2010-2014), avant 2010 et en
-    2025 celui du ministère des Finances, avant 1986 celui de la Banque mondiale ;
-    `rupture_pib` porte les libellés partagés avec `masse-salariale-ratios` ; pour
-    comparer les bases entre elles, lire `compensation-ratios`. Filtrer `famille`
-    : les familles ne se raccordent pas, et `nature` sépare le budgétaire des rapports
-    extérieurs. Dépenses de l''État hors service de la dette. Carburants : périmètre
-    élargi en 2015 (colonne `rupture`), la baisse de 2015 tenant au prix du baril.
-    2025 et 2026 sont des lois de finances (`etat_norme`). Voir docs/compensation-depense-par-poste.md
-    et docs/compensation-ratios.md.'
+  perimetre: 'valeurs retenues de la dépense de compensation, une ligne par (année,
+    famille, poste), avec toute leur provenance (état, source, page, lecture, note)
+    et trois parts calculées : dans les dépenses de l''État hors service de la dette
+    et dans les dépenses de fonctionnement (familles budgétaires de l''État, 1986-2025),
+    dans le PIB (PIB du ministère des Finances 1986-2025, Banque mondiale avant 1986)
+    ; chaque ligne dit la base de son PIB et les changements de champ à marquer'
+  caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : la part du PIB se trace par
+    segments (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025), jamais d''un trait
+    continu ni en regroupant les années d''une même base ; de 2010 à 2024 le PIB est
+    celui de l''INS en base 2015 (rétropolé pour 2010-2014), avant 2010 et en 2025
+    celui du ministère des Finances, avant 1986 celui de la Banque mondiale ; les
+    ruptures portent les mêmes libellés que pour la masse salariale publique ; les
+    bases se comparent entre elles sur les ratios de la compensation. Les familles
+    de sources ne se raccordent pas, et le budgétaire reste séparé des rapports extérieurs.
+    Dépenses de l''État hors service de la dette. Carburants : périmètre élargi en
+    2015, la baisse de 2015 tenant au prix du baril. 2025 et 2026 sont des lois de
+    finances.'
   titre_ar: 'نفقات الدعم حسب الباب: المبلغ والحصة من نفقات الدولة ومن الناتج المحلي
     الإجمالي، 1971-2026'
   unite_ar: بملايين الدنانير الجارية وبالنسبة المئوية
@@ -1977,6 +2178,26 @@
     (انقطاعات في 1997 و2010 و2015). لا تُربط الأصناف فيما بينها. سنتا 2025 و2026 قانونا
     مالية.'
   fiche: docs/compensation-depense-par-poste.md
+  _amont_titre: 'Dépense de compensation par poste : niveau, part des dépenses de
+    l''État et part du PIB, 1971-2026 (fichier à tracer)'
+  _amont_perimetre: 'valeurs retenues de `compensation-depense`, une ligne par (année,
+    famille, poste), avec toute leur provenance (état, source, page, lecture, note)
+    et trois parts calculées : dans les dépenses de l''État hors service de la dette
+    et dans les dépenses de fonctionnement (familles budgétaires de l''État, 1986-2025),
+    dans le PIB (PIB du ministère des Finances 1986-2025, Banque mondiale avant 1986)
+    ; `base_pib` donne le segment de base, `rupture` le changement à marquer'
+  _amont_caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : tracer la part du PIB
+    par segments de `segment_pib` (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025),
+    jamais d''un trait continu ni en groupant par `base_pib` ; de 2010 à 2024 le PIB
+    est celui de l''INS en base 2015 (rétropolé pour 2010-2014), avant 2010 et en
+    2025 celui du ministère des Finances, avant 1986 celui de la Banque mondiale ;
+    `rupture_pib` porte les libellés partagés avec `masse-salariale-ratios` ; pour
+    comparer les bases entre elles, lire `compensation-ratios`. Filtrer `famille`
+    : les familles ne se raccordent pas, et `nature` sépare le budgétaire des rapports
+    extérieurs. Dépenses de l''État hors service de la dette. Carburants : périmètre
+    élargi en 2015 (colonne `rupture`), la baisse de 2015 tenant au prix du baril.
+    2025 et 2026 sont des lois de finances (`etat_norme`). Voir docs/compensation-depense-par-poste.md
+    et docs/compensation-ratios.md.'
 - id: compensation-prevu-realise
   titre: 'Compensation : prévu (plan, loi de finances, loi de finances complémentaire,
     prévision initiale) contre réalisé, par poste, 1986-2026'
@@ -2164,7 +2385,8 @@
     de 68 à 189 millions de dinars sans hausse des charges. Dotation non donnée par
     le rapport en 1988-1990, 2000-2001, 2003, 2006, 2008-2009 et 2011 : laissée vide,
     jamais déduite des charges. Charges par produit incomplètes pour 1985, 1992, 1993
-    et 1995 (texte). Le champ des produits change (colonne `rupture`). PIB par `segment_pib`.'
+    et 1995 (texte). Le champ des produits change (ruptures marquées). La part du
+    PIB se trace par segments de base.'
   titre_ar: 'حساب الصندوق العام للتعويض: الأعباء حسب المادّة والموارد والرصيد، 1970-2011'
   unite_ar: بملايين الدنانير الجارية وبالنسبة المئوية
   perimetre_ar: 'سطر لكلّ سنة ووجهة وباب: أعباء الصندوق، المجموع وحسب المادّة؛ الموارد
@@ -2174,6 +2396,13 @@
     موارد الصندوق في الميزانية. الاعتماد غير مذكور في تقارير بعض السنوات: تُرك فارغاً
     ولم يُستنتج من الأعباء.'
   fiche: docs/compensation-compte-caisse.md
+  _amont_caveats: 'La grandeur qui pèse sur le budget est la DOTATION, non les charges.
+    Rupture de 1987 : les recettes de la Caisse sont intégrées au budget, la dotation
+    passe de 68 à 189 millions de dinars sans hausse des charges. Dotation non donnée
+    par le rapport en 1988-1990, 2000-2001, 2003, 2006, 2008-2009 et 2011 : laissée
+    vide, jamais déduite des charges. Charges par produit incomplètes pour 1985, 1992,
+    1993 et 1995 (texte). Le champ des produits change (colonne `rupture`). PIB par
+    `segment_pib`.'
 - id: compensation-carburants-audit-2014
   titre: 'Compensation des carburants selon l''audit de juillet 2014 : subvention
     directe, indirecte et totale, besoins de financement, 2010-2013'
@@ -2723,8 +2952,19 @@
     annuelles, 12 trimestrielles) et pour les salariés déclarés quatre trimestres
     en 2013
   caveats: 'SÉRIE DÉRIVÉE, NON PUBLIÉE PAR LA SOURCE. Interpolation linéaire dans
-    la classe (répartition uniforme supposée) ; erreur bornée par `largeur_D` (20
-    à 40 D dans l''édition 2013, 50 D ensuite). VIDE quand le quantile tombe dans
+    la classe (répartition uniforme supposée) ; erreur bornée par la largeur de la
+    classe (20 à 40 D dans l''édition 2013, 50 D ensuite). VIDE quand le quantile
+    tombe dans une classe ouverte : neuvième décile de 2014 à 2018, premier décile
+    annuel de 2017 et 2018. LES COLONNES N''ONT PAS TOUTES LA MÊME DÉFINITION DU SALAIRE
+    MENSUEL : une tendance ne se lit qu''à définition et grille égales — 2000-2009
+    puis 2011-2013 (édition 2013) ; 2010-2016 (éditions 2016 à 2018) ; trimestres
+    de 2017 et 2018. BIAIS DES ANNÉES INCOMPLÈTES dans la mesure annuelle ÷ 12 : en
+    2013, médiane de 468,1 D pour l''ensemble, 590,2 D pour les déclarés quatre trimestres.
+    Dinars courants : aucune déflation ici.'
+  fiche: docs/cnss-quantiles-salaires-approches.md
+  _amont_caveats: 'SÉRIE DÉRIVÉE, NON PUBLIÉE PAR LA SOURCE. Interpolation linéaire
+    dans la classe (répartition uniforme supposée) ; erreur bornée par `largeur_D`
+    (20 à 40 D dans l''édition 2013, 50 D ensuite). VIDE quand le quantile tombe dans
     une classe ouverte : neuvième décile de 2014 à 2018, premier décile annuel de
     2017 et 2018. LES COLONNES N''ONT PAS TOUTES LA MÊME DÉFINITION DU SALAIRE MENSUEL
     (`definition_deduite`, `coherent_avec_pyramide_smig`) : une tendance ne se lit
@@ -2733,7 +2973,6 @@
     INCOMPLÈTES dans la mesure annuelle ÷ 12 : en 2013, médiane de 468,1 D pour l''ensemble,
     590,2 D pour les déclarés quatre trimestres. Dinars courants : aucune déflation
     ici.'
-  fiche: docs/cnss-quantiles-salaires-approches.md
 - id: cnss-pyramide-trimestres-declares-2013
   titre: 'CNSS 2013 : salariés du RSNA et masse salariale selon le nombre de trimestres
     déclarés dans l''année, par classe de salaire en dinars et en SMIG'
@@ -3186,9 +3425,46 @@
     édition et tableau ; recoupements entre éditions dans population_milieu_communal_recensements_recoupements.csv
   caveats: 'PLUSIEURS LECTURES PAR GRANDEUR : une même valeur est versée autant de
     fois que de publications lues, aucune n''écrase l''autre ; ne pas sommer les lignes
-    ; pour une figure, choisir une édition (voir la fiche). DÉFINITION, telle que
-    l''INS la donne (volume 3 de 2014, p. 19) : « En Tunisie le milieu urbain est
-    assimilé au milieu communal. Une agglomération est classée communale lorsqu''elle
+    ; une figure ne retient qu''une édition. DÉFINITION, telle que l''INS la donne
+    (volume 3 de 2014, p. 19) : « En Tunisie le milieu urbain est assimilé au milieu
+    communal. Une agglomération est classée communale lorsqu''elle est érigée officiellement
+    en municipalité. » LE PÉRIMÈTRE BOUGE À CHAQUE RECENSEMENT : créations de communes
+    et extensions de périmètres font passer des habitants d''un milieu à l''autre
+    (le volume 1 de 2004 cite une création et neuf extensions pour 1994-2004) ; aucune
+    série à périmètre constant n''est publiée. RUPTURE DE CLASSIFICATION EN 2024 :
+    le Flash Démographie de septembre 2025 écrit que la classification « urbain ou
+    rural », adoptée « dans le cadre du projet DEGURBA », « vient remplacer l''ancienne
+    classification (communal/non communal) » ; 8 615 826 urbains et 3 356 339 ruraux
+    ne sont PAS une population communale et ne prolongent pas la série 1966-2014 ;
+    aucune ventilation communal/non communal n''est publiée pour 2024 (case vide).
+    1956 : total seul, sans ventilation. 1966-1994 lus dans les tableaux rétrospectifs
+    des publications de 2004 et de 2014, non dans les publications d''origine. AUCUN
+    RACCORD, AUCUNE INTERPOLATION, AUCUN TOTAL CALCULÉ (le tableau 7 de 2014 n''en
+    imprime pas). ÉCARTS ENTRE ÉDITIONS SIGNALÉS, NON CORRIGÉS : total de 2004, 9
+    910 872 (volume de 2004) contre 9 906 563 (Bilan de 2024) ; total de 2014, 10
+    982 754 (volume 1, Bilan de 2024) contre 10 982 477 (Flash de 2025) et 10 982,5
+    milliers (volume 3) ; milieux de 2014, 7 437 037 et 3 545 717 (volume 1) contre
+    7 437,5 et 3 545,0 (volume 3) et 7 437,7 et 3 545,1 (« Recensement en chiffres
+    ») ; 2024, urbain + rural = 11 972 165 pour un total de 11 972 169. Dates de référence
+    : seules celles de 2004 et de 2024 sont relevées dans les publications lues.'
+  titre_ar: 'السكان في التعدادات العامة حسب الوسط: المجموع 1956-2024، الوسط البلدي
+    وغير البلدي 1966-2014، الحضري والريفي 2024'
+  unite_ar: بالنسمة أو بالألف كما هو مطبوع
+  perimetre_ar: كامل البلاد التونسية، السكان المقيمون في التعدادات العامة لسنوات 1956
+    و1966 و1975 و1984 و1994 و2004 و2014 و2024؛ المجموع، والوسط البلدي وغير البلدي
+    (1966-2014)، والسكان الحضريون والريفيون (2024)
+  caveats_ar: 'قراءات متعددة للقيمة الواحدة بحسب النشريات، دون أن تعوّض إحداها الأخرى.
+    يُعتبر الوسط بلدياً متى أُحدثت به بلدية، فيتغيّر المجال من تعداد إلى آخر بإحداث
+    البلديات وتوسيع حدودها. انقطاع في التصنيف سنة 2024: عوّض تصنيف «حضري/ريفي» (مشروع
+    DEGURBA) التصنيف القديم «بلدي/غير بلدي»، ولا تُعدّ أرقام 2024 امتداداً للسلسلة.
+    توزيع سنة 1956 غير متوفّر. لا ربط ولا استكمال. الفوارق بين النشريات مُشار إليها
+    دون تصحيح.'
+  fiche: sources/ins-recensements-population-milieu.md
+  _amont_caveats: 'PLUSIEURS LECTURES PAR GRANDEUR : une même valeur est versée autant
+    de fois que de publications lues, aucune n''écrase l''autre ; ne pas sommer les
+    lignes ; pour une figure, choisir une édition (voir la fiche). DÉFINITION, telle
+    que l''INS la donne (volume 3 de 2014, p. 19) : « En Tunisie le milieu urbain
+    est assimilé au milieu communal. Une agglomération est classée communale lorsqu''elle
     est érigée officiellement en municipalité. » LE PÉRIMÈTRE BOUGE À CHAQUE RECENSEMENT
     : créations de communes et extensions de périmètres font passer des habitants
     d''un milieu à l''autre (le volume 1 de 2004 cite une création et neuf extensions
@@ -3210,19 +3486,6 @@
     ») ; 2024, urbain + rural = 11 972 165 pour un total de 11 972 169. Dates de référence
     : seules celles de 2004 et de 2024 sont relevées dans les publications lues. Lu
     à l''image le 10 octobre 2026.'
-  titre_ar: 'السكان في التعدادات العامة حسب الوسط: المجموع 1956-2024، الوسط البلدي
-    وغير البلدي 1966-2014، الحضري والريفي 2024'
-  unite_ar: بالنسمة أو بالألف كما هو مطبوع
-  perimetre_ar: كامل البلاد التونسية، السكان المقيمون في التعدادات العامة لسنوات 1956
-    و1966 و1975 و1984 و1994 و2004 و2014 و2024؛ المجموع، والوسط البلدي وغير البلدي
-    (1966-2014)، والسكان الحضريون والريفيون (2024)
-  caveats_ar: 'قراءات متعددة للقيمة الواحدة بحسب النشريات، دون أن تعوّض إحداها الأخرى.
-    يُعتبر الوسط بلدياً متى أُحدثت به بلدية، فيتغيّر المجال من تعداد إلى آخر بإحداث
-    البلديات وتوسيع حدودها. انقطاع في التصنيف سنة 2024: عوّض تصنيف «حضري/ريفي» (مشروع
-    DEGURBA) التصنيف القديم «بلدي/غير بلدي»، ولا تُعدّ أرقام 2024 امتداداً للسلسلة.
-    توزيع سنة 1956 غير متوفّر. لا ربط ولا استكمال. الفوارق بين النشريات مُشار إليها
-    دون تصحيح.'
-  fiche: sources/ins-recensements-population-milieu.md
 - id: transport-soutien-par-societe
   titre: 'Soutien du transport public par société : crédits du budget du ministère
     du Transport, 2012-2017'
@@ -3315,14 +3578,15 @@
   caveats: '« INTERVENTIONS » N''EST PAS « COMPENSATION » : la colonne dépasse chaque
     année le poste « transport » (réseau ferroviaire rapide, météorologie, entretien
     du réseau ferré, apurements de dettes en 2017) ; rapprochement établi pour 2016
-    seulement, à 0,5 MD près. AUCUN RACCORD avec transport-soutien-par-societe. Toutes
-    les éditions gardées (`derniere_edition` ne préfère pas) ; loi de finances et
-    réalisations d''une même année diffèrent. Édition LF 2020 saisie à l''image :
-    groupes de chiffres imprimés à l''envers, restaurés et prouvés par les sommes
-    (`imprime`, `restauration`) ; en-têtes déplacés dans ses tableaux de 2018 et 2019
-    (`colonne_imprimee` ≠ `nature`). Éditions arabes : couche texte contrôlée par
-    les identités (ligne et bloc), deux pages relues à l''image. Écarts imprimés d''un
-    millier de dinars déclarés. Éditions LF 2021 et LF 2023 non transcrites.'
+    seulement, à 0,5 MD près. AUCUN RACCORD avec le soutien du transport public par
+    société (crédits du budget du ministère du Transport, 2012-2017). Toutes les éditions
+    sont gardées, sans préférer la dernière ; loi de finances et réalisations d''une
+    même année diffèrent. Édition LF 2020 relue sur l''image : groupes de chiffres
+    imprimés à l''envers, restaurés et prouvés par les sommes ; en-têtes déplacés
+    dans ses tableaux de 2018 et 2019 (l''intitulé imprimé ne correspond pas toujours
+    à la nature). Éditions arabes : chiffres contrôlés par les identités comptables
+    (ligne et bloc), deux pages relues sur l''image. Écarts imprimés d''un millier
+    de dinars déclarés. Les éditions LF 2021 et LF 2023 ne sont pas reprises.'
   titre_ar: تحويلات الميزانية لفائدة المنشآت والمؤسسات الراجعة بالنظر لوزارة النقل
     حسب الصنف (ومنها التدخلات)، 2016-2024
   unite_ar: بحساب ألف دينار جارٍ؛ وبملايين الدنانير في عمود valeur_md
@@ -3334,6 +3598,17 @@
     من الصورة وبها أرقام مطبوعة معكوسة أُعيد ترتيبها. الطبعات العربية من الطبقة النصية
     مع مراقبة المجاميع.'
   fiche: sources/minfin-transferts-transport.md
+  _amont_caveats: '« INTERVENTIONS » N''EST PAS « COMPENSATION » : la colonne dépasse
+    chaque année le poste « transport » (réseau ferroviaire rapide, météorologie,
+    entretien du réseau ferré, apurements de dettes en 2017) ; rapprochement établi
+    pour 2016 seulement, à 0,5 MD près. AUCUN RACCORD avec transport-soutien-par-societe.
+    Toutes les éditions gardées (`derniere_edition` ne préfère pas) ; loi de finances
+    et réalisations d''une même année diffèrent. Édition LF 2020 saisie à l''image
+    : groupes de chiffres imprimés à l''envers, restaurés et prouvés par les sommes
+    (`imprime`, `restauration`) ; en-têtes déplacés dans ses tableaux de 2018 et 2019
+    (`colonne_imprimee` ≠ `nature`). Éditions arabes : couche texte contrôlée par
+    les identités (ligne et bloc), deux pages relues à l''image. Écarts imprimés d''un
+    millier de dinars déclarés. Éditions LF 2021 et LF 2023 non transcrites.'
 - id: jort-transport-tarifs-reperes
   titre: 'Tarifs repères du transport public de personnes au Journal officiel : ticket
     urbain par nombre de sections, abonnements ordinaire et scolaire, interurbain,
@@ -3723,7 +3998,39 @@
   caveats: 'STATISTIQUE PUBLIQUE, non budgétaire. L''ANNUAIRE NE DÉFINIT PAS LES DEUX
     RÉGIMES dans les pages lues ; le libellé arabe est « régime non résident » (نظام
     غير مقيم), qui n''est pas la notion d''entreprise totalement exportatrice du code
-    de 1993 : ne pas assimiler sans source. PART NON PUBLIÉE : part_off_shore_pct
+    de 1993 : ne pas assimiler sans source. PART NON PUBLIÉE : part du régime off
+    shore = 100 × régime off shore / ensemble, tels qu''imprimés, arrondie au dixième.
+    ARBITRAGE : chaque année est imprimée dans une à trois éditions ; la série retient
+    la dernière (même source, même tableau, millésimes successifs) ; des éditions
+    antérieures impriment d''autres chiffres pour 2001, 2002, 2004 (exportations 12
+    054,9 puis 12 403,8), 2005, 2007, 2014 et 2021 ; toutes les valeurs imprimées
+    sont conservées. LA DERNIÈRE ANNÉE D''UNE ÉDITION EST SOUVENT RÉVISÉE PAR LA SUIVANTE
+    (dix des treize attestations révisées) : 2023, imprimée dans la seule édition
+    2019-2023, peut l''être encore. EN 2004 ET 2005 LA RÉVISION PORTE SUR LE SEUL
+    RÉGIME OFF SHORE (+ 2 à + 4 %), le régime général ne bougeant pas ; 2003 et les
+    années antérieures ne sont imprimées dans aucune édition postérieure à cette révision
+    : la source ne dit pas s''il s''agit de chiffres provisoires devenus définitifs
+    ou d''un changement de méthode — ne pas tracer la part d''un trait continu à travers
+    2003-2004 sans le dire. Régime général + régime off shore = ensemble à 0,1 près
+    (arrondis). Relus sur l''image : en-têtes et trois lignes de total des 22 éditions.
+    La ventilation par groupement sectoriel n''est pas reprise. Montants courants
+    ; aucun ratio au PIB. Série arrêtée à 2023 (édition 2019-2023).'
+  titre_ar: 'التجارة الخارجية حسب النظام (عام / غير مقيم): صادرات وواردات السلع، 1998-2023
+    (المعهد الوطني للإحصاء، النشرية الإحصائية السنوية، الجدول 14.2)'
+  unite_ar: بملايين الدنانير بالأسعار الجارية؛ الحصة بالنسبة المائوية (محسوبة)
+  perimetre_ar: النشرية الإحصائية السنوية لتونس، الباب 14، الجدول 14.2، أسطر «مجموع
+    المواد» و«نظام عام» و«نظام غير مقيم»؛ سطر لكلّ سنة ولكلّ اتجاه؛ قيمة آخر طبعة
+    تنشر السنة
+  caveats_ar: 'إحصاء عمومي. النشرية لا تعرّف النظامين في الصفحات المقروءة. الحصة غير
+    منشورة: تُحسب بقسمة النظام غير المقيم على المجموع كما هما مطبوعان. كلّ سنة مطبوعة
+    في طبعة إلى ثلاث طبعات، وتُعتمد الأخيرة؛ المراجعات بين الطبعات مُحصاة لا مُصحَّحة.
+    قُرئت أسطر المجموع في الطبعات الاثنتين والعشرين من الصورة. التوزيع حسب القطاعات
+    غير منقول.'
+  fiche: sources/ins-commerce-exterieur-par-regime.md
+  _amont_caveats: 'STATISTIQUE PUBLIQUE, non budgétaire. L''ANNUAIRE NE DÉFINIT PAS
+    LES DEUX RÉGIMES dans les pages lues ; le libellé arabe est « régime non résident
+    » (نظام غير مقيم), qui n''est pas la notion d''entreprise totalement exportatrice
+    du code de 1993 : ne pas assimiler sans source. PART NON PUBLIÉE : part_off_shore_pct
     = 100 × régime off shore / ensemble, tels qu''imprimés, arrondie au dixième. ARBITRAGE
     : chaque année est imprimée dans une à trois éditions ; la série retient la dernière
     (même source, même tableau, millésimes successifs) ; nb_editions_differentes compte
@@ -3741,18 +4048,6 @@
     : en-têtes et trois lignes de total des 22 éditions. Ventilation par groupement
     sectoriel non transcrite. Montants courants ; aucun ratio au PIB. Série arrêtée
     à 2023 (édition 2019-2023).'
-  titre_ar: 'التجارة الخارجية حسب النظام (عام / غير مقيم): صادرات وواردات السلع، 1998-2023
-    (المعهد الوطني للإحصاء، النشرية الإحصائية السنوية، الجدول 14.2)'
-  unite_ar: بملايين الدنانير بالأسعار الجارية؛ الحصة بالنسبة المائوية (محسوبة)
-  perimetre_ar: النشرية الإحصائية السنوية لتونس، الباب 14، الجدول 14.2، أسطر «مجموع
-    المواد» و«نظام عام» و«نظام غير مقيم»؛ سطر لكلّ سنة ولكلّ اتجاه؛ قيمة آخر طبعة
-    تنشر السنة
-  caveats_ar: 'إحصاء عمومي. النشرية لا تعرّف النظامين في الصفحات المقروءة. الحصة غير
-    منشورة: تُحسب بقسمة النظام غير المقيم على المجموع كما هما مطبوعان. كلّ سنة مطبوعة
-    في طبعة إلى ثلاث طبعات، وتُعتمد الأخيرة؛ المراجعات بين الطبعات مُحصاة لا مُصحَّحة.
-    قُرئت أسطر المجموع في الطبعات الاثنتين والعشرين من الصورة. التوزيع حسب القطاعات
-    غير منقول.'
-  fiche: sources/ins-commerce-exterieur-par-regime.md
 - id: garanties-etat
   titre: 'Garanties de l''État aux entreprises et établissements publics : plafond,
     garanties accordées, encours de dette garantie, 2016 – juin 2024'
@@ -3774,21 +4069,20 @@
     ou fin juin (extérieur, intérieur, total), garanties liées à l''audit des banques
     publiques 2016-2021 ; une ligne par (grandeur, période, document, édition)'
   caveats: 'TROIS GRANDEURS À NE PAS CONFONDRE : plafond (paramètre légal), garanties
-    accordées (flux), encours garanti (stock). `periode` distingue l''année, le premier
+    accordées (flux), encours garanti (stock). La période distingue l''année, le premier
     semestre (« -S1 », flux) et la fin juin (« -06 », encours estimé) : NE PAS TRACER
     UN SEMESTRE COMME UNE ANNÉE. AUCUNE ÉDITION PRÉFÉRÉE : 2019 et 2020 figurent dans
-    les deux annexes 7, d''accord sur l''encours ; trois divergences gardées (`divergence_entre_editions`)
-    — garanties de 2020, 4 603,4 (annexe 7 ; annexe 8 LF 2022 et LF 2023) et 4 603,7
-    (annexe 8 LF 2024) ; plafond de 2020 après loi de finances rectificative, 7 500
-    (traduction française de l''annexe 8 LF 2021) et 7 000 (éditions arabes) — NON
-    TRANCHÉ, le texte de la loi rectificative n''a pas été lu ; encours de 2020 en
-    % du PIB, 14,70 (LF 2022) puis 14,4 (LF 2025), PIB révisé sans que la base soit
-    dite. Plafond de 2019 : 4 500 en loi initiale, 4 790 après loi complémentaire.
-    Écarts imprimés déclarés : extérieur + intérieur dépasse le total de 0,1 au premier
-    semestre 2024 ; les trois banques font 1 357,3 pour un total imprimé de 1 357,7
-    en 2019. Les garanties de l''audit des banques sont données pour un an au titre
-    des engagements de l''année écoulée. LU À L''IMAGE. Rien avant 2016 ; plafonds
-    des lois de finances antérieures non dépouillés.'
+    les deux annexes 7, d''accord sur l''encours ; trois divergences gardées — garanties
+    de 2020, 4 603,4 (annexe 7 ; annexe 8 LF 2022 et LF 2023) et 4 603,7 (annexe 8
+    LF 2024) ; plafond de 2020 après loi de finances rectificative, 7 500 (traduction
+    française de l''annexe 8 LF 2021) et 7 000 (éditions arabes) — NON TRANCHÉ, faute
+    du texte de la loi rectificative ; encours de 2020 en % du PIB, 14,70 (LF 2022)
+    puis 14,4 (LF 2025), PIB révisé sans que la base soit dite. Plafond de 2019 :
+    4 500 en loi initiale, 4 790 après loi complémentaire. Écarts imprimés déclarés
+    : extérieur + intérieur dépasse le total de 0,1 au premier semestre 2024 ; les
+    trois banques font 1 357,3 pour un total imprimé de 1 357,7 en 2019. Les garanties
+    de l''audit des banques sont données pour un an au titre des engagements de l''année
+    écoulée. Rien avant 2016 ; plafonds des lois de finances antérieures non repris.'
   titre_ar: 'ضمان الدولة لفائدة المنشآت والمؤسسات العمومية: المبلغ الأقصى، الضمانات
     الممنوحة، حجم الدين المضمون، 2016 – جوان 2024'
   unite_ar: بملايين الدنانير الجارية؛ عدد العمليات؛ النسبة من الناتج المحلي الإجمالي
@@ -3799,6 +4093,22 @@
     الدين المضمون (رصيد). لا تُرسم السداسية كسنة. لا تُفضَّل طبعة على أخرى، وتُحفظ
     الاختلافات الثلاثة بين الطبعات. قُرئت الأرقام من الصورة.'
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'TROIS GRANDEURS À NE PAS CONFONDRE : plafond (paramètre légal),
+    garanties accordées (flux), encours garanti (stock). `periode` distingue l''année,
+    le premier semestre (« -S1 », flux) et la fin juin (« -06 », encours estimé) :
+    NE PAS TRACER UN SEMESTRE COMME UNE ANNÉE. AUCUNE ÉDITION PRÉFÉRÉE : 2019 et 2020
+    figurent dans les deux annexes 7, d''accord sur l''encours ; trois divergences
+    gardées (`divergence_entre_editions`) — garanties de 2020, 4 603,4 (annexe 7 ;
+    annexe 8 LF 2022 et LF 2023) et 4 603,7 (annexe 8 LF 2024) ; plafond de 2020 après
+    loi de finances rectificative, 7 500 (traduction française de l''annexe 8 LF 2021)
+    et 7 000 (éditions arabes) — NON TRANCHÉ, le texte de la loi rectificative n''a
+    pas été lu ; encours de 2020 en % du PIB, 14,70 (LF 2022) puis 14,4 (LF 2025),
+    PIB révisé sans que la base soit dite. Plafond de 2019 : 4 500 en loi initiale,
+    4 790 après loi complémentaire. Écarts imprimés déclarés : extérieur + intérieur
+    dépasse le total de 0,1 au premier semestre 2024 ; les trois banques font 1 357,3
+    pour un total imprimé de 1 357,7 en 2019. Les garanties de l''audit des banques
+    sont données pour un an au titre des engagements de l''année écoulée. LU À L''IMAGE.
+    Rien avant 2016 ; plafonds des lois de finances antérieures non dépouillés.'
 - id: privatisation-recettes-annuelles
   titre: Recettes des opérations de privatisation et de restructuration des entreprises
     à participations publiques, par année, 1987-2009 (deux éditions du classeur)
@@ -3816,14 +4126,14 @@
     (enregistrée le 2 février 2006) et édition arabe 1987-2009 (enregistrée le 17
     février 2010), retrouvées aux archives du web ; une ligne par (année, édition)'
   caveats: 'DEUX ÉDITIONS, LE FICHIER NE CHOISIT PAS : 1998 vaut 481 394 puis 456
-    650, 1999 vaut 68 859 puis 43 495,2 ; écarts de moins de 150 en 2004 et 2005 (`divergence_entre_editions`).
-    Seule l''édition de 2010 retrouve la page officielle par plan (voir privatisation-recettes-par-plan).
-    UNE OPÉRATION FAIT LA MOITIÉ DU TOTAL : 2006, 3 110,5 MD. Recettes en dinars courants,
-    toutes natures de cession confondues (actions, actifs, concessions, offres publiques)
-    ; le classeur ne donne AUCUN DÉTAIL PAR OPÉRATION. Rien après 2009. NON TRANSCRIT
-    : les feuilles par mode de cession (1994-2003) et par secteur (1994-1998), d''un
-    millésime antérieur qui contredit la feuille principale (2002 : 817 123 contre
-    817 531 ; 2003 : 36 826 contre 35 469). LU PAR PROGRAMME, cellule par cellule.'
+    650, 1999 vaut 68 859 puis 43 495,2 ; écarts de moins de 150 en 2004 et 2005.
+    Seule l''édition de 2010 retrouve la page officielle par plan. UNE OPÉRATION FAIT
+    LA MOITIÉ DU TOTAL : 2006, 3 110,5 MD. Recettes en dinars courants, toutes natures
+    de cession confondues (actions, actifs, concessions, offres publiques) ; le classeur
+    ne donne AUCUN DÉTAIL PAR OPÉRATION. Rien après 2009. NON REPRISES : les feuilles
+    par mode de cession (1994-2003) et par secteur (1994-1998), d''un millésime antérieur
+    qui contredit la feuille principale (2002 : 817 123 contre 817 531 ; 2003 : 36
+    826 contre 35 469).'
   titre_ar: إيرادات عمليات التخصيص وإعادة هيكلة المنشآت ذات المساهمات العمومية سنوياً،
     1987-2009 (طبعتان)
   unite_ar: بالألف دينار الجاري؛ وبملايين الدنانير في عمود valeur_md
@@ -3832,6 +4142,16 @@
   caveats_ar: 'طبعتان ولا يختار الملف بينهما: تختلفان في 1998 و1999 و2004 و2005. عملية
     واحدة تمثل نصف المجموع (2006). لا تفصيل حسب العملية. لا شيء بعد 2009.'
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'DEUX ÉDITIONS, LE FICHIER NE CHOISIT PAS : 1998 vaut 481 394 puis
+    456 650, 1999 vaut 68 859 puis 43 495,2 ; écarts de moins de 150 en 2004 et 2005
+    (`divergence_entre_editions`). Seule l''édition de 2010 retrouve la page officielle
+    par plan (voir privatisation-recettes-par-plan). UNE OPÉRATION FAIT LA MOITIÉ
+    DU TOTAL : 2006, 3 110,5 MD. Recettes en dinars courants, toutes natures de cession
+    confondues (actions, actifs, concessions, offres publiques) ; le classeur ne donne
+    AUCUN DÉTAIL PAR OPÉRATION. Rien après 2009. NON TRANSCRIT : les feuilles par
+    mode de cession (1994-2003) et par secteur (1994-1998), d''un millésime antérieur
+    qui contredit la feuille principale (2002 : 817 123 contre 817 531 ; 2003 : 36
+    826 contre 35 469). LU PAR PROGRAMME, cellule par cellule.'
 - id: privatisation-recettes-par-plan
   titre: 'Recettes de privatisation par plan de développement (VIIe au XIe), entreprises
     et opérations : page officielle recoupée avec le classeur annuel'
@@ -3885,14 +4205,12 @@
     distributrices ; cumul 2021-2023 et ses neuf premières entreprises ; une ligne
     par (exercice, grandeur, édition)'
   caveats: 'CHAQUE EXERCICE EST RÉVISÉ PAR L''ÉDITION SUIVANTE, À LA HAUSSE : 2019,
-    230 puis 263,8 ; 2020, 67,1 puis 98,3 ; 2021, 140,1 puis 145,4 — le fichier garde
-    tout (`edition`, `divergence_entre_editions`). `etat` = « partiel » pour le dernier
-    exercice de chaque édition, que le rapport dit non définitif (25 pour 2020, 37,2
-    pour 2021, 99,3 pour 2022, 195,6 pour 2023) : NE PAS LE TRACER COMME UN EXERCICE
-    ARRÊTÉ. Chiffres de PROSE, pas de tableau. Le nombre d''entreprises distributrices
-    de 2018 est 7 (LF 2021) puis 8 (LF 2022). Ce n''est pas le total des versements
-    des entreprises au budget (voir entreprises-publiques-versements-transferts).
-    LU À L''IMAGE, y compris 2019 et 2020.'
+    230 puis 263,8 ; 2020, 67,1 puis 98,3 ; 2021, 140,1 puis 145,4 — toutes les éditions
+    sont gardées. Le dernier exercice de chaque édition est marqué partiel, le rapport
+    le disant non définitif (25 pour 2020, 37,2 pour 2021, 99,3 pour 2022, 195,6 pour
+    2023) : NE PAS LE TRACER COMME UN EXERCICE ARRÊTÉ. Chiffres de PROSE, pas de tableau.
+    Le nombre d''entreprises distributrices de 2018 est 7 (LF 2021) puis 8 (LF 2022).
+    Ce n''est pas le total des versements des entreprises au budget.'
   titre_ar: حصة الدولة من فوائض وأرباح المنشآت العمومية ذات المساهمة المباشرة، السنوات
     المحاسبية 2017-2023، حسب طبعة التقرير
   unite_ar: بملايين الدنانير الجارية؛ عدد المنشآت الموزِّعة
@@ -3901,6 +4219,15 @@
   caveats_ar: تُراجَع كلّ سنة محاسبية في الطبعة الموالية نحو الارتفاع، ويحتفظ الملف
     بكلّ القيم. آخر سنة في كلّ طبعة جزئية وغير نهائية. أرقام من النص. قُرئت من الصورة.
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'CHAQUE EXERCICE EST RÉVISÉ PAR L''ÉDITION SUIVANTE, À LA HAUSSE
+    : 2019, 230 puis 263,8 ; 2020, 67,1 puis 98,3 ; 2021, 140,1 puis 145,4 — le fichier
+    garde tout (`edition`, `divergence_entre_editions`). `etat` = « partiel » pour
+    le dernier exercice de chaque édition, que le rapport dit non définitif (25 pour
+    2020, 37,2 pour 2021, 99,3 pour 2022, 195,6 pour 2023) : NE PAS LE TRACER COMME
+    UN EXERCICE ARRÊTÉ. Chiffres de PROSE, pas de tableau. Le nombre d''entreprises
+    distributrices de 2018 est 7 (LF 2021) puis 8 (LF 2022). Ce n''est pas le total
+    des versements des entreprises au budget (voir entreprises-publiques-versements-transferts).
+    LU À L''IMAGE, y compris 2019 et 2020.'
 - id: entreprises-publiques-versements-transferts
   titre: Versements des entreprises publiques au budget et transferts reçus de l'État,
     échantillon du rapport annuel, 2017-2022, par édition
@@ -3969,7 +4296,28 @@
     et négatifs, résultat d''exploitation, sommes des résultats nets positifs et négatifs,
     résultat net ; HORS secteur financier, caisses sociales, entreprises à l''arrêt
     ou sans comptes transmis ; une ligne par (exercice, édition, indicateur)'
-  caveats: 'CINQ ÉCHANTILLONS (colonne `echantillon`), JAMAIS UNE SÉRIE 2017-2022
+  caveats: 'CINQ ÉCHANTILLONS, JAMAIS UNE SÉRIE 2017-2022 D''UN TRAIT : la variation
+    n''est à périmètre constant qu''entre les deux exercices d''une même édition.
+    Les exercices 2018 à 2021 sont donnés deux fois et divergent — résultat net de
+    2019, − 711,5 (77 entreprises) puis − 177,9 (81). LES PRODUITS D''EXPLOITATION
+    CONTIENNENT LES SUBVENTIONS D''EXPLOITATION : le résultat d''exploitation positif
+    de 2021 et 2022 est un résultat après compensation. Comptes sous-jacents pour
+    partie provisoires ou tirés de « documents d''orientation ». Signe restitué :
+    les éditions LF 2023 et LF 2025 impriment les sommes de pertes sans signe. TABLEAU
+    DE LA LF 2022 INCOHÉRENT, tel qu''imprimé : résultat d''exploitation de − 408,4
+    (2018) et − 1 255,4 (2019) alors que positifs + négatifs font − 608,4 et − 1 017,0,
+    et produits − charges − 408,4 et − 1 035,2 ; ses résultats nets, eux, se somment.
+    LF 2025 : 466 imprimé pour 465,4 (2021). Écarts déclarés. Ni valeur ajoutée, ni
+    total de bilan, ni effectif total publiés.'
+  titre_ar: 'المؤشرات المالية المجمّعة للمنشآت العمومية دون البنوك والصناديق، السنوات
+    المحاسبية 2017-2022: كلّ سنة حسب عيّنتين'
+  unite_ar: بملايين الدنانير الجارية
+  perimetre_ar: 'وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جدول
+    المؤشرات المالية المجمّعة: 78 ثم 77 ثم 81 ثم 88 ثم 85 منشأة'
+  caveats_ar: خمس عيّنات ولا تُرسم سلسلة واحدة 2017-2022. إيرادات الاستغلال تتضمن
+    منح الاستغلال. جدول طبعة 2022 غير متّسق كما هو مطبوع. قُرئت من الصورة.
+  fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'CINQ ÉCHANTILLONS (colonne `echantillon`), JAMAIS UNE SÉRIE 2017-2022
     D''UN TRAIT : la variation n''est à périmètre constant qu''entre les deux exercices
     d''une même édition. Les exercices 2018 à 2021 sont donnés deux fois et divergent
     — résultat net de 2019, − 711,5 (77 entreprises) puis − 177,9 (81). LES PRODUITS
@@ -3982,14 +4330,6 @@
     et produits − charges − 408,4 et − 1 035,2 ; ses résultats nets, eux, se somment.
     LF 2025 : 466 imprimé pour 465,4 (2021). Écarts déclarés dans le script. Ni valeur
     ajoutée, ni total de bilan, ni effectif total publiés. LU À L''IMAGE.'
-  titre_ar: 'المؤشرات المالية المجمّعة للمنشآت العمومية دون البنوك والصناديق، السنوات
-    المحاسبية 2017-2022: كلّ سنة حسب عيّنتين'
-  unite_ar: بملايين الدنانير الجارية
-  perimetre_ar: 'وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جدول
-    المؤشرات المالية المجمّعة: 78 ثم 77 ثم 81 ثم 88 ثم 85 منشأة'
-  caveats_ar: خمس عيّنات ولا تُرسم سلسلة واحدة 2017-2022. إيرادات الاستغلال تتضمن
-    منح الاستغلال. جدول طبعة 2022 غير متّسق كما هو مطبوع. قُرئت من الصورة.
-  fiche: sources/entreprises-publiques.md
 - id: entreprises-publiques-dettes-creances-croisees
   titre: Dettes des entreprises publiques envers l'État et créances sur l'État, fins
     2021, 2022 et 2023 (échantillon de 42 entreprises hors banques)
@@ -4011,15 +4351,14 @@
   caveats: 'DONNÉES DÉCLARÉES PAR LES ENTREPRISES : le ministère dit n''assumer aucune
     responsabilité quant à leur fiabilité. LA CRÉANCE DE LA STEG AU TITRE DU COMPLÉMENT
     DE SUBVENTION (3 423,1 fin 2022, 3 151,6 fin 2023) EST CALCULÉE PAR LA SOCIÉTÉ
-    ET N''EST NI CONFIRMÉE NI CONVENUE AVEC LE MINISTÈRE (ligne `steg_complement_subvention_non_confirme`,
-    mention gardée en `remarque`) ; elle est comprise dans les totaux de 2022 et 2023.
-    Deux petites lignes des dettes ont une légende dont le français et l''arabe se
-    contredisent (redevances / dividendes) : identifiants neutres, à ne pas nommer.
-    Une seule édition : aucune révision observable ; les années 2021 et 2022 y sont
-    déjà mises à jour par rapport à l''édition LF 2024. Composition lue sur les tableaux
-    de données des graphiques ; la somme des cinq lignes de dettes est inférieure
-    de 0,1 au total. AUCUN RACCORD avec les arriérés croisés du FMI à juin 2020 (30
-    entreprises ; voir entreprises-publiques-etudes-rapportees). LU À L''IMAGE.'
+    ET N''EST NI CONFIRMÉE NI CONVENUE AVEC LE MINISTÈRE (ligne distincte, avec la
+    mention du rapport) ; elle est comprise dans les totaux de 2022 et 2023. Deux
+    petites lignes des dettes ont une légende dont le français et l''arabe se contredisent
+    (redevances / dividendes) : elles ne sont pas nommées ici. Une seule édition :
+    aucune révision observable ; les années 2021 et 2022 y sont déjà mises à jour
+    par rapport à l''édition LF 2024. Composition lue sur les tableaux de données
+    des graphiques ; la somme des cinq lignes de dettes est inférieure de 0,1 au total.
+    AUCUN RACCORD avec les arriérés croisés du FMI à juin 2020 (30 entreprises).'
   titre_ar: مديونية المنشآت العمومية تجاه الدولة ومستحقاتها لدى الدولة، موفى 2021
     و2022 و2023 (عيّنة من 42 منشأة دون البنوك)
   unite_ar: بملايين الدنانير الجارية (رصيد موفى السنة)
@@ -4029,6 +4368,18 @@
     مستحقات الشركة التونسية للكهرباء والغاز بعنوان المنحة التكميلية احتسبتها الشركة
     ولم يقع تأكيدها. قُرئت من الصورة.
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'DONNÉES DÉCLARÉES PAR LES ENTREPRISES : le ministère dit n''assumer
+    aucune responsabilité quant à leur fiabilité. LA CRÉANCE DE LA STEG AU TITRE DU
+    COMPLÉMENT DE SUBVENTION (3 423,1 fin 2022, 3 151,6 fin 2023) EST CALCULÉE PAR
+    LA SOCIÉTÉ ET N''EST NI CONFIRMÉE NI CONVENUE AVEC LE MINISTÈRE (ligne `steg_complement_subvention_non_confirme`,
+    mention gardée en `remarque`) ; elle est comprise dans les totaux de 2022 et 2023.
+    Deux petites lignes des dettes ont une légende dont le français et l''arabe se
+    contredisent (redevances / dividendes) : identifiants neutres, à ne pas nommer.
+    Une seule édition : aucune révision observable ; les années 2021 et 2022 y sont
+    déjà mises à jour par rapport à l''édition LF 2024. Composition lue sur les tableaux
+    de données des graphiques ; la somme des cinq lignes de dettes est inférieure
+    de 0,1 au total. AUCUN RACCORD avec les arriérés croisés du FMI à juin 2020 (30
+    entreprises ; voir entreprises-publiques-etudes-rapportees). LU À L''IMAGE.'
 - id: entreprises-publiques-transferts-budget
   titre: 'Transferts du budget de l''État aux entreprises publiques et établissements
     publics non administratifs : total par secteur, nature et source, 2016-2024, par
@@ -4051,20 +4402,20 @@
     caisses sociales, établissements d''enseignement et de culture, et — dans le secteur
     économique — LA COMPENSATION (produits de base, carburants, électricité, transport),
     que le rapport y classe d''après le ministère de tutelle ; le « hors compensation
-    » demande les annexes par établissement, non transcrites. DEUX PÉRIMÈTRES (colonne
-    `perimetre`) : l''édition LF 2020 donne 2016-2018 dans un périmètre que la LF
-    2021 révise (2017 : 6 161,8 puis 6 852,6 MD) ; 2016 N''EXISTE QUE DANS L''ANCIEN
-    — ne pas le chaîner à 2017. `etat` sépare loi de finances et réalisations : l''exécution
-    dépasse la loi de 18 à 39 % de 2020 à 2023. Toutes les éditions gardées ; révisions
-    mineures de 2018 à 2021. RESTAURATIONS (six, `restauration`) : groupes de trois
-    chiffres imprimés dans l''ordre inverse — « 389 730 » pour 730 389 (rémunération
-    2016), « 451 895 », « 361 137 » et « 107 652 » (LF 2019), « 315 349 », et « 352
-    548 » pour 548 352 (LF 2023) —, chacune prouvée par la somme de sa colonne ; les
-    deux de la loi de finances 2019 le sont ensemble, par une seule somme. ÉCARTS
-    IMPRIMÉS NON RÉSOLUS (`ecart_somme_milliers`) : 2023 par nature, les quatre lignes
-    font 17 081,9 MD pour un total de 17 104,8 (22 977 milliers manquent, LF 2025)
-    ; LF 2021, secteurs de 2017 (1 692) et sources de 2017 et 2019 (99 et 91). LU
-    À L''IMAGE. Ratios au budget et au PIB du rapport non repris (base non dite).'
+    » demande les annexes par établissement, non reprises ici. DEUX PÉRIMÈTRES : l''édition
+    LF 2020 donne 2016-2018 dans un périmètre que la LF 2021 révise (2017 : 6 161,8
+    puis 6 852,6 MD) ; 2016 N''EXISTE QUE DANS L''ANCIEN — ne pas le chaîner à 2017.
+    Loi de finances et réalisations sont séparées : l''exécution dépasse la loi de
+    18 à 39 % de 2020 à 2023. Toutes les éditions gardées ; révisions mineures de
+    2018 à 2021. RESTAURATIONS (six) : groupes de trois chiffres imprimés dans l''ordre
+    inverse — « 389 730 » pour 730 389 (rémunération 2016), « 451 895 », « 361 137
+    » et « 107 652 » (LF 2019), « 315 349 », et « 352 548 » pour 548 352 (LF 2023)
+    —, chacune prouvée par la somme de sa colonne ; les deux de la loi de finances
+    2019 le sont ensemble, par une seule somme. ÉCARTS IMPRIMÉS NON RÉSOLUS : 2023
+    par nature, les quatre lignes font 17 081,9 MD pour un total de 17 104,8 (22 977
+    milliers manquent, LF 2025) ; LF 2021, secteurs de 2017 (1 692) et sources de
+    2017 et 2019 (99 et 91). Ratios au budget et au PIB du rapport non repris (base
+    non dite).'
   titre_ar: 'تحويلات ميزانية الدولة لفائدة المنشآت العمومية والمؤسسات العمومية غير
     الإدارية: المجموع حسب القطاع وطبيعة النفقة ومصدر التمويل، 2016-2024، حسب الطبعة'
   unite_ar: بحساب ألف دينار جارٍ؛ وبملايين الدنانير في عمود valeur_md
@@ -4076,6 +4427,24 @@
     مطبوعة معكوسة أُعيد ترتيبها وأُثبتت بالمجاميع. فارق مطبوع في توزيع 2023 حسب طبيعة
     النفقة. قُرئت من الصورة.'
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'CE TOTAL N''EST PAS « LE COÛT DES ENTREPRISES PUBLIQUES » : il
+    réunit caisses sociales, établissements d''enseignement et de culture, et — dans
+    le secteur économique — LA COMPENSATION (produits de base, carburants, électricité,
+    transport), que le rapport y classe d''après le ministère de tutelle ; le « hors
+    compensation » demande les annexes par établissement, non transcrites. DEUX PÉRIMÈTRES
+    (colonne `perimetre`) : l''édition LF 2020 donne 2016-2018 dans un périmètre que
+    la LF 2021 révise (2017 : 6 161,8 puis 6 852,6 MD) ; 2016 N''EXISTE QUE DANS L''ANCIEN
+    — ne pas le chaîner à 2017. `etat` sépare loi de finances et réalisations : l''exécution
+    dépasse la loi de 18 à 39 % de 2020 à 2023. Toutes les éditions gardées ; révisions
+    mineures de 2018 à 2021. RESTAURATIONS (six, `restauration`) : groupes de trois
+    chiffres imprimés dans l''ordre inverse — « 389 730 » pour 730 389 (rémunération
+    2016), « 451 895 », « 361 137 » et « 107 652 » (LF 2019), « 315 349 », et « 352
+    548 » pour 548 352 (LF 2023) —, chacune prouvée par la somme de sa colonne ; les
+    deux de la loi de finances 2019 le sont ensemble, par une seule somme. ÉCARTS
+    IMPRIMÉS NON RÉSOLUS (`ecart_somme_milliers`) : 2023 par nature, les quatre lignes
+    font 17 081,9 MD pour un total de 17 104,8 (22 977 milliers manquent, LF 2025)
+    ; LF 2021, secteurs de 2017 (1 692) et sources de 2017 et 2019 (99 et 91). LU
+    À L''IMAGE. Ratios au budget et au PIB du rapport non repris (base non dite).'
 - id: entreprises-publiques-transferts-par-entreprise
   titre: Transferts du budget reçus par chaque entreprise de l'échantillon du rapport
     annuel, 2017-2022, par édition
@@ -4141,6 +4510,27 @@
     avec le total imprimé des dix ; échantillons de 78, 77, 81, 88 et 85 entreprises,
     hors banques et caisses ; une ligne par (exercice, édition, sens, rang)
   caveats: 'DES CLASSEMENTS, PAS DES SÉRIES : une entreprise absente du classement
+    d''une année n''a pas de valeur — ce n''est ni zéro ni une lacune. Chaque exercice
+    de 2018 à 2021 est donné par deux éditions, qui divergent parfois beaucoup : STIR
+    2018, − 1 159,5 puis − 813,4 ; Tunisair 2018, − 96,8 puis − 192,6 ; Groupe chimique
+    2020, − 205,0 puis − 593,3 ; CPG 2019, 637,6 puis 640,58. Signe restitué (les
+    éditions LF 2023 et LF 2024 impriment les pertes sans signe). D''après les fiches
+    par entreprise de l''édition LF 2025 : la valeur de la STEG est son résultat avant
+    « modifications comptables », et Tunisair comme la société des transports de Tunis
+    n''ont pas d''états financiers approuvés pour 2021-2023. Doublon imprimé : l''édition
+    LF 2022 imprime deux fois la même société aux rangs 8 et 9 des bénéfices de 2019.
+    Somme des dix = total imprimé (contrôlé ; quatre écarts de 0,1 à 0,3 déclarés).
+    NON REPRIS : les classements par produits, charges, charges de personnel et résultat
+    d''exploitation ; les fiches par entreprise (dette, effectifs, subvention d''exploitation).'
+  titre_ar: 'النتائج الصافية للمنشآت العمومية: العشر الأولى إيجاباً والعشر الأولى
+    سلباً، السنوات المحاسبية 2017-2022، حسب الطبعة'
+  unite_ar: بملايين الدنانير الجارية
+  perimetre_ar: وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جدولا
+    العشر منشآت الأولى حسب النتائج الصافية الإيجابية والسلبية، طبعات 2021 إلى 2025
+  caveats_ar: 'ترتيبات لا سلاسل: المنشأة الغائبة عن ترتيب سنة لا قيمة لها. تختلف الطبعات
+    أحياناً كثيراً. الإشارة محمولة في عمود sens. قُرئت من الصورة.'
+  fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'DES CLASSEMENTS, PAS DES SÉRIES : une entreprise absente du classement
     d''une année n''a pas de valeur — ce n''est ni zéro ni un manque de la transcription.
     Chaque exercice de 2018 à 2021 est donné par deux éditions, qui divergent parfois
     beaucoup : STIR 2018, − 1 159,5 puis − 813,4 ; Tunisair 2018, − 96,8 puis − 192,6
@@ -4155,14 +4545,6 @@
     NON TRANSCRITS : les classements par produits, charges, charges de personnel et
     résultat d''exploitation ; les fiches par entreprise (dette, effectifs, subvention
     d''exploitation). LU À L''IMAGE.'
-  titre_ar: 'النتائج الصافية للمنشآت العمومية: العشر الأولى إيجاباً والعشر الأولى
-    سلباً، السنوات المحاسبية 2017-2022، حسب الطبعة'
-  unite_ar: بملايين الدنانير الجارية
-  perimetre_ar: وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جدولا
-    العشر منشآت الأولى حسب النتائج الصافية الإيجابية والسلبية، طبعات 2021 إلى 2025
-  caveats_ar: 'ترتيبات لا سلاسل: المنشأة الغائبة عن ترتيب سنة لا قيمة لها. تختلف الطبعات
-    أحياناً كثيراً. الإشارة محمولة في عمود sens. قُرئت من الصورة.'
-  fiche: sources/entreprises-publiques.md
 - id: entreprises-publiques-etudes-rapportees
   titre: 'Entreprises publiques : chiffres d''ensemble rapportés par le Livre blanc
     de 2018, le FMI (2021), la Banque mondiale (2014 et 2020) et l''ITCEQ (2010),
@@ -4242,6 +4624,32 @@
   caveats: 'SEUL EFFECTIF TOTAL PUBLIÉ PAR LE MINISTÈRE, ET IL N''EST PAS CELUI DE
     TOUTES LES ENTREPRISES PUBLIQUES : le rapport en recense 111 à 115, en écarte
     celles sans états financiers, et laisse à part 7 établissements financiers et
+    3 caisses ; le nombre d''entreprises couvertes change à chaque édition (84, 86,
+    88, 85) — QUATRE POINTS, QUATRE PÉRIMÈTRES, AUCUNE SÉRIE : ne pas relier 2018
+    à 2022 sans dire la rupture. AUCUN TOTAL POUR 2021 (l''édition LF 2024 porte sur
+    2020, l''édition LF 2025 sur 2022), ni avant 2018 : l''édition LF 2020 ne donne
+    qu''une part (les 23 entreprises de son échantillon emploient 75,3 % des agents
+    de 87), non reprise. Édition LF 2022 : la ligne dit « 82 entreprises », une note
+    précise que le nombre d''agents en couvre 84. Édition LF 2023 : le titre dit 79,
+    la ligne 86. Édition LF 2024 : effectifs imprimés avec une décimale (81 889,5
+    ; 96 305,5), et la somme des 40 fiches de la même édition fait 86 182. CONTRÔLES
+    : la part imprimée se retrouve aux huit tableaux ; la somme des 40 fiches redonne
+    le total des 40 pour 2019 et 2022 (agents et charges) ; les charges de l''ensemble
+    recoupent le tableau des agrégats pour 2020 et 2022. Pour un effectif total AVEC
+    banques et caisses, ajouter les lignes correspondantes des effectifs par entreprise
+    est un calcul du lecteur, à présenter comme tel.'
+  titre_ar: 'المنشآت العمومية: مجموع عدد الأعوان وأعباء الأعوان، سنوات 2018 و2019
+    و2020 و2022، حسب الطبعة (دون البنوك والصناديق الاجتماعية)'
+  unite_ar: عون؛ ملايين الدنانير الجارية؛ نسبة مئوية
+  perimetre_ar: وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جدول مؤشرات
+    الـ40 منشأة مقارنة بمؤشرات مجموع المنشآت، أربع طبعات
+  caveats_ar: 'المجموع الوحيد المنشور، ولا يشمل كلّ المنشآت العمومية: دون القطاع المالي
+    والصناديق الاجتماعية، وعدد المنشآت يتغيّر من طبعة إلى أخرى (84، 86، 88، 85). لا
+    مجموع لسنة 2021 ولا قبل 2018. قُرئت من الصورة.'
+  fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'SEUL EFFECTIF TOTAL PUBLIÉ PAR LE MINISTÈRE, ET IL N''EST PAS CELUI
+    DE TOUTES LES ENTREPRISES PUBLIQUES : le rapport en recense 111 à 115, en écarte
+    celles sans états financiers, et laisse à part 7 établissements financiers et
     3 caisses ; le nombre d''entreprises couvertes change à chaque édition (colonne
     nombre_entreprises : 84, 86, 88, 85) — QUATRE POINTS, QUATRE PÉRIMÈTRES, AUCUNE
     SÉRIE : ne pas relier 2018 à 2022 sans dire la rupture. AUCUN TOTAL POUR 2021
@@ -4257,15 +4665,6 @@
     agrégats pour 2020 et 2022 (`recoupe_agregats`). Pour un effectif total AVEC banques
     et caisses, ajouter les lignes correspondantes de entreprises-publiques-effectifs-par-entreprise
     est un calcul du lecteur, à présenter comme tel. LU À L''IMAGE.'
-  titre_ar: 'المنشآت العمومية: مجموع عدد الأعوان وأعباء الأعوان، سنوات 2018 و2019
-    و2020 و2022، حسب الطبعة (دون البنوك والصناديق الاجتماعية)'
-  unite_ar: عون؛ ملايين الدنانير الجارية؛ نسبة مئوية
-  perimetre_ar: وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جدول مؤشرات
-    الـ40 منشأة مقارنة بمؤشرات مجموع المنشآت، أربع طبعات
-  caveats_ar: 'المجموع الوحيد المنشور، ولا يشمل كلّ المنشآت العمومية: دون القطاع المالي
-    والصناديق الاجتماعية، وعدد المنشآت يتغيّر من طبعة إلى أخرى (84، 86، 88، 85). لا
-    مجموع لسنة 2021 ولا قبل 2018. قُرئت من الصورة.'
-  fiche: sources/entreprises-publiques.md
 - id: entreprises-publiques-effectifs-par-entreprise
   titre: 'Entreprises publiques : nombre d''agents et charges de personnel par entreprise,
     exercices 2016-2023, par édition du rapport annexé à la loi de finances'
@@ -4290,25 +4689,24 @@
     par (édition, entité, exercice), avec le statut du chiffre (réalisé, provisoire,
     estimé, probable, prévu)'
   caveats: 'AUCUN RACCORD : un exercice figure dans une à quatre éditions ; toutes
-    les valeurs sont gardées, `divergence_effectif_entre_editions` signale les 90
-    lignes qui diffèrent (Société générale d''entreprises de matériel et de travaux,
-    SOMATRA-GET, en 2020 : 212 puis 1 194 agents ; Tunisair en 2017 : 3 765 puis 3
-    565 ; RNTA en 2018 : 1 336 puis 1 130 ; CTN en 2018 : 1 195 puis 734). `statut`
-    : le dernier exercice de chaque édition est le plus souvent provisoire, estimé
-    ou probable — NE PAS le tracer comme une réalisation ; Tunisair n''a que des chiffres
-    provisoires pour 2021-2023, la Transtu des chiffres probables. LES BANQUES, LE
-    SECTEUR FINANCIER ET LES CAISSES SOCIALES NE SONT PAS DANS L''ÉCHANTILLON DES
-    40 : filtrer sur `categorie` avant toute somme. Le nombre d''agents n''est pas
-    défini par le rapport (permanents, contractuels, équivalents temps plein : non
-    dit) ; la hausse de la CPG en 2019 (6 098 puis 7 421) y est attribuée au programme
-    de recrutement. PREUVES DE LECTURE : 391 variations imprimées d''un exercice à
-    l''autre (éditions LF 2024 et LF 2025) redonnent la différence des niveaux, douze
-    écarts d''arrondi ou d''impression déclarés (dont Groupe chimique, LF 2024 : −278
-    imprimé pour −287) ; la somme des 40 fiches redonne exactement la ligne « total
-    des 40 » pour 2019 et 2022. ÉDITION LF 2023 NON DÉPOUILLÉE (exercices 2019-2021,
-    déjà couverts par deux autres éditions) ; charges de personnel des éditions françaises
-    non reprises ; édition arabe de la LF 2020 non relue. LU À L''IMAGE (pages rendues
-    à 150 dpi et tournées), valeurs recoupées avec la couche texte.'
+    les valeurs sont gardées ; 90 lignes diffèrent d''une édition à l''autre (Société
+    générale d''entreprises de matériel et de travaux, SOMATRA-GET, en 2020 : 212
+    puis 1 194 agents ; Tunisair en 2017 : 3 765 puis 3 565 ; RNTA en 2018 : 1 336
+    puis 1 130 ; CTN en 2018 : 1 195 puis 734). Statut : le dernier exercice de chaque
+    édition est le plus souvent provisoire, estimé ou probable — NE PAS le tracer
+    comme une réalisation ; Tunisair n''a que des chiffres provisoires pour 2021-2023,
+    la Transtu des chiffres probables. LES BANQUES, LE SECTEUR FINANCIER ET LES CAISSES
+    SOCIALES NE SONT PAS DANS L''ÉCHANTILLON DES 40 : toute somme se fait sur une
+    même catégorie d''entreprises. Le nombre d''agents n''est pas défini par le rapport
+    (permanents, contractuels, équivalents temps plein : non dit) ; la hausse de la
+    CPG en 2019 (6 098 puis 7 421) y est attribuée au programme de recrutement. PREUVES
+    DE LECTURE : 391 variations imprimées d''un exercice à l''autre (éditions LF 2024
+    et LF 2025) redonnent la différence des niveaux, douze écarts d''arrondi ou d''impression
+    déclarés (dont Groupe chimique, LF 2024 : −278 imprimé pour −287) ; la somme des
+    40 fiches redonne exactement la ligne « total des 40 » pour 2019 et 2022. L''édition
+    LF 2023 n''est pas reprise (exercices 2019-2021, déjà couverts par deux autres
+    éditions), ni les charges de personnel des éditions françaises, ni l''édition
+    arabe de la LF 2020. Lu sur l''image des pages, valeurs recoupées avec leur texte.'
   titre_ar: 'المنشآت العمومية: عدد الأعوان وأعباء الأعوان حسب المنشأة، 2016-2023،
     حسب طبعة التقرير المرفق بقانون المالية'
   unite_ar: عون؛ ملايين الدنانير الجارية
@@ -4318,6 +4716,26 @@
     الأخيرة من كلّ طبعة وقتية أو تقديرية أو محتملة في الغالب. البنوك والصناديق الاجتماعية
     خارج عيّنة الأربعين. تعريف عدد الأعوان غير مذكور. قُرئت من الصورة.'
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'AUCUN RACCORD : un exercice figure dans une à quatre éditions ;
+    toutes les valeurs sont gardées, `divergence_effectif_entre_editions` signale
+    les 90 lignes qui diffèrent (Société générale d''entreprises de matériel et de
+    travaux, SOMATRA-GET, en 2020 : 212 puis 1 194 agents ; Tunisair en 2017 : 3 765
+    puis 3 565 ; RNTA en 2018 : 1 336 puis 1 130 ; CTN en 2018 : 1 195 puis 734).
+    `statut` : le dernier exercice de chaque édition est le plus souvent provisoire,
+    estimé ou probable — NE PAS le tracer comme une réalisation ; Tunisair n''a que
+    des chiffres provisoires pour 2021-2023, la Transtu des chiffres probables. LES
+    BANQUES, LE SECTEUR FINANCIER ET LES CAISSES SOCIALES NE SONT PAS DANS L''ÉCHANTILLON
+    DES 40 : filtrer sur `categorie` avant toute somme. Le nombre d''agents n''est
+    pas défini par le rapport (permanents, contractuels, équivalents temps plein :
+    non dit) ; la hausse de la CPG en 2019 (6 098 puis 7 421) y est attribuée au programme
+    de recrutement. PREUVES DE LECTURE : 391 variations imprimées d''un exercice à
+    l''autre (éditions LF 2024 et LF 2025) redonnent la différence des niveaux, douze
+    écarts d''arrondi ou d''impression déclarés (dont Groupe chimique, LF 2024 : −278
+    imprimé pour −287) ; la somme des 40 fiches redonne exactement la ligne « total
+    des 40 » pour 2019 et 2022. ÉDITION LF 2023 NON DÉPOUILLÉE (exercices 2019-2021,
+    déjà couverts par deux autres éditions) ; charges de personnel des éditions françaises
+    non reprises ; édition arabe de la LF 2020 non relue. LU À L''IMAGE (pages rendues
+    à 150 dpi et tournées), valeurs recoupées avec la couche texte.'
 - id: privatisation-recueil-operations
   titre: 'Opérations de privatisation et de restructuration, une ligne par opération
     du « Recueil des opérations depuis 1998 » : société, année de cession, mode, produit,
@@ -4789,11 +5207,11 @@
   unite: milliers de tonnes équivalent pétrole (ktep), pouvoir calorifique supérieur
     (PCS)
   perimetre: 'tableau « prélèvements de gaz » de chaque rapport annuel de la STEG
-    (édition de l''année, sauf mention), une ligne par (année, source_gaz) : `redevance_consommee`,
-    `achats_contractuels`, `achats_additionnels` (gaz algérien ; 2001-2006 : `gaz_algerien_non_ventile`),
-    `miskar`, `autres_gaz_national` (somme des lignes imprimées du gaz national hors
-    Miskar, énumérées dans `detail`), `total_preleve` ; et, 2019-2024, `total_des_achats_gaz`
-    d''un autre tableau'
+    (édition de l''année, sauf mention), une ligne par année et par source de gaz
+    : redevance consommée, achats contractuels, achats additionnels (gaz algérien
+    ; 2001-2006 : gaz algérien non ventilé), Miskar, autre gaz national (somme des
+    lignes imprimées du gaz national hors Miskar, chacune énumérée), total prélevé
+    ; et, 2019-2024, le total des achats de gaz d''un autre tableau'
   caveats: 'LE TOTAL ÉGALE LA SOMME DES PARTIES, année par année (contrôlé par le
     script) ; `autres_gaz_national` est un calcul (somme de lignes imprimées). 2001-2006
     : le gaz algérien n''est pas ventilé entre redevance et achats dans les tableaux
@@ -4816,6 +5234,12 @@
     لا يُضاف إلى المجموع. الغاز الجزائري غير مفصّل بين الأتاوة والمشتريات للسنوات
     2001-2006. القيم مقروءة على الصورة للسنوات 2022-2024.
   fiche: docs/steg-gaz-electricite.md
+  _amont_perimetre: 'tableau « prélèvements de gaz » de chaque rapport annuel de la
+    STEG (édition de l''année, sauf mention), une ligne par (année, source_gaz) :
+    `redevance_consommee`, `achats_contractuels`, `achats_additionnels` (gaz algérien
+    ; 2001-2006 : `gaz_algerien_non_ventile`), `miskar`, `autres_gaz_national` (somme
+    des lignes imprimées du gaz national hors Miskar, énumérées dans `detail`), `total_preleve`
+    ; et, 2019-2024, `total_des_achats_gaz` d''un autre tableau'
 - id: steg-facture-combustibles
   titre: Facture des combustibles de la STEG (« achats de combustibles » des états
     financiers), 2013-2023
@@ -4832,13 +5256,13 @@
   - data/raw/minenergie/steg/etats-financiers
   output: data/processed/precis/steg_facture_combustibles.csv
   unite: millions de dinars courants (MDT)
-  perimetre: 'une famille, `etats_financiers_steg`, une ligne par année 2013-2023
+  perimetre: 'une famille, les états financiers de la STEG, une ligne par année 2013-2023
     : « achats de combustibles » de la note « coût des ventes » des états financiers
-    de la STEG (exercices 2013 à 2023), avec la source, la page du PDF, le mode de
-    lecture (couche texte du PDF ; la remarque dit si la valeur vient du tableau en
-    dinars exacts, ramené au million, ou de la note de bas de tableau en MDT) et les
-    recoupements. C''est le numérateur du « prix moyen annuel d''achat de la TEP gaz
-    » de la série steg-prix-achat-gaz (famille `etats_financiers_steg`)'
+    de la STEG (exercices 2013 à 2023), avec la source, la page, le mode de lecture
+    (la remarque dit si la valeur vient du tableau en dinars exacts, ramené au million,
+    ou de la note de bas de tableau en MDT) et les recoupements. C''est le numérateur
+    du « prix moyen annuel d''achat de la TEP gaz » de la série du prix d''achat du
+    gaz par la STEG (famille des états financiers)'
   caveats: 'LA FACTURE COMPREND LE FUEL ET LE GAZOLE, elle n''est pas la facture du
     seul gaz ; la quantité déduite (facture ÷ prix moyen d''achat publié) est le «
     total des achats gaz » des rapports annuels (5 804 ; 5 478 ; 5 765 ; 5 480 ; 5
@@ -4847,11 +5271,10 @@
     (2093 MDT). ÉCART DE 2017 : 3 160,7 d''après le tableau en dinars exacts des états
     financiers 2018 (3 160 678 969) ; les états financiers 2017 impriment 3 159,7
     (p. 7) et 3 160,6 (p. 38) ; 3 160,7 retenu. 2018 : le tableau donne 4 567 760
-    877, la note imprime 4 567,7. RUPTURE de 2015 (colonne `rupture`) : fin du prix
-    de cession, achat du gaz au prix mondial. Les valeurs de 2005, 2007 et 2008 des
-    rapports annuels (termes différents : « achats de combustibles » d''un coût des
-    ventes, « facture combustible ») ne sont pas versées. Dinars courants, aucun PIB.
-    Voir docs/steg-gaz-electricite.md.'
+    877, la note imprime 4 567,7. RUPTURE de 2015 : fin du prix de cession, achat
+    du gaz au prix mondial. Les valeurs de 2005, 2007 et 2008 des rapports annuels
+    (termes différents : « achats de combustibles » d''un coût des ventes, « facture
+    combustible ») ne sont pas versées. Dinars courants, aucun PIB.'
   titre_ar: فاتورة المحروقات للشركة التونسية للكهرباء والغاز («مشتريات المحروقات»
     في القوائم المالية)، 2013-2023
   unite_ar: بملايين الدنانير الجارية
@@ -4865,6 +5288,26 @@
     2018 بالدينارات الدقيقة، بينما تطبع القوائم المالية 2017 الرقمين 3159,7 و3160,6.
     قطيعة 2015: نهاية سعر الإحالة. بالدينار الجاري ودون ناتج داخلي خام.'
   fiche: docs/steg-gaz-electricite.md
+  _amont_perimetre: 'une famille, `etats_financiers_steg`, une ligne par année 2013-2023
+    : « achats de combustibles » de la note « coût des ventes » des états financiers
+    de la STEG (exercices 2013 à 2023), avec la source, la page du PDF, le mode de
+    lecture (couche texte du PDF ; la remarque dit si la valeur vient du tableau en
+    dinars exacts, ramené au million, ou de la note de bas de tableau en MDT) et les
+    recoupements. C''est le numérateur du « prix moyen annuel d''achat de la TEP gaz
+    » de la série steg-prix-achat-gaz (famille `etats_financiers_steg`)'
+  _amont_caveats: 'LA FACTURE COMPREND LE FUEL ET LE GAZOLE, elle n''est pas la facture
+    du seul gaz ; la quantité déduite (facture ÷ prix moyen d''achat publié) est le
+    « total des achats gaz » des rapports annuels (5 804 ; 5 478 ; 5 765 ; 5 480 ;
+    5 315 ktep en 2019-2023), à l''arrondi du prix près pour 2019-2021 (écart inférieur
+    à 0,1 ktep) et à 0,6 et 1,7 ktep pour 2022 et 2023. 2016 est imprimé à l''unité
+    (2093 MDT). ÉCART DE 2017 : 3 160,7 d''après le tableau en dinars exacts des états
+    financiers 2018 (3 160 678 969) ; les états financiers 2017 impriment 3 159,7
+    (p. 7) et 3 160,6 (p. 38) ; 3 160,7 retenu. 2018 : le tableau donne 4 567 760
+    877, la note imprime 4 567,7. RUPTURE de 2015 (colonne `rupture`) : fin du prix
+    de cession, achat du gaz au prix mondial. Les valeurs de 2005, 2007 et 2008 des
+    rapports annuels (termes différents : « achats de combustibles » d''un coût des
+    ventes, « facture combustible ») ne sont pas versées. Dinars courants, aucun PIB.
+    Voir docs/steg-gaz-electricite.md.'
 - id: pib-courant-par-base
   titre: PIB aux prix courants, base par base (1983, 1997, 2015), 1986-2025
   sources:
@@ -4885,16 +5328,17 @@
     Comptes de la nation), base 1997 de 1997 à 2017 (1997-2004 rétropolées, connues
     par UNdata ; ensuite les éditions), base 1983 de 1992 à 2009 (UNdata et éditions)
     ; plus les valeurs du PIB du ministère des Finances qui ne se rattachent à aucune
-    base (1986-1991 : base 1983 présumée ; 2002-2004 et 2025 : non rattachées). Colonnes
-    `source`, `publication`, `retropole`, `provenance`, `repris_par_minfin`'
+    base (1986-1991 : base 1983 présumée ; 2002-2004 et 2025 : non rattachées). Chaque
+    valeur dit sa source, sa publication, si elle est rétropolée, sa provenance et
+    si le ministère des Finances la reprend'
   base_pib: 1983 / 1997 / 2015 (colonne base)
-  caveats: 'TROIS BASES, JAMAIS RACCORDÉES : filtrer `base`, ne jamais tracer d''un
-    trait d''une base à l''autre. L''écart entre bases n''est pas constant (voir `pib-courant-recouvrements`).
-    `retropole` : oui pour la base 2015 en 2010-2014 et la base 1997 en 1997-2004,
-    non pour une année publiée dans une édition de sa base, « non précisé par la source
-    » pour la base 1983 et le ministère. Aucune base dite avant 1992 ; rien en base
-    1997 après 2017 ni en base 2015 avant 2010. Le classeur de l''INS est hors git.
-    Voir docs/pib-courant-par-base.md.'
+  caveats: 'TROIS BASES, JAMAIS RACCORDÉES : chaque base se trace à part, jamais d''un
+    trait d''une base à l''autre. L''écart entre bases n''est pas constant (il se
+    mesure sur les années connues dans deux bases). Rétropolation : oui pour la base
+    2015 en 2010-2014 et la base 1997 en 1997-2004, non pour une année publiée dans
+    une édition de sa base, « non précisé par la source » pour la base 1983 et le
+    ministère. Aucune base dite avant 1992 ; rien en base 1997 après 2017 ni en base
+    2015 avant 2010.'
   titre_ar: الناتج المحلي الإجمالي بالأسعار الجارية حسب الأساس (1983، 1997، 2015)،
     1986-2025
   unite_ar: بملايين الدنانير الجارية
@@ -4905,6 +5349,20 @@
     من أساس إلى آخر. الفارق بين الأسس غير ثابت. لا يوجد أساس مذكور قبل 1992، ولا شيء
     على أساس 1997 بعد 2017 ولا على أساس 2015 قبل 2010.'
   fiche: docs/pib-courant-par-base.md
+  _amont_perimetre: 'une ligne par (année, base) : base 2015 de 2010 à 2025 (2010-2014
+    rétropolées par l''INS, classeur du 15 août 2021 ; ensuite l''édition la plus
+    récente des Comptes de la nation), base 1997 de 1997 à 2017 (1997-2004 rétropolées,
+    connues par UNdata ; ensuite les éditions), base 1983 de 1992 à 2009 (UNdata et
+    éditions) ; plus les valeurs du PIB du ministère des Finances qui ne se rattachent
+    à aucune base (1986-1991 : base 1983 présumée ; 2002-2004 et 2025 : non rattachées).
+    Colonnes `source`, `publication`, `retropole`, `provenance`, `repris_par_minfin`'
+  _amont_caveats: 'TROIS BASES, JAMAIS RACCORDÉES : filtrer `base`, ne jamais tracer
+    d''un trait d''une base à l''autre. L''écart entre bases n''est pas constant (voir
+    `pib-courant-recouvrements`). `retropole` : oui pour la base 2015 en 2010-2014
+    et la base 1997 en 1997-2004, non pour une année publiée dans une édition de sa
+    base, « non précisé par la source » pour la base 1983 et le ministère. Aucune
+    base dite avant 1992 ; rien en base 1997 après 2017 ni en base 2015 avant 2010.
+    Le classeur de l''INS est hors git. Voir docs/pib-courant-par-base.md.'
 - id: ins-ipim-trimestriel
   titre: Indice des prix de l'immobilier (INS), base 2015 = 100, par type de bien,
     T1 2000 - T4 2025 (méthodologie révisée)
@@ -5080,6 +5538,77 @@
     voir l''annexe 8 des lois de finances depuis 2016). AUCUN ENCOURS AVANT 2017 :
     la Cour écrit chaque année jusqu''au rapport 2016 que le compte général ne porte
     pas la situation des prêts rétrocédés ni des prêts garantis ; depuis le rapport
+    2018 elle imprime un encours de la dette garantie en fin de gestion (encours de
+    la dette garantie), d''après le ministère des Finances (Direction générale de
+    la gestion de la dette et de la coopération financière pour 2018 ; rapport sur
+    la dette publique pour 2019 ; sans source citée pour 2021 à 2023) ; aucun encours
+    imprimé pour 2020 ni pour 2024 ; la part du PIB imprimée est dans la remarque
+    (15,6 % en 2018, 14,67 % en 2019) ; fin 2018 : 16 471 MD (rapport 2018) puis 16
+    713,4 MD (rapport 2019), les deux gardés ; 2017 : extérieur et intérieur seulement.
+    La rubrique « transferts des entreprises publiques et profits du Trésor » est
+    un FLUX DES ENTREPRISES VERS LE BUDGET, qui comprend la part du budget dans les
+    profits de la Banque centrale et les autres profits du Trésor. RUPTURE DE NOMENCLATURE
+    EN 2020 : les rapports 2020 à 2024 n''impriment plus le total « تحويلات المنشآت
+    العمومية ومرابيح الخزينة » ; aucun total n''est recalculé, les sous-totaux imprimés
+    (dividendes, excédents des entreprises publiques) et les lignes des profits du
+    Trésor sont des postes à part (pour 2019, les trois lignes des profits du Trésor
+    du rapport 2020 somment les 63 575 110 « autres profits du Trésor » du rapport
+    2019) ; en 2024 la ligne des excédents ne précise plus « غير البترولية » (449,350
+    MD = 285 MD pétrolières + 164,350 MD non pétrolières, d''après le texte). Dividendes
+    de 2023 : le rapport 2024 imprime sous les libellés inverses les montants (110
+    111 693 et 20 000 000) que le rapport 2023 attribue au pétrole et au non-pétrole
+    ; les deux transcriptions sont gardées, le sens des dividendes de 2024 suit les
+    libellés imprimés dans le rapport 2024 ; l''annexe du rapport 2020 intervertit
+    aussi les deux lignes. La rubrique du principal garanti payé est la dette garantie
+    REMBOURSÉE PAR L''ÉTAT : ses lignes ne sont pas toutes des entreprises publiques
+    (art. 24 de la loi de finances de 1999, Caisse des prêts et de soutien des collectivités
+    locales, crédits agricoles, Office des céréales, Office national de l''huile)
+    ; depuis 2017 imprimée en milliers de dinars à trois décimales. Écarts imprimés
+    déclarés : 2014, lignes 174 131 665 contre un total imprimé de 174 131 165 (rapports
+    2014 et 2015) ; 2017 (−1 dinar, rapport 2018), 2018 (+1 dinar, rapports 2018 et
+    2019). Prêts : somme des lignes (texte, millions de dinars à trois décimales)
+    moins total (tableau, dinars) = +557 dinars en 2018 et +257 en 2019. Libellé divergent
+    : le montant de 47 000 000 dinars de 2013 est celui de la Société tunisienne de
+    banque dans le rapport 2013 et celui de la société tunisienne de sidérurgie dans
+    le rapport 2014. Remboursements de prêts : depuis 2020 les prêts extérieurs rétrocédés
+    sont dans les ressources d''emprunt extérieur et les recettes budgétaires ne portent
+    que les prêts du titre II (quelques millions de dinars) : pas de total, et la
+    baisse de 155 MD (2019) à 0,95 MD (2020) est un changement de classement. Recettes
+    de privatisation 2012 : 1 105 MD (table du déficit structurel, rapport 2012) et
+    900 MD pour la seule cession de 35 % de Tunisie Télécom (rapport 2016) ; 2013
+    : 1 070,402 MD et 1 000 MD ; la licence mobile de 2016 est une recette distincte
+    ; LIGNES DE PRIVATISATION VIDES DEPUIS 2017 : les rapports 2018 à 2024 n''impriment
+    aucun montant (en 2017 et 2018 les autres recettes extraordinaires sont égales
+    aux dons plus les confiscations ; de 2020 à 2024 le tableau des recettes non fiscales
+    n''a aucune ligne de privatisation) ; la cession de la société pharmaceutique
+    de 45 MD en 2022 est une confiscation. Gestion 2010 : le rapport de clôture de
+    2010 n''est pas publié par la Cour ; les valeurs de 2010 viennent de la colonne
+    de comparaison du rapport 2011. Les intérêts de 2012 à 2014 sont lus sur le texte
+    des rapports, recoupés d''un rapport à l''autre. Le rapport 2021 imprime à l''envers
+    les groupes de chiffres du tableau des intérêts (« 828 14 173 » pour 14 173 828)
+    : lus avec l''annexe du rapport 2020 et le rapport 2022. Pages : celles du pied
+    de page. Montants courants ; aucune part du PIB dans la série, hors la remarque
+    de l''encours (le précis calcule les siennes avec les dénominateurs de la compensation,
+    PIB en base 2015 pour 2010-2016).'
+  titre_ar: 'تقارير دائرة المحاسبات عن غلق ميزانية الدولة، التصرفات 2010 إلى 2024:
+    تحويلات المنشآت العمومية ومرابيح الخزينة، الدين المضمون المسدَّد من قبل الدولة
+    وحجم الدين المضمون، استرجاع القروض، مداخيل التخصيص'
+  unite_ar: بالدينار الجاري (قيم صحيحة) وبملايين الدنانير الجارية
+  perimetre_ar: تقارير دائرة المحاسبات عن غلق ميزانية الدولة للتصرفات 2011 إلى 2016
+    و2018 إلى 2024 مع سنة المقارنة السابقة لكل تقرير (تصرف 2017 من تقرير 2018)
+  caveats_ar: 'ليست تحويلات من الميزانية إلى المنشآت العمومية. لا حجم دين مضمون قبل
+    2017: تطبع الدائرة هذا الحجم منذ تقرير 2018 نقلا عن وزارة المالية، وهو غير مطبوع
+    لسنتي 2020 و2024. تحويلات المنشآت العمومية تدفق نحو الميزانية، ولم يعد جدولها
+    ومجموعها مطبوعين منذ تقرير 2020 (تغيير التبويب). الدين المضمون المسدَّد من الدولة
+    ليس كله لمنشآت عمومية. فوارق مطبوعة مصرَّح بها في 2014 و2017 و2018. منذ 2020 تُصنَّف
+    القروض الخارجية المعاد إقراضها ضمن موارد الاقتراض الخارجي. لا تقرير لغلق ميزانية
+    2010 في فهرس الدائرة. مداخيل التخصيص منذ 2017: سطور فارغة لعدم طباعة أي مبلغ.'
+  fiche: sources/cdc-cloture-entreprises-publiques.md
+  _amont_caveats: 'CE NE SONT PAS DES TRANSFERTS DU BUDGET AUX ENTREPRISES PUBLIQUES
+    (les rapports de clôture ne ventilent pas la dépense par entreprise bénéficiaire
+    ; voir l''annexe 8 des lois de finances depuis 2016). AUCUN ENCOURS AVANT 2017
+    : la Cour écrit chaque année jusqu''au rapport 2016 que le compte général ne porte
+    pas la situation des prêts rétrocédés ni des prêts garantis ; depuis le rapport
     2018 elle imprime un encours de la dette garantie en fin de gestion (rubrique
     dette_garantie_encours), d''après le ministère des Finances (Direction générale
     de la gestion de la dette et de la coopération financière pour 2018 ; rapport
@@ -5133,20 +5662,6 @@
     ; aucune part du PIB dans la série, hors la remarque de l''encours (le précis
     calcule les siennes avec les dénominateurs de la compensation, PIB en base 2015
     pour 2010-2016).'
-  titre_ar: 'تقارير دائرة المحاسبات عن غلق ميزانية الدولة، التصرفات 2010 إلى 2024:
-    تحويلات المنشآت العمومية ومرابيح الخزينة، الدين المضمون المسدَّد من قبل الدولة
-    وحجم الدين المضمون، استرجاع القروض، مداخيل التخصيص'
-  unite_ar: بالدينار الجاري (قيم صحيحة) وبملايين الدنانير الجارية
-  perimetre_ar: تقارير دائرة المحاسبات عن غلق ميزانية الدولة للتصرفات 2011 إلى 2016
-    و2018 إلى 2024 مع سنة المقارنة السابقة لكل تقرير (تصرف 2017 من تقرير 2018)
-  caveats_ar: 'ليست تحويلات من الميزانية إلى المنشآت العمومية. لا حجم دين مضمون قبل
-    2017: تطبع الدائرة هذا الحجم منذ تقرير 2018 نقلا عن وزارة المالية، وهو غير مطبوع
-    لسنتي 2020 و2024. تحويلات المنشآت العمومية تدفق نحو الميزانية، ولم يعد جدولها
-    ومجموعها مطبوعين منذ تقرير 2020 (تغيير التبويب). الدين المضمون المسدَّد من الدولة
-    ليس كله لمنشآت عمومية. فوارق مطبوعة مصرَّح بها في 2014 و2017 و2018. منذ 2020 تُصنَّف
-    القروض الخارجية المعاد إقراضها ضمن موارد الاقتراض الخارجي. لا تقرير لغلق ميزانية
-    2010 في فهرس الدائرة. مداخيل التخصيص منذ 2017: سطور فارغة لعدم طباعة أي مبلغ.'
-  fiche: sources/cdc-cloture-entreprises-publiques.md
 - id: jort-lf-plafond-garanties
   titre: Plafond de la garantie de l'État fixé par les lois de finances, 1958-59 à
     2026 (montant fixé et modifications en cours de gestion)
@@ -5796,49 +6311,187 @@
     2026, tableau du secteur quasi financier, codes de l''Office national des postes)
     ; une ligne par (édition, entreprise, exercice, grandeur), avec le statut du chiffre'
   caveats: 'AUCUN RACCORD ENTRE ÉDITIONS NI ENTRE MISES EN PAGE : une grandeur ne
-    se compare d''une édition à l''autre que sous le même code (`indicateur`) ; `divergence_entre_editions`
-    signale 1824 lignes, dont les comptes provisoires révisés (STEG 2022 : passifs
-    15 753 en LF 2024, 16 441,8 en LF 2025 ; subvention d''exploitation 3 307 puis
-    4 707,4 ; ETAP 2020, résultat net −119,2 en LF 2022, −407,1 en LF 2024) et une
-    même année d''une édition à l''autre (SNCFT 2020 : subvention d''exploitation
-    65 en LF 2022, 105 en LF 2024 ; STIR 2020 : résultat net 30,7 en LF 2022, 59,1
-    en LF 2024 ; STIR 2022 : subvention d''exploitation 4 197,8 en LF 2024, 4 101,0
-    en LF 2025, résultat net −2 374,3 puis −1 902,9 ; Office des céréales 2022, «
-    réalisé » dans les deux éditions : passifs 8 335,7 en LF 2024, 8 054,1 en LF 2025,
-    actifs 5 684,4 puis 5 402,2, concours bancaires 6 564,9 puis 6 201,5, subvention
-    d''exploitation 3 692,6 puis 3 653,1 ; SONEDE 2022, probable puis réalisé : résultat
-    net −86,7 puis −21,1 ; ONAS 2022, provisoire puis réalisé : résultat net avant
-    modifications comptables −97,8 puis 2,0 ; Office national de l''huile 2022, provisoire
-    dans les deux éditions : passifs 789,7 puis 899,7, actifs 280,0 puis 525,0, résultat
-    net −32,1 puis −41,4). OFFICE DES CÉRÉALES, RÉSULTATS REPORTÉS : l''édition LF
-    2024 imprime les résultats reportés augmentés du résultat de l''exercice (2021
-    : −1 511,2 − 477,2 = −1 988,4), soit ce que l''édition LF 2025 donne à l''exercice
-    suivant, à la révision du résultat de 2022 près (2022 : −2 689,2 en LF 2024, −2
-    689,8 pour 2023 en LF 2025) ; imprimé tel quel. `statut` : le dernier exercice
-    de chaque édition est en général provisoire, estimé ou probable ; exception :
-    l''Office des céréales, dont l''édition LF 2024 imprime 2022 « منجز » (réalisé),
-    que l''édition LF 2025 révise en le disant aussi réalisé, et Tunisie Télécom,
-    dont tous les exercices des éditions LF 2024 et LF 2025 sont imprimés « منجز ».
-    « - » imprimé est une case vide (`case_vide`), distincte d''un zéro imprimé. EN-TÊTES
+    se compare d''une édition à l''autre que sous le même intitulé d''indicateur ;
+    1 824 lignes diffèrent d''une édition à l''autre, dont les comptes provisoires
+    révisés (STEG 2022 : passifs 15 753 en LF 2024, 16 441,8 en LF 2025 ; subvention
+    d''exploitation 3 307 puis 4 707,4 ; ETAP 2020, résultat net −119,2 en LF 2022,
+    −407,1 en LF 2024) et une même année d''une édition à l''autre (SNCFT 2020 : subvention
+    d''exploitation 65 en LF 2022, 105 en LF 2024 ; STIR 2020 : résultat net 30,7
+    en LF 2022, 59,1 en LF 2024 ; STIR 2022 : subvention d''exploitation 4 197,8 en
+    LF 2024, 4 101,0 en LF 2025, résultat net −2 374,3 puis −1 902,9 ; Office des
+    céréales 2022, « réalisé » dans les deux éditions : passifs 8 335,7 en LF 2024,
+    8 054,1 en LF 2025, actifs 5 684,4 puis 5 402,2, concours bancaires 6 564,9 puis
+    6 201,5, subvention d''exploitation 3 692,6 puis 3 653,1 ; SONEDE 2022, probable
+    puis réalisé : résultat net −86,7 puis −21,1 ; ONAS 2022, provisoire puis réalisé
+    : résultat net avant modifications comptables −97,8 puis 2,0 ; Office national
+    de l''huile 2022, provisoire dans les deux éditions : passifs 789,7 puis 899,7,
+    actifs 280,0 puis 525,0, résultat net −32,1 puis −41,4). OFFICE DES CÉRÉALES,
+    RÉSULTATS REPORTÉS : l''édition LF 2024 imprime les résultats reportés augmentés
+    du résultat de l''exercice (2021 : −1 511,2 − 477,2 = −1 988,4), soit ce que l''édition
+    LF 2025 donne à l''exercice suivant, à la révision du résultat de 2022 près (2022
+    : −2 689,2 en LF 2024, −2 689,8 pour 2023 en LF 2025) ; imprimé tel quel. Statut
+    : le dernier exercice de chaque édition est en général provisoire, estimé ou probable
+    ; exception : l''Office des céréales, dont l''édition LF 2024 imprime 2022 « منجز
+    » (réalisé), que l''édition LF 2025 révise en le disant aussi réalisé, et Tunisie
+    Télécom, dont tous les exercices des éditions LF 2024 et LF 2025 sont imprimés
+    « منجز ». « - » imprimé est une case vide, distincte d''un zéro imprimé. EN-TÊTES
     DÉCALÉS DANS L''ÉDITION LF 2024 (colonnes 6 à 8) : l''attribution suit l''ordre
     de l''édition LF 2025, prouvée par l''identité du bilan. ÉCARTS IMPRIMÉS DÉCLARÉS
-    (`ecart_identite`) : dette de la SNCFT, LF 2022, somme des créanciers inférieure
-    au total de 110,9 (2018) et 161,9 (2019) ; ETAP 2020, 0,6 ; STEG 2022 en LF 2024,
-    15 753 au passif et à l''actif pour 37 de fonds propres ; SNCFT en LF 2025, colonne
-    « recettes » qui ne boucle pas avec le total des produits (2021 : 89,8 quand LF
-    2024 imprime 35,8, qui boucle) ; STIR, LF 2022, dette totale inférieure de 50,0
-    à la somme des créanciers les trois années ; STIR 2022 en LF 2024, bilan à 0,8
-    près ; ONAS 2018 en LF 2022, charges d''exploitation imprimées « -283,4 », avec
-    le signe (résultat d''exploitation 56,27 = 339,7 − 283,4) ; SONEDE 2022 en LF
-    2024, produits 663,3 pour une somme de 663,1 ; CPG 2019 en LF 2022, dette totale
-    288,95 pour une somme des créanciers de 288,63 ; GCT, LF 2022, montants entiers,
-    écart d''une unité (dette 2018 et 2019, résultat d''exploitation 2020) ; Office
-    national de l''huile 2022 en LF 2024, 280,0 d''actifs pour 789,7 de passifs et
-    −364,7 de fonds propres (écart −145,0, les variations imprimées confirmant les
-    trois cases ; LF 2025 boucle). OFFICE NATIONAL DE L''HUILE 2023 (LF 2025) : total
-    des passifs en case vide ; la variation imprimée « 2023-2022 » (−54,9) donnerait
-    844,8, qui ne boucle pas avec 526,0 d''actifs et −416,0 de fonds propres : non
-    reporté ; RNTA, LF 2022, dette totale 2018 de 535,76 pour 535,59 de créanciers
+    : dette de la SNCFT, LF 2022, somme des créanciers inférieure au total de 110,9
+    (2018) et 161,9 (2019) ; ETAP 2020, 0,6 ; STEG 2022 en LF 2024, 15 753 au passif
+    et à l''actif pour 37 de fonds propres ; SNCFT en LF 2025, colonne « recettes
+    » qui ne boucle pas avec le total des produits (2021 : 89,8 quand LF 2024 imprime
+    35,8, qui boucle) ; STIR, LF 2022, dette totale inférieure de 50,0 à la somme
+    des créanciers les trois années ; STIR 2022 en LF 2024, bilan à 0,8 près ; ONAS
+    2018 en LF 2022, charges d''exploitation imprimées « -283,4 », avec le signe (résultat
+    d''exploitation 56,27 = 339,7 − 283,4) ; SONEDE 2022 en LF 2024, produits 663,3
+    pour une somme de 663,1 ; CPG 2019 en LF 2022, dette totale 288,95 pour une somme
+    des créanciers de 288,63 ; GCT, LF 2022, montants entiers, écart d''une unité
+    (dette 2018 et 2019, résultat d''exploitation 2020) ; Office national de l''huile
+    2022 en LF 2024, 280,0 d''actifs pour 789,7 de passifs et −364,7 de fonds propres
+    (écart −145,0, les variations imprimées confirmant les trois cases ; LF 2025 boucle).
+    OFFICE NATIONAL DE L''HUILE 2023 (LF 2025) : total des passifs en case vide ;
+    la variation imprimée « 2023-2022 » (−54,9) donnerait 844,8, qui ne boucle pas
+    avec 526,0 d''actifs et −416,0 de fonds propres : non reporté ; RNTA, LF 2022,
+    dette totale 2018 de 535,76 pour 535,59 de créanciers et résultat d''exploitation
+    2019 de −68,1 pour −61,2 ; RNTA, LF 2024, fonds propres et résultats reportés
+    imprimés sans le signe « − » (281,1 pour 2021, −281,1 en LF 2025 ; la ligne des
+    variations de la page confirme le signe), bilan qui ne boucle pas ; RNTA, LF 2025,
+    actifs − passifs − fonds propres = résultat net de l''exercice (96,9 ; 130,7 ;
+    116,2). TUNISAIR, BILAN NON PUBLIÉ : 2020-2022 (LF 2024) et 2021-2023 (LF 2025),
+    cases du bilan remplacées par une note (états financiers non approuvés) ; aucune
+    ligne. Tunisair, statuts LF 2022 : « * » provisoire (2018, 2019), « ** » probable
+    (2020). Tunisie Télécom, LF 2024 et LF 2025 : produits d''exploitation supérieurs
+    à recettes + autres produits de 60,5 (2020), 50,7 (2021), 27,7 (2022) et 30,1
+    (2023), sans ligne qui porte la différence. SONEDE, BILAN NON PUBLIÉ : 2022 dans
+    l''édition LF 2024 et 2023 dans l''édition LF 2025, les onze cases du bilan sont
+    remplacées par une note (états financiers non transmis, puis non approuvés) ;
+    aucune ligne, ce ne sont pas des cases vides. GCT 2023 dans l''édition LF 2025
+    : ligne remplacée par une note (comptes de 2022 en cours de clôture) ; aucune
+    ligne. CPG et GCT : aucune subvention d''exploitation (0 en LF 2022, « - » ensuite).
+    GCT 2022, estimé (LF 2024) puis provisoire (LF 2025) : résultat net 296,0 puis
+    63,1. SONEDE 2019 dans l''édition LF 2022 : « * », états financiers non approuvés
+    (statut : comptes non approuvés). STIR, LF 2024 : « *660,4 » (autres produits
+    d''exploitation 2021), appel de la note « منحة دعم المحروقات لسنة 2021 باعتبار
+    إعادة توظيف عائدات عنصر الخزن الاحتياطي بقيمة 624,5 م دينار ضمن إيرادات الاستغلال
+    (بصدد التسوية) » ; LF 2025 imprime 35,8 pour la même case. STIR 2023 (LF 2025)
+    : total des passifs et immobilisations nettes en case vide. RÉSULTAT NET : les
+    classements des dix premières retiennent le résultat avant modifications comptables
+    (STEG 2021 : −42,7 ; 3 469,6 après) ; SNCFT 2019 : −119,8 sur la fiche, −113,78
+    dans le classement de la même édition. La subvention d''exploitation est une ligne
+    comptable de l''entreprise : elle ne concorde pas avec les transferts du budget
+    par entreprise. TRANSTU : bilan non publié (LF 2024 : 2021 et 2022 remplacés par
+    une note, états financiers 2020-2022 non approuvés ; LF 2025 : seuls les résultats
+    reportés sont imprimés) ; aucune ligne pour ces cases. LF 2024 p. 83, en-têtes
+    décalés : fonds propres 2020 lus 1 110 (positifs ; −713,5 fin 2018 en LF 2022),
+    résultats reportés −1 621 (= ce que LF 2025 donne pour 2021). Dette totale 2018
+    (LF 2022) 981 pour 982 de créanciers, écart déclaré. TUNISIE AUTOROUTES : LF 2024,
+    produits supérieurs à leurs composantes de 3,5, 3,3 et 1,9 (production immobilisée,
+    que LF 2025 range dans les autres produits), bilan 2021 à 0,4 près, déclarés ;
+    LF 2025, subvention d''exploitation 2022 de 320,2 = avances de l''État pour les
+    échéances de prêts extérieurs de 2021 et 2022, comptées en subvention (note imprimée)
+    ; 2021 retraité (modifications comptables) : fonds propres 882,6 en LF 2024, 778,8
+    en LF 2025. OFFICE NATIONAL DES POSTES : comptes imprimés dans le tableau des
+    autres entreprises publiques du secteur quasi financier (LF 2022 p. 44, tableau
+    22 ; LF 2024 p. 63, tableau 27 ; LF 2025 p. 40), même mise en page que les fiches
+    ; aucune subvention d''exploitation (0 en LF 2022, « - » ensuite) ; charges financières
+    nettes de signe opposé d''une édition à l''autre (2021 : 23,4 en LF 2024, −23,4
+    en LF 2025 ; produits financiers nets), imprimées telles quelles ; résultat net
+    2022 provisoire 85,3 (LF 2024), réalisé 106,9 (LF 2025) ; indicateurs d''activité
+    du même tableau (cartes de paiement, comptes et encours de l''épargne postale)
+    non versés. OFFICE DU COMMERCE DE LA TUNISIE, ÉDITION LF 2024 : la colonne 2022
+    du bloc « résultat » (quatorze lignes, de « recettes » à « liquidités ») imprime
+    les variations 2021/2020 (recettes 17,9 ; charges d''exploitation 144,2 ; résultat
+    net −128,6) et non les niveaux de 2022 (LF 2025 : 739,6 ; 1 249,4 ; −424,0) ;
+    imprimé tel quel, les identités tenant entre variations — NE PAS lire ces cases
+    comme 2022. « Total des passifs » imprimé égal au total des actifs (total des
+    passifs et des fonds propres) : écart déclaré, égal à l''opposé des fonds propres
+    (241,7 ; 369,9 ; 794,2) ; LF 2025 boucle. Ligne des stocks nets propre à cette
+    fiche ; pas de ligne de subventions d''investissement en LF 2022. Charges financières
+    nettes de signes opposés d''une édition à l''autre (LF 2024 −20,2, LF 2025 19,9
+    pour 2021). TUNISIE TÉLÉCOM : LF 2022, mise en page en colonnes par exercice,
+    dette par créancier qui boucle ; LF 2024, ligne de 2020 sans exercice imprimé
+    (cellule fusionnée avec le nom de la société), attribuée par les variations imprimées
+    et l''effectif ; 2022 (LF 2024) et 2023 (LF 2025) imprimés « منجز » (réalisé)
+    ; résultats reportés 0,0 en 2022 et 2023 ; immobilisations nettes 2021 : 2 247,5
+    en LF 2024, 2 247,6 en LF 2025. AGENCE TECHNIQUE DES TRANSPORTS TERRESTRES (ATTT)
+    : ni dette financière ni subvention d''exploitation (zéros imprimés) ; LF 2022,
+    capitaux propres 2018 et 2019 imprimés avec la virgule arabe (51،3 ; 48،8), produits
+    2020 avec un point (134.3) ; bilan qui ne boucle pas, écarts déclarés : 2022 en
+    LF 2024 (provisoire), 73,0 d''actifs pour 45,1 de passifs et 34,6 de fonds propres
+    (−6,7 ; LF 2025 boucle, 85,1 ; 44,4 ; 40,8), 2023 en LF 2025 (provisoire), 86,6
+    pour 47,0 et 34,0 (+5,6) ; charges financières nettes de signe opposé (2021 :
+    0,3 en LF 2024, −0,3 en LF 2025) ; 2022 provisoire puis réalisé : résultat net
+    −3,4 puis −5,4. BANQUES PUBLIQUES (STB, BH) : tableau d''indicateurs, aucune identité
+    comptable ; grandeurs propres aux banques ; STB 2020, actifs 12 349 (LF 2022)
+    puis 12 249 (LF 2024) ; variations imprimées discordantes non versées (STB, LF
+    2024, résultat d''exploitation 2022-2021 ; BH, LF 2025, LCR 2022-2021). CPSCL
+    : LF 2024, total des passifs égal au total des actifs (écart = −fonds propres)
+    ; LF 2025, 2023, bilan à 104,2 près ; la ligne « concours bancaires » porte les
+    aides de l''État et les dons extérieurs non transférés aux communes (note de la
+    page LF 2025), pas des crédits bancaires. PREUVES DE LECTURE : identités du bilan,
+    des produits et du résultat d''exploitation ; effectif et charges de personnel
+    identiques, ligne à ligne (597), aux effectifs par entreprise lus sur les mêmes
+    pages ; chaque ligne recoupée avec le texte de la page. Lu sur l''image des pages.'
+  titre_ar: 'المنشآت العمومية: جذاذات المنشآت (الشركة التونسية للكهرباء والغاز، المؤسسة
+    التونسية للأنشطة البترولية، الشركة الوطنية للسكك الحديدية التونسية، الشركة التونسية
+    لصناعات التكرير، ديوان الحبوب، الشركة الوطنية لاستغلال وتوزيع المياه، الديوان
+    الوطني للتطهير، شركة فسفاط قفصة، المجمع الكيميائي التونسي، شركة نقل تونس، شركة
+    تونس للطرقات السيارة، الخطوط التونسية، الوكالة الوطنية للتبغ والوقيد، الديوان
+    الوطني للزيت، اتصالات تونس، الديوان الوطني للبريد، ديوان التجارة التونسي، الوكالة
+    الفنية للنقل البري، الشركة التونسية للتنقيب)، 2018-2023، حسب طبعة التقرير المرفق
+    بقانون المالية'
+  unite_ar: ملايين الدنانير الجارية؛ عون
+  perimetre_ar: وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جذاذات
+    المنشآت في طبعات قانون المالية لسنوات 2022 و2024 و2025
+  caveats_ar: لا ربط بين الطبعات. أرقام السنة الأخيرة من كلّ طبعة وقتية أو تقديرية
+    أو محتملة في الغالب (باستثناء ديوان الحبوب، سنة 2022 في طبعة 2024، واتصالات تونس
+    في طبعتي 2024 و2025). قُرئت من الصورة.
+  fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'AUCUN RACCORD ENTRE ÉDITIONS NI ENTRE MISES EN PAGE : une grandeur
+    ne se compare d''une édition à l''autre que sous le même code (`indicateur`) ;
+    `divergence_entre_editions` signale 1824 lignes, dont les comptes provisoires
+    révisés (STEG 2022 : passifs 15 753 en LF 2024, 16 441,8 en LF 2025 ; subvention
+    d''exploitation 3 307 puis 4 707,4 ; ETAP 2020, résultat net −119,2 en LF 2022,
+    −407,1 en LF 2024) et une même année d''une édition à l''autre (SNCFT 2020 : subvention
+    d''exploitation 65 en LF 2022, 105 en LF 2024 ; STIR 2020 : résultat net 30,7
+    en LF 2022, 59,1 en LF 2024 ; STIR 2022 : subvention d''exploitation 4 197,8 en
+    LF 2024, 4 101,0 en LF 2025, résultat net −2 374,3 puis −1 902,9 ; Office des
+    céréales 2022, « réalisé » dans les deux éditions : passifs 8 335,7 en LF 2024,
+    8 054,1 en LF 2025, actifs 5 684,4 puis 5 402,2, concours bancaires 6 564,9 puis
+    6 201,5, subvention d''exploitation 3 692,6 puis 3 653,1 ; SONEDE 2022, probable
+    puis réalisé : résultat net −86,7 puis −21,1 ; ONAS 2022, provisoire puis réalisé
+    : résultat net avant modifications comptables −97,8 puis 2,0 ; Office national
+    de l''huile 2022, provisoire dans les deux éditions : passifs 789,7 puis 899,7,
+    actifs 280,0 puis 525,0, résultat net −32,1 puis −41,4). OFFICE DES CÉRÉALES,
+    RÉSULTATS REPORTÉS : l''édition LF 2024 imprime les résultats reportés augmentés
+    du résultat de l''exercice (2021 : −1 511,2 − 477,2 = −1 988,4), soit ce que l''édition
+    LF 2025 donne à l''exercice suivant, à la révision du résultat de 2022 près (2022
+    : −2 689,2 en LF 2024, −2 689,8 pour 2023 en LF 2025) ; imprimé tel quel. `statut`
+    : le dernier exercice de chaque édition est en général provisoire, estimé ou probable
+    ; exception : l''Office des céréales, dont l''édition LF 2024 imprime 2022 « منجز
+    » (réalisé), que l''édition LF 2025 révise en le disant aussi réalisé, et Tunisie
+    Télécom, dont tous les exercices des éditions LF 2024 et LF 2025 sont imprimés
+    « منجز ». « - » imprimé est une case vide (`case_vide`), distincte d''un zéro
+    imprimé. EN-TÊTES DÉCALÉS DANS L''ÉDITION LF 2024 (colonnes 6 à 8) : l''attribution
+    suit l''ordre de l''édition LF 2025, prouvée par l''identité du bilan. ÉCARTS
+    IMPRIMÉS DÉCLARÉS (`ecart_identite`) : dette de la SNCFT, LF 2022, somme des créanciers
+    inférieure au total de 110,9 (2018) et 161,9 (2019) ; ETAP 2020, 0,6 ; STEG 2022
+    en LF 2024, 15 753 au passif et à l''actif pour 37 de fonds propres ; SNCFT en
+    LF 2025, colonne « recettes » qui ne boucle pas avec le total des produits (2021
+    : 89,8 quand LF 2024 imprime 35,8, qui boucle) ; STIR, LF 2022, dette totale inférieure
+    de 50,0 à la somme des créanciers les trois années ; STIR 2022 en LF 2024, bilan
+    à 0,8 près ; ONAS 2018 en LF 2022, charges d''exploitation imprimées « -283,4
+    », avec le signe (résultat d''exploitation 56,27 = 339,7 − 283,4) ; SONEDE 2022
+    en LF 2024, produits 663,3 pour une somme de 663,1 ; CPG 2019 en LF 2022, dette
+    totale 288,95 pour une somme des créanciers de 288,63 ; GCT, LF 2022, montants
+    entiers, écart d''une unité (dette 2018 et 2019, résultat d''exploitation 2020)
+    ; Office national de l''huile 2022 en LF 2024, 280,0 d''actifs pour 789,7 de passifs
+    et −364,7 de fonds propres (écart −145,0, les variations imprimées confirmant
+    les trois cases ; LF 2025 boucle). OFFICE NATIONAL DE L''HUILE 2023 (LF 2025)
+    : total des passifs en case vide ; la variation imprimée « 2023-2022 » (−54,9)
+    donnerait 844,8, qui ne boucle pas avec 526,0 d''actifs et −416,0 de fonds propres
+    : non reporté ; RNTA, LF 2022, dette totale 2018 de 535,76 pour 535,59 de créanciers
     et résultat d''exploitation 2019 de −68,1 pour −61,2 ; RNTA, LF 2024, fonds propres
     et résultats reportés imprimés sans le signe « − » (281,1 pour 2021, −281,1 en
     LF 2025 ; la ligne des variations de la page confirme le signe), bilan qui ne
@@ -5920,21 +6573,6 @@
     lue sur les mêmes pages ; chaque ligne recoupée avec la couche texte de la page.
     LU À L''IMAGE à 170 dpi le 27 octobre 2026 (300 dpi le 28 octobre pour les ajouts,
     le 29 octobre pour Tunisie Télécom, l''Office national des postes et l''ATTT).'
-  titre_ar: 'المنشآت العمومية: جذاذات المنشآت (الشركة التونسية للكهرباء والغاز، المؤسسة
-    التونسية للأنشطة البترولية، الشركة الوطنية للسكك الحديدية التونسية، الشركة التونسية
-    لصناعات التكرير، ديوان الحبوب، الشركة الوطنية لاستغلال وتوزيع المياه، الديوان
-    الوطني للتطهير، شركة فسفاط قفصة، المجمع الكيميائي التونسي، شركة نقل تونس، شركة
-    تونس للطرقات السيارة، الخطوط التونسية، الوكالة الوطنية للتبغ والوقيد، الديوان
-    الوطني للزيت، اتصالات تونس، الديوان الوطني للبريد، ديوان التجارة التونسي، الوكالة
-    الفنية للنقل البري، الشركة التونسية للتنقيب)، 2018-2023، حسب طبعة التقرير المرفق
-    بقانون المالية'
-  unite_ar: ملايين الدنانير الجارية؛ عون
-  perimetre_ar: وزارة المالية، التقرير حول المنشآت العمومية (الملحق عدد 9)، جذاذات
-    المنشآت في طبعات قانون المالية لسنوات 2022 و2024 و2025
-  caveats_ar: لا ربط بين الطبعات. أرقام السنة الأخيرة من كلّ طبعة وقتية أو تقديرية
-    أو محتملة في الغالب (باستثناء ديوان الحبوب، سنة 2022 في طبعة 2024، واتصالات تونس
-    في طبعتي 2024 و2025). قُرئت من الصورة.
-  fiche: sources/entreprises-publiques.md
 - id: steg-etats-financiers
   titre: 'STEG : bilan et état de résultat publiés, exercices 2013-2023'
   sources:
@@ -5962,6 +6600,24 @@
     (fichier, exercice, colonne, grandeur)'
   caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE : jamais raccordés
     aux fiches du ministère des Finances, même quand les deux impriment la même valeur
+    (subvention d''exploitation de 2018, 2020, 2021, 2022 : identique). La valeur
+    retenue est celle des états de l''exercice ; la colonne de comparaison des états
+    suivants peut différer (12 lignes : 2018 relu en 2019, actifs 9 563,8 puis 9 483,9
+    ; 2019 « retraité » dans les états de 2020 pour la surtaxe municipale ; écarts
+    d''un dinar). ÉCART IMPRIMÉ : colonne 2017 des états de 2018, actifs ≠ capitaux
+    propres + passifs de 15 453 DT, déclaré. L''état de résultat ne donne ni total
+    des produits, ni total des charges d''exploitation, ni charges de personnel. Résultat
+    après modifications comptables : 2015, 2017, 2021 (+3 469,6), 2022 (−2 716,1),
+    2023. LECTURE : texte et image des documents ; 2015 et 2020 sur l''image seulement
+    ; 2019 et 2022 sur le texte, recoupées avec l''annexe 9 du ministère.'
+  titre_ar: 'الشركة التونسية للكهرباء والغاز: الموازنة وقائمة النتائج المنشورة، 2013-2023'
+  unite_ar: ملايين الدنانير الجارية
+  perimetre_ar: القوائم المالية المنشورة للشركة التونسية للكهرباء والغاز، السنوات
+    المحاسبية 2014-2023 مع سنة المقارنة
+  caveats_ar: حسابات المنشأة وليست مصدرا ميزانيّا؛ لا ربط مع جذاذات وزارة المالية.
+  fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE : jamais raccordés
+    aux fiches du ministère des Finances, même quand les deux impriment la même valeur
     (subvention d''exploitation de 2018, 2020, 2021, 2022 : identique). `fichier_du_meme_exercice`
     marque la colonne de l''exercice ; la colonne de comparaison du fichier suivant
     peut différer (`divergence_entre_fichiers`, 12 lignes : 2018 relu en 2019, actifs
@@ -5972,12 +6628,6 @@
     de personnel. Résultat après modifications comptables : 2015, 2017, 2021 (+3 469,6),
     2022 (−2 716,1), 2023. LECTURE : couche texte et image ; 2015 et 2020 à l''image
     seulement ; 2019 et 2022 sur la couche texte, recoupées avec l''annexe 9 du ministère.'
-  titre_ar: 'الشركة التونسية للكهرباء والغاز: الموازنة وقائمة النتائج المنشورة، 2013-2023'
-  unite_ar: ملايين الدنانير الجارية
-  perimetre_ar: القوائم المالية المنشورة للشركة التونسية للكهرباء والغاز، السنوات
-    المحاسبية 2014-2023 مع سنة المقارنة
-  caveats_ar: حسابات المنشأة وليست مصدرا ميزانيّا؛ لا ربط مع جذاذات وزارة المالية.
-  fiche: sources/entreprises-publiques.md
 - id: etap-rapports-annuels
   titre: 'ETAP : effectif, produits d''exploitation, revenus et résultat net d''après
     ses rapports annuels, exercices 2004-2024'
@@ -6007,6 +6657,38 @@
   output: data/processed/entreprises-publiques/etap_rapports_annuels_2004_2024.csv
   unite: millions de dinars courants ; agents pour l'effectif (colonne unite)
   perimetre: 'rapports annuels de l''Entreprise tunisienne d''activités pétrolières,
+    2005 à 2024 sauf 2020 (aucun rapport publié), chacun donnant l''exercice et, le
+    plus souvent, l''exercice précédent : effectif total en fin d''année, total des
+    produits d''exploitation, ligne « revenus » de l''état de résultat ou du détail
+    des revenus, résultat net de l''exercice, et la seule contribution au budget de
+    l''État imprimée (contribution conjoncturelle de la loi de finances pour 2017,
+    20,6 MD sur le résultat de 2016) ; une ligne par (rapport, exercice, grandeur)'
+  caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE : jamais raccordés
+    aux fiches du ministère des Finances, avec lesquelles ils concordent pour 2018,
+    2020, 2021 et 2022 (résultat, produits, effectif). La valeur retenue est celle
+    du rapport de l''exercice ; 2004 vient du rapport de 2005, 2020 du rapport de
+    2021. DIVERGENCES ENTRE RAPPORTS : 2006, les trois montants diffèrent entre les
+    rapports de 2006 et de 2007 (résultat net 190,3 puis 194,5) ; 2023, colonne «
+    retraité » du rapport de 2024 (résultat 392,0 puis 401,6). DANS UN MÊME RAPPORT
+    : 2008, effectif 684 (p. 43) et 682 (p. 4) ; 2010, résultat net 146,2 (état) et
+    155 (indicateurs) — la ligne retenue est celle de l''état, l''autre en remarque.
+    2014 : « résultat des activités ordinaires après impôts », le rapport de 2015
+    imprimant la même valeur comme résultat net. 2024 : résultat après modifications
+    comptables de 272,8 MD, non retenu. 2019 : effectif seul (aucun état financier
+    dans le rapport). 2016 : total des produits d''après la page des indicateurs,
+    arrondi au million, et d''après le rapport de 2017. COUVERTURE : le rapport de
+    2015 porte en page 1 deux couvertures (« 2015 » et « RAPPORT ANNUEL 2016 ») ;
+    le corps couvre 2015. Les impôts et redevances versés ne sont pas relevés. LECTURE
+    : texte et image des documents ; rapports de 2006 et 2015 (numérisés) et états
+    de 2014, 2017, 2018, 2021 et 2023 sur l''image seulement.'
+  titre_ar: 'المؤسسة التونسية للأنشطة البترولية: عدد الأعوان والإيرادات والنتيجة الصافية
+    حسب تقاريرها السنوية، 2004-2024'
+  unite_ar: ملايين الدنانير الجارية؛ عون
+  perimetre_ar: التقارير السنوية للمؤسسة التونسية للأنشطة البترولية، 2005-2024 باستثناء
+    2020
+  caveats_ar: حسابات المنشأة وليست مصدرا ميزانيّا؛ لا ربط مع جذاذات وزارة المالية.
+  fiche: sources/entreprises-publiques.md
+  _amont_perimetre: 'rapports annuels de l''Entreprise tunisienne d''activités pétrolières,
     2005 à 2024 sauf 2020 (aucun rapport dans le fonds), chacun donnant l''exercice
     et, le plus souvent, l''exercice précédent : effectif total en fin d''année, total
     des produits d''exploitation (`produits_exploitation`), ligne « revenus » de l''état
@@ -6014,7 +6696,7 @@
     et la seule contribution au budget de l''État imprimée (contribution conjoncturelle
     de la loi de finances pour 2017, 20,6 MD sur le résultat de 2016) ; une ligne
     par (rapport, exercice, grandeur)'
-  caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE : jamais raccordés
+  _amont_caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE : jamais raccordés
     aux fiches du ministère des Finances, avec lesquelles ils concordent pour 2018,
     2020, 2021 et 2022 (résultat, produits, effectif). `rapport_du_meme_exercice`
     marque la lecture dans le rapport de l''exercice ; 2004 vient du rapport de 2005,
@@ -6032,13 +6714,6 @@
     (« 2015 » et « RAPPORT ANNUEL 2016 ») ; le corps couvre 2015. Les impôts et redevances
     versés ne sont pas relevés. LECTURE : couche texte et image ; rapports de 2006
     et 2015 (scans) et états de 2014, 2017, 2018, 2021 et 2023 à l''image seulement.'
-  titre_ar: 'المؤسسة التونسية للأنشطة البترولية: عدد الأعوان والإيرادات والنتيجة الصافية
-    حسب تقاريرها السنوية، 2004-2024'
-  unite_ar: ملايين الدنانير الجارية؛ عون
-  perimetre_ar: التقارير السنوية للمؤسسة التونسية للأنشطة البترولية، 2005-2024 باستثناء
-    2020
-  caveats_ar: حسابات المنشأة وليست مصدرا ميزانيّا؛ لا ربط مع جذاذات وزارة المالية.
-  fiche: sources/entreprises-publiques.md
 - id: cdf-activite
   titre: 'Activité de la Cour de discipline financière, 1986-2009 : saisines, affaires
     tranchées, condamnations à l''amende, affaires en cours, d''après ses rapports
@@ -6256,24 +6931,22 @@
     SNCFT, TRANSTU, SONEDE, El Fouladh, TTN, Tunisie Autoroutes (+ effectifs rapportés).
     SOURCE UNIQUE des comptes primaires EP, consolidée des collectes sourcées par
     ligne (source_fichier + page). Une ligne par (entité, exercice, grandeur).'
-  caveats: 'PROVENANCE PAR LIGNE : chaque valeur porte son fichier et sa page (colonnes
-    source_fichier, page) et sa méthode (lecture). NIVEAU DE PREUVE DE LA VA (colonne
-    evidence_va) : A = VA brute imprimée au SIG, re-vérifiée (STEG, Tunisair, SOTRAPIL,
-    Ciments, SOTUMAG) ou posée par l''entreprise (CPG, GCT) ; B = calculée et corroborée
-    par l''identité INDÉPENDANTE résultat+personnel+dotations (ETAP, El Fouladh, TTN,
-    Poste, Tunisie Autoroutes) ; C = calculée, cohérence de lecture seule, non indépendamment
-    corroborée (SNCFT, TRANSTU : identité = clôture du même état ; SONEDE : base SIG
-    vérifiée sur le fond, autres produits post-VA documentés). CONTRÔLES D''IDENTITÉ
-    reportés (colonne ecart_identite), JAMAIS forcés : résidus attribués et vérifiés
-    — variation de stock de pétrole brut (ETAP, exclue de la VA), subvention d''équilibre
-    (El Fouladh 2012, hors VA prix de base), quote-part subventions d''investissement
-    et apurement CNRPS 2015 (SONEDE, post-VA). EXCLUT la couche générée grandeurs-productivite-ep.csv
-    (bug SIG « Marge sur coût matières » prouvé sur Tunisair 2009/2010) : la VA de
-    niveau A vient des vérifications sur état financier. TRAITEMENT DE LA SUBVENTION
-    (prix de base vs coût des facteurs) et séries « hors subvention » (SNCFT, TRANSTU)
-    : voir docs/notes/rationalisation-source-unique-ep-erreurs-risques.md et la note
-    de conventions de VA. Montants en MD ; quelques valeurs calculées sans montant
-    imprimé brut (colonne imprime vide, lecture = calcul).'
+  caveats: 'PROVENANCE PAR LIGNE : chaque valeur porte son document, sa page et sa
+    méthode de lecture. NIVEAU DE PREUVE DE LA VA : A = VA brute imprimée au SIG,
+    re-vérifiée (STEG, Tunisair, SOTRAPIL, Ciments, SOTUMAG) ou posée par l''entreprise
+    (CPG, GCT) ; B = calculée et corroborée par l''identité INDÉPENDANTE résultat+personnel+dotations
+    (ETAP, El Fouladh, TTN, Poste, Tunisie Autoroutes) ; C = calculée, cohérence de
+    lecture seule, non indépendamment corroborée (SNCFT, TRANSTU : identité = clôture
+    du même état ; SONEDE : base SIG vérifiée sur le fond, autres produits post-VA
+    documentés). CONTRÔLES D''IDENTITÉ reportés, JAMAIS forcés : résidus attribués
+    et vérifiés — variation de stock de pétrole brut (ETAP, exclue de la VA), subvention
+    d''équilibre (El Fouladh 2012, hors VA prix de base), quote-part subventions d''investissement
+    et apurement CNRPS 2015 (SONEDE, post-VA). La VA de niveau A vient des vérifications
+    sur état financier, une extraction antérieure du solde « Marge sur coût matières
+    » s''étant révélée fausse (Tunisair 2009/2010). TRAITEMENT DE LA SUBVENTION (prix
+    de base vs coût des facteurs) et séries « hors subvention » (SNCFT, TRANSTU) :
+    conventions de VA propres au précis. Montants en MD ; quelques valeurs calculées
+    sans montant imprimé brut (sans montant imprimé, la valeur est un calcul).'
   titre_ar: 'المنشآت العمومية: الحسابات الأولية (القيمة المضافة ومكوناتها) من القوائم
     المالية، 16 منشأة، 2000-2025'
   unite_ar: ملايين الدنانير الجارية؛ عون لعدد الأعوان
@@ -6282,6 +6955,24 @@
   caveats_ar: إسناد لكل قيمة؛ مستوى إثبات القيمة المضافة (A/B/C)؛ ضوابط الهوية مُبلّغة
     لا مفروضة؛ يستثني الطبقة المولّدة المعطوبة.
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'PROVENANCE PAR LIGNE : chaque valeur porte son fichier et sa page
+    (colonnes source_fichier, page) et sa méthode (lecture). NIVEAU DE PREUVE DE LA
+    VA (colonne evidence_va) : A = VA brute imprimée au SIG, re-vérifiée (STEG, Tunisair,
+    SOTRAPIL, Ciments, SOTUMAG) ou posée par l''entreprise (CPG, GCT) ; B = calculée
+    et corroborée par l''identité INDÉPENDANTE résultat+personnel+dotations (ETAP,
+    El Fouladh, TTN, Poste, Tunisie Autoroutes) ; C = calculée, cohérence de lecture
+    seule, non indépendamment corroborée (SNCFT, TRANSTU : identité = clôture du même
+    état ; SONEDE : base SIG vérifiée sur le fond, autres produits post-VA documentés).
+    CONTRÔLES D''IDENTITÉ reportés (colonne ecart_identite), JAMAIS forcés : résidus
+    attribués et vérifiés — variation de stock de pétrole brut (ETAP, exclue de la
+    VA), subvention d''équilibre (El Fouladh 2012, hors VA prix de base), quote-part
+    subventions d''investissement et apurement CNRPS 2015 (SONEDE, post-VA). EXCLUT
+    la couche générée grandeurs-productivite-ep.csv (bug SIG « Marge sur coût matières
+    » prouvé sur Tunisair 2009/2010) : la VA de niveau A vient des vérifications sur
+    état financier. TRAITEMENT DE LA SUBVENTION (prix de base vs coût des facteurs)
+    et séries « hors subvention » (SNCFT, TRANSTU) : voir docs/notes/rationalisation-source-unique-ep-erreurs-risques.md
+    et la note de conventions de VA. Montants en MD ; quelques valeurs calculées sans
+    montant imprimé brut (colonne imprime vide, lecture = calcul).'
 - id: entreprises-publiques-ratios-bancaires
   titre: 'Banques publiques : coefficient d''exploitation, ROA et ROE lus des états
     financiers, BNA, STB, BH, BTE, 2000-2025'
@@ -6303,13 +6994,12 @@
     résultat après modifications, total actifs, capitaux propres). Une ligne par (banque,
     exercice, grandeur).'
   caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE. Toutes les grandeurs
-    brutes sont LUES À L''IMAGE des états financiers (pdftoppm puis lecture), après
-    qu''une construction antérieure sur une couche générée se soit révélée fausse
-    (résultat net mal lu, frais de personnel reclassés). CHAÎNAGE N/N-1 vérifié (valeur
-    d''une année = colonne comparative de l''EF suivant) ; les retraitements entre
-    éditions sont signalés dans les remarques des fichiers raw, non corrigés. CONTRÔLE
-    À L''IDENTIQUE : le coefficient d''exploitation calculé concorde au dixième avec
-    le `bq_coefficient_exploitation` des fiches du ministère des Finances sur 2018-2023
+    brutes sont LUES SUR L''IMAGE des états financiers, une lecture antérieure du
+    texte numérisé s''étant révélée fausse (résultat net mal lu, frais de personnel
+    reclassés). CHAÎNAGE N/N-1 vérifié (valeur d''une année = colonne comparative
+    de l''EF suivant) ; les retraitements entre éditions sont signalés, non corrigés.
+    CONTRÔLE À L''IDENTIQUE : le coefficient d''exploitation calculé concorde au dixième
+    avec le coefficient d''exploitation des fiches du ministère des Finances sur 2018-2023
     (toutes les banques, y compris STB 2020 désormais résolu). RÉSULTAT POUR ROA/ROE
     = résultat APRÈS modifications comptables (ce que retient le ministère ; = résultat
     net quand il n''y a pas de ligne de modifications). ROE EN CASE VIDE QUAND LES
@@ -6325,6 +7015,23 @@
   caveats_ar: حسابات المنشأة؛ مطابقة مع جذاذات وزارة المالية 2018-2023 عدا STB 2020؛
     ROE فارغ عند أموال ذاتية سالبة.
   fiche: sources/entreprises-publiques.md
+  _amont_caveats: 'COMPTES DE L''ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE. Toutes les
+    grandeurs brutes sont LUES À L''IMAGE des états financiers (pdftoppm puis lecture),
+    après qu''une construction antérieure sur une couche générée se soit révélée fausse
+    (résultat net mal lu, frais de personnel reclassés). CHAÎNAGE N/N-1 vérifié (valeur
+    d''une année = colonne comparative de l''EF suivant) ; les retraitements entre
+    éditions sont signalés dans les remarques des fichiers raw, non corrigés. CONTRÔLE
+    À L''IDENTIQUE : le coefficient d''exploitation calculé concorde au dixième avec
+    le `bq_coefficient_exploitation` des fiches du ministère des Finances sur 2018-2023
+    (toutes les banques, y compris STB 2020 désormais résolu). RÉSULTAT POUR ROA/ROE
+    = résultat APRÈS modifications comptables (ce que retient le ministère ; = résultat
+    net quand il n''y a pas de ligne de modifications). ROE EN CASE VIDE QUAND LES
+    CAPITAUX PROPRES SONT ≤ 0 (le ratio explose à fonds propres impairés ; on lit
+    alors le ROA). BILAN (total actifs, capitaux propres) non lu toutes les années
+    → ROA/ROE sur 2000 et 2008-2024 selon la banque ; coefficient d''exploitation
+    sur toute la période. BH antérieur à 2016 : EF en dinars (convertis en MD). Quelques
+    exercices (BH 2004/2006/2007/2018, BTE 2005/2007/2018) absents en individuel,
+    repris de la colonne comparative de l''EF suivant.'
 - id: cnat-approche-revenus
   titre: 'PIB selon l''approche des revenus : rémunération des salariés (travail),
     revenu d''exploitation (capital), impôts nets ; par base, 2005-2025'
@@ -6342,17 +7049,16 @@
     la plus récente par année). Base 1997 : 2005-2017 ; base 2015 : 2015-2025 ; les
     éditions base 1983 (SCN 1968) ne publient pas ce tableau.'
   caveats: 'LES NIVEAUX NE SE COMPARENT PAS D''UNE BASE À L''AUTRE (base 2015 ≈ +6
-    % sur base 1997) : filtrer `base`, tracer la part du PIB PAR SEGMENTS, ne jamais
-    chaîner. REVENU MIXTE : `revenu_exploitation` mêle l''excédent des sociétés et
-    le revenu mixte des entreprises individuelles (ménages) — la part des salaires
+    % sur base 1997) : la part du PIB se trace PAR SEGMENTS, sans jamais chaîner les
+    bases. REVENU MIXTE : le revenu d''exploitation mêle l''excédent des sociétés
+    et le revenu mixte des entreprises individuelles (ménages) — la part des salaires
     (≈ 36 % en 2005 à 43 % en 2024) SOUS-ESTIME le travail (le travail des indépendants
     est compté en capital) ; pour un partage corrigé, calculer sur la seule VA des
-    sociétés (par secteur institutionnel, présent dans le tableau, à extraire) ou
-    imputer le revenu mixte. Garde-fou de construction : identité PIB = rémunération
-    + impôts − subventions + revenu d''exploitation vérifiée à 0,1 MD près. Ancres
-    contrôlées : rémunération 2021=55 588,7 ; 2015=35 572,6 ; 2020=50 242,1 ; PIB
-    2012=70 354,5. Ni la BCT ni les CSV cnat-consolide/* ne donnent ce découpage en
-    niveaux. Voir docs/cnat-approche-revenus.md.'
+    sociétés (la ventilation par secteur institutionnel figure dans le tableau mais
+    n''est pas reprise ici) ou imputer le revenu mixte. Contrôle : l''identité PIB
+    = rémunération + impôts − subventions + revenu d''exploitation vérifiée à 0,1
+    MD près. Ancres contrôlées : rémunération 2021=55 588,7 ; 2015=35 572,6 ; 2020=50
+    242,1 ; PIB 2012=70 354,5. La BCT ne donne pas ce découpage en niveaux.'
   titre_ar: 'الناتج المحلي الإجمالي حسب مقاربة المداخيل: تعويضات الأجراء (العمل)،
     فائض الاستغلال (رأس المال)، الضرائب الصافية؛ حسب الأساس، 2005-2025'
   unite_ar: بملايين الدنانير الجارية؛ الحصص بالنسبة المئوية من الناتج
@@ -6361,16 +7067,33 @@
     + الدخل المختلط)، الضرائب على الإنتاج والتوريد، الدعم، الناتج بأسعار السوق. مجمّع
     حسب الأساس (أحدث إصدار لكل سنة). الأساس 1997: 2005-2017؛ الأساس 2015: 2015-2025.'
   caveats_ar: 'لا تُقارن المستويات من أساس إلى آخر (الأساس 2015 أعلى بنحو 6 % من الأساس
-    1997): يُرشَّح حسب `base` وتُرسم الحصة على مقاطع، دون وصل. الدخل المختلط: يجمع
-    `revenu_exploitation` فائض الشركات والدخل المختلط للمؤسسات الفردية (ضمن الأسر)،
-    لذا تُقلّل حصة الأجور من تقدير عامل العمل. ضمان البناء: التحقق من المطابقة المحاسبية
-    بفارق لا يتجاوز 0,1 م.د.'
+    1997): تُرسم الحصة على مقاطع حسب الأساس، دون وصل. الدخل المختلط: يجمع فائض الاستغلال
+    فائض الشركات والدخل المختلط للمؤسسات الفردية (ضمن الأسر)، لذا تُقلّل حصة الأجور
+    من تقدير عامل العمل. المراقبة: التحقق من المطابقة المحاسبية بفارق لا يتجاوز 0,1
+    م.د.'
   fiche: docs/cnat-approche-revenus.md
   licences:
   - 'INS (sources ins-*) : conditions d''utilisation de l''INS, https://ins.tn/en/conditions-utilisation
     (consultées le 2026-10-27) : réutilisation commerciale et non commerciale, redistribution
     et transformation autorisées ; citer le producteur et la date de mise à jour,
     ne pas suggérer une caution officielle ni tromper sur le contenu ; droit tunisien'
+  _amont_caveats: 'LES NIVEAUX NE SE COMPARENT PAS D''UNE BASE À L''AUTRE (base 2015
+    ≈ +6 % sur base 1997) : filtrer `base`, tracer la part du PIB PAR SEGMENTS, ne
+    jamais chaîner. REVENU MIXTE : `revenu_exploitation` mêle l''excédent des sociétés
+    et le revenu mixte des entreprises individuelles (ménages) — la part des salaires
+    (≈ 36 % en 2005 à 43 % en 2024) SOUS-ESTIME le travail (le travail des indépendants
+    est compté en capital) ; pour un partage corrigé, calculer sur la seule VA des
+    sociétés (par secteur institutionnel, présent dans le tableau, à extraire) ou
+    imputer le revenu mixte. Garde-fou de construction : identité PIB = rémunération
+    + impôts − subventions + revenu d''exploitation vérifiée à 0,1 MD près. Ancres
+    contrôlées : rémunération 2021=55 588,7 ; 2015=35 572,6 ; 2020=50 242,1 ; PIB
+    2012=70 354,5. Ni la BCT ni les CSV cnat-consolide/* ne donnent ce découpage en
+    niveaux. Voir docs/cnat-approche-revenus.md.'
+  _amont_caveats_ar: 'لا تُقارن المستويات من أساس إلى آخر (الأساس 2015 أعلى بنحو 6
+    % من الأساس 1997): يُرشَّح حسب `base` وتُرسم الحصة على مقاطع، دون وصل. الدخل المختلط:
+    يجمع `revenu_exploitation` فائض الشركات والدخل المختلط للمؤسسات الفردية (ضمن الأسر)،
+    لذا تُقلّل حصة الأجور من تقدير عامل العمل. ضمان البناء: التحقق من المطابقة المحاسبية
+    بفارق لا يتجاوز 0,1 م.د.'
 - id: cnat-approche-revenus-secteurs
   titre: 'Approche des revenus par secteur institutionnel : valeur ajoutée, rémunération
     des salariés, revenu d''exploitation (SNF, sociétés financières, administrations,
@@ -7052,34 +7775,50 @@
   perimetre: sous-secteur consolidé S1314 (administrations de sécurité sociale) ;
     compte complet (production à financier), consolidé, SANS ventilation par caisse
     ; édition la plus récente par année dans sa base
-  caveats: 'DEUX SEGMENTS, JAMAIS RACCORDÉS (colonne `segment`) : base 1983 (années
-    2001-2014) et base 2015 (années 2015-2025). La rupture de base est quasi nulle
-    pour ce compte — sur 2015-2017, cotisations, prestations en espèce, capacité de
-    financement, rémunération et transferts sont IDENTIQUES entre bases ; seule la
-    consommation intermédiaire (et, du même montant, la consommation finale et le
-    revenu disponible brut) diffère de ~18-25 MD. 2024 semi-définitif, 2025 provisoire
-    (colonne `statut`). Le compte financier ne se réconcilie ni entre bases ni poste
-    à poste (ligne de bouclage) : hors analyse des caisses. Édition 2003-2007 à police
-    décalée : valeurs validées par croisement avec 2002-2006, mais colonne `sous_ligne`
-    imparfaite. Détail, concordance et invariants : docs/cnat-s1314-comptes-organismes-securite-sociale.md.'
+  caveats: 'DEUX SEGMENTS, JAMAIS RACCORDÉS : base 1983 (années 2001-2014) et base
+    2015 (années 2015-2025). La rupture de base est quasi nulle pour ce compte — sur
+    2015-2017, cotisations, prestations en espèce, capacité de financement, rémunération
+    et transferts sont IDENTIQUES entre bases ; seule la consommation intermédiaire
+    (et, du même montant, la consommation finale et le revenu disponible brut) diffère
+    de ~18-25 MD. 2024 semi-définitif, 2025 provisoire. Le compte financier ne se
+    réconcilie ni entre bases ni poste à poste (ligne de bouclage) : hors analyse
+    des caisses. Édition 2003-2007 à police décalée : valeurs validées par croisement
+    avec 2002-2006, mais le détail des sous-lignes est imparfait.'
   titre_ar: حسابات صناديق الضمان الاجتماعي (القطاع S1314)، المعهد الوطني للإحصاء،
     السلسلة المعتمدة 2001-2025
   unite_ar: بملايين الدنانير الجارية
   perimetre_ar: القطاع الفرعي المجمّع S1314 (إدارات الضمان الاجتماعي)؛ حساب كامل (من
     الإنتاج إلى المالي)، مجمّع، دون توزيع حسب الصندوق؛ أحدث إصدار لكل سنة ضمن أساسها
-  caveats_ar: 'مقطعان لا يوصلان أبداً (العمود segment): أساس 1983 (سنوات 2001-2014)
-    وأساس 2015 (سنوات 2015-2025). انقطاع الأساس شبه معدوم لهذا الحساب — على 2015-2017
-    تتطابق المساهمات والمنافع النقدية وقدرة التمويل والأجور والتحويلات بين الأساسين؛
-    يختلف فقط الاستهلاك الوسيط (وبنفس المقدار الاستهلاك النهائي والدخل المتاح) بنحو
-    18-25 م.د. 2024 شبه نهائي و2025 وقتي (العمود statut). الحساب المالي لا يُطابَق
-    لا بين الأساسين ولا بنداً ببند. إصدار 2003-2007 بخط مُزاح: القيم موثّقة بالمقارنة
-    مع 2002-2006 لكن العمود sous_ligne غير دقيق. التفاصيل: docs/cnat-s1314-comptes-organismes-securite-sociale.md.'
+  caveats_ar: 'مقطعان لا يوصلان أبداً: أساس 1983 (سنوات 2001-2014) وأساس 2015 (سنوات
+    2015-2025). انقطاع الأساس شبه معدوم لهذا الحساب — على 2015-2017 تتطابق المساهمات
+    والمنافع النقدية وقدرة التمويل والأجور والتحويلات بين الأساسين؛ يختلف فقط الاستهلاك
+    الوسيط (وبنفس المقدار الاستهلاك النهائي والدخل المتاح) بنحو 18-25 م.د. 2024 شبه
+    نهائي و2025 وقتي. الحساب المالي لا يُطابَق لا بين الأساسين ولا بنداً ببند. إصدار
+    2003-2007 بخط مُزاح: القيم موثّقة بالمقارنة مع 2002-2006 لكن تفصيل البنود الفرعية
+    غير دقيق.'
   fiche: sources/ins-comptes-nationaux-publications.md
   licences:
   - 'INS (sources ins-*) : conditions d''utilisation de l''INS, https://ins.tn/en/conditions-utilisation
     (consultées le 2026-10-27) : réutilisation commerciale et non commerciale, redistribution
     et transformation autorisées ; citer le producteur et la date de mise à jour,
     ne pas suggérer une caution officielle ni tromper sur le contenu ; droit tunisien'
+  _amont_caveats: 'DEUX SEGMENTS, JAMAIS RACCORDÉS (colonne `segment`) : base 1983
+    (années 2001-2014) et base 2015 (années 2015-2025). La rupture de base est quasi
+    nulle pour ce compte — sur 2015-2017, cotisations, prestations en espèce, capacité
+    de financement, rémunération et transferts sont IDENTIQUES entre bases ; seule
+    la consommation intermédiaire (et, du même montant, la consommation finale et
+    le revenu disponible brut) diffère de ~18-25 MD. 2024 semi-définitif, 2025 provisoire
+    (colonne `statut`). Le compte financier ne se réconcilie ni entre bases ni poste
+    à poste (ligne de bouclage) : hors analyse des caisses. Édition 2003-2007 à police
+    décalée : valeurs validées par croisement avec 2002-2006, mais colonne `sous_ligne`
+    imparfaite. Détail, concordance et invariants : docs/cnat-s1314-comptes-organismes-securite-sociale.md.'
+  _amont_caveats_ar: 'مقطعان لا يوصلان أبداً (العمود segment): أساس 1983 (سنوات 2001-2014)
+    وأساس 2015 (سنوات 2015-2025). انقطاع الأساس شبه معدوم لهذا الحساب — على 2015-2017
+    تتطابق المساهمات والمنافع النقدية وقدرة التمويل والأجور والتحويلات بين الأساسين؛
+    يختلف فقط الاستهلاك الوسيط (وبنفس المقدار الاستهلاك النهائي والدخل المتاح) بنحو
+    18-25 م.د. 2024 شبه نهائي و2025 وقتي (العمود statut). الحساب المالي لا يُطابَق
+    لا بين الأساسين ولا بنداً ببند. إصدار 2003-2007 بخط مُزاح: القيم موثّقة بالمقارنة
+    مع 2002-2006 لكن العمود sous_ligne غير دقيق. التفاصيل: docs/cnat-s1314-comptes-organismes-securite-sociale.md.'
 - id: lf-tableau-a-caisses
   titre: Versements des caisses de sécurité sociale au tableau A (recettes du budget
     général) des lois de finances, 1985-2005 (prévisions)
@@ -7122,16 +7861,16 @@
     2026 (note documentaire du précis).'
   caveats: 'PRÉVISIONS DE LOI DE FINANCES, JAMAIS DES RÉALISATIONS : les lois de règlement
     s''arrêtent au titre et n''exposent pas la ligne des caisses (réalisations absentes
-    du JORT, report au backlog). RUPTURE DE PÉRIMÈTRE 1994->1995 PORTÉE, NON LISSÉE
-    : le total détaillé 37,0 MD de 1994 saute à l''agrégat 57,0 MD en 1995 ; les composantes
-    (avant 1995) et l''agrégat (1995+) ne sont jamais raccordés en silence (colonne
-    segment_perimetre), la source ne décompose pas le saut. total_caisses_md exclut
-    la ligne voisine 62-12 « transferts fonds spéciaux » (recette d''ordre, non caisse)
-    ; les codes de ligne sont instables (62-12 sert selon l''année à la contribution
-    familles nécessiteuses ou aux transferts fonds spéciaux) — le suivi se fait par
-    libellé, pas par code. Plateau 57,0 MD de 1995 à 2003, 62,5 MD en 2004-2005. Forfaits
-    hospitaliers déjà inscrits en 1985 (antériorité 1975-1984 non versée). TABLEAUX
-    A SCANNÉS SANS COUCHE TEXTE : lecture à l''image, non océrisés en masse.'
+    du JORT). RUPTURE DE PÉRIMÈTRE 1994->1995 PORTÉE, NON LISSÉE : le total détaillé
+    37,0 MD de 1994 saute à l''agrégat 57,0 MD en 1995 ; les composantes (avant 1995)
+    et l''agrégat (1995+) ne sont jamais raccordés en silence (colonne segment_perimetre),
+    la source ne décompose pas le saut. total_caisses_md exclut la ligne voisine 62-12
+    « transferts fonds spéciaux » (recette d''ordre, non caisse) ; les codes de ligne
+    sont instables (62-12 sert selon l''année à la contribution familles nécessiteuses
+    ou aux transferts fonds spéciaux) — le suivi se fait par libellé, pas par code.
+    Plateau 57,0 MD de 1995 à 2003, 62,5 MD en 2004-2005. Forfaits hospitaliers déjà
+    inscrits en 1985 (antériorité 1975-1984 non versée). TABLEAUX A SCANNÉS SANS COUCHE
+    TEXTE : lecture à l''image, non océrisés en masse.'
   titre_ar: دفوعات صناديق الضمان الاجتماعي في الجدول أ (مقابيض الميزانية العامة) لقوانين
     المالية، 1985-2005 (توقّعات)
   unite_ar: بملايين الدنانير الجارية (توقّع قانون المالية)
@@ -7148,6 +7887,19 @@
     «تحويلات الأموال الخاصة». رموز الأسطر غير مستقرة: المتابعة بالتسمية لا بالرمز.
     الجداول أ ممسوحة دون طبقة نص: قراءة من الصورة.'
   fiche: sources/lf-tableau-a-caisses.md
+  _amont_caveats: 'PRÉVISIONS DE LOI DE FINANCES, JAMAIS DES RÉALISATIONS : les lois
+    de règlement s''arrêtent au titre et n''exposent pas la ligne des caisses (réalisations
+    absentes du JORT, report au backlog). RUPTURE DE PÉRIMÈTRE 1994->1995 PORTÉE,
+    NON LISSÉE : le total détaillé 37,0 MD de 1994 saute à l''agrégat 57,0 MD en 1995
+    ; les composantes (avant 1995) et l''agrégat (1995+) ne sont jamais raccordés
+    en silence (colonne segment_perimetre), la source ne décompose pas le saut. total_caisses_md
+    exclut la ligne voisine 62-12 « transferts fonds spéciaux » (recette d''ordre,
+    non caisse) ; les codes de ligne sont instables (62-12 sert selon l''année à la
+    contribution familles nécessiteuses ou aux transferts fonds spéciaux) — le suivi
+    se fait par libellé, pas par code. Plateau 57,0 MD de 1995 à 2003, 62,5 MD en
+    2004-2005. Forfaits hospitaliers déjà inscrits en 1985 (antériorité 1975-1984
+    non versée). TABLEAUX A SCANNÉS SANS COUCHE TEXTE : lecture à l''image, non océrisés
+    en masse.'
 - id: cnss-produits-charges-techniques
   titre: 'CNSS : produits techniques et charges techniques, tous régimes, 2000-2020'
   sources:
@@ -7172,19 +7924,18 @@
     : il est égal à la « marge brute (résultat technique) » des états financiers (2018
     : 3 079 699 − 3 411 951 = −332 252 mD), et le résultat en diffère de 40 à 340
     MD selon les années (frais de gestion, provisions, placements). Ne JAMAIS déduire
-    le résultat de ces R−D — le résultat est dans `cnss-resultat-exercice`. PRODUITS
-    TECHNIQUES : planche 11 « La CNSS en chiffres » (reprise de `cnss-cotisations`,
-    sans ré-extraction) ; cette planche dite « cotisations » est en fait la série
-    des produits techniques (2017 : 2 794 MD = EF 2 794 297 mD, et non les cotisations
-    hors T.O. 2 774 188 mD). Complets 2000-2020, plus 2021 (مداخيل du rapport EP LF
-    2024). CHARGES TECHNIQUES : prestations servies hors gestion ; la planche 12 (barres
-    empilées) n''a de total lisible en couche texte que pour les deux dernières années
-    de chaque millésime, donc les charges sont renseignées par points sourcés (annuaires
-    « dépenses techniques », états financiers, récapitulatif budget) pour 2009, 2010,
-    2012, 2013, 2015, 2016, 2017, 2018, 2019, 2020 ; TROUS HONNÊTES 2000-2008, 2011,
-    2014 (cases vides, jamais interpolées). RUPTURE DE CHAMP 2006 (CNAM) : produits
-    1 351 → 993 MD sans baisse de taux ; les deux tronçons ne sont pas homogènes.
-    MONTANTS COURANTS, non déflatés. Carte des périmètres et identités : sources/cnss-concordance-perimetres-post-2004.md.'
+    le résultat de ce solde — il fait l''objet d''une série distincte. PRODUITS TECHNIQUES
+    : planche 11 « La CNSS en chiffres » (reprise de la série des cotisations encaissées
+    par la CNSS) ; cette planche dite « cotisations » est en fait la série des produits
+    techniques (2017 : 2 794 MD = EF 2 794 297 mD, et non les cotisations hors T.O.
+    2 774 188 mD). Complets 2000-2020, plus 2021 (مداخيل du rapport EP LF 2024). CHARGES
+    TECHNIQUES : prestations servies hors gestion ; la planche 12 (barres empilées)
+    n''a de total lisible que pour les deux dernières années de chaque millésime,
+    donc les charges sont renseignées par points sourcés (annuaires « dépenses techniques
+    », états financiers, récapitulatif budget) pour 2009, 2010, 2012, 2013, 2015,
+    2016, 2017, 2018, 2019, 2020 ; LACUNES 2000-2008, 2011, 2014 (cases vides, jamais
+    interpolées). RUPTURE DE CHAMP 2006 (CNAM) : produits 1 351 → 993 MD sans baisse
+    de taux ; les deux tronçons ne sont pas homogènes. MONTANTS COURANTS, non déflatés.'
   titre_ar: 'الصندوق الوطني للضمان الاجتماعي: المنتوجات الفنية والأعباء الفنية، كلّ
     الأنظمة، 2000-2020'
   unite_ar: بملايين الدنانير الجارية
@@ -7198,6 +7949,23 @@
     (2009-2020) مع ثقوب صادقة 2000-2008 و2011 و2014 دون أيّ استكمال. انقطاع المجال
     سنة 2006 (التأمين على المرض). المبالغ جارية دون تصحيح للأسعار.'
   fiche: sources/cnss-concordance-perimetres-post-2004.md
+  _amont_caveats: 'LE SOLDE TECHNIQUE (produits − charges) N''EST PAS LE RÉSULTAT
+    DE L''EXERCICE : il est égal à la « marge brute (résultat technique) » des états
+    financiers (2018 : 3 079 699 − 3 411 951 = −332 252 mD), et le résultat en diffère
+    de 40 à 340 MD selon les années (frais de gestion, provisions, placements). Ne
+    JAMAIS déduire le résultat de ces R−D — le résultat est dans `cnss-resultat-exercice`.
+    PRODUITS TECHNIQUES : planche 11 « La CNSS en chiffres » (reprise de `cnss-cotisations`,
+    sans ré-extraction) ; cette planche dite « cotisations » est en fait la série
+    des produits techniques (2017 : 2 794 MD = EF 2 794 297 mD, et non les cotisations
+    hors T.O. 2 774 188 mD). Complets 2000-2020, plus 2021 (مداخيل du rapport EP LF
+    2024). CHARGES TECHNIQUES : prestations servies hors gestion ; la planche 12 (barres
+    empilées) n''a de total lisible en couche texte que pour les deux dernières années
+    de chaque millésime, donc les charges sont renseignées par points sourcés (annuaires
+    « dépenses techniques », états financiers, récapitulatif budget) pour 2009, 2010,
+    2012, 2013, 2015, 2016, 2017, 2018, 2019, 2020 ; TROUS HONNÊTES 2000-2008, 2011,
+    2014 (cases vides, jamais interpolées). RUPTURE DE CHAMP 2006 (CNAM) : produits
+    1 351 → 993 MD sans baisse de taux ; les deux tronçons ne sont pas homogènes.
+    MONTANTS COURANTS, non déflatés. Carte des périmètres et identités : sources/cnss-concordance-perimetres-post-2004.md.'
 - id: cnss-resultat-exercice
   titre: 'CNSS : résultat de l''exercice (solde), lacunaire, 2009-2023'
   sources:
@@ -7222,19 +7990,17 @@
   perimetre: CNSS, tous régimes gérés — résultat de l'exercice de la caisse (bilan),
     pas le seul solde technique
   caveats: 'SÉRIE LACUNAIRE PAR CONSTRUCTION : la CNSS ne publie pas de résultat annuel
-    continu. Une ligne par (année, source), colonne `retenu` (arbitrage « réalisé
-    le plus récent », les variantes écartées restent, retenu=False) et `statut` (realise
-    / budget / provisoire). LE RÉSULTAT N''EST PAS LE SOLDE TECHNIQUE produits − charges
-    (`cnss-produits-charges-techniques`) : il tient compte des frais de gestion, provisions,
-    placements, polycliniques et facturation CNAM, et s''en écarte de 40 à 340 MD.
-    TROUS HONNÊTES 2005-2008, 2011, 2014 : lignes présentes, valeur VIDE, jamais interpolées
-    (annuaires absents de l''entrepôt, Wayback hors ligne au 10 novembre 2026). AVERTISSEMENT
-    sur 2009-2010 et 2015 : issus d''une « موازنة الصندوق » (budget), pas d''un bilan
-    — fragiles. 2019 = −667 MD lu en couche texte des tableaux arabes EP LF 2022 (p.
-    46) et LF 2023 (p. 78), confirmé par deux éditions (CNSS 2018/2019/2020 = −530/−667/−1071)
-    ; la prévision LF 2021 était −700, à ne pas confondre. 2020 = −1 091,5 (Bilan
-    2020 et EP LF 2024), −1071 des EP LF 2022/2023 écarté. 2023 provisoire. Carte
-    des périmètres : sources/cnss-concordance-perimetres-post-2004.md.'
+    continu. Une valeur par année et par source : la valeur retenue est le réalisé
+    le plus récent, les variantes écartées restent ; chaque valeur dit si elle est
+    réalisée, budgétaire ou provisoire. LE RÉSULTAT N''EST PAS LE SOLDE TECHNIQUE
+    produits − charges : il tient compte des frais de gestion, provisions, placements,
+    polycliniques et facturation CNAM, et s''en écarte de 40 à 340 MD. LACUNES 2005-2008,
+    2011, 2014 : valeurs VIDES, jamais interpolées. AVERTISSEMENT sur 2009-2010 et
+    2015 : issus d''une « موازنة الصندوق » (budget), pas d''un bilan — fragiles. 2019
+    = −667 MD lu dans les tableaux arabes EP LF 2022 (p. 46) et LF 2023 (p. 78), confirmé
+    par deux éditions (CNSS 2018/2019/2020 = −530/−667/−1071) ; la prévision LF 2021
+    était −700, à ne pas confondre. 2020 = −1 091,5 (Bilan 2020 et EP LF 2024), −1071
+    des EP LF 2022/2023 écarté. 2023 provisoire.'
   titre_ar: 'الصندوق الوطني للضمان الاجتماعي: نتيجة السنة المحاسبية (الرصيد)، متقطّعة،
     2009-2023'
   unite_ar: بملايين الدنانير الجارية
@@ -7248,6 +8014,20 @@
     لا موازنة مالية). 2019 = −667 م د مقروءة من الجداول العربية لتقرير المنشآت العمومية
     (قانون مالية 2022 و2023)، و2020 = −1 091,5. المبالغ جارية.'
   fiche: sources/cnss-concordance-perimetres-post-2004.md
+  _amont_caveats: 'SÉRIE LACUNAIRE PAR CONSTRUCTION : la CNSS ne publie pas de résultat
+    annuel continu. Une ligne par (année, source), colonne `retenu` (arbitrage « réalisé
+    le plus récent », les variantes écartées restent, retenu=False) et `statut` (realise
+    / budget / provisoire). LE RÉSULTAT N''EST PAS LE SOLDE TECHNIQUE produits − charges
+    (`cnss-produits-charges-techniques`) : il tient compte des frais de gestion, provisions,
+    placements, polycliniques et facturation CNAM, et s''en écarte de 40 à 340 MD.
+    TROUS HONNÊTES 2005-2008, 2011, 2014 : lignes présentes, valeur VIDE, jamais interpolées
+    (annuaires absents de l''entrepôt, Wayback hors ligne au 10 novembre 2026). AVERTISSEMENT
+    sur 2009-2010 et 2015 : issus d''une « موازنة الصندوق » (budget), pas d''un bilan
+    — fragiles. 2019 = −667 MD lu en couche texte des tableaux arabes EP LF 2022 (p.
+    46) et LF 2023 (p. 78), confirmé par deux éditions (CNSS 2018/2019/2020 = −530/−667/−1071)
+    ; la prévision LF 2021 était −700, à ne pas confondre. 2020 = −1 091,5 (Bilan
+    2020 et EP LF 2024), −1071 des EP LF 2022/2023 écarté. 2023 provisoire. Carte
+    des périmètres : sources/cnss-concordance-perimetres-post-2004.md.'
 - id: education-superieur-diplomes
   titre: Diplômés de l'enseignement supérieur (secteur public), 2001-02 à 2022-23
   sources:

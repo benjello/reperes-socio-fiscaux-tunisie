@@ -1,5 +1,5 @@
 {
- "n_pages": 256,
+ "n_pages": 275,
  "pages": {
   "ar/agriculture/_calamites.html": {
    "empreinte": "3a33110f317a3a4b8e23180b2ef96a63be36ea05",
@@ -801,7 +801,7 @@
    ]
   },
   "ar/fiscalite/_glossaire.html": {
-   "empreinte": "6dbf52f663ec326aee4778c3b72df4588cb1193a",
+   "empreinte": "c9502287e8b64e8d88ac5a62b690973268eef88c",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
@@ -888,6 +888,7 @@
     "الربح الخاضع للضريبة",
     "الرسم العقاري",
     "رسملة الأداء",
+    "رقم المعاملات الخاضع",
     "روزنامة تطبيق الأداء على القيمة المضافة",
     "السجل العقاري",
     "سند إعفاء",
@@ -2217,7 +2218,7 @@
    ]
   },
   "fr/annexe-comptes-nation.html": {
-   "empreinte": "7cb22931180183d49a933dd50450a2c2216a8f1d",
+   "empreinte": "26bcd1bb35645bd3093a52080b616bb9eb9b2921",
    "figures": 0,
    "n_cellules": 139,
    "titres": [
@@ -2232,6 +2233,19 @@
     "Les grandeurs citables",
     "Quel volume touche quel compte",
     "Ce que les comptes ne disent pas",
+    "Glossaire",
+    "Capacité ou besoin de financement",
+    "Consommation finale",
+    "Épargne nationale brute",
+    "Formation brute de capital fixe (FBCF)",
+    "Impôts sur les produits nets de subventions",
+    "Produit intérieur brut (PIB)",
+    "Revenu d’exploitation / revenu mixte",
+    "Revenu disponible brut",
+    "Revenu national brut (RNB)",
+    "Revenu national disponible brut (RNDB)",
+    "Secteur institutionnel",
+    "Valeur ajoutée (brute)",
     "Références"
    ]
   },
@@ -3221,6 +3235,135 @@
     "B.2 Ce que le volume en tire"
    ]
   },
+  "fr/entreprises_publiques/_autres_entreprises.html": {
+   "empreinte": "a6573b1531ffb3d384994d897389cc2d98f27e82",
+   "figures": 1,
+   "n_cellules": 2708,
+   "titres": [
+    "Table des matières",
+    "17 Tunisie Trade Net",
+    "17.1 Les rapports annuels en ligne",
+    "17.2 L’opinion des commissaires aux comptes"
+   ]
+  },
+  "fr/entreprises_publiques/_cessions.html": {
+   "empreinte": "4a9eeda8b286981d5d675badb76c0ebba8a88f43",
+   "figures": 0,
+   "n_cellules": 1978,
+   "titres": [
+    "Table des matières",
+    "6 Céder : les cessions de participations et leurs recettes",
+    "6.1 Vue d’ensemble : 217 entreprises, six modes",
+    "6.2 1987 : l’État autorisé à céder ses participations",
+    "6.3 1989 : la cession organisée",
+    "6.4 1994 : l’action spécifique et la vente de blocs d’actions",
+    "6.5 1997-2000 : la commission, le comité technique et la liquidation à l’amiable",
+    "6.6 Les opérations de 1998 à 2008",
+    "6.7 1987-2009 : les cessions",
+    "6.8 Les cessions",
+    "6.9 Les recettes de cession, 1987-2024"
+   ]
+  },
+  "fr/entreprises_publiques/_cotees.html": {
+   "empreinte": "c1369a415410c8b33e2422c3735b2157594dcc21",
+   "figures": 0,
+   "n_cellules": 1005,
+   "titres": [
+    "Table des matières",
+    "8 Les sociétés cotées : actionnaires et capital",
+    "8.1 Qui détient quoi",
+    "8.2 Le capital de la STB, de la BH et de la BNA",
+    "8.3 Résultats et dividendes",
+    "8.4 Les filiales des trois banques publiques"
+   ]
+  },
+  "fr/entreprises_publiques/_eau_communications.html": {
+   "empreinte": "1daae7ac4e2ce1e9d46ddb775a4eafce894e1be8",
+   "figures": 0,
+   "n_cellules": 11383,
+   "titres": [
+    "Table des matières",
+    "13 L’eau et les communications",
+    "13.1 La SONEDE",
+    "13.2 L’ONAS",
+    "13.3 Tunisie Télécom",
+    "13.3.1 Les rapports annuels en ligne",
+    "13.3.2 L’opinion des commissaires aux comptes",
+    "13.4 La Poste"
+   ]
+  },
+  "fr/entreprises_publiques/_emploi_comptes.html": {
+   "empreinte": "1910c3f2423927a08f1ddb0b1ceb4344c62b3902",
+   "figures": 3,
+   "n_cellules": 2209,
+   "titres": [
+    "Table des matières",
+    "18 L’emploi, la masse salariale et les résultats",
+    "18.1 Les effectifs et la masse salariale",
+    "18.2 Les six éditions du rapport et leurs échantillons",
+    "18.3 Les résultats agrégés, par édition, 2017-2022"
+   ]
+  },
+  "fr/entreprises_publiques/_energie.html": {
+   "empreinte": "d0bedb75ef34ac16eb015ae42c66864d894186b0",
+   "figures": 1,
+   "n_cellules": 19697,
+   "titres": [
+    "Table des matières",
+    "10 L’énergie",
+    "10.1 La Société tunisienne de l’électricité et du gaz (STEG)",
+    "10.2 🔗 Sources",
+    "10.2.1 Les rapports annuels en ligne",
+    "10.2.2 L’opinion des commissaires aux comptes",
+    "10.2.3 Les participations",
+    "10.3 Les énergies renouvelables et le photovoltaïque",
+    "10.3.1 L’antécédent et la mise en place",
+    "10.3.2 Les grandes réformes, 2015-2024",
+    "10.3.3 Le bilan et l’état du droit au 1 er janvier 2026",
+    "10.3.4 La STEG Énergies renouvelables",
+    "10.3.5 La commission technique de production privée",
+    "10.3.6 L’autoproduction photovoltaïque",
+    "10.3.7 La longue période",
+    "10.4 L’Entreprise tunisienne d’activités pétrolières (ETAP)",
+    "10.4.1 Les rapports annuels en ligne",
+    "10.4.2 L’opinion des commissaires aux comptes",
+    "10.4.3 Les participations",
+    "10.5 La Société tunisienne des industries de raffinage (STIR)",
+    "10.6 La Société nationale de distribution des pétroles (SNDP)",
+    "10.7 La Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
+    "10.7.1 Les rapports annuels en ligne",
+    "10.7.2 L’opinion des commissaires aux comptes",
+    "10.8 La Compagnie tunisienne de forage (CTF)"
+   ]
+  },
+  "fr/entreprises_publiques/_etudes.html": {
+   "empreinte": "a91b3ebecc94ccd2fd9ef8d405e7b1b3fb9aaed4",
+   "figures": 0,
+   "n_cellules": 249,
+   "titres": [
+    "Table des matières",
+    "20 Le Livre blanc de 2018 et les études extérieures",
+    "20.1 Le Livre blanc de la Présidence du gouvernement, 2018",
+    "20.2 La Banque mondiale, gouvernance des entreprises publiques, 2014",
+    "20.3 La Banque mondiale, revue des dépenses publiques, 2020",
+    "20.4 Le Fonds monétaire international, consultation de 2021",
+    "20.5 L’Institut tunisien de la compétitivité et des études quantitatives, 2010"
+   ]
+  },
+  "fr/entreprises_publiques/_garanties.html": {
+   "empreinte": "629cdad152092325b1545e7ab887f4e881663a29",
+   "figures": 3,
+   "n_cellules": 3021,
+   "titres": [
+    "Table des matières",
+    "4 Les garanties, les prêts et les arriérés",
+    "4.1 Les garanties de l’État et la dette garantie",
+    "4.2 Les emprunts garantis, prêt par prêt",
+    "4.3 Le plafond des garanties et des prêts du Trésor fixé par la loi de finances, 1958-2026",
+    "4.4 Les dettes et créances croisées",
+    "4.5 La dette garantie remboursée, les prêts remboursés et l’encours, gestions 2010 à 2024"
+   ]
+  },
   "fr/entreprises_publiques/_glossaire.html": {
    "empreinte": "412807b80cbf9672c3c50b7e46d6e286f31de1e7",
    "figures": 0,
@@ -3294,6 +3437,217 @@
     "Tunisie Autoroutes",
     "Tunisie Télécom",
     "Tunisie Trade Net (TTN)"
+   ]
+  },
+  "fr/entreprises_publiques/_grandes_entreprises.html": {
+   "empreinte": "7a9a34ddf993de69ca85a0d4309c95f345901570",
+   "figures": 0,
+   "n_cellules": 4370,
+   "titres": [
+    "Table des matières",
+    "9 Les grandes entreprises",
+    "9.1 La source",
+    "9.2 La valeur ajoutée et la valeur ajoutée par agent",
+    "9.3 Transferts et résultats, 2017-2022",
+    "9.4 Trois grandeurs à ne pas confondre : transferts, subvention d’exploitation, dette envers l’État"
+   ]
+  },
+  "fr/entreprises_publiques/_habitat.html": {
+   "empreinte": "4257b056356ec74e3bfb44ad857b0c7b9423bc09",
+   "figures": 0,
+   "n_cellules": 13162,
+   "titres": [
+    "Table des matières",
+    "15 L’habitat et l’équipement",
+    "15.1 La source",
+    "15.2 L’Agence foncière d’habitation",
+    "15.3 La Société de promotion des logements sociaux",
+    "15.4 La SNIT",
+    "15.5 L’Agence de réhabilitation et de rénovation urbaine",
+    "15.6 La Société générale d’entreprises de matériel et de travaux"
+   ]
+  },
+  "fr/entreprises_publiques/_industrie.html": {
+   "empreinte": "a055445cc93a396417d50cc1526f91cc07673e1c",
+   "figures": 0,
+   "n_cellules": 19877,
+   "titres": [
+    "Table des matières",
+    "16 L’industrie",
+    "16.1 La CPG",
+    "16.2 Le Groupe chimique tunisien",
+    "16.3 El Fouladh",
+    "16.3.1 Les rapports annuels en ligne",
+    "16.3.2 L’opinion des commissaires aux comptes",
+    "16.4 Les Ciments de Bizerte",
+    "16.4.1 L’opinion des commissaires aux comptes",
+    "16.4.2 Des comptes individuels seulement",
+    "16.5 Les Ciments d’Oum El Kélil",
+    "16.6 La SNCPA",
+    "16.7 L’Agence foncière industrielle"
+   ]
+  },
+  "fr/entreprises_publiques/_longue_periode.html": {
+   "empreinte": "8a2344942d712d9ae6d2e69a69b5ec5e6400b27f",
+   "figures": 0,
+   "n_cellules": 585,
+   "titres": [
+    "Table des matières",
+    "19 La longue période",
+    "19.1 Ce que les flux de clôture montrent, 2010-2024",
+    "19.2 Les années sans série budgétaire"
+   ]
+  },
+  "fr/entreprises_publiques/_offices.html": {
+   "empreinte": "9e2b0d55a9b087a2ace275864a3f9b020cd3abc2",
+   "figures": 0,
+   "n_cellules": 23367,
+   "titres": [
+    "Table des matières",
+    "12 Les offices et les monopoles",
+    "12.1 L’Office des céréales",
+    "12.2 L’Office national de l’huile",
+    "12.3 La RNTA",
+    "12.4 L’Office du commerce de la Tunisie",
+    "12.5 La Régie des alcools",
+    "12.6 La Manufacture des tabacs de Kairouan",
+    "12.7 L’Office des terres domaniales",
+    "12.8 La Pharmacie centrale de Tunisie",
+    "12.9 La SOTUMAG",
+    "12.9.1 Capital, résultats et dividende",
+    "12.9.2 L’opinion des commissaires aux comptes"
+   ]
+  },
+  "fr/entreprises_publiques/_recettes.html": {
+   "empreinte": "cfcddda354c99fbe91d2f22eca72d00769d7b525",
+   "figures": 3,
+   "n_cellules": 1666,
+   "titres": [
+    "Table des matières",
+    "5 Les dividendes et les versements au budget",
+    "5.1 La part de l’État dans les bénéfices",
+    "5.2 Les versements au budget et les transferts reçus, sur un échantillon",
+    "5.3 Les versements au budget depuis 2003",
+    "5.4 Les revenus des participations du budget, 1983-2016, d’après la Banque centrale",
+    "5.5 🔗 Sources",
+    "5.6 Les versements au budget, gestions 2010 à 2024"
+   ]
+  },
+  "fr/entreprises_publiques/_restructuration.html": {
+   "empreinte": "647034e4828c0abe4e2f4fd6f6831f41fadb74be",
+   "figures": 0,
+   "n_cellules": 221,
+   "titres": [
+    "Table des matières",
+    "7 Restructurer : le fonds de 1986, les dettes reprises et les banques publiques",
+    "7.1 Vue d’ensemble : trois instruments, 1986-2019",
+    "7.2 1986 : le fonds de restructuration du capital",
+    "7.3 1990 : le fonds ouvert aux entreprises à participations publiques",
+    "7.4 1999 : l’État reprend les dettes bancaires",
+    "7.5 2003-2011 : le fonds financé par les jetons de présence, puis sans dépense",
+    "7.6 2013-2019 : les banques publiques",
+    "7.7 2014-2019 : Tunisair et les sociétés de transport",
+    "7.8 Bilan",
+    "7.9 Les textes de la restructuration, 1986-2019"
+   ]
+  },
+  "fr/entreprises_publiques/_secteur_financier.html": {
+   "empreinte": "7c3735900246fb792050afee9dbf8ada6e3b8bc7",
+   "figures": 7,
+   "n_cellules": 22530,
+   "titres": [
+    "Table des matières",
+    "14 Le secteur financier public",
+    "14.1 La Société tunisienne de banque",
+    "14.1.1 Les filiales, de 2010 à 2021",
+    "14.1.2 La mère et le groupe",
+    "14.1.3 L’opinion des commissaires aux comptes",
+    "14.2 La Banque de l’habitat",
+    "14.2.1 Les filiales, de 2016 à 2023",
+    "14.2.2 La mère et le groupe",
+    "14.2.3 L’opinion des commissaires aux comptes",
+    "14.3 La Banque nationale agricole",
+    "14.3.1 Les filiales, en 2007, 2020 et 2021",
+    "14.3.2 La mère et le groupe",
+    "14.3.3 L’opinion des commissaires aux comptes",
+    "14.3.4 Les engagements envers les entreprises publiques",
+    "14.4 La Banque de Tunisie et des Emirats",
+    "14.4.1 La mère et le groupe",
+    "14.4.2 L’opinion des commissaires aux comptes",
+    "14.4.3 Le périmètre de consolidation",
+    "14.5 La Banque de financement des petites et moyennes entreprises",
+    "14.5.1 Les rapports annuels en ligne",
+    "14.5.2 L’opinion des commissaires aux comptes",
+    "14.6 La Banque tunisienne de solidarité",
+    "14.6.1 Les rapports annuels en ligne",
+    "14.6.2 L’opinion des commissaires aux comptes",
+    "14.7 La Société tunisienne d’assurances et de réassurances (STAR)",
+    "14.7.1 L’opinion des commissaires aux comptes",
+    "14.7.2 Le groupe consolidé, depuis 2021",
+    "14.8 La Caisse des prêts et de soutien des collectivités locales",
+    "14.8.1 Les rapports annuels en ligne",
+    "14.8.2 L’opinion des commissaires aux comptes",
+    "14.9 Tunis Re",
+    "14.9.1 Les comptes publiés",
+    "14.9.2 L’opinion des commissaires aux comptes"
+   ]
+  },
+  "fr/entreprises_publiques/_statut.html": {
+   "empreinte": "413995b489bc8f1aa4269e4b9148a428481d344b",
+   "figures": 0,
+   "n_cellules": 716,
+   "titres": [
+    "Table des matières",
+    "2 Ce qu’est une entreprise publique, et la tutelle de l’État",
+    "2.1 La mise en place, 1969-1987",
+    "2.1.1 1969 : la tutelle de l’État étendue aux filiales",
+    "2.1.2 1985 : un seuil de 34 % et des contrats-programmes",
+    "2.2 Les grandes réformes",
+    "2.2.1 1989 : le périmètre à plus de 50 %",
+    "2.2.2 1994-2001 : banques et assurances, puis établissements sur liste",
+    "2.2.3 2006 : la tutelle allégée pour les entreprises en concurrence",
+    "2.2.4 2019 : un rapport annuel sur les entreprises publiques",
+    "2.2.5 Depuis 2011 : une stratégie de réforme et une unité de suivi",
+    "2.3 L’état du droit",
+    "2.4 Le contrôle et la gouvernance",
+    "2.4.1 Les fautes de gestion, 1985-2019",
+    "2.4.2 Les conseils et les administrateurs, 1989-2022",
+    "2.4.3 La rémunération des dirigeants",
+    "2.4.4 L’audit des recrutements de 2011 à 2021"
+   ]
+  },
+  "fr/entreprises_publiques/_transferts.html": {
+   "empreinte": "04e3011cf06f146ad2585a6cfc5fb9d2170a5b41",
+   "figures": 0,
+   "n_cellules": 589,
+   "titres": [
+    "3 Les transferts du budget"
+   ]
+  },
+  "fr/entreprises_publiques/_transports.html": {
+   "empreinte": "bef5463b85c782716f6759c133d6d06c88c015e7",
+   "figures": 1,
+   "n_cellules": 28256,
+   "titres": [
+    "Table des matières",
+    "11 Les transports",
+    "11.1 Tunisie Autoroutes",
+    "11.2 La Transtu",
+    "11.3 La Société nationale des chemins de fer tunisiens (SNCFT)",
+    "11.4 La Société du réseau ferroviaire rapide de Tunis (RFR)",
+    "11.5 La Société du métro léger de Sfax",
+    "11.6 Tunisair",
+    "11.6.1 L’opinion des commissaires aux comptes",
+    "11.6.2 Les sociétés consolidées, de 2006 à 2022",
+    "11.7 L’Agence technique des transports terrestres (ATTT)",
+    "11.8 L’Office de l’aviation civile et des aéroports (OACA)",
+    "11.9 L’Office de la marine marchande et des ports (OMMP)",
+    "11.10 La Compagnie tunisienne de navigation (CTN)",
+    "11.11 La Société nationale de transport interurbain (SNTRI)",
+    "11.12 Les sociétés régionales de transport",
+    "11.12.1 La Société régionale de transport de Sfax",
+    "11.12.2 La Société régionale de transport de Bizerte",
+    "11.12.3 Les autres sociétés régionales de transport"
    ]
   },
   "fr/entreprises_publiques/index.html": {
@@ -3844,7 +4198,7 @@
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "9b12252abcc711b363bb068bfca54488d874b632",
+   "empreinte": "dbf84c4330387fb27ab17c063aa8998aa231bfb1",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
@@ -3873,6 +4227,7 @@
     "Calendrier d’application de la TVA",
     "Capitalisation d’un impôt",
     "Capsule fiscale sur les vins",
+    "Chiffre d’affaires imposable",
     "Code d’incitations aux investissements",
     "Code des droits et procédures fiscaux (CDPF)",
     "Code des droits réels",
@@ -4368,7 +4723,7 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "ba9089c3af2cf1f9e3c23bfd96526237b5e8e230",
+   "empreinte": "6baf0bf78108b9eaa229a7e38bec4a7673e9a77c",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
@@ -4378,8 +4733,7 @@
     "II. Les prélèvements",
     "III. Les transferts sociaux : prestations en espèces et prestations en nature",
     "IV. Les politiques sectorielles",
-    "V. Les institutions",
-    "VI. La synthèse"
+    "V. Les institutions"
    ]
   },
   "fr/informel/_couverture.html": {

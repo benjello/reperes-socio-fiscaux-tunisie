@@ -1,0 +1,19 @@
+{
+ "_autres_risques.qmd": {},
+ "_non_contributives.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/croissances-revenus-prix.csv": "aff46d30ce5c129562e85694848a60a5f7cab370",
+  "data/seriescache/pnafn-allocation.csv": "b52682adf4270afe877c84783ced9fd6788e6c2e",
+  "site/ar/prestations_sociales/figures/pnafn.py": "206598e8f09c30261d078afdfd2a7c7d66955bbc"
+ },
+ "_prestations_familiales.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
+  "data/seriescache/ins-annuaire-ipc.csv": "35e149e083739ed4f85fe96d40394df555f76303",
+  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "site/ar/prestations_sociales/figures/cnss_allocations_familiales.py": "5a8bb2a332737f5a20e9a759ff5be6a1988b41f4"
+ },
+ "index.qmd": {
+  "site/ar/prestations_sociales/_encadre_caisses.qmd": "79e24b657a63912f10fe4ff7ecf0d3fedf5a4b93"
+ }
+}

@@ -121,7 +121,7 @@ figtools.register_provenance(
              "arrêtés au jour, au mois ou à l'année, diffèrent. Chaque document est une famille "
              "à part, jamais raccordée à une autre. Un même mois d'avril 2026 porte deux totaux "
              "(386 351 et 387 668) dans le même rapport. Le fichier reprend à l'identique les "
-             "valeurs du tableau du chapitre ; `scripts/verifier_effectifs_tableau.py` le contrôle."),
+             "valeurs du tableau du chapitre."),
 )
 
 

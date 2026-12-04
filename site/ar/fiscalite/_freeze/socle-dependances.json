@@ -1,0 +1,44 @@
+{
+ "_droits_consommation.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "site/ar/fiscalite/figures/droits_consommation.py": "2f3c4f60a91525c1bf110e0b4b343e97975880f0",
+  "site/ar/fiscalite/tarifs/tarifs-releves-droits-consommation.csv": "c003623b3e853b856dbb83b5d6c5f9337505aa6b"
+ },
+ "_impot_revenu.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/irpp-deductions-famille.csv": "d09e87d96ba5da7723ecd57d408c85a5b60e4a1e",
+  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "dispositifs/irpp.yml": "3828eac2b5ab5c7c7b8aa75aa96c35102f6dee1b",
+  "site/ar/fiscalite/figures/irpp.py": "48d332d5b9ddc870be3139595b06748207fc72e3"
+ },
+ "_impot_societes.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "site/ar/fiscalite/figures/impot_societes.py": "f5cfbdf0a1d93d1ab547f46cb2595824cb97ad8f"
+ },
+ "_tva.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "data/seriescache/pib-courant-par-base.csv": "ad852b6b7897ba912f05e37cbedcb101847aedd8",
+  "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "data/seriescache/tva-credit-restitutions-sources.csv": "3f63158a0b0b5e259f39b5005e94c4a84ccac8cb",
+  "data/seriescache/tva-regimes-par-categorie.csv": "71dc52b7338a0c76aa1c726c4d93995ef62c995c",
+  "data/seriescache/tva-taux.csv": "79d1a1df77f8786fffcb68eaf7323c3fb329d558",
+  "docs/notes/relecture-entreprises-publiques/energie.json": "3e567f956686c0ae9cff2f8a8aa800f144d1f9f8",
+  "site/ar/fiscalite/figures/tva.py": "7b3b4c92ccbcdf8dbe7e2e179bf5609ba87f763b",
+  "site/ar/fiscalite/tva/frise-reformes.csv": "5559215968cc8e5baa16c52829f9c4936a36a4f7",
+  "site/ar/fiscalite/tva/frise-reformes.csv.yml": "0c8478bfc2a5b78bfdb1517dc0e770923c94e017"
+ },
+ "index.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/irpp-deductions-famille.csv": "d09e87d96ba5da7723ecd57d408c85a5b60e4a1e",
+  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "dispositifs/irpp.yml": "3828eac2b5ab5c7c7b8aa75aa96c35102f6dee1b",
+  "site/ar/fiscalite/figures/irpp.py": "48d332d5b9ddc870be3139595b06748207fc72e3"
+ }
+}

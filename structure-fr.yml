@@ -312,14 +312,33 @@ parties:
     resume: 'La relation financière entre l''État et les entreprises publiques : ce que le budget leur
       verse, ce que l''État garantit de leur dette, ce que l''État et elles se doivent, ce qu''elles lui
       versent, et ce que l''État a tiré de leur cession. Ce volume, un premier jet, n''existe pour l''instant
-      qu''en français. <!-- TODO (rédacteur) : rétablir la partie VI quand ses volumes existent.'
+      qu''en français.'
+    # Chapitres du précis (parties I à VI du volume aplaties : un book Quarto n'imbrique pas les
+    # parties). Partie VI du recueil (« La synthèse ») : à rétablir quand ses volumes existent
+    # (backlog : docs/notes/bascule-socle-generaliste.md).
     chapitres:
     - index.qmd
+    - _statut.qmd
+    - _transferts.qmd
+    - _garanties.qmd
+    - _recettes.qmd
+    - _cessions.qmd
+    - _restructuration.qmd
+    - _cotees.qmd
+    - _grandes_entreprises.qmd
+    - _energie.qmd
+    - _transports.qmd
+    - _offices.qmd
+    - _eau_communications.qmd
+    - _secteur_financier.qmd
+    - _habitat.qmd
+    - _industrie.qmd
+    - _autres_entreprises.qmd
+    - _emploi_comptes.qmd
+    - _longue_periode.qmd
+    - _etudes.qmd
     annexes:
     - _annexe_liste.qmd
     - _annexe_registre.qmd
     - _annexe_couverture.qmd
     - _glossaire.qmd
-- titre: VI. La synthèse
-  resume: ''
-  volumes: []

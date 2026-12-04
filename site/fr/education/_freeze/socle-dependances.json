@@ -1,0 +1,52 @@
+{
+ "_aides.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/education-boursiers-bourse-nationale.csv": "8090bfd3c1b5c25545b0de2254500110fdd199d0",
+  "data/seriescache/education-depense-menages.csv": "31f8274dd0b8d366fbfcc657bf2cfe552b1a80fa",
+  "data/seriescache/education-depense-ministeres.csv": "463128fad7b183991dc37006f0b5d47438ed3d32",
+  "data/seriescache/education-depense-nature.csv": "4374bf45be889ba7b848bc4f82c78d4e2276cd68",
+  "data/seriescache/education-depense-parts-calcul.csv": "4fa61687a00c6633d975c272125be971660834d8",
+  "data/seriescache/education-depense-programmes.csv": "6228dcb1a60f2512e6755701e389bcc71c8ad806",
+  "data/seriescache/education-effectifs-annuaire.csv": "d775d1b66a474dcc9de482ba72cd71d279487b7d",
+  "data/seriescache/education-personnels-fonction-publique.csv": "4274ad43d831eba4778ccdd4ed9b043e1a4d1ce9",
+  "data/seriescache/education-uis-depense.csv": "42504263b1355a7c2d59970a678de8bfe0eef045",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "site/fr/education/figures/fig_educ_boursiers.py": "14f3eb03225c42523895a4ab3fc0ec961144670d",
+  "site/fr/education/figures/fig_educ_depense.py": "6cf71acbac9255d33fa388cdeab64fac7b50bf2a",
+  "site/fr/education/figures/fig_educ_depense_donnees.py": "a0701ab1f542a7f7492e41fcec9a872187115e7d",
+  "site/fr/education/figures/fig_educ_scolaire.py": "5a6298c0f02b4f725b1387a2c4cdae3f450b4909",
+  "site/fr/education/figures/fig_educ_superieur.py": "2516c9434087050004f633d0aaf12ce541a5b360"
+ },
+ "_depense.qmd": {
+  "site/fr/education/figures/fig_educ_depense.py": "6cf71acbac9255d33fa388cdeab64fac7b50bf2a"
+ },
+ "_histoire.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/education-boursiers-bourse-nationale.csv": "8090bfd3c1b5c25545b0de2254500110fdd199d0",
+  "data/seriescache/education-depense-menages.csv": "31f8274dd0b8d366fbfcc657bf2cfe552b1a80fa",
+  "data/seriescache/education-depense-ministeres.csv": "463128fad7b183991dc37006f0b5d47438ed3d32",
+  "data/seriescache/education-depense-nature.csv": "4374bf45be889ba7b848bc4f82c78d4e2276cd68",
+  "data/seriescache/education-depense-parts-calcul.csv": "4fa61687a00c6633d975c272125be971660834d8",
+  "data/seriescache/education-depense-programmes.csv": "6228dcb1a60f2512e6755701e389bcc71c8ad806",
+  "data/seriescache/education-effectifs-annuaire.csv": "d775d1b66a474dcc9de482ba72cd71d279487b7d",
+  "data/seriescache/education-personnels-fonction-publique.csv": "4274ad43d831eba4778ccdd4ed9b043e1a4d1ce9",
+  "data/seriescache/education-uis-depense.csv": "42504263b1355a7c2d59970a678de8bfe0eef045",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "docs/notes/relecture-entreprises-publiques/offices.json": "56f6be098a71f4d263020f1e3add8a361a2895b6",
+  "site/fr/education/figures/fig_educ_depense.py": "6cf71acbac9255d33fa388cdeab64fac7b50bf2a",
+  "site/fr/education/figures/fig_educ_depense_donnees.py": "a0701ab1f542a7f7492e41fcec9a872187115e7d",
+  "site/fr/education/figures/fig_educ_eleves.py": "d90779e7d3233e0ea899211eb941e3b1cf9e092e",
+  "site/fr/education/figures/fig_educ_histoire.py": "a47e3ba9e3541f69991676b3455d4f448f5456b7"
+ },
+ "_scolaire.qmd": {
+  "site/fr/education/figures/fig_educ_scolaire.py": "5a6298c0f02b4f725b1387a2c4cdae3f450b4909"
+ },
+ "_superieur.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/education-superieur-diplomes.csv": "2695518f4320a5d7ba9b4b232ff773f5444291cf",
+  "site/fr/education/figures/fig_educ_depense.py": "6cf71acbac9255d33fa388cdeab64fac7b50bf2a",
+  "site/fr/education/figures/fig_educ_superieur_diplomes.py": "0fd1459503fd5c8d14d951554bc0eb8487e6c66e"
+ }
+}

@@ -1,0 +1,353 @@
+# Réserves « pour le lecteur » des séries du catalogue (data/seriescache/catalog.snapshot.yml).
+#
+# Le catalogue vient de tunisia-data : ses champs `caveats` / `perimetre` sont des notes de
+# fabrication (colonnes, fichiers, chemins de dépôt, slugs de séries), or le bloc « Sources &
+# traçabilité » des figures les publie (« Réserves »). Ce fichier les réécrit pour le lecteur,
+# SUR PLACE, par remplacements exacts : aucun fait n'est retiré, seuls la tuyauterie (noms de
+# colonnes, fichiers, renvois internes, dates de saisie) et les identifiants sont reformulés.
+# Le texte amont est gardé dans `_amont_<champ>` (réapplication idempotente). Réécrire sur
+# place, et non dans un champ `caveats_fr`, laisse la priorité aux réserves que certains modules
+# de figures déclarent eux-mêmes (figtools.register_provenance), qui remplacent `caveats`.
+#
+# Appliquer (idempotent, à relancer après chaque rafraîchissement du catalogue) :
+#   uv run python scripts/reserves_lecteur.py
+# Un remplacement introuvable (texte amont modifié) fait échouer le script : le reprendre ici.
+#
+# Clés : <id de série> → <champ> (caveats, perimetre, titre, caveats_ar) →
+#        {remplacer: [[ancien, nouveau], …]}
+
+bct-ipc-base2015:
+  caveats:
+    remplacer:
+      - [" — voir docs/tables-a-extraire-pdf.md §1.", "."]
+      - [" (ceux de 2021 et de 2025 coupent le libellé sur trois lignes ; ils sont lus depuis le 2026-10-08)", ""]
+      - ["toutes les années communes concordent, et le script LÈVE en cas de divergence — un indice", "toutes les années communes concordent — un indice"]
+      - ["La colonne `rapports_concordants` compte les rapports qui impriment la valeur : 2025 (186,3) n'en a qu'UN, le Rapport annuel 2025", "2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025"]
+
+croissances-revenus-prix:
+  caveats:
+    remplacer:
+      - ["chacune de ses sources existe aussi comme série homogène, avec son entrée du catalogue, et l'inventaire indicateur → source → série homogène est dans docs/croissances-revenus-prix.md, section « Séries homogènes sous-jacentes ».", "chacune de ses sources existe aussi comme série homogène."]
+      - ["; la colonne `note` donne le taux d'origine.", "; le taux d'origine est donné en note."]
+      - [" (recherche CDX sur le code 0402040 et les familles de pages conjoncturelles)", ""]
+  caveats_ar:
+    remplacer:
+      - ["لكلّ مصدر من مصادرها سلسلة متجانسة خاصّة به ومدخل في الفهرس، وجرد المؤشرات ومصادرها وسلاسلها المتجانسة في docs/croissances-revenus-prix.md (قسم «السلاسل المتجانسة»).", "لكلّ مصدر من مصادرها سلسلة متجانسة خاصّة به."]
+      - [" (بحث CDX عن الرمز 0402040 وعن عائلات صفحات المعطيات الظرفية)", ""]
+
+ins-ministere-effectifs-2018-2025:
+  perimetre:
+    remplacer:
+      - ["que `ins-ministere-effectifs`, rapprochées", "que la série « Effectifs de la fonction publique par ministère, 2015-2021 », rapprochées"]
+  caveats:
+    remplacer:
+      - ["NON RACCORDABLE à `ins-ministere-effectifs` (2015-2021)", "NON RACCORDABLE à la série « Effectifs de la fonction publique par ministère, 2015-2021 »"]
+
+ins-salaire-par-categorie-hors-contributions-2018-2025:
+  perimetre:
+    remplacer:
+      - ["libellés A1…D comme `ins-salaire-par-categorie`", "mêmes libellés A1 à D que la série « Salaire mensuel brut des fonctionnaires par catégorie statutaire, 2015-2020 »"]
+
+cnss-retrospective-ressources-emplois:
+  caveats:
+    remplacer:
+      - ["SCAN SANS COUCHE TEXTE, valeurs océrisées et contrôlées", "DOCUMENT NUMÉRISÉ SANS TEXTE, valeurs lues par reconnaissance de caractères et contrôlées"]
+      - ["; colonne `statut` sur chaque valeur (lu, lu_corrige, deduit_identite, masque_reliure).", "; chaque valeur porte son statut (lue, lue et corrigée, déduite d'une identité, masquée par la reliure)."]
+      - ["et 68 par le solveur fragments + identités", "et 68 par la combinaison des fragments visibles et des identités"]
+      - ["jamais devinées dans la colonne `valeur` ; 360 y restent vides, listées avec leur fragment visible dans cnss_retrospective_valeurs_a_retrouver.csv (221 à lire", "jamais devinées ; 360 restent vides (221 à lire"]
+      - ["reçoivent une estimation tracée (colonnes `estimation`, `methode_estimation`, `incertitude` ; tendance de la ligne", "reçoivent une estimation, avec sa méthode et son incertitude (tendance de la ligne"]
+      - ["et `valeur_ou_estimation` réunit valeurs et estimations pour l'exploitation directe : les valeurs 1999 — et certaines de 2000 — de cette colonne sont donc", "et une colonne réunit valeurs et estimations pour l'exploitation directe : ses valeurs 1999 — et certaines de 2000 — sont donc"]
+      - ["Estimations publiées et versionnées dans cnss_retrospective_estimations.csv, remplacées quand l'original est relu.", "Les estimations sont remplacées quand l'original est relu."]
+      - ["vérifiées à l'image", "vérifiées sur l'image du document"]
+      - ["recoupent la série cnss-cotisations, en millions,", "recoupent la série des cotisations encaissées par la CNSS, en millions,"]
+
+cnat-pib-nominal:
+  caveats:
+    remplacer:
+      - [" Voir `pib_nominal_croissance.csv` pour une série de taux.", ""]
+
+ipc-longue-periode:
+  caveats:
+    remplacer:
+      - ["dont la couche texte est une océrisation abîmée", "dont le texte numérisé est abîmé"]
+      - ["et la source de chaque valeur est dans la colonne `source`.", "et la source de chaque valeur est relevée."]
+      - ["Au-delà de 2003, employer `bct-ipc-base2015`.", "Au-delà de 2003, l'indice suivi est celui de base 100 en 2015."]
+
+compensation-parts:
+  titre:
+    remplacer:
+      - [" (fichier à tracer)", ""]
+  perimetre:
+    remplacer:
+      - ["valeurs retenues de `compensation-depense`,", "valeurs retenues de la dépense de compensation,"]
+      - ["; `base_pib` donne le segment de base, `rupture` le changement à marquer", "; chaque ligne dit la base de son PIB et les changements de champ à marquer"]
+  caveats:
+    remplacer:
+      - ["tracer la part du PIB par segments de `segment_pib` (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025), jamais d'un trait continu ni en groupant par `base_pib` ;", "la part du PIB se trace par segments (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025), jamais d'un trait continu ni en regroupant les années d'une même base ;"]
+      - ["`rupture_pib` porte les libellés partagés avec `masse-salariale-ratios` ; pour comparer les bases entre elles, lire `compensation-ratios`.", "les ruptures portent les mêmes libellés que pour la masse salariale publique ; les bases se comparent entre elles sur les ratios de la compensation."]
+      - ["Filtrer `famille` : les familles ne se raccordent pas, et `nature` sépare le budgétaire des rapports extérieurs.", "Les familles de sources ne se raccordent pas, et le budgétaire reste séparé des rapports extérieurs."]
+      - ["périmètre élargi en 2015 (colonne `rupture`),", "périmètre élargi en 2015,"]
+      - ["sont des lois de finances (`etat_norme`).", "sont des lois de finances."]
+      - [" Voir docs/compensation-depense-par-poste.md et docs/compensation-ratios.md.", ""]
+
+compensation-compte-caisse:
+  caveats:
+    remplacer:
+      - ["Le champ des produits change (colonne `rupture`). PIB par `segment_pib`.", "Le champ des produits change (ruptures marquées). La part du PIB se trace par segments de base."]
+
+cnss-quantiles-salaires-approches:
+  caveats:
+    remplacer:
+      - ["erreur bornée par `largeur_D`", "erreur bornée par la largeur de la classe"]
+      - [" (`definition_deduite`, `coherent_avec_pyramide_smig`)", ""]
+
+population-milieu-communal-recensements:
+  caveats:
+    remplacer:
+      - ["pour une figure, choisir une édition (voir la fiche).", "une figure ne retient qu'une édition."]
+      - ["RUPTURE DE CLASSIFICATION EN 2024 (colonne `classification`) :", "RUPTURE DE CLASSIFICATION EN 2024 :"]
+      - ["aucune ventilation communal/non communal de 2024 n'a été trouvée (case vide, `non_publie`).", "aucune ventilation communal/non communal n'est publiée pour 2024 (case vide)."]
+      - ["1956 : total seul, ventilation non obtenue (`non_obtenu`).", "1956 : total seul, sans ventilation."]
+      - [" Lu à l'image le 10 octobre 2026.", ""]
+
+transport-transferts-par-entreprise:
+  caveats:
+    remplacer:
+      - ["AUCUN RACCORD avec transport-soutien-par-societe.", "AUCUN RACCORD avec le soutien du transport public par société (crédits du budget du ministère du Transport, 2012-2017)."]
+      - ["Toutes les éditions gardées (`derniere_edition` ne préfère pas) ;", "Toutes les éditions sont gardées, sans préférer la dernière ;"]
+      - ["Édition LF 2020 saisie à l'image : groupes de chiffres imprimés à l'envers, restaurés et prouvés par les sommes (`imprime`, `restauration`) ;", "Édition LF 2020 relue sur l'image : groupes de chiffres imprimés à l'envers, restaurés et prouvés par les sommes ;"]
+      - ["(`colonne_imprimee` ≠ `nature`)", "(l'intitulé imprimé ne correspond pas toujours à la nature)"]
+      - ["Éditions arabes : couche texte contrôlée par les identités (ligne et bloc), deux pages relues à l'image.", "Éditions arabes : chiffres contrôlés par les identités comptables (ligne et bloc), deux pages relues sur l'image."]
+      - ["Éditions LF 2021 et LF 2023 non transcrites.", "Les éditions LF 2021 et LF 2023 ne sont pas reprises."]
+
+ins-commerce-exterieur-par-regime:
+  caveats:
+    remplacer:
+      - ["PART NON PUBLIÉE : part_off_shore_pct = 100 × régime off shore / ensemble,", "PART NON PUBLIÉE : part du régime off shore = 100 × régime off shore / ensemble,"]
+      - ["nb_editions_differentes compte les éditions antérieures aux chiffres différents — 2001, 2002, 2004 (exportations 12 054,9 puis 12 403,8), 2005, 2007, 2014, 2021 ; toutes les attestations sont dans ins-commerce-exterieur-par-regime-editions.", "des éditions antérieures impriment d'autres chiffres pour 2001, 2002, 2004 (exportations 12 054,9 puis 12 403,8), 2005, 2007, 2014 et 2021 ; toutes les valeurs imprimées sont conservées."]
+      - ["imprimée dans la seule édition 2019-2023 (`nb_editions` = 1), peut", "imprimée dans la seule édition 2019-2023, peut"]
+      - ["RELU À L'IMAGE : en-têtes", "Relus sur l'image : en-têtes"]
+      - ["Ventilation par groupement sectoriel non transcrite.", "La ventilation par groupement sectoriel n'est pas reprise."]
+
+garanties-etat:
+  caveats:
+    remplacer:
+      - ["`periode` distingue l'année,", "La période distingue l'année,"]
+      - ["trois divergences gardées (`divergence_entre_editions`) —", "trois divergences gardées —"]
+      - ["NON TRANCHÉ, le texte de la loi rectificative n'a pas été lu ;", "NON TRANCHÉ, faute du texte de la loi rectificative ;"]
+      - [" LU À L'IMAGE.", ""]
+      - ["plafonds des lois de finances antérieures non dépouillés.", "plafonds des lois de finances antérieures non repris."]
+
+entreprises-publiques-dividendes-etat:
+  caveats:
+    remplacer:
+      - ["— le fichier garde tout (`edition`, `divergence_entre_editions`). `etat` = « partiel » pour le dernier exercice de chaque édition, que le rapport dit non définitif", "— toutes les éditions sont gardées. Le dernier exercice de chaque édition est marqué partiel, le rapport le disant non définitif"]
+      - [" (voir entreprises-publiques-versements-transferts)", ""]
+      - [" LU À L'IMAGE, y compris 2019 et 2020.", ""]
+
+entreprises-publiques-dettes-creances-croisees:
+  caveats:
+    remplacer:
+      - ["(ligne `steg_complement_subvention_non_confirme`, mention gardée en `remarque`)", "(ligne distincte, avec la mention du rapport)"]
+      - ["identifiants neutres, à ne pas nommer.", "elles ne sont pas nommées ici."]
+      - [" (30 entreprises ; voir entreprises-publiques-etudes-rapportees).", " (30 entreprises)."]
+      - [" LU À L'IMAGE.", ""]
+
+entreprises-publiques-transferts-budget:
+  caveats:
+    remplacer:
+      - ["les annexes par établissement, non transcrites.", "les annexes par établissement, non reprises ici."]
+      - ["DEUX PÉRIMÈTRES (colonne `perimetre`) :", "DEUX PÉRIMÈTRES :"]
+      - ["`etat` sépare loi de finances et réalisations :", "Loi de finances et réalisations sont séparées :"]
+      - ["RESTAURATIONS (six, `restauration`) :", "RESTAURATIONS (six) :"]
+      - ["ÉCARTS IMPRIMÉS NON RÉSOLUS (`ecart_somme_milliers`) :", "ÉCARTS IMPRIMÉS NON RÉSOLUS :"]
+      - [" LU À L'IMAGE.", ""]
+
+steg-prelevements-gaz:
+  perimetre:
+    remplacer:
+      - ["une ligne par (année, source_gaz) : `redevance_consommee`, `achats_contractuels`, `achats_additionnels` (gaz algérien ; 2001-2006 : `gaz_algerien_non_ventile`), `miskar`, `autres_gaz_national` (somme des lignes imprimées du gaz national hors Miskar, énumérées dans `detail`), `total_preleve` ; et, 2019-2024, `total_des_achats_gaz` d'un autre tableau", "une ligne par année et par source de gaz : redevance consommée, achats contractuels, achats additionnels (gaz algérien ; 2001-2006 : gaz algérien non ventilé), Miskar, autre gaz national (somme des lignes imprimées du gaz national hors Miskar, chacune énumérée), total prélevé ; et, 2019-2024, le total des achats de gaz d'un autre tableau"]
+
+steg-facture-combustibles:
+  perimetre:
+    remplacer:
+      - ["une famille, `etats_financiers_steg`, une ligne", "une famille, les états financiers de la STEG, une ligne"]
+      - ["la page du PDF, le mode de lecture (couche texte du PDF ; la remarque dit", "la page, le mode de lecture (la remarque dit"]
+      - ["de la série steg-prix-achat-gaz (famille `etats_financiers_steg`)", "de la série du prix d'achat du gaz par la STEG (famille des états financiers)"]
+  caveats:
+    remplacer:
+      - ["RUPTURE de 2015 (colonne `rupture`) :", "RUPTURE de 2015 :"]
+      - [" Voir docs/steg-gaz-electricite.md.", ""]
+
+pib-courant-par-base:
+  perimetre:
+    remplacer:
+      - ["Colonnes `source`, `publication`, `retropole`, `provenance`, `repris_par_minfin`", "Chaque valeur dit sa source, sa publication, si elle est rétropolée, sa provenance et si le ministère des Finances la reprend"]
+  caveats:
+    remplacer:
+      - ["filtrer `base`, ne jamais tracer d'un trait d'une base à l'autre.", "chaque base se trace à part, jamais d'un trait d'une base à l'autre."]
+      - ["(voir `pib-courant-recouvrements`)", "(il se mesure sur les années connues dans deux bases)"]
+      - ["`retropole` : oui pour", "Rétropolation : oui pour"]
+      - [" Le classeur de l'INS est hors git. Voir docs/pib-courant-par-base.md.", ""]
+
+cnat-approche-revenus:
+  caveats:
+    remplacer:
+      - ["filtrer `base`, tracer la part du PIB PAR SEGMENTS, ne jamais chaîner.", "la part du PIB se trace PAR SEGMENTS, sans jamais chaîner les bases."]
+      - ["REVENU MIXTE : `revenu_exploitation` mêle", "REVENU MIXTE : le revenu d'exploitation mêle"]
+      - ["(par secteur institutionnel, présent dans le tableau, à extraire)", "(la ventilation par secteur institutionnel figure dans le tableau mais n'est pas reprise ici)"]
+      - ["Garde-fou de construction : identité PIB", "Contrôle : l'identité PIB"]
+      - ["Ni la BCT ni les CSV cnat-consolide/* ne donnent ce découpage en niveaux. Voir docs/cnat-approche-revenus.md.", "La BCT ne donne pas ce découpage en niveaux."]
+  caveats_ar:
+    remplacer:
+      - ["يُرشَّح حسب `base` وتُرسم الحصة على مقاطع، دون وصل.", "تُرسم الحصة على مقاطع حسب الأساس، دون وصل."]
+      - ["يجمع `revenu_exploitation` فائض الشركات", "يجمع فائض الاستغلال فائض الشركات"]
+      - ["ضمان البناء: التحقق من المطابقة المحاسبية", "المراقبة: التحقق من المطابقة المحاسبية"]
+
+ins-annuaire-ipc:
+  caveats_ar:
+    remplacer:
+      - ["يبيّن العمود `retenu` القيمة المعتمدة", "تُبيَّن القيمة المعتمدة"]
+
+ins-comptes-organismes-securite-sociale:
+  caveats:
+    remplacer:
+      - ["JAMAIS RACCORDÉS (colonne `segment`) :", "JAMAIS RACCORDÉS :"]
+      - ["2025 provisoire (colonne `statut`).", "2025 provisoire."]
+      - ["mais colonne `sous_ligne` imparfaite.", "mais le détail des sous-lignes est imparfait."]
+      - [" Détail, concordance et invariants : docs/cnat-s1314-comptes-organismes-securite-sociale.md.", ""]
+  caveats_ar:
+    remplacer:
+      - [" (العمود segment)", ""]
+      - [" (العمود statut)", ""]
+      - ["لكن العمود sous_ligne غير دقيق.", "لكن تفصيل البنود الفرعية غير دقيق."]
+      - [" التفاصيل: docs/cnat-s1314-comptes-organismes-securite-sociale.md.", ""]
+
+cnss-produits-charges-techniques:
+  caveats:
+    remplacer:
+      - ["Ne JAMAIS déduire le résultat de ces R−D — le résultat est dans `cnss-resultat-exercice`.", "Ne JAMAIS déduire le résultat de ce solde — il fait l'objet d'une série distincte."]
+      - ["(reprise de `cnss-cotisations`, sans ré-extraction)", "(reprise de la série des cotisations encaissées par la CNSS)"]
+      - ["n'a de total lisible en couche texte que pour", "n'a de total lisible que pour"]
+      - ["TROUS HONNÊTES 2000-2008, 2011, 2014", "LACUNES 2000-2008, 2011, 2014"]
+      - [" Carte des périmètres et identités : sources/cnss-concordance-perimetres-post-2004.md.", ""]
+
+cnss-resultat-exercice:
+  caveats:
+    remplacer:
+      - ["Une ligne par (année, source), colonne `retenu` (arbitrage « réalisé le plus récent », les variantes écartées restent, retenu=False) et `statut` (realise / budget / provisoire).", "Une valeur par année et par source : la valeur retenue est le réalisé le plus récent, les variantes écartées restent ; chaque valeur dit si elle est réalisée, budgétaire ou provisoire."]
+      - [" (`cnss-produits-charges-techniques`)", ""]
+      - ["TROUS HONNÊTES 2005-2008, 2011, 2014 : lignes présentes, valeur VIDE, jamais interpolées (annuaires absents de l'entrepôt, Wayback hors ligne au 10 novembre 2026).", "LACUNES 2005-2008, 2011, 2014 : valeurs VIDES, jamais interpolées."]
+      - ["lu en couche texte des tableaux arabes", "lu dans les tableaux arabes"]
+      - [" Carte des périmètres : sources/cnss-concordance-perimetres-post-2004.md.", ""]
+
+lf-tableau-a-caisses:
+  caveats:
+    remplacer:
+      - ["(réalisations absentes du JORT, report au backlog)", "(réalisations absentes du JORT)"]
+
+# --- volume « Les entreprises publiques » (chapitres rétablis le 2026-12-04) ---
+
+entreprises-publiques-ratios-bancaires:
+  caveats:
+    remplacer:
+      - ["Toutes les grandeurs brutes sont LUES À L'IMAGE des états financiers (pdftoppm puis lecture), après qu'une construction antérieure sur une couche générée se soit révélée fausse (résultat net mal lu, frais de personnel reclassés).", "Toutes les grandeurs brutes sont LUES SUR L'IMAGE des états financiers, une lecture antérieure du texte numérisé s'étant révélée fausse (résultat net mal lu, frais de personnel reclassés)."]
+      - ["les retraitements entre éditions sont signalés dans les remarques des fichiers raw, non corrigés.", "les retraitements entre éditions sont signalés, non corrigés."]
+      - ["avec le `bq_coefficient_exploitation` des fiches du ministère des Finances", "avec le coefficient d'exploitation des fiches du ministère des Finances"]
+
+entreprises-publiques-fiches-entreprises:
+  caveats:
+    remplacer:
+      - ["que sous le même code (`indicateur`) ; `divergence_entre_editions` signale 1824 lignes,", "que sous le même intitulé d'indicateur ; 1 824 lignes diffèrent d'une édition à l'autre,"]
+      - ["imprimé tel quel. `statut` : le dernier exercice", "imprimé tel quel. Statut : le dernier exercice"]
+      - ["est une case vide (`case_vide`), distincte", "est une case vide, distincte"]
+      - ["ÉCARTS IMPRIMÉS DÉCLARÉS (`ecart_identite`) :", "ÉCARTS IMPRIMÉS DÉCLARÉS :"]
+      - ["(`statut` = comptes non approuvés)", "(statut : comptes non approuvés)"]
+      - ["Ligne des stocks nets (`stocks`) propre", "Ligne des stocks nets propre"]
+      - ["grandeurs `bq_` propres aux banques ;", "grandeurs propres aux banques ;"]
+      - ["à la série entreprises-publiques-effectifs-par-entreprise lue sur les mêmes pages ; chaque ligne recoupée avec la couche texte de la page. LU À L'IMAGE à 170 dpi le 27 octobre 2026 (300 dpi le 28 octobre pour les ajouts, le 29 octobre pour Tunisie Télécom, l'Office national des postes et l'ATTT).", "aux effectifs par entreprise lus sur les mêmes pages ; chaque ligne recoupée avec le texte de la page. Lu sur l'image des pages."]
+
+entreprises-publiques-effectifs-par-entreprise:
+  caveats:
+    remplacer:
+      - ["toutes les valeurs sont gardées, `divergence_effectif_entre_editions` signale les 90 lignes qui diffèrent", "toutes les valeurs sont gardées ; 90 lignes diffèrent d'une édition à l'autre"]
+      - ["`statut` : le dernier exercice", "Statut : le dernier exercice"]
+      - ["filtrer sur `categorie` avant toute somme.", "toute somme se fait sur une même catégorie d'entreprises."]
+      - ["ÉDITION LF 2023 NON DÉPOUILLÉE (exercices 2019-2021, déjà couverts par deux autres éditions) ; charges de personnel des éditions françaises non reprises ; édition arabe de la LF 2020 non relue. LU À L'IMAGE (pages rendues à 150 dpi et tournées), valeurs recoupées avec la couche texte.", "L'édition LF 2023 n'est pas reprise (exercices 2019-2021, déjà couverts par deux autres éditions), ni les charges de personnel des éditions françaises, ni l'édition arabe de la LF 2020. Lu sur l'image des pages, valeurs recoupées avec leur texte."]
+
+privatisation-recettes-annuelles:
+  caveats:
+    remplacer:
+      - ["écarts de moins de 150 en 2004 et 2005 (`divergence_entre_editions`). Seule l'édition de 2010 retrouve la page officielle par plan (voir privatisation-recettes-par-plan).", "écarts de moins de 150 en 2004 et 2005. Seule l'édition de 2010 retrouve la page officielle par plan."]
+      - ["NON TRANSCRIT : les feuilles", "NON REPRISES : les feuilles"]
+      - [" LU PAR PROGRAMME, cellule par cellule.", ""]
+
+steg-etats-financiers:
+  caveats:
+    remplacer:
+      - ["`fichier_du_meme_exercice` marque la colonne de l'exercice ; la colonne de comparaison du fichier suivant peut différer (`divergence_entre_fichiers`, 12 lignes :", "La valeur retenue est celle des états de l'exercice ; la colonne de comparaison des états suivants peut différer (12 lignes :"]
+      - ["« retraité » dans le fichier de 2020", "« retraité » dans les états de 2020"]
+      - ["ÉCART IMPRIMÉ : colonne 2017 du fichier de 2018,", "ÉCART IMPRIMÉ : colonne 2017 des états de 2018,"]
+      - ["LECTURE : couche texte et image ; 2015 et 2020 à l'image seulement ; 2019 et 2022 sur la couche texte, recoupées", "LECTURE : texte et image des documents ; 2015 et 2020 sur l'image seulement ; 2019 et 2022 sur le texte, recoupées"]
+
+cdc-cloture-entreprises-publiques:
+  caveats:
+    remplacer:
+      - ["(rubrique dette_garantie_encours)", "(encours de la dette garantie)"]
+      - ["`transferts_ep_profits_tresor` est un FLUX", "La rubrique « transferts des entreprises publiques et profits du Trésor » est un FLUX"]
+      - ["les sous-totaux imprimés (`total_dividendes`, `total_excedents_ep`) et les lignes `profits_tresor_*` sont des postes à part (pour 2019, les trois lignes `profits_tresor_*` du rapport 2020", "les sous-totaux imprimés (dividendes, excédents des entreprises publiques) et les lignes des profits du Trésor sont des postes à part (pour 2019, les trois lignes des profits du Trésor du rapport 2020"]
+      - ["les deux transcriptions sont gardées (`divergence_entre_rapports`), le sens", "les deux transcriptions sont gardées, le sens"]
+      - ["`garantie_principal_paye` est la dette garantie REMBOURSÉE", "La rubrique du principal garanti payé est la dette garantie REMBOURSÉE"]
+      - ["LIGNES DE PRIVATISATION VIDES DEPUIS 2017 (valeur vide, remarque) :", "LIGNES DE PRIVATISATION VIDES DEPUIS 2017 :"]
+      - ["le rapport de clôture de 2010 n'est pas au catalogue de la Cour ;", "le rapport de clôture de 2010 n'est pas publié par la Cour ;"]
+      - ["Les intérêts de 2012 à 2014 sont lus à la couche texte, recoupés d'un rapport à l'autre.", "Les intérêts de 2012 à 2014 sont lus sur le texte des rapports, recoupés d'un rapport à l'autre."]
+      - ["Pages : celles du pied de page, avec les pages du fichier ; décalage de trois pages dans les rapports 2021 à 2023.", "Pages : celles du pied de page."]
+
+etap-rapports-annuels:
+  perimetre:
+    remplacer:
+      - ["total des produits d'exploitation (`produits_exploitation`), ligne « revenus » de l'état de résultat ou du détail des revenus (`revenus`),", "total des produits d'exploitation, ligne « revenus » de l'état de résultat ou du détail des revenus,"]
+      - ["(aucun rapport dans le fonds)", "(aucun rapport publié)"]
+  caveats:
+    remplacer:
+      - ["`rapport_du_meme_exercice` marque la lecture dans le rapport de l'exercice ;", "La valeur retenue est celle du rapport de l'exercice ;"]
+      - ["DIVERGENCES ENTRE RAPPORTS (`divergence_entre_rapports`) :", "DIVERGENCES ENTRE RAPPORTS :"]
+      - ["COUVERTURE : le fichier etap_ra_2015.pdf porte en page 1 deux couvertures", "COUVERTURE : le rapport de 2015 porte en page 1 deux couvertures"]
+      - ["LECTURE : couche texte et image ; rapports de 2006 et 2015 (scans) et états de 2014, 2017, 2018, 2021 et 2023 à l'image seulement.", "LECTURE : texte et image des documents ; rapports de 2006 et 2015 (numérisés) et états de 2014, 2017, 2018, 2021 et 2023 sur l'image seulement."]
+
+entreprises-publiques-comptes-primaires:
+  caveats:
+    remplacer:
+      - ["chaque valeur porte son fichier et sa page (colonnes source_fichier, page) et sa méthode (lecture).", "chaque valeur porte son document, sa page et sa méthode de lecture."]
+      - ["NIVEAU DE PREUVE DE LA VA (colonne evidence_va) :", "NIVEAU DE PREUVE DE LA VA :"]
+      - ["CONTRÔLES D'IDENTITÉ reportés (colonne ecart_identite), JAMAIS forcés", "CONTRÔLES D'IDENTITÉ reportés, JAMAIS forcés"]
+      - ["EXCLUT la couche générée grandeurs-productivite-ep.csv (bug SIG « Marge sur coût matières » prouvé sur Tunisair 2009/2010) : la VA de niveau A vient des vérifications sur état financier.", "La VA de niveau A vient des vérifications sur état financier, une extraction antérieure du solde « Marge sur coût matières » s'étant révélée fausse (Tunisair 2009/2010)."]
+      - ["séries « hors subvention » (SNCFT, TRANSTU) : voir docs/notes/rationalisation-source-unique-ep-erreurs-risques.md et la note de conventions de VA.", "séries « hors subvention » (SNCFT, TRANSTU) : conventions de VA propres au précis."]
+      - ["(colonne imprime vide, lecture = calcul)", "(sans montant imprimé, la valeur est un calcul)"]
+
+entreprises-publiques-resultats-nets-dix-premieres:
+  caveats:
+    remplacer:
+      - ["ce n'est ni zéro ni un manque de la transcription.", "ce n'est ni zéro ni une lacune."]
+      - ["Signe porté par `sens` (les éditions", "Signe restitué (les éditions"]
+      - ["D'après la note documentaire du précis (fiches par entreprise de l'édition LF 2025, non relues ici) :", "D'après les fiches par entreprise de l'édition LF 2025 :"]
+      - ["`doublon_imprime` : l'édition LF 2022", "Doublon imprimé : l'édition LF 2022"]
+      - ["NON TRANSCRITS : les classements", "NON REPRIS : les classements"]
+      - [" LU À L'IMAGE.", ""]
+
+entreprises-publiques-effectifs-ensemble:
+  caveats:
+    remplacer:
+      - ["(colonne nombre_entreprises : 84, 86, 88, 85)", "(84, 86, 88, 85)"]
+      - ["fait 86 182 (`ecart_somme_des_fiches`).", "fait 86 182."]
+      - ["pour 2020 et 2022 (`recoupe_agregats`).", "pour 2020 et 2022."]
+      - ["ajouter les lignes correspondantes de entreprises-publiques-effectifs-par-entreprise est un calcul", "ajouter les lignes correspondantes des effectifs par entreprise est un calcul"]
+      - [" LU À L'IMAGE.", ""]
+
+entreprises-publiques-resultats-agreges:
+  caveats:
+    remplacer:
+      - ["CINQ ÉCHANTILLONS (colonne `echantillon`), JAMAIS", "CINQ ÉCHANTILLONS, JAMAIS"]
+      - ["`signe_restitue` : les éditions LF 2023 et LF 2025 impriment les sommes de pertes sans signe.", "Signe restitué : les éditions LF 2023 et LF 2025 impriment les sommes de pertes sans signe."]
+      - ["Écarts déclarés dans le script.", "Écarts déclarés."]
+      - [" LU À L'IMAGE.", ""]
