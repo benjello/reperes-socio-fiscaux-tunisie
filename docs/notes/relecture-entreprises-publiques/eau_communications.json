@@ -1,0 +1,17 @@
+{
+  "chapitre": "_eau_communications.qmd",
+  "mots": 15755,
+  "verifies": 7,
+  "confirmes": 7,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [
+    "Absence de section « En bref » en tête de chapitre (plan type, règle 16)",
+    "Aucun montant en dinars constants malgré des séries longues 1968-2024 (règle 9)"
+  ],
+  "signal2": [
+    "Ruptures de statut de Tunisie Télécom (SA en 2004, ouverture du capital en 2006) traitées en prose et par renvoi, sans ligne propre dans la table de chronologie du chapitre",
+    "Chiffres d'activité (eau facturée, redevances, abonnés) systématiquement renvoyés au backlog plutôt qu'au texte"
+  ],
+  "recommandation": "publier_brouillon"
+}

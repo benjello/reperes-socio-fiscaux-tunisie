@@ -1,0 +1,19 @@
+{
+  "chapitre": "_cessions.qmd",
+  "mots": 6792,
+  "verifies": 9,
+  "confirmes": 9,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [],
+  "signal2": [
+    "pas de section En bref",
+    "statut des sociétés confisquées depuis 2011 comme entreprises publiques, question de périmètre non tranchée"
+  ],
+  "recommandation": "publier_brouillon",
+  "signal1_retires_faux_positifs": [
+    "clé de citation loi89-9 absente de references.json alors que la loi est centrale au chapitre"
+  ],
+  "recommandation_agent": "retravailler",
+  "note_recommandation": "Révisée par le coordinateur : la recommandation « retravailler » reposait sur le faux positif des clés de citation ; restent des signaux 2 seulement."
+}

@@ -1,0 +1,19 @@
+{
+  "chapitre": "_offices.qmd",
+  "mots": 34664,
+  "verifies": 8,
+  "confirmes": 8,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [
+    "Absence de section « En bref » en tête de chapitre, vu sa longueur (34 664 mots)",
+    "Chapitre parmi les cinq qui dépassent le budget de poids de la page HTML",
+    "Redondance systématique entre la prose « Ce que la loi lui confie » et le tableau chronologique replié qui la suit, pour chacune des neuf entités"
+  ],
+  "signal2": [
+    "Aucun montant en dinars constants pour les séries longues (prix du blé 2010-2026, transferts, fonds de dotation)",
+    "Pas de section de synthèse transversale comparant les neuf entités (total des transferts, total des fonds propres négatifs)",
+    "20 TODO et 5 RECHERCHE : inventaire documentaire encore ouvert pour sept des neuf offices (rapports annuels, opinions des commissaires aux comptes)"
+  ],
+  "recommandation": "retravailler"
+}

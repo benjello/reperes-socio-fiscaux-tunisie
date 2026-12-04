@@ -1,0 +1,19 @@
+{
+  "chapitre": "_restructuration.qmd",
+  "mots": 4269,
+  "verifies": 6,
+  "confirmes": 6,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [],
+  "signal2": [
+    "pas de section En bref",
+    "emploi des 133 MD non répartis entre 1000 MD autorisés et 867 MD répartis (2015) resté en TODO"
+  ],
+  "recommandation": "publier_brouillon",
+  "signal1_retires_faux_positifs": [
+    "clés de citation lf-2014 et loi2018-56-lf2019-ar absentes de references.json"
+  ],
+  "recommandation_agent": "retravailler",
+  "note_recommandation": "Révisée par le coordinateur : la recommandation « retravailler » reposait sur le faux positif des clés de citation ; restent des signaux 2 seulement."
+}

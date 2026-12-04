@@ -1,0 +1,18 @@
+{
+  "chapitre": "_energie.qmd",
+  "mots": 22893,
+  "verifies": 9,
+  "confirmes": 9,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [
+    "Renvois répétés vers la section 'longue période' du renouvelable (@sec-ep-enr-longue-periode) sans aucune figure chiffrée versée : lien vide pour le lecteur",
+    "Absence de section 'En bref' (constat de lot, à trancher au niveau du volume)"
+  ],
+  "signal2": [
+    "Familles de chiffres (comptes publiés de l'entreprise vs fiches du ministère des Finances) mêlées dans les mêmes puces sans les nommer explicitement comme deux méthodes distinctes",
+    "Aucune valeur en dinars constants malgré des séries longues (STEG 2013-2023, ETAP 2004-2024) qui s'y prêtent",
+    "Structure très répétitive d'une entreprise à l'autre (statut légal / comptes / dette-garanties / emploi / source / annexes repliées), allonge le chapitre par répétition plutôt que par argument"
+  ],
+  "recommandation": "publier_brouillon"
+}

@@ -1,0 +1,19 @@
+{
+  "chapitre": "_secteur_financier.qmd",
+  "mots": 29202,
+  "verifies": 10,
+  "confirmes": 10,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [
+    "Absence de section « En bref » : le chapitre commence directement par le détail de la STB, sans vue d'ensemble du secteur financier public (poids agrégé, exposition totale de l'État)"
+  ],
+  "signal2": [
+    "Chapitre très long (29 200 mots) pour une structure répétitive par banque (capital, comptes, ratios, filiales, mère/groupe, commissaires aux comptes) sans section de synthèse transversale",
+    "Aucun montant en dinars constants sur des séries longues (BTE 2004-2024, BTS 2006-2025, STAR 2002-2024) : comparaisons uniquement en dinars courants",
+    "Passages très denses en chiffres bruts au dinar ou au KDT près (motifs de réserve des commissaires aux comptes sur 10 à 20 ans) proches du dépouillement commenté plutôt que de la prose académique"
+  ],
+  "recommandation": "retravailler",
+  "note_coordinateur": "Signal 1 « @minfin-ep* absentes de references.json » retiré : faux positif, les clés sont dans site/fr/references.json (bibliographie partagée) ; contrôle par script cles.txt : 0 clé absente dans le volume.",
+  "signal1_retires_faux_positifs": []
+}

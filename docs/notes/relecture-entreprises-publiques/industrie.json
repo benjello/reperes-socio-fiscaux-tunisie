@@ -1,0 +1,19 @@
+{
+  "chapitre": "_industrie.qmd",
+  "mots": 22805,
+  "verifies": 10,
+  "confirmes": 10,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [
+    "Aucune section « En bref » (confirmé par forme.json : en_bref=false)",
+    "Aucun montant en dinars constants malgré des séries sur plusieurs décennies à forte inflation (CPG depuis 1960, GCT depuis 1993, SNCPA depuis 1957) : règle 9 non respectée"
+  ],
+  "signal2": [
+    "Plan en catalogue par entreprise (sept sous-chapitres à structure identique) plutôt qu'un plan thématique transversal : proche d'une base de données rédigée",
+    "Mélange de grandeurs budgétaires (transferts) et comptables (subvention d'exploitation de la fiche) sans toujours distinguer les deux familles de chiffres (règle 10)",
+    "Nombre de textes classés rupture/étape/ajustement très supérieur à la fourchette de 3 à 6 par chapitre, une fois cumulé sur les sept entreprises",
+    "Détail systématique des divergences d'édition en plein texte plutôt qu'en bloc replié, alourdissant chaque section"
+  ],
+  "recommandation": "retravailler"
+}

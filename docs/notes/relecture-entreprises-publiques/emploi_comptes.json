@@ -1,0 +1,18 @@
+{
+  "chapitre": "_emploi_comptes.qmd",
+  "mots": 2185,
+  "verifies": 3,
+  "confirmes": 3,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [],
+  "signal2": [
+    "pas de section En bref"
+  ],
+  "recommandation": "publier_brouillon",
+  "signal1_retires_faux_positifs": [
+    "clés de citation minfin-ep-2020/2022/2023/2024/2025 et minfin-ep introuvables dans entreprises_publiques/references.json, à vérifier avant publication"
+  ],
+  "recommandation_agent": "retravailler",
+  "note_recommandation": "Révisée par le coordinateur : la recommandation « retravailler » reposait sur le faux positif des clés de citation ; restent des signaux 2 seulement."
+}

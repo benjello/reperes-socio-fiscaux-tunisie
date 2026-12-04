@@ -1,0 +1,22 @@
+{
+  "chapitre": "_habitat.qmd",
+  "mots": 13942,
+  "verifies": 6,
+  "confirmes": 6,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [
+    "Absence de section « En bref » dans un chapitre dense (14 000 mots, 5 entreprises)"
+  ],
+  "signal2": [
+    "Structure très répétitive : le motif « Des éditions qui ne concordent pas » est repris presque à l'identique pour les 5 entreprises",
+    "Total des passifs de l'ARRU (1 630 à 1 776 MD) détaillé à moins de 20 %, composition non expliquée dans le texte",
+    "Aucun montant en dinars constants (règle 9), cohérent avec le constat d'ensemble du volume",
+    "11 TODO (documentaliste) très longs en commentaires HTML : à envisager de déplacer vers un backlog"
+  ],
+  "recommandation": "retravailler",
+  "signal1_retires_faux_positifs": [
+    "Citations orphelines : la famille @minfin-ep / @minfin-ep-2022 / @minfin-ep-2023 / @minfin-ep-2024 / @minfin-ep-2025 (environ 80 occurrences, source principale du chapitre) est absente de references.json",
+    "Autres clés de citation absentes de references.json : @loi73-82-lf1974, @decret2010-3170, @loi84-84-lf1985, @lfc-2012, @lf-2024, @lf-2026 (pour @lf-2024, une entrée existe sous un autre identifiant, loi2023-13-lf2024)"
+  ]
+}

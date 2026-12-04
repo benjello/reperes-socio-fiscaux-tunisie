@@ -1,0 +1,20 @@
+{
+  "chapitre": "_recettes.qmd",
+  "mots": 4628,
+  "verifies": 12,
+  "confirmes": 12,
+  "ecarts": 0,
+  "non_verifiables": 0,
+  "signal1": [],
+  "signal2": [
+    "pas de section En bref",
+    "nombreux écarts non résolus documentés en texte principal, alourdissent la lecture",
+    "TODO de recherche encore ouvert sur l'écart BCT/Cour des comptes 2011"
+  ],
+  "recommandation": "publier_brouillon",
+  "signal1_retires_faux_positifs": [
+    "clés de citation lf-1999, lf-2001 et minfin-finances-publiques-2011 absentes de references.json malgré des citations précises et vérifiées par ailleurs"
+  ],
+  "recommandation_agent": "retravailler",
+  "note_recommandation": "Révisée par le coordinateur : la recommandation « retravailler » reposait sur le faux positif des clés de citation ; restent des signaux 2 seulement."
+}
