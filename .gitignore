@@ -21,3 +21,6 @@ site-ar/_site/
 # images de figures générées au rendu (les modules .py de site/figures/ sont, eux, du source suivi)
 site/_fig/
 site-ar/_fig/
+
+# configuration pi générée par socle-agents (propre à la machine)
+.pi/settings.json
