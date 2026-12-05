@@ -1,5 +1,5 @@
 {
- "n_pages": 302,
+ "n_pages": 319,
  "pages": {
   "ar/a-propos.html": {
    "empreinte": "f0ba9afa293ad45244837576637ca92eb10b65e2",
@@ -3570,6 +3570,98 @@
     "1.3 Le plan du livre et les conventions de lecture"
    ]
   },
+  "fr/energie/_depense.html": {
+   "empreinte": "3333fdc17f469ac75de1c53ed97d11b41d11dc21",
+   "figures": 0,
+   "n_cellules": 28,
+   "titres": [
+    "4 La dépense publique"
+   ]
+  },
+  "fr/energie/_energie.html": {
+   "empreinte": "ee7a411606f4379f533ae7453eb112d3e5c527bc",
+   "figures": 1,
+   "n_cellules": 19697,
+   "titres": [
+    "Table des matières",
+    "3 Les entreprises publiques de l’énergie",
+    "3.1 La Société tunisienne de l’électricité et du gaz (STEG)",
+    "3.2 🔗 Sources",
+    "3.2.1 Les rapports annuels en ligne",
+    "3.2.2 L’opinion des commissaires aux comptes",
+    "3.2.3 Les participations",
+    "3.3 Les énergies renouvelables et le photovoltaïque",
+    "3.3.1 L’antécédent et la mise en place",
+    "3.3.2 Les grandes réformes, 2015-2024",
+    "3.3.3 Le bilan et l’état du droit au 1 er janvier 2026",
+    "3.3.4 La STEG Énergies renouvelables",
+    "3.3.5 La commission technique de production privée",
+    "3.3.6 L’autoproduction photovoltaïque",
+    "3.3.7 La longue période",
+    "3.4 L’Entreprise tunisienne d’activités pétrolières (ETAP)",
+    "3.4.1 Les rapports annuels en ligne",
+    "3.4.2 L’opinion des commissaires aux comptes",
+    "3.4.3 Les participations",
+    "3.5 La Société tunisienne des industries de raffinage (STIR)",
+    "3.6 La Société nationale de distribution des pétroles (SNDP)",
+    "3.7 La Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
+    "3.7.1 Les rapports annuels en ligne",
+    "3.7.2 L’opinion des commissaires aux comptes",
+    "3.8 La Compagnie tunisienne de forage (CTF)"
+   ]
+  },
+  "fr/energie/_etudes.html": {
+   "empreinte": "4bfa8e1d06b119770e1b5e9698d300bb8f0fe0b6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "5 Rapports et études"
+   ]
+  },
+  "fr/energie/_glossaire.html": {
+   "empreinte": "c0650edc988a34541a053d96e2dd94eb589c9340",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Autoconsommation (régime d’)",
+    "Commission technique de production privée d’électricité à partir des énergies renouvelables",
+    "Compagnie tunisienne de forage (CTF)",
+    "Entreprise tunisienne d’activités pétrolières (ETAP)",
+    "Plan Solaire Tunisien (PST)",
+    "PROSOL Elec",
+    "Régime des autorisations (électricité renouvelable)",
+    "Régime des concessions (électricité renouvelable)",
+    "Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
+    "Société nationale de distribution des pétroles (SNDP)",
+    "Société tunisienne de l’électricité et du gaz (STEG)",
+    "Société tunisienne des industries de raffinage (STIR)",
+    "STEG Énergies renouvelables (STEG-ER)"
+   ]
+  },
+  "fr/energie/_institutions.html": {
+   "empreinte": "d4bf6d0ef00415ae0d3ca66c79885d6e9ecb2efb",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "2 Les institutions"
+   ]
+  },
+  "fr/energie/index.html": {
+   "empreinte": "33840adfd532c0b658301750f7da06ce7309de62",
+   "figures": 2,
+   "n_cellules": 351,
+   "titres": [
+    "Table des matières",
+    "L’énergie",
+    "1 Présentation",
+    "1.1 Le périmètre",
+    "1.2 Plan",
+    "1.3 La branche en chiffres",
+    "1.4 Ce que d’autres livres traitent"
+   ]
+  },
   "fr/entreprises_publiques/_annexe_couverture.html": {
    "empreinte": "633207d2501f838a3c8ecb7e6d2db239f87e5dd5",
    "figures": 0,
@@ -3673,47 +3765,24 @@
    ]
   },
   "fr/entreprises_publiques/_emploi_comptes.html": {
-   "empreinte": "1910c3f2423927a08f1ddb0b1ceb4344c62b3902",
+   "empreinte": "55d2ac0bc2b040c6456b5d68b3f1a6f9043bc723",
    "figures": 3,
    "n_cellules": 2209,
    "titres": [
     "Table des matières",
     "18 L’emploi, la masse salariale et les résultats",
     "18.1 Les effectifs et la masse salariale",
-    "18.2 Les six éditions du rapport et leurs échantillons",
-    "18.3 Les résultats agrégés, par édition, 2017-2022"
+    "18.2 Dans les comptes",
+    "18.3 Les six éditions du rapport et leurs échantillons",
+    "18.4 Les résultats agrégés, par édition, 2017-2022"
    ]
   },
   "fr/entreprises_publiques/_energie.html": {
-   "empreinte": "d0bedb75ef34ac16eb015ae42c66864d894186b0",
-   "figures": 1,
-   "n_cellules": 19697,
+   "empreinte": "6b9f793607ca799155c68c2a1bcfc4cf41c17680",
+   "figures": 0,
+   "n_cellules": 0,
    "titres": [
-    "Table des matières",
-    "10 L’énergie",
-    "10.1 La Société tunisienne de l’électricité et du gaz (STEG)",
-    "10.2 🔗 Sources",
-    "10.2.1 Les rapports annuels en ligne",
-    "10.2.2 L’opinion des commissaires aux comptes",
-    "10.2.3 Les participations",
-    "10.3 Les énergies renouvelables et le photovoltaïque",
-    "10.3.1 L’antécédent et la mise en place",
-    "10.3.2 Les grandes réformes, 2015-2024",
-    "10.3.3 Le bilan et l’état du droit au 1 er janvier 2026",
-    "10.3.4 La STEG Énergies renouvelables",
-    "10.3.5 La commission technique de production privée",
-    "10.3.6 L’autoproduction photovoltaïque",
-    "10.3.7 La longue période",
-    "10.4 L’Entreprise tunisienne d’activités pétrolières (ETAP)",
-    "10.4.1 Les rapports annuels en ligne",
-    "10.4.2 L’opinion des commissaires aux comptes",
-    "10.4.3 Les participations",
-    "10.5 La Société tunisienne des industries de raffinage (STIR)",
-    "10.6 La Société nationale de distribution des pétroles (SNDP)",
-    "10.7 La Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
-    "10.7.1 Les rapports annuels en ligne",
-    "10.7.2 L’opinion des commissaires aux comptes",
-    "10.8 La Compagnie tunisienne de forage (CTF)"
+    "10 L’énergie"
    ]
   },
   "fr/entreprises_publiques/_etudes.html": {
@@ -3745,17 +3814,13 @@
    ]
   },
   "fr/entreprises_publiques/_glossaire.html": {
-   "empreinte": "412807b80cbf9672c3c50b7e46d6e286f31de1e7",
+   "empreinte": "465150f95961f38776fda430f3669866ff92a4e8",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "Glossaire",
-    "Agence de réhabilitation et de rénovation urbaine (ARRU)",
-    "Agence foncière d’habitation (AFH)",
-    "Agence foncière industrielle (AFI)",
     "Agence technique des transports terrestres (ATTT)",
-    "Autoconsommation (régime d’)",
     "Banque de financement des petites et moyennes entreprises (BFPME)",
     "Banque de l’habitat (BH)",
     "Banque nationale agricole (BNA)",
@@ -3764,11 +3829,6 @@
     "Caisse nationale de retraite et de prévoyance sociale (CNRPS)",
     "Caisse nationale de sécurité sociale (CNSS)",
     "Cession des participations publiques",
-    "Ciments d’Oum El Kélil",
-    "Ciments de Bizerte",
-    "Commission technique de production privée d’électricité à partir des énergies renouvelables",
-    "Compagnie des phosphates de Gafsa (CPG)",
-    "Compagnie tunisienne de forage (CTF)",
     "Compagnie tunisienne de navigation (CTN)",
     "Compensation des prix",
     "Contrat-programme",
@@ -3777,7 +3837,6 @@
     "Établissement public à caractère non administratif (EPNA)",
     "Fonds spéciaux du Trésor",
     "Garantie de l’État",
-    "Groupe chimique tunisien (GCT)",
     "Liquidation à l’amiable",
     "Manufacture des tabacs de Kairouan (MTK)",
     "Office de l’aviation civile et des aéroports (OACA)",
@@ -3790,29 +3849,17 @@
     "Office national des postes",
     "Participation publique",
     "Pharmacie centrale de Tunisie (PCT)",
-    "Plan Solaire Tunisien (PST)",
     "Prêts du Trésor",
     "Prêts rétrocédés",
     "Privatisation",
-    "PROSOL Elec",
     "Régie des alcools",
     "Régie nationale des tabacs et des allumettes (RNTA)",
-    "Régime des autorisations (électricité renouvelable)",
-    "Régime des concessions (électricité renouvelable)",
-    "Société de promotion des logements sociaux (SPROLS)",
-    "Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
     "Société des transports de Tunis (Transtu)",
-    "Société générale d’entreprises de matériel et de travaux (SOGEMT)",
     "Société nationale d’exploitation et de distribution des eaux (SONEDE)",
-    "Société nationale de cellulose et de papier alfa (SNCPA)",
-    "Société nationale de distribution des pétroles (SNDP)",
-    "Société nationale immobilière de Tunisie (SNIT)",
     "société régionale de transport",
     "Société tunisienne de banque (STB)",
     "Société tunisienne de l’électricité et du gaz (STEG)",
-    "Société tunisienne de sidérurgie El Fouladh",
     "Société tunisienne des industries de raffinage (STIR)",
-    "STEG Énergies renouvelables (STEG-ER)",
     "Tunisair",
     "Tunisie Autoroutes",
     "Tunisie Télécom",
@@ -3833,38 +3880,19 @@
    ]
   },
   "fr/entreprises_publiques/_habitat.html": {
-   "empreinte": "4257b056356ec74e3bfb44ad857b0c7b9423bc09",
+   "empreinte": "f239311b54e644fc9db349ad2e06782956222d24",
    "figures": 0,
-   "n_cellules": 13162,
+   "n_cellules": 0,
    "titres": [
-    "Table des matières",
-    "15 L’habitat et l’équipement",
-    "15.1 La source",
-    "15.2 L’Agence foncière d’habitation",
-    "15.3 La Société de promotion des logements sociaux",
-    "15.4 La SNIT",
-    "15.5 L’Agence de réhabilitation et de rénovation urbaine",
-    "15.6 La Société générale d’entreprises de matériel et de travaux"
+    "15 L’habitat et l’équipement"
    ]
   },
   "fr/entreprises_publiques/_industrie.html": {
-   "empreinte": "a055445cc93a396417d50cc1526f91cc07673e1c",
+   "empreinte": "e0f89c69916f8524bc08b32a7dca63e01262500b",
    "figures": 0,
-   "n_cellules": 19877,
+   "n_cellules": 0,
    "titres": [
-    "Table des matières",
-    "16 L’industrie",
-    "16.1 La CPG",
-    "16.2 Le Groupe chimique tunisien",
-    "16.3 El Fouladh",
-    "16.3.1 Les rapports annuels en ligne",
-    "16.3.2 L’opinion des commissaires aux comptes",
-    "16.4 Les Ciments de Bizerte",
-    "16.4.1 L’opinion des commissaires aux comptes",
-    "16.4.2 Des comptes individuels seulement",
-    "16.5 Les Ciments d’Oum El Kélil",
-    "16.6 La SNCPA",
-    "16.7 L’Agence foncière industrielle"
+    "16 L’industrie"
    ]
   },
   "fr/entreprises_publiques/_longue_periode.html": {
@@ -5156,6 +5184,85 @@
     "VI. Le cadre et les comptes de la nation"
    ]
   },
+  "fr/industrie/_depense.html": {
+   "empreinte": "29867aa533006f7bf03ef1f5c5b588f6615b5f2a",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "4 La dépense publique"
+   ]
+  },
+  "fr/industrie/_etudes.html": {
+   "empreinte": "4bfa8e1d06b119770e1b5e9698d300bb8f0fe0b6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "5 Rapports et études"
+   ]
+  },
+  "fr/industrie/_glossaire.html": {
+   "empreinte": "8f9902d50bb205829b396e9f5174821465b341bb",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Agence foncière industrielle (AFI)",
+    "Ciments d’Oum El Kélil",
+    "Ciments de Bizerte",
+    "Compagnie des phosphates de Gafsa (CPG)",
+    "Groupe chimique tunisien (GCT)",
+    "Prêts rétrocédés",
+    "Société nationale de cellulose et de papier alfa (SNCPA)",
+    "Société tunisienne de sidérurgie El Fouladh"
+   ]
+  },
+  "fr/industrie/_industrie.html": {
+   "empreinte": "0876f091d66f5cc62a9b437777d5d7fb37a8db42",
+   "figures": 0,
+   "n_cellules": 19877,
+   "titres": [
+    "Table des matières",
+    "3 Les entreprises publiques de l’industrie et des mines",
+    "3.1 En bref",
+    "3.2 Le secteur sur la longue période",
+    "3.3 La CPG",
+    "3.4 Le Groupe chimique tunisien",
+    "3.5 El Fouladh",
+    "3.5.1 Les rapports annuels en ligne",
+    "3.5.2 L’opinion des commissaires aux comptes",
+    "3.6 Les Ciments de Bizerte",
+    "3.6.1 L’opinion des commissaires aux comptes",
+    "3.6.2 Des comptes individuels seulement",
+    "3.7 Les Ciments d’Oum El Kélil",
+    "3.8 La SNCPA",
+    "3.9 L’Agence foncière industrielle",
+    "3.10 D’où viennent les chiffres",
+    "3.11 Ce que le secteur coûte et rapporte"
+   ]
+  },
+  "fr/industrie/_institutions.html": {
+   "empreinte": "d4bf6d0ef00415ae0d3ca66c79885d6e9ecb2efb",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "2 Les institutions"
+   ]
+  },
+  "fr/industrie/index.html": {
+   "empreinte": "d20344687d412f0aa8b0ee8b156def5afd9fd2bc",
+   "figures": 1,
+   "n_cellules": 86,
+   "titres": [
+    "Table des matières",
+    "L’industrie et les mines",
+    "1 Présentation",
+    "1.1 Le périmètre",
+    "1.2 Plan",
+    "1.3 La branche en chiffres",
+    "1.4 Ce que d’autres livres traitent"
+   ]
+  },
   "fr/informel/_couverture.html": {
    "empreinte": "dba393bef0ceba22bda1b8fbeade0532c7cc06c3",
    "figures": 0,
@@ -5270,6 +5377,65 @@
     "1.4.1 Le cadre budgétaire",
     "1.4.2 Dans les comptes",
     "1.5 Ce que d’autres livres traitent"
+   ]
+  },
+  "fr/logement/_depense.html": {
+   "empreinte": "f7f0ae44481bdf787f7e421720f9af5740a1e1c9",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "3 La dépense publique"
+   ]
+  },
+  "fr/logement/_etudes.html": {
+   "empreinte": "65d573e7fd2e5a814ae8cd39a2f922fa3640ffca",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "4 Rapports et études"
+   ]
+  },
+  "fr/logement/_glossaire.html": {
+   "empreinte": "cf069d28ec85d480bc294856e34b3391d6a9c075",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Agence de réhabilitation et de rénovation urbaine (ARRU)",
+    "Agence foncière d’habitation (AFH)",
+    "Société de promotion des logements sociaux (SPROLS)",
+    "Société générale d’entreprises de matériel et de travaux (SOGEMT)",
+    "Société nationale immobilière de Tunisie (SNIT)"
+   ]
+  },
+  "fr/logement/_habitat.html": {
+   "empreinte": "263df0dcf9625077a605136c0d53dd1401750ccf",
+   "figures": 0,
+   "n_cellules": 13162,
+   "titres": [
+    "Table des matières",
+    "2 Les entreprises publiques de l’habitat et de l’équipement",
+    "2.1 La source",
+    "2.2 L’Agence foncière d’habitation",
+    "2.3 La Société de promotion des logements sociaux",
+    "2.4 La SNIT",
+    "2.5 L’Agence de réhabilitation et de rénovation urbaine",
+    "2.6 La Société générale d’entreprises de matériel et de travaux"
+   ]
+  },
+  "fr/logement/index.html": {
+   "empreinte": "6e45affd250b54414a88faa2b9b62ff4fa2bcc3d",
+   "figures": 1,
+   "n_cellules": 41,
+   "titres": [
+    "Table des matières",
+    "Le logement et la construction",
+    "1 Présentation",
+    "1.1 Le périmètre",
+    "1.2 Plan",
+    "1.3 La branche en chiffres",
+    "1.4 Ce que d’autres livres traitent"
    ]
   },
   "fr/marche_travail/_annexe_conventions.html": {

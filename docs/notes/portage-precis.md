@@ -127,6 +127,45 @@ du précis laissés dans le volume EP, puis le reste des trois volumes (`index`,
 (dont `_emploi_comptes.qmd`, qui porte l'ancre `sec-ep-comptes`) fusionnés en 3 voies. La session
 EP n'est pas joignable par WalkyTalky depuis cette session (autre espace) : l'humain la prévient.
 
+### Option 1 faite (2026-12-05, suite) : `energie`, `industrie`, `logement` portés, rendus
+
+Ordre suivi :
+1. Branche EP : sources commitées sur `chantier/entreprises-publiques` (`d1fc76b` : pilote
+   `_industrie.qmd`, plan, exemptions, `conservation_chapitre.py`, glossaire, `_quarto.yml`), sans le
+   rendu ; travail du portage déjà fait commité sur `main` (`f5b4300`) ; fusion `ec6fd4e`.
+2. `git mv` de `entreprises_publiques/{_energie,_industrie,_habitat}.qmd` vers `energie/`,
+   `industrie/`, `logement/`. `_energie` et `_habitat` étaient identiques à la base : version du
+   précis. `_industrie` (restructuré par la session EP, 17 conflits en 3 voies) : on a gardé la
+   version des repères et rejoué les transformations mécaniques du déplacement du précis — titre
+   « Les entreprises publiques de l'industrie et des mines », `from figures import` →
+   `from figures.ep import`, renvois `@sec-ep-…`/`@tbl-ep-…` vers d'autres chapitres → liens
+   explicites (« section « … » du livre « … » »). Script de réécriture : `scripts/renvois_chapitre_deplace.py`
+   (à lancer depuis la racine), validé en le rejouant sur la base : il redonne le fichier du précis
+   à une phrase près, retouchée à la main.
+3. Renvois de deux lignes du précis laissés dans le volume EP (`{#sec-ep-…-renvoi}`) ; les 10
+   autres fichiers EP du lot 1 (dont `_emploi_comptes.qmd`, ancre `sec-ep-comptes`) étaient
+   identiques à la base : version du précis ; `_glossaire.qmd` (11 conflits) : entrées retirées
+   comme dans le précis, phrase d'introduction des repères (sans édition arabe) ;
+   `_glossaire.infobulles.html` : version du précis.
+4. Reste des trois volumes copié d'`origin/master` (`index`, `_institutions`, `_depense`,
+   `_etudes`, `_glossaire` et infobulles, `figures/` dont `ep.py`, `references.json`) ; filtres,
+   légendes et CSL copiés de `cadre/` ; glossaires : liens arabes → texte (volumes sans édition
+   arabe). Manifeste : les trois volumes ajoutés à la **partie IV** (politiques sectorielles),
+   place provisoire commentée ; `socle-structurer` relancé.
+5. « recueil » : 3 occurrences dans le volume EP (`_transports`, `_cessions`, `_emploi_comptes`) ;
+   « l'ouvrage » de `energie/_energie.qmd` (ouvrage d'art, canalisations) gardé.
+
+Vérification : `reconstruire_comptes.py --verifier` OK (plus d'ancre absente) ;
+`generate_correspondance_comptes.py` sans page manquante ; pytest **67 OK** (les 2 échecs attendus
+ont disparu) ; rendu complet (`socle-assembler --manifeste structure-fr.yml --racine site --sortie
+site/_site`, 45 min, puis `--sans-rendu --optimiser`) ; **recette OK** (319 pages, plus
+d'avertissement de lien) ; golden recapturé (319 pages). Avertissement hérité : `?@tbl-ep-enr-jalons`
+(`energie/_energie`, déjà noté dans `bascule-socle-generaliste.md`).
+
+N.B. le README (« `socle-rendre --racine . --site site` ») est périmé pour le site multi-livres :
+il échoue (« not a Quarto project ») et laisse `site/_glossaire.qmd`, `site/precis.csl`. La commande
+est `socle-assembler` (ci-dessus).
+
 ## Lot B : `_dev` et pages `dev-qa-*` (26 fichiers FR, 7 AR)
 
 Pages de contrôle qualité de la reconstruction. Décision : les publier (hors manifeste ?) ou les
@@ -154,16 +193,26 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 ## Reports et décisions ouvertes (backlog du portage)
 
 - [x] Volumes `cadre`, `consommation`, `investissement`, `echanges` copiés (partie VI provisoire).
-- [ ] `energie`, `industrie`, `logement` : conflit avec le chantier EP (voir « Lot C, état… »). Décision humaine.
+- [x] `energie`, `industrie`, `logement` : option 1 faite (voir « Option 1 faite »).
+- [ ] Volumes `industrie`, `energie`, `logement` en partie IV provisoire : place définitive avec le plan A.
+- [ ] `glossaire.yml` des repères : vérifier qu'il porte les entrées déplacées vers les glossaires
+      des trois volumes (les `_glossaire.qmd` sont des copies du précis, pas régénérés).
+- [ ] Relance du contrôle de conservation du pilote `industrie` au nouveau chemin (mode d'emploi
+      dans `docs/notes/entreprises_publiques-industrie-plan.md`).
+- [ ] Branche `chantier/entreprises-publiques` fusionnée : supprimer la copie de travail
+      `~/projets/reperes-wt-ep` (rendu non commité seulement) et la sauvegarde
+      `~/projets/reperes-ep-sauvegarde/`, après accord de la session EP.
+- [ ] README : remplacer `socle-rendre` par `socle-assembler` pour le build du site.
+- [ ] Script de réécriture des renvois d'un chapitre déplacé (`@sec-…` → lien vers un autre livre) :
+      candidat au socle si d'autres déplacements suivent (plan A, lot E).
 - [ ] Partie VI provisoire de `structure-fr.yml` : à refondre avec le plan A (lot C/E).
-- [ ] Ancre `sec-ep-comptes` attendue dans `entreprises_publiques/_emploi_comptes` (registre
-      `postes-comptables.csv`, poste `remunerations-entreprises-publiques`) : à voir avec la session EP.
+- [x] Ancre `sec-ep-comptes` dans `entreprises_publiques/_emploi_comptes` (portée avec l'option 1).
 - [ ] A2 (plans, vues, `qa_reconstruction_couverture`) avec le lot C.
 - [ ] 26 entrées de catalogue ajoutées sans règle de `data/reserves-lecteur.yml` : leurs `caveats`
       sont le texte amont ; relire pour le lecteur.
 - [ ] Extraction éventuelle au socle du noyau générique des comptes (quand un deuxième pays en aura besoin).
 - [x] Vocabulaire : « recueil » (appliqué ; à refaire sur les fichiers portés ensuite).
-- [ ] Attendre le commit de la session EP, puis déplacer `_energie`, `_industrie`, `_habitat` (option 1).
+- [x] Commit de la branche EP, fusion, puis déplacement de `_energie`, `_industrie`, `_habitat` (option 1).
 - [ ] Édition arabe des pages A1 (`precis/ar/compte-apu.qmd`…) : lot D.
 
 ## Séparation des chantiers (2026-12-05)

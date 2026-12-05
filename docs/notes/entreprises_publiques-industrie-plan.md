@@ -10,6 +10,16 @@ Contrôle : `uv run python scripts/conservation_chapitre.py site/fr/entreprises_
 --exemptions docs/notes/entreprises_publiques-industrie-exemptions.yml --detail`.
 Les numéros de ligne sont ceux de l'état actuel du fichier (873 lignes).
 
+**Déplacement (2026-12-05, portage du précis, option 1).** Le chapitre est désormais
+`site/fr/industrie/_industrie.qmd` (livre « L'industrie et les mines ») ; le volume « Les entreprises
+publiques » n'en garde qu'un renvoi (`{#sec-ep-industrie-renvoi}`). Au déplacement, le titre est
+devenu « Les entreprises publiques de l'industrie et des mines », `from figures import` est devenu
+`from figures.ep import`, et les renvois `@sec-ep-…`/`@tbl-ep-…` vers les autres chapitres du volume
+sont devenus des liens explicites (ils ne se résolvent plus d'un livre à l'autre). Le contrôle de
+conservation se lance donc sur le nouveau chemin avec l'ancien fichier extrait de git
+(`git show ec6fd4e:site/fr/entreprises_publiques/_industrie.qmd > /tmp/ancien.qmd`, puis
+`--ancien /tmp/ancien.qmd`) ; les clés `@sec-ep-…` qu'il dira « disparues » sont ces liens.
+
 ## 1. Diagnostic
 
 - Pas de vue d'ensemble : le chapitre s'ouvre directement sur la CPG, le lecteur ne sait ni qui sont
