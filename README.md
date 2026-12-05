@@ -7,7 +7,7 @@ spécifique Tunisie.
 
 Ce dépôt sert aussi de **preuve** que le cœur générique, extrait du précis socio-fiscal tunisien et
 du POC Afrique de l'Ouest, sert bien la Tunisie : le site est produit par les mêmes commandes du
-socle (`socle-volume`, `socle-rendre`) et les mêmes modules (`socle.dispositif`, `socle.bareme`,
+socle (`socle-volume`, `socle-structurer`, `socle-assembler`) et les mêmes modules (`socle.dispositif`, `socle.bareme`,
 `socle.openfisca_params`, `socle.glossaire`, `socle.references`).
 
 ## Contenu
@@ -27,10 +27,18 @@ uv sync --extra site   # tire le cœur (git SSH) + openfisca-tunisia (dépôt lo
 
 ## Build du site
 
+Le site est multi-livres : le manifeste `structure-fr.yml` décrit les parties et les volumes.
+
 ```bash
-uv run socle-rendre --racine . --site site
+uv run socle-structurer --manifeste structure-fr.yml --racine site      # pose les _quarto.yml des volumes
+uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site
+# rendu complet long (~45 min) ; réassembler seulement :
+uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --sans-rendu --optimiser
+uv run socle-recette --site site/_site --max-page-ko 4500                # recette du site
 # puis servir : python -m http.server -d site/_site 8000
 ```
+
+`socle-rendre` (un seul volume Quarto) ne s'applique pas au site multi-livres.
 
 Le barème de l'IRPP est **lu** dans le modèle OpenFisca de la Tunisie (paramètre
 `impot_revenu.bareme`), mais la page publiée ne cite que la **loi** (code de l'IRPP et de l'IS,

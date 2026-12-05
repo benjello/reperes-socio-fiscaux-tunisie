@@ -195,14 +195,15 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [x] Volumes `cadre`, `consommation`, `investissement`, `echanges` copiés (partie VI provisoire).
 - [x] `energie`, `industrie`, `logement` : option 1 faite (voir « Option 1 faite »).
 - [ ] Volumes `industrie`, `energie`, `logement` en partie IV provisoire : place définitive avec le plan A.
-- [ ] `glossaire.yml` des repères : vérifier qu'il porte les entrées déplacées vers les glossaires
-      des trois volumes (les `_glossaire.qmd` sont des copies du précis, pas régénérés).
-- [ ] Relance du contrôle de conservation du pilote `industrie` au nouveau chemin (mode d'emploi
-      dans `docs/notes/entreprises_publiques-industrie-plan.md`).
+- [x] `glossaire.yml` des repères : porte les 26 entrées des glossaires des trois volumes, définitions
+      identiques (vérifié 2026-12-05). Les `_glossaire.qmd` restent au format du précis (équivalent
+      arabe, source) : le socle ne sait pas engendrer un glossaire restreint à un volume.
+- [x] Contrôle de conservation du pilote `industrie` relancé : pilote OK, déplacement mécanique
+      seulement (détail dans `docs/notes/entreprises_publiques-industrie-plan.md`).
 - [ ] Branche `chantier/entreprises-publiques` fusionnée : supprimer la copie de travail
       `~/projets/reperes-wt-ep` (rendu non commité seulement) et la sauvegarde
       `~/projets/reperes-ep-sauvegarde/`, après accord de la session EP.
-- [ ] README : remplacer `socle-rendre` par `socle-assembler` pour le build du site.
+- [x] README : build du site par `socle-structurer`/`socle-assembler`/`socle-recette`.
 - [ ] Script de réécriture des renvois d'un chapitre déplacé (`@sec-…` → lien vers un autre livre) :
       candidat au socle si d'autres déplacements suivent (plan A, lot E).
 - [ ] Partie VI provisoire de `structure-fr.yml` : à refondre avec le plan A (lot C/E).
@@ -243,8 +244,8 @@ commite sur sa branche ; fusion dans `main` quand le pilote est relu ; puis dép
   liens de glossaire vers `ar/entreprises_publiques/` (volume sans édition arabe) ; le `_quarto.yml`
   du volume à `HEAD` ne liste que `index` (les chapitres sont rendus dans la branche EP), d'où des liens
   morts vers ses chapitres depuis `caisses` et `compensation`.
-- [ ] `compte-secteurs` : les autres slugs de séries en `code` (`recettes-fiscales-composition`,
-      `cnrps-pensions`…) ne déclenchent pas la recette mais restent du jargon : les remplacer par leur titre.
+- [x] `compte-secteurs` : slugs de séries du tableau de montée en couverture remplacés par leur nom
+      (non rendu : à vérifier au prochain rendu complet).
 - [ ] `compte-apu` : « tableau complet du compte reconstruit » sans lien de téléchargement : en publier un.
 - [ ] Réserves des autres séries du catalogue encore en jargon (≈ 50 champs, liste par
       `JARGON_MOTIFS` du socle) : non visibles aujourd'hui, à traiter avant qu'une page les cite.

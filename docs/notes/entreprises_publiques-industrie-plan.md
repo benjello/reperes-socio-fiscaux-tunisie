@@ -20,6 +20,14 @@ conservation se lance donc sur le nouveau chemin avec l'ancien fichier extrait d
 (`git show ec6fd4e:site/fr/entreprises_publiques/_industrie.qmd > /tmp/ancien.qmd`, puis
 `--ancien /tmp/ancien.qmd`) ; les clés `@sec-ep-…` qu'il dira « disparues » sont ces liens.
 
+**Contrôle relancé après le déplacement (2026-12-05).** (1) Pilote, sur la version d'avant le
+déplacement (`ec6fd4e`) contre celle d'avant la restructuration (`d1fc76b^`), avec les exemptions :
+**OK** (27 retraits, tous exemptés ; blocs de code, ancres, clés, liens de glossaire, TODO conservés).
+(2) Déplacement, `site/fr/industrie/_industrie.qmd` contre `ec6fd4e` : « ÉCHEC » attendu, dont tous
+les écarts sont mécaniques — 28 phrases dont un renvoi `@sec-ep-…`/`@tbl-ep-…` est devenu un lien
+explicite (dont celui du TODO de la ligne 119, texte inchangé), titre du chapitre, et 26 lignes
+`from figures import` → `from figures.ep import` (blocs identiques hors import).
+
 ## 1. Diagnostic
 
 - Pas de vue d'ensemble : le chapitre s'ouvre directement sur la CPG, le lecteur ne sait ni qui sont
