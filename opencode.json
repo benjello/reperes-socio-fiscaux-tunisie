@@ -46,6 +46,20 @@
       },
       "prompt": "{file:.pi/agents/architecte.md}"
     },
+    "archiviste-backlog": {
+      "description": "Générique (socle : tous pays). Tient à jour le backlog d'un dépôt « repères » après un chantier ou un lot de commits : retire ou marque « fait » les points traités après les avoir vérifiés dans les chapitres, les registres et les references.json, applique les reports consignés par les chantiers (relais, comptes rendus), renvoie à sa destination un report qui n'est pas à lui, signale les contradictions. Seul rôle qui écrit dans le backlog quand plusieurs chantiers tournent en parallèle. N'invente aucune date, ne supprime aucun point non vérifié. Surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true,
+        "write": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/archiviste-backlog.md}"
+    },
     "cartographe-libelles": {
       "description": "Générique (socle : tous pays, toutes sources). Complète la table de correspondance libellé → variable d'une chaîne d'extraction de tableaux, d'après la fiche de chaîne du dépôt (docs/chaines/<source>.md) ; relance la chaîne jusqu'à zéro libellé non mappé. Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
@@ -73,6 +87,20 @@
         "edit": false
       },
       "prompt": "{file:../socle-socio-fiscal/.pi/agents/chercheur-sources.md}"
+    },
+    "comptable-national": {
+      "description": "SPÉCIFIQUE TUNISIE. Comptable national du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle plus les comptes de l'INS (série cnat-secteurs), la matrice correspondance-comptes, les postes comptables et les scripts de reconstruction du dépôt.",
+      "mode": "subagent",
+      "model": "anthropic/claude-opus-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:.pi/agents/comptable-national.md}"
     },
     "controleur-tableaux": {
       "description": "Générique (socle : tous pays, toutes sources). Trie les anomalies de séries extraites de PDF (contrôles comptables en écart, conflits, sauts, raccords) en relisant les seules pages en cause ; classe chaque cas (extraction, libellé, document, révision) dans un CSV de diagnostic. Suit la fiche de chaîne du dépôt (docs/chaines/<source>.md). Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
@@ -157,6 +185,20 @@
         "bash": true
       },
       "prompt": "{file:.pi/agents/redacteur.md}"
+    },
+    "terminologue": {
+      "description": "SPÉCIFIQUE TUNISIE. Terminologue du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle plus le glossaire bilingue français-arabe et la règle des termes du JORT arabe.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "edit": true,
+        "write": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:.pi/agents/terminologue.md}"
     }
   }
 }
