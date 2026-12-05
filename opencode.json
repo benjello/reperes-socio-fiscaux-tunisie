@@ -32,7 +32,7 @@
       "prompt": "{file:../socle-socio-fiscal/.pi/agents/analyste-sources.md}"
     },
     "architecte": {
-      "description": "Donne le PLAN d'un chapitre d'un dépôt « repères » avant sa rédaction : classe les textes en ruptures, étapes et ajustements, fixe la frontière entre le cœur du dispositif et ses dispositifs secondaires, décide de ce qui est au premier plan et de ce qui est replié, liste les figures attendues. N'écrit aucun .qmd et n'ajoute aucun fait. Surchargeable par le pays.",
+      "description": "SPÉCIFIQUE TUNISIE. Architecte des chapitres du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (ruptures, frontière cœur/secondaire, plan structuré) plus le savoir tunisien (JORT bilingue, antécédent du Protectorat, répartition des livres, section économique, sources de séries). N'écrit aucun .qmd.",
       "mode": "subagent",
       "model": "anthropic/claude-opus-5-5",
       "tools": {
@@ -44,7 +44,7 @@
         "bash": true,
         "edit": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/architecte.md}"
+      "prompt": "{file:.pi/agents/architecte.md}"
     },
     "cartographe-libelles": {
       "description": "Générique (socle : tous pays, toutes sources). Complète la table de correspondance libellé → variable d'une chaîne d'extraction de tableaux, d'après la fiche de chaîne du dépôt (docs/chaines/<source>.md) ; relance la chaîne jusqu'à zéro libellé non mappé. Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
@@ -101,7 +101,7 @@
       "prompt": "{file:../socle-socio-fiscal/.pi/agents/developpeur-socle.md}"
     },
     "documentaliste": {
-      "description": "Rassemble la matière sourcée d'UNE section d'un dépôt-pays « repères » (textes de loi, sources académiques, presse) et rend une note documentaire. Version générique, simplifiée du documentaliste du précis tunisien ; surchargeable par le dépôt-pays. Ne rédige pas le contenu, ne modifie aucun fichier du site.",
+      "description": "SPÉCIFIQUE TUNISIE. Documentaliste du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (note documentaire sourcée, séries homogènes, fiches de recherche rejouables) plus le savoir tunisien (entrepôt tunisia-data, corpus JORT local, sites tunisiens, édition arabe).",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-4-5",
       "tools": {
@@ -113,7 +113,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/documentaliste.md}"
+      "prompt": "{file:.pi/agents/documentaliste.md}"
     },
     "juriste": {
       "description": "SPÉCIFIQUE TUNISIE. Juriste fiscal et social tunisien du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus le savoir tunisien (JORT, corpus local, IRPP, caisses). Lecture seule + web.",
@@ -145,7 +145,7 @@
       "prompt": "{file:../socle-socio-fiscal/.pi/agents/modeliste.md}"
     },
     "redacteur": {
-      "description": "Rédige le contenu français (.qmd) d'une section d'un dépôt « repères », à partir d'une note documentaire sourcée. Écrit une prose DÉVELOPPÉE (histoire, contexte, notions, économie), pas un squelette de tables. Documente la loi, jamais le modèle OpenFisca. Surchargeable par le pays.",
+      "description": "SPÉCIFIQUE TUNISIE. Rédacteur du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (prose développée, loi et non modèle, texte principal qui se suffit) plus les repères tunisiens (openfisca-tunisia, Protectorat, dinars constants, fiches de recherche, édition arabe).",
       "mode": "subagent",
       "model": "anthropic/claude-opus-5-5",
       "tools": {
@@ -156,7 +156,7 @@
         "glob": true,
         "bash": true
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/redacteur.md}"
+      "prompt": "{file:.pi/agents/redacteur.md}"
     }
   }
 }
