@@ -100,6 +100,12 @@ doit exister. Quand elle est résolue, remplace la réserve par la règle sourc�
   de lecture va en note sous l'objet, pas dans la phrase qui y renvoie. Une colonne, une chose ;
   l'unité entre parenthèses sous le nom de la grandeur (`Médiane<br>(par mois)`) ; une date ne se
   coupe pas (`[16 février 2009]{.insecable}`).
+- **Figures : passer par le socle, puis regarder le rendu.** Une série dans le temps se trace avec
+  `socle.quarto.figure_serie` (années entières, graduations espacées sur une série longue) ;
+  jamais de `set_xticks` sur toutes les années ni d'années en chaînes (axe catégoriel : étiquettes
+  qui se chevauchent). Après rendu, **ouvrir le PNG** (`read` sur `figures/<slug>.png`) : étiquettes
+  lisibles, sans chevauchement, unités et légende présentes. Un défaut de rendu se corrige dans la
+  fonction du socle (signalée au compte rendu), pas par un contournement local dans le `.qmd`.
 
 ## Citations
 

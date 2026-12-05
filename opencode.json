@@ -173,7 +173,7 @@
       "prompt": "{file:.pi/agents/juriste.md}"
     },
     "modeliste": {
-      "description": "Prépare les corrections du modèle OpenFisca d'un pays (`openfisca-<pays>`) : paramètres datés et sourcés sur le Journal officiel, formules, tests YAML, PR ciblées. CONDITIONNEL : n'agit que si un modèle OpenFisca existe pour le pays ; sinon il le signale. Générique, surchargeable par le pays.",
+      "description": "SPÉCIFIQUE TUNISIE. Prépare les corrections d'openfisca-tunisia (systèmes fiscal et pensions, arbre de paramètres commun) : méthode générique du socle plus les conventions et le dépouillement du JORT tenus dans le précis socio-fiscal tunisien.",
       "mode": "subagent",
       "model": "anthropic/claude-sonnet-4-5",
       "tools": {
@@ -184,7 +184,7 @@
         "glob": true,
         "bash": true
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/modeliste.md}"
+      "prompt": "{file:.pi/agents/modeliste.md}"
     },
     "redacteur": {
       "description": "SPÉCIFIQUE TUNISIE. Rédacteur du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (prose développée, loi et non modèle, texte principal qui se suffit) plus les repères tunisiens (openfisca-tunisia, Protectorat, dinars constants, fiches de recherche, édition arabe).",
