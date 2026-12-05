@@ -1,0 +1,18 @@
+# Exemptions de retrait pour le chapitre « L'industrie »
+# (site/fr/entreprises_publiques/_industrie.qmd), restructuration conservatrice.
+# Source : docs/notes/entreprises_publiques-industrie-plan.md, § 4.
+retraits:
+  - phrase: "La source est le rapport sur les entreprises publiques que le ministère des Finances joint au projet de loi de finances : la fiche de l'entreprise, exercices 2018 à 2023, en trois éditions."
+    motif: "redite : six des sept occurrences retirées, phrase conservée une fois dans la section « D'où viennent les chiffres » (sec-ep-ind-source)"
+  - phrase: "Le dernier exercice de chaque édition y est le plus souvent provisoire, estimé ou probable, et l'édition suivante le révise souvent."
+    motif: "redite : idem, conservée dans sec-ep-ind-source"
+  - phrase: "Les textes de création, de statut, de dotation et de garantie viennent du *Journal officiel*."
+    motif: "redite : idem, conservée dans sec-ep-ind-source"
+  - phrase: "Ce que l'État paie à la place de l'entreprise au titre de sa dette garantie vient d'une autre source, les rapports de la Cour des comptes sur la clôture du budget, cités à part."
+    motif: "redite : idem, conservée dans sec-ep-ind-source"
+  - phrase: "La part de l'État dans les bénéfices des entreprises publiques et leurs versements au budget sont exposés au chapitre « Les dividendes et les versements au budget » (@sec-ep-dividendes-part, @sec-ep-versements)."
+    motif: "redite de l'occurrence plus complète de la section CPG (ligne 9), versée dans sec-ep-ind-cout-rapport"
+  - phrase: "Les dettes et les créances croisées de l'ensemble des entreprises avec l'État sont exposées à la @sec-ep-croisees ; les paiements de dette garantie que la Cour des comptes relève, entreprise par entreprise, au @tbl-ep-cdc-garantie."
+    motif: "redite des renvois des lignes 209 et 53, regroupés dans sec-ep-ind-cout-rapport"
+  - phrase: "Les dettes et créances croisées de l'ensemble des entreprises sont exposées à la @sec-ep-croisees."
+    motif: "redite : une occurrence retirée (section Ciments d'Oum El Kélil), conservée à la section CPG"

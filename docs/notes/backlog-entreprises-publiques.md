@@ -7,10 +7,50 @@ Relecture du 2026-12-04 : `relecture-entreprises-publiques/README.md` (tableau d
   des cinq grands chapitres (transports, offices, secteur financier, énergie, industrie) avant
   publication : scission au-delà de 25 000 mots, « En bref » en tête, ruptures au premier plan
   (ce qui allège aussi les pages). Les deux signaux 1 ci-dessous sont corrigés dans ce même chantier.
-- [ ] Plan du chantier de forme : chaîne « plan YAML → `socle-squelette` → prose → `socle-verifier-tout` »
-  (convention `rediger-un-chapitre-court.md` du socle), architecte et rédacteur Opus, contrôles Sonnet ;
-  commencer par un chapitre pilote (le plus long : transports, ou le plus court des cinq : industrie).
-- [ ] Le volume reste en ligne tel quel en attendant ? (non tranché.)
+- [x] Plan du chantier de forme — **décidé le 2026-12-05** (programme-socle) :
+  - **Restructuration conservatrice**, pas `socle-squelette` (fait pour les chapitres de dispositif, il
+    réécrirait des chapitres existants, figures Python comprises) : aucun fait ajouté ni retiré ; on
+    déplace, on replie ; seule la prose d'encadrement est neuve (« En bref » du chapitre, phrase-clé en
+    tête de chaque entité, synthèse des ruptures du secteur). Contrôle par script
+    (`scripts/conservation_chapitre.py`) : mêmes phrases, figures, citations, ancres `sec-ep-*` avant
+    et après, redites retirées listées.
+  - **Plan type d'un chapitre EP** (règle 16 adaptée) : En bref (entités, poids, ce que l'État verse et
+    reçoit) → le secteur sur la longue période (3 à 6 ruptures) → une section par entité (phrase-clé,
+    ruptures, deux familles de chiffres nommées : comptes de l'entreprise / fiches du ministère ;
+    réserves des CAC et chronologies repliées) → ce que le secteur coûte et rapporte (renvois).
+  - **Scission** : transports → ferroviaire et urbain (SNCFT, Transtu, RFR, métro de Sfax) / routier
+    (Autoroutes, ATTT, SNTRI, SRT) / aérien et maritime (Tunisair, OACA, OMMP, CTN) ; offices →
+    régulation agricole et commerce (OC, ONH, OTC, OTD, SOTUMAG) / monopoles et santé (RNTA, Régie des
+    alcools, MTK, PCT) ; secteur financier → banques (STB, BH, BNA, BTE) / financement ciblé et
+    assurance (BFPME, BTS, CPSCL, STAR, Tunis Re). Énergie et industrie : pas de scission.
+  - **Ordre** : pilote industrie (gabarit seul), puis transports (scission), offices, secteur
+    financier, énergie. Architecte et rédacteur Opus ; script, rendu, recette Sonnet ; coût par `socle-tokens`.
+  - **Source de vérité** : ce dépôt pour ce volume ; le volume du précis reste figé (l'humain a suivi les
+    recommandations, 2026-12-05).
+- [x] Le volume reste en ligne tel quel en attendant (2026-12-05).
+
+### Avancement
+- [x] **Pilote industrie (2026-12-05, non commité, en attente de relecture humaine)** : plan
+  `docs/notes/entreprises_publiques-industrie-plan.md` (§ 6 = gabarit réutilisable), exemptions
+  `docs/notes/entreprises_publiques-industrie-exemptions.yml`, chapitre restructuré. Conservation OK :
+  408 → 447 phrases, 381 conservées, 27 retraits exemptés (redites des blocs « source », 2 renvois),
+  66 phrases neuves (1 330 mots) ; 26/26 blocs de code intacts ; 0 ancre, clé, lien, commentaire perdu.
+  Rendu du volume (13 min), recette OK, golden recapturé (seuls les titres d'industrie changent :
+  renumérotation). Coût : architecte ~203 k jetons, rédacteur ~163 k (Opus). Correction du
+  coordinateur : phrase « six des sept en perte » (fausse : CPG bénéficiaire en 2023) remplacée.
+  - [ ] Relecture humaine du rendu (« En bref » dense ; blocs repliés imbriqués).
+  - [ ] Question : totaux de secteur (dette, pertes, emploi) ? hors restructuration conservatrice
+    (travail de documentaliste).
+  - [ ] Question : ordre des entités (conservé ; ordre par poids défendable).
+  - [ ] Constat : le poids de la page ne baisse pas (2,4 Mo) — il vient des 26 figures, pas de la
+    prose ; le repli ne l'allège pas. Piste : figures en SVG externes (`svg_externe` du socle) ou
+    chargement paresseux, à traiter à part.
+  - [ ] Avertissements pandoc préexistants « Div unclosed » au rendu de `_garanties.qmd` et
+    (probablement) `_energie.qmd` : clôtures `:::` à vérifier.
+- [ ] Transports (scission en trois).
+- [ ] Offices (scission en deux ; règle aussi le signal 1 « redondance »).
+- [ ] Secteur financier (scission en deux).
+- [ ] Énergie (signal 1 : figure de trajectoire ou retrait des cinq renvois).
 
 ## À corriger avant publication (signaux 1)
 - [ ] Énergie : section « longue période » du renouvelable sans la figure de trajectoire annoncée,
