@@ -1,6 +1,21 @@
 {
- "n_pages": 275,
+ "n_pages": 302,
  "pages": {
+  "ar/a-propos.html": {
+   "empreinte": "f0ba9afa293ad45244837576637ca92eb10b65e2",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "حول الملخّص",
+    "ما هو الملخّص",
+    "من يستهدفه",
+    "كيف تتفاعل",
+    "ما الذي نبحث عنه",
+    "شكر وتقدير",
+    "الترخيص والاستشهاد",
+    "كيف يتمّ إنتاجه"
+   ]
+  },
   "ar/agriculture/_calamites.html": {
    "empreinte": "3a33110f317a3a4b8e23180b2ef96a63be36ea05",
    "figures": 0,
@@ -2017,12 +2032,12 @@
    ]
   },
   "fr/a-propos.html": {
-   "empreinte": "da4bf7c562ca77dc67b4fc255c0a257e8adb4fdd",
+   "empreinte": "1e613acb4722d6a09ac9338d07ca230791a56d53",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "À propos du précis",
-    "Ce qu’est le précis",
+    "À propos du recueil",
+    "Ce qu’est le recueil",
     "À qui il s’adresse",
     "Comment réagir",
     "Ce que nous cherchons",
@@ -2217,17 +2232,52 @@
     "2 Ce que ce livre ne traite pas — le voisinage"
    ]
   },
+  "fr/annexe-budget-etat.html": {
+   "empreinte": "d3249113c1971bed2ff0433172cdd45feb1077ae",
+   "figures": 24,
+   "n_cellules": 7315,
+   "titres": [
+    "Sommaire",
+    "Le budget de l’État et son évolution",
+    "Pourquoi cette annexe",
+    "Ce que recouvre « le budget »",
+    "Voté et réalisé",
+    "Titres, puis missions et programmes",
+    "Recettes et dépenses",
+    "Budget de l’État et budget ordinaire",
+    "La série longue des dépenses de l’État",
+    "La composition des recettes fiscales",
+    "Désagréger les dépenses : deux vues",
+    "La vue budgétaire : une partition qui boucle",
+    "Les dispositifs du recueil ne s’emboîtent pas sous une seule nature",
+    "La vue économique : regrouper par nature, changer de périmètre",
+    "Dans les comptes",
+    "Des moyens des services à la consommation intermédiaire",
+    "Qui dépense : les missions, depuis 2020",
+    "Du voté au réalisé : l’écart d’exécution",
+    "Les recettes : le voté et le réalisé",
+    "Le solde, la dette et son service",
+    "Le déficit publié se reconstruit",
+    "Le pivot du milieu des années 1980",
+    "Sources et périmètres",
+    "Comment lire une part du budget",
+    "References"
+   ]
+  },
   "fr/annexe-comptes-nation.html": {
-   "empreinte": "26bcd1bb35645bd3093a52080b616bb9eb9b2921",
+   "empreinte": "1e2bc76c54057e23c0f2222b1af27fa63b868ba7",
    "figures": 0,
-   "n_cellules": 139,
+   "n_cellules": 401,
    "titres": [
     "Sommaire",
     "Les comptes de la nation",
     "Pourquoi cette annexe",
     "Les secteurs institutionnels",
+    "Lire un compte : emplois, ressources et solde",
     "La séquence des comptes",
+    "Le compte financier par secteur et l’équilibre des produits",
     "Les comptes, désagrégés par secteur",
+    "Les comptes des administrations face au budget de l’État",
     "Les trois approches du PIB",
     "Parcourir les comptes, année par année",
     "Les grandeurs citables",
@@ -2249,8 +2299,35 @@
     "Références"
    ]
   },
+  "fr/annexe-dette-publique.html": {
+   "empreinte": "77a847a8e61228f6fefbe176ac7d93fa06bacdd9",
+   "figures": 17,
+   "n_cellules": 5913,
+   "titres": [
+    "Sommaire",
+    "La dette publique et son périmètre",
+    "Pourquoi cette annexe",
+    "Ce que recouvre « la dette publique »",
+    "Dette de l’État, dette garantie, dette publique",
+    "Dette intérieure et dette extérieure",
+    "Encours et service de la dette",
+    "Les ressources d’emprunt : trésorerie, pas recette",
+    "Le service de la dette dans le budget",
+    "Dans les comptes",
+    "Du service de la dette à D.41",
+    "La dette extérieure, prêteur par prêteur",
+    "La dette intérieure, titre par titre",
+    "Les plafonds votés en loi de finances",
+    "Les dettes croisées entre l’État et ses entreprises",
+    "Sources et périmètres",
+    "La dette rapportée au PIB, et ce qui la fait bouger",
+    "Ce qu’en dit l’économie : la soutenabilité",
+    "Comment lire une grandeur de dette",
+    "References"
+   ]
+  },
   "fr/annexe-pib.html": {
-   "empreinte": "bbcb8e6cd40d3c97d4c7632fac7d4acc50ee39b0",
+   "empreinte": "cd5eb560ac1a60071efb2ff99cbe0a9ac6df3d9e",
    "figures": 0,
    "n_cellules": 12619,
    "titres": [
@@ -2277,9 +2354,166 @@
     "Quel PIB dans quelle source",
     "Les institutions tunisiennes",
     "Les organisations extérieures",
-    "Comment le précis signale une rupture de série",
+    "Comment le recueil signale une rupture de série",
     "Comment lire une part du PIB",
     "Références"
+   ]
+  },
+  "fr/annexe-sources.html": {
+   "empreinte": "8f54b7f3a62ed7e7e02d738b49a7800b1dec4967",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Sommaire",
+    "Les sources de données chiffrées",
+    "Pourquoi cette annexe",
+    "Comment lire une entrée",
+    "Le registre",
+    "Ministère des Finances (62)",
+    "Banque de l’habitat (3)",
+    "Banque de Tunisie et des Emirats (2)",
+    "Banque nationale agricole (4)",
+    "Bourse de Tunis (19)",
+    "Contrôle général des finances (1)",
+    "Ministère des finances (26)",
+    "Société tunisienne d’assurances et de réassurances (2)",
+    "Société tunisienne de banque (4)",
+    "Société tunisienne de réassurance (1)",
+    "Ministère de l’Industrie, des Mines et de l’Énergie (17)",
+    "Agence de promotion de l’industrie (1)",
+    "Entreprise tunisienne d’activités pétrolières (2)",
+    "Les Ciments de Bizerte (1)",
+    "Ministère de l’Industrie, des Mines et de l’Énergie (6)",
+    "Société de transport des hydrocarbures par pipelines (1)",
+    "Société tunisienne de l’électricité et du gaz (6)",
+    "Ministère du Transport (2)",
+    "Société tunisienne de l’air (2)",
+    "Ministère des Communications (1)",
+    "Société nationale des télécommunications (Tunisie Telecom) (1)",
+    "Ministère du Commerce (1)",
+    "Société tunisienne des marchés de gros (1)",
+    "Ministère des Affaires sociales (15)",
+    "Caisse nationale d’assurance maladie (3)",
+    "Caisse nationale de retraite et de prévoyance sociale (2)",
+    "Caisse nationale de sécurité sociale (3)",
+    "Centre de recherches et d’études sociales (2)",
+    "Ministère des Affaires sociales (4)",
+    "Ministère des Affaires sociales, Instance générale de la promotion sociale (1)",
+    "Ministère de l’Intérieur (collectivités locales) (3)",
+    "Caisse des prêts et de soutien des collectivités locales (2)",
+    "Portail des collectivités locales (1)",
+    "Ministère du Développement, de l’Investissement et de la Coopération internationale (5)",
+    "Agence de promotion de l’investissement extérieur (4)",
+    "Ministère du Développement, de l’Investissement et de la Coopération internationale (1)",
+    "Ministère de l’Éducation (1)",
+    "Ministère de l’Éducation (1)",
+    "Présidence du gouvernement (1)",
+    "Premier ministère, Direction générale de la privatisation (1)",
+    "Institutions indépendantes (22)",
+    "Banque centrale de Tunisie (5)",
+    "Cour de discipline financière (1)",
+    "Cour des comptes (1)",
+    "Institut national de la statistique (15)",
+    "Organisations internationales (35)",
+    "Agence française de développement (1)",
+    "Banque africaine de développement (3)",
+    "Banque mondiale (19)",
+    "Fonds monétaire international (4)",
+    "Organisation internationale du travail, ILOSTAT (2)",
+    "Organisation mondiale de la santé (3)",
+    "Organisation mondiale du commerce (GATT jusqu’en 1994) (1)",
+    "UNICEF (1)",
+    "United Nations Statistics Division (1)",
+    "Autres / non rattaché (37)",
+    "Agence de promotion des investissements agricoles (1)",
+    "Agence de promotion des investissements agricoles (APIA) (1)",
+    "Banque de financement des petites et moyennes entreprises (3)",
+    "Banque tunisienne de solidarité (3)",
+    "Centre tunisien des études économiques (CTEE), Institut arabe des chefs d’entreprises (IACE) (1)",
+    "Conseil du marché financier (1)",
+    "Haute Instance des finances locales (1)",
+    "International Monetary Fund (1)",
+    "L’Economiste Maghrébin (1)",
+    "Ministère de l’Agriculture, des ressources hydrauliques et de la pêche (2)",
+    "Ministère de l’agriculture, portail agridata (1)",
+    "Ministère de l’Enseignement supérieur et de la Recherche scientifique, Bureau des études, de la planification et de la programmation (1)",
+    "Ministère de l’Enseignement supérieur, de la Recherche scientifique et des TIC, Bureau des études, de la planification et de la programmation (1)",
+    "paie-tunisie.com (1)",
+    "Portail du budget citoyen mizaniatouna.gov.tn (1)",
+    "République tunisienne, gestion du budget par objectifs (2)",
+    "République tunisienne, missions du budget de l’État (unités GBO) (1)",
+    "Sans producteur identifié (8)",
+    "SEFAC — Société d’Études, de Formation, d’Assistance & de Conseil (1)",
+    "Société du canal et des adductions des eaux du Nord ; ministère de l’Agriculture (agridata.tn) (1)",
+    "Société tunisienne de sidérurgie El Fouladh (1)",
+    "Tunisie TradeNet (1)",
+    "Union européenne (1)",
+    "وزارة الفلاحة والموارد المائية والصيد البحري (1)"
+   ]
+  },
+  "fr/cadre/_comptabilite_nationale.html": {
+   "empreinte": "f22c7a205fca8a2fbaac73183d1f802a3bde1660",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "3 La comptabilité nationale"
+   ]
+  },
+  "fr/cadre/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/cadre/_lire_comptes.html": {
+   "empreinte": "6f2aff2805f1fc5aa05926ea00896ebcc7586693",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "4 Lire les comptes",
+    "4.1 Le poste, unité de rattachement",
+    "4.2 Pourquoi l’année de référence n’est pas la dernière publiée",
+    "4.3 Le résidu, publié",
+    "4.4 Les opérations que seule la méthode statistique reconstruit"
+   ]
+  },
+  "fr/cadre/_monnaie_credit.html": {
+   "empreinte": "fcb8d3a90b6840fc202d63663feb408462756cbd",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "5 La monnaie et le crédit"
+   ]
+  },
+  "fr/cadre/_population.html": {
+   "empreinte": "1a54bb64bfd5dd5737b16891a6f6c6179181754b",
+   "figures": 1,
+   "n_cellules": 28,
+   "titres": [
+    "2 La population"
+   ]
+  },
+  "fr/cadre/_regions.html": {
+   "empreinte": "0d61bab169164e67157cfe02ed3c037e9f2b245b",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "6 Les régions"
+   ]
+  },
+  "fr/cadre/index.html": {
+   "empreinte": "f0191435febe626d485ff8ec883232397cb1d829",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Le cadre",
+    "1 Présentation",
+    "1.1 Plan",
+    "1.2 Les annexes communes"
    ]
   },
   "fr/caisses/_chronologie.html": {
@@ -2413,15 +2647,26 @@
    ]
   },
   "fr/comment-constitue.html": {
-   "empreinte": "7de990414e7e8a5f277cd8072c5aed34d7e23401",
+   "empreinte": "df499461f395bbf47c5e82bd0c83b067fef2cfd2",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Comment ce précis est constitué",
+    "Comment ce recueil est constitué",
     "Un travail fait avec l’intelligence artificielle",
     "Les sources",
     "L’entrepôt de données",
     "Les tableaux de paramètres"
+   ]
+  },
+  "fr/comment-lire.html": {
+   "empreinte": "989c037805fe2c5fe62eb71ae59806a389b7850a",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Comment lire ce recueil",
+    "Le rangement des volumes",
+    "Si vous êtes juriste",
+    "Les règles de lecture"
    ]
   },
   "fr/compensation/_carburants.html": {
@@ -2467,7 +2712,7 @@
    ]
   },
   "fr/compensation/_depense.html": {
-   "empreinte": "789492d9a75587cf9c57e1d32cf3ae865be4d247",
+   "empreinte": "699425b6a4a57ba7581ee64964363084d967f099",
    "figures": 0,
    "n_cellules": 8104,
    "titres": [
@@ -2479,7 +2724,9 @@
     "4.2.2 Les produits de base par produit",
     "4.3 Prévu et réalisé",
     "4.3.1 Les lois de finances",
-    "4.3.2 Les plans de développement"
+    "4.3.2 Les plans de développement",
+    "4.4 Dans les comptes",
+    "4.5 De la dépense de compensation à D.31"
    ]
   },
   "fr/compensation/_electricite_gaz.html": {
@@ -2714,6 +2961,100 @@
     "1.2 Ce que ce volume traite et ne traite pas"
    ]
   },
+  "fr/compte-apu.html": {
+   "empreinte": "e665fb19c4570d6007987ff1cb14fea8908d97ca",
+   "figures": 0,
+   "n_cellules": 4026,
+   "titres": [
+    "Table des matières",
+    "Le compte reconstruit des administrations publiques",
+    "L’année de référence",
+    "Les opérations des administrations publiques",
+    "Qui verse à qui",
+    "Qui verse à qui",
+    "Contrôles",
+    "Comprendre les résidus de 2023",
+    "Références"
+   ]
+  },
+  "fr/compte-secteurs.html": {
+   "empreinte": "25c4cc8b086d9b8b806160310debb32999ff7915",
+   "figures": 0,
+   "n_cellules": 10478,
+   "titres": [
+    "Table des matières",
+    "Les comptes des secteurs et leurs domiciles dans le recueil",
+    "Ménages (S14)",
+    "Sociétés non financières (S11)",
+    "Sociétés financières (S12)",
+    "Reste du monde (S2)",
+    "Le compte financier par secteur",
+    "Le tableau économique d’ensemble, secteur par secteur",
+    "Le compte de chaque secteur",
+    "Les identités et leurs résidus",
+    "Des comptes des secteurs au tableau économique d’ensemble",
+    "Plan de montée en couverture : sociétés non financières et ménages",
+    "Références"
+   ]
+  },
+  "fr/consommation/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/consommation/index.html": {
+   "empreinte": "66116a9eb06b381a4cb78a412d3c48d39b86bea5",
+   "figures": 0,
+   "n_cellules": 227,
+   "titres": [
+    "Table des matières",
+    "La consommation et les niveaux de vie",
+    "1 Présentation",
+    "1.1 La consommation des ménages",
+    "1.2 La consommation finale par produit",
+    "1.3 Les transferts sociaux en nature et la consommation effective",
+    "1.4 Ce que d’autres livres traitent"
+   ]
+  },
+  "fr/correspondance-comptes.html": {
+   "empreinte": "1f0964656989131f98d1723fdb437678317aff47",
+   "figures": 0,
+   "n_cellules": 2182,
+   "titres": [
+    "Table des matières",
+    "Les comptes nationaux et les volumes",
+    "Les opérations qu’aucun volume ne traite",
+    "La matrice, compte par compte",
+    "Compte de production",
+    "Compte d’exploitation",
+    "Compte d’affectation des revenus primaires",
+    "Compte de distribution secondaire du revenu",
+    "Compte d’utilisation du revenu disponible",
+    "Compte de capital",
+    "Compte financier",
+    "Compte extérieur des biens et services",
+    "Les références"
+   ]
+  },
+  "fr/correspondance-instruments.html": {
+   "empreinte": "5631a97eebf89d880270d5a9b463e3b0f0eb718e",
+   "figures": 0,
+   "n_cellules": 352,
+   "titres": [
+    "Instruments, institutions et textes",
+    "Droit fiscal et douanier",
+    "Droit de la sécurité sociale",
+    "Droit de l’assistance",
+    "Droit du travail et de la fonction publique",
+    "Finances publiques, entreprises publiques et collectivités",
+    "Enseignement et formation",
+    "Prix administrés",
+    "Les références"
+   ]
+  },
   "fr/cotisations_sociales/_accidents_travail.html": {
    "empreinte": "460bc42763a21e2da834cefdcf0b051685b5ab56",
    "figures": 0,
@@ -2780,7 +3121,7 @@
    ]
   },
   "fr/cotisations_sociales/_bilan.html": {
-   "empreinte": "53436fb42b075a30b64bc7d0a5dd5cc4ae43c5a3",
+   "empreinte": "138748dc64360e73ba066d6bb9b5670b905db7a3",
    "figures": 6,
    "n_cellules": 678,
    "titres": [
@@ -2788,6 +3129,8 @@
     "10 Recouvrement, rendement, vue d’ensemble",
     "10.1 Le recouvrement",
     "10.2 Ce que les cotisations rapportent",
+    "10.2.1 Dans les comptes",
+    "10.2.2 Des cotisations encaissées au chiffre des comptes",
     "10.3 Vue d’ensemble"
    ]
   },
@@ -2825,7 +3168,7 @@
    ]
   },
   "fr/cotisations_sociales/_maladie.html": {
-   "empreinte": "54322b8064c94b36f617485deb61b49db99d9018",
+   "empreinte": "f2640ea1ceb315ca36d14444aa9db10b33afe5f2",
    "figures": 0,
    "n_cellules": 127,
    "titres": [
@@ -2835,7 +3178,8 @@
     "6.2 Le secteur privé",
     "6.3 Le secteur public",
     "6.4 La réforme de 2004",
-    "6.5 La longue période"
+    "6.5 La longue période",
+    "6.6 Dans les comptes"
    ]
   },
   "fr/cotisations_sociales/_notations.html": {
@@ -2847,20 +3191,22 @@
    ]
   },
   "fr/cotisations_sociales/_pensions.html": {
-   "empreinte": "fb6ae7367040594f9a586226d5ad8fdd24942b18",
+   "empreinte": "99d330c4a8bdd8c1bfbb71e522de4e1ee5b4a7aa",
    "figures": 0,
-   "n_cellules": 193,
+   "n_cellules": 235,
    "titres": [
     "Table des matières",
     "5 Les pensions",
     "5.1 Les origines",
     "5.2 Le secteur privé",
     "5.3 Le secteur public",
-    "5.4 La longue période"
+    "5.4 La longue période",
+    "5.4.1 Dans les comptes",
+    "5.4.2 Des recettes de la caisse au chiffre des comptes"
    ]
   },
   "fr/cotisations_sociales/_prelevements_salaires.html": {
-   "empreinte": "671f7a572470c6f92fb908e0920e45e6c173d389",
+   "empreinte": "76a9a9297117d571d86c1de21172713bb2d34f41",
    "figures": 0,
    "n_cellules": 20,
    "titres": [
@@ -2870,10 +3216,14 @@
     "4.1.1 Taux et assiette",
     "4.1.2 Qui la paie",
     "4.1.3 Affectation",
+    "4.1.4 Dans les comptes",
+    "4.1.5 De la taxe au chiffre des comptes",
     "4.2 La contribution au FOPROLOS",
     "4.2.1 Taux et assiette",
     "4.2.2 Qui la paie",
     "4.2.3 Affectation",
+    "4.2.4 Dans les comptes",
+    "4.2.5 De la contribution au chiffre des comptes",
     "4.3 Le rendement"
    ]
   },
@@ -2936,6 +3286,36 @@
     "1.4 La datation des taux",
     "1.5 Le plan du volume",
     "1.6 Ce que ce livre traite et ne traite pas"
+   ]
+  },
+  "fr/echanges/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/echanges/index.html": {
+   "empreinte": "b17c5fe74e8eaed7e685f1c6aea0324c155fd106",
+   "figures": 2,
+   "n_cellules": 1345,
+   "titres": [
+    "Table des matières",
+    "Les échanges extérieurs",
+    "1 Présentation",
+    "1.1 Trois familles de chiffres",
+    "1.2 Le travail à façon : de la balance des paiements aux comptes nationaux",
+    "1.3 Transferts courants versés aux non-résidents",
+    "1.4 Transferts personnels reçus des non-résidents",
+    "1.5 Le reste du monde dans les comptes",
+    "1.5.1 Exportations de biens",
+    "1.5.2 Importations de biens",
+    "1.5.3 Exportations de services",
+    "1.5.4 Importations de services",
+    "1.5.5 Rémunération reçue des non-résidents",
+    "1.5.6 Rémunération versée aux non-résidents",
+    "1.5.7 La redevance du gazoduc"
    ]
   },
   "fr/education/_aides.html": {
@@ -3760,9 +4140,9 @@
    ]
   },
   "fr/finances_locales/_budgets.html": {
-   "empreinte": "60171f931fb2eaac342247fed820e9e3a804b2be",
+   "empreinte": "7185ffa28e32f144994f56d5cbde3ba9d5de5e51",
    "figures": 0,
-   "n_cellules": 2804,
+   "n_cellules": 2901,
    "titres": [
     "Table des matières",
     "5 Budgets et comptes",
@@ -3789,7 +4169,11 @@
     "5.9.4 Dépenses, rémunérations et service de la dette",
     "5.9.5 Les quatre impôts locaux : sources budgétaires et rapport de la Banque mondiale de 1997",
     "5.9.6 Épargne et investissement dans les comptes de la nation",
-    "5.9.7 Selon les rapports de la Banque mondiale, 1990-2012"
+    "5.9.7 Selon les rapports de la Banque mondiale, 1990-2012",
+    "5.10 Dans les comptes",
+    "5.10.1 Les rémunérations",
+    "5.10.2 Les moyens des services",
+    "5.10.3 Les intérêts de la dette"
    ]
   },
   "fr/finances_locales/_competences.html": {
@@ -4036,7 +4420,7 @@
    ]
   },
   "fr/finances_locales/_transferts.html": {
-   "empreinte": "a3985b9491df96569171117d8f25f52988148500",
+   "empreinte": "1a27a9ff1c76c9f1e52eb1f5388d6a89b084b782",
    "figures": 0,
    "n_cellules": 1393,
    "titres": [
@@ -4058,7 +4442,9 @@
     "9.7.2 Dotations, subventions, prêts et impayés, 2005-2024",
     "9.8 La longue période",
     "9.8.1 Le fonds, puis les subventions annuelles, 1976-2026",
-    "9.8.2 Selon les rapports de la Banque mondiale, 1985-2012"
+    "9.8.2 Selon les rapports de la Banque mondiale, 1985-2012",
+    "9.9 Dans les comptes",
+    "9.10 Des transferts budgétaires au chiffre des comptes"
    ]
   },
   "fr/finances_locales/index.html": {
@@ -4120,7 +4506,7 @@
    ]
   },
   "fr/fiscalite/_droits_consommation.html": {
-   "empreinte": "995c277f01d0e8f15819fe81adc9bf9f3c34417b",
+   "empreinte": "0442137e797486ea6b93b8ca6f5a233d2f9c1cc1",
    "figures": 0,
    "n_cellules": 1721,
    "titres": [
@@ -4160,11 +4546,13 @@
     "9.9.2 Les produits pétroliers, un tarif figé depuis 1999",
     "9.9.3 Le tableau en vigueur, dans ses grandes masses",
     "9.9.4 Quatre mouvements de fond",
-    "9.10 Ce que rapportent les droits de consommation"
+    "9.10 Ce que rapportent les droits de consommation",
+    "9.11 Dans les comptes",
+    "9.12 Des droits de consommation à D.214"
    ]
   },
   "fr/fiscalite/_droits_douane.html": {
-   "empreinte": "03476eb1d9e4e497066d19e4593b3b66c1a0e8f7",
+   "empreinte": "167458b21afc19ff7f2747bbe45f9c52434ae1f0",
    "figures": 0,
    "n_cellules": 6236,
    "titres": [
@@ -4194,7 +4582,9 @@
     "10.12 Ce qu’en disent les rapports extérieurs et une évaluation",
     "10.12.1 Les rapports extérieurs : GATT, OMC, FMI, Banque mondiale",
     "10.12.2 Une évaluation économique : le commerce informel aux frontières terrestres",
-    "10.13 Ce qu’en dit l’économie"
+    "10.13 Ce qu’en dit l’économie",
+    "10.14 Dans les comptes",
+    "10.15 Des droits de douane à D.212"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
@@ -4411,7 +4801,7 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "e43be31b10820dcfea4daaf73fded55b0bddb046",
+   "empreinte": "7e848107202d1ce0cf3edc839bb82a15a30e9db0",
    "figures": 2,
    "n_cellules": 7693,
    "titres": [
@@ -4479,11 +4869,13 @@
     "2.14 Les réformes de l’IRPP, texte par texte",
     "2.15 La longue période",
     "2.16 Ce que l’impôt rapporte",
-    "2.17 Annexe : notations du chapitre"
+    "2.17 Dans les comptes",
+    "2.18 Des recettes de l’impôt au chiffre des comptes",
+    "2.19 Annexe : notations du chapitre"
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "70b3bc6382f8edef7a09a4ffa2468ecb1d7f831f",
+   "empreinte": "ceefdefbf64ab20e3f97d355456a5910cfb8dcac",
    "figures": 0,
    "n_cellules": 733,
    "titres": [
@@ -4512,7 +4904,9 @@
     "3.5 La longue période",
     "3.5.1 Les paramètres, en vue d’ensemble",
     "3.5.2 Quatre mouvements de fond",
-    "3.6 Ce que l’impôt rapporte"
+    "3.6 Ce que l’impôt rapporte",
+    "3.7 Dans les comptes",
+    "3.8 Des recettes de l’impôt au chiffre des comptes"
    ]
   },
   "fr/fiscalite/_patrimoine_immobilier.html": {
@@ -4586,7 +4980,7 @@
    ]
   },
   "fr/fiscalite/_taxes_fonds_speciaux.html": {
-   "empreinte": "63f03642622dfd9bf9f6ae6d086018fa19946be7",
+   "empreinte": "a68ebcb646294d06dff3e188540127345ecb00af",
    "figures": 0,
    "n_cellules": 445,
    "titres": [
@@ -4610,6 +5004,8 @@
     "11.5.4 Les autres taxes au profit d’un fonds spécial",
     "11.6 La longue période : ce que pèsent les fonds spéciaux",
     "11.6.1 La ligne « Fonds spéciaux de Trésor » des recettes fiscales, 1991-2025",
+    "11.6.1.1 Dans les comptes",
+    "11.6.1.2 Des autres impôts indirects du budget à D.2",
     "11.6.2 Les prévisions du fonds de développement de la compétitivité, 1995-2020",
     "11.7 Ce qu’en dit l’économie"
    ]
@@ -4651,7 +5047,7 @@
    ]
   },
   "fr/fiscalite/_tva.html": {
-   "empreinte": "73a22a1dd88e51151efb5bb01f9aa11855e7ea10",
+   "empreinte": "658c04a3845af83a015e75bcfd0a4ed16cd3554c",
    "figures": 9,
    "n_cellules": 5154,
    "titres": [
@@ -4688,7 +5084,9 @@
     "8.6.7 Ce qu’en disent les rapports extérieurs",
     "8.7 La longue période : ce que la taxe rapporte, et ce qui lui échappe",
     "8.7.1 Ce que la taxe rapporte",
-    "8.7.2 Ce qui échappe à la taxe"
+    "8.7.2 Ce qui échappe à la taxe",
+    "8.8 Dans les comptes",
+    "8.9 Des recettes de la taxe au chiffre des comptes"
    ]
   },
   "fr/fiscalite/_tva_tableaux.html": {
@@ -4722,8 +5120,29 @@
     "1.3 Ce que ce livre ne traite pas : les cotisations sociales"
    ]
   },
+  "fr/index-institutions.html": {
+   "empreinte": "dab45854b0db265dc45a9919123c9afac748523c",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Sommaire",
+    "Index par institution",
+    "Caisse nationale de sécurité sociale (CNSS)",
+    "Caisse nationale de retraite et de prévoyance sociale (CNRPS)",
+    "Caisse nationale d’assurance maladie (CNAM)",
+    "Caisse générale de compensation (CGC)",
+    "Caisse des prêts et de soutien des collectivités locales (CPSCL)",
+    "Fonds national de l’emploi (FNE)",
+    "Société tunisienne de l’électricité et du gaz (STEG)",
+    "Entreprise tunisienne d’activités pétrolières (ETAP)",
+    "Société tunisienne des industries de raffinage (STIR)",
+    "Société nationale des chemins de fer tunisiens (SNCFT)",
+    "Tunisair",
+    "Office national de l’assainissement (ONAS)"
+   ]
+  },
   "fr/index.html": {
-   "empreinte": "6baf0bf78108b9eaa229a7e38bec4a7673e9a77c",
+   "empreinte": "8c33d408d387df1bd8a9e4a90f0a951d2abd0def",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
@@ -4733,7 +5152,8 @@
     "II. Les prélèvements",
     "III. Les transferts sociaux : prestations en espèces et prestations en nature",
     "IV. Les politiques sectorielles",
-    "V. Les institutions"
+    "V. Les institutions",
+    "VI. Le cadre et les comptes de la nation"
    ]
   },
   "fr/informel/_couverture.html": {
@@ -4821,6 +5241,35 @@
     "1 Présentation",
     "1.1 Plan",
     "1.2 Ce que d’autres livres traitent"
+   ]
+  },
+  "fr/investissement/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/investissement/index.html": {
+   "empreinte": "dc98b68a235bbfb93d1b1e8f04214e7590fdb66a",
+   "figures": 1,
+   "n_cellules": 721,
+   "titres": [
+    "Table des matières",
+    "L’investissement",
+    "1 Présentation",
+    "1.1 La FBCF par secteur institutionnel",
+    "1.2 La FBCF des administrations publiques par domaine",
+    "1.3 L’investissement de l’État : du budget d’équipement à la FBCF",
+    "1.3.1 Le cadre budgétaire",
+    "1.3.2 Du budget au montant",
+    "1.3.3 Dans les comptes",
+    "1.3.4 Du budget d’équipement à la FBCF",
+    "1.4 Les transferts en capital de l’État",
+    "1.4.1 Le cadre budgétaire",
+    "1.4.2 Dans les comptes",
+    "1.5 Ce que d’autres livres traitent"
    ]
   },
   "fr/marche_travail/_annexe_conventions.html": {
@@ -4993,7 +5442,7 @@
    ]
   },
   "fr/marche_travail/_negociations.html": {
-   "empreinte": "c505233591e03aaae6c6e57d83d46b89572372d2",
+   "empreinte": "a3182c7461dd16130338f69c10eb249a70066557",
    "figures": 0,
    "n_cellules": 222,
    "titres": [
@@ -5180,6 +5629,14 @@
     "1.2 Ce que ce volume traite et ne traite pas"
    ]
   },
+  "fr/parcours-atmp.html": {
+   "empreinte": "c36cf9b80e9160cce4893959ab8cad9d831c5d52",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Parcours de lecture : les accidents du travail et les maladies professionnelles"
+   ]
+  },
   "fr/prestations_sociales/_annexe_circulaire_42.html": {
    "empreinte": "d93770ead8589ce37059358fc662493acba6f28e",
    "figures": 0,
@@ -5353,13 +5810,15 @@
    ]
   },
   "fr/prestations_sociales/_non_contributives.html": {
-   "empreinte": "3446146db8b9d9096fd4efc770f64919923706c4",
+   "empreinte": "80959e8aa89ccdea91ebc75742d8dd81eb8a2b82",
    "figures": 5,
    "n_cellules": 1905,
    "titres": [
     "Table des matières",
     "6 L’assistance sociale : du programme d’aide aux familles nécessiteuses à l’Amen social",
     "6.1 Vue d’ensemble",
+    "6.1.1 Dans les comptes",
+    "6.1.2 Des transferts versés au chiffre des comptes",
     "6.2 L’état du droit en 2026",
     "6.3 La mise en place, 1986-1988",
     "6.4 Les grandes réformes, 1988-2025",
@@ -5401,7 +5860,7 @@
    ]
   },
   "fr/prestations_sociales/_prestations_familiales.html": {
-   "empreinte": "5493033cb5c59cea24828b97b272182b1abf2179",
+   "empreinte": "64cb6b114fface70af32296b8a99f7a3c68a4187",
    "figures": 9,
    "n_cellules": 2848,
    "titres": [
@@ -5426,17 +5885,21 @@
     "3.8 Le secteur public : qui perçoit l’indemnité",
     "3.9 Longue période et données",
     "3.9.1 Le pouvoir d’achat des montants",
-    "3.9.2 Ce que la caisse verse, 1990-2004"
+    "3.9.2 Ce que la caisse verse, 1990-2004",
+    "3.9.3 Dans les comptes",
+    "3.9.4 Des allocations versées au chiffre des comptes"
    ]
   },
   "fr/prestations_sociales/_soins.html": {
-   "empreinte": "13bf33b6678e8cb71cca2a6e1e1ff43b7fcf4676",
+   "empreinte": "75cf61f8ba6ba9880db5c0b13c77d0cff49065b2",
    "figures": 0,
    "n_cellules": 683,
    "titres": [
     "Table des matières",
     "5 Le droit aux soins : l’assurance maladie et l’assistance médicale",
     "5.1 Vue d’ensemble : par quelle voie les soins sont-ils payés ?",
+    "5.1.1 Dans les comptes",
+    "5.1.2 Des remboursements de soins au chiffre des comptes",
     "5.2 La construction du droit aux soins, 1951-2004",
     "5.2.1 Avant l’indépendance : la prévoyance des agents publics et les protections d’entreprise",
     "5.2.2 1958-1969 : l’assistance aux indigents et les assurances sociales des salariés",
@@ -5468,6 +5931,20 @@
     "1.2 Les chapitres du volume",
     "1.3 Comment lire le volume",
     "1.4 Les organismes"
+   ]
+  },
+  "fr/principes-structure.html": {
+   "empreinte": "2d5b778b085d1844b81abe17049aba88bcc5dd8a",
+   "figures": 0,
+   "n_cellules": 40,
+   "titres": [
+    "Principes et structure",
+    "Le recueil",
+    "Les neuf principes",
+    "Trois angles à ajouter",
+    "La structure : neuf parties",
+    "Comment un chapitre est écrit",
+    "Les retours que nous attendons"
    ]
   },
   "fr/remunerations_publiques/_fonctions_politiques.html": {
@@ -5600,7 +6077,7 @@
    ]
   },
   "fr/remunerations_publiques/_regime_indiciaire.html": {
-   "empreinte": "01cc55739b5b7ce0933349b9be70b8aaa68f115d",
+   "empreinte": "e96701b9a1193c50733d94a17c713615a6801f45",
    "figures": 8,
    "n_cellules": 2641,
    "titres": [
@@ -5636,7 +6113,9 @@
     "2.6.1 Le salaire moyen",
     "2.6.2 La hiérarchie des salaires par catégorie",
     "2.6.3 Le poids dans l’emploi",
-    "2.6.4 La ventilation par ministère"
+    "2.6.4 La ventilation par ministère",
+    "2.6.5 Dans les comptes",
+    "2.6.6 De la masse salariale au chiffre des comptes"
    ]
   },
   "fr/remunerations_publiques/_regime_marche_controle.html": {
@@ -5790,7 +6269,7 @@
    ]
   },
   "fr/retraites/_secteur_prive.html": {
-   "empreinte": "6c92905c12c403e07d6095bc164b828c1b6ea613",
+   "empreinte": "2de3a0e185b9fbccc122ad16258bb14392c008ca",
    "figures": 16,
    "n_cellules": 7485,
    "titres": [
@@ -5841,12 +6320,14 @@
     "3.4.5 Les artistes, créateurs et intellectuels",
     "3.4.6 Les travailleuses agricoles",
     "3.5 Vue d’ensemble : les deux secteurs, maillon par maillon",
+    "3.5.1 Dans les comptes",
+    "3.5.2 Des pensions versées au chiffre des comptes",
     "3.6 Annexe : les notations du chapitre",
     "3.7 Annexe : les textes modificatifs du décret n° 74-499"
    ]
   },
   "fr/retraites/_secteur_public.html": {
-   "empreinte": "ef590ab3b0772690418064971a25c06bb6765e4f",
+   "empreinte": "132417cb1548c219fb64d36a68db00107d2f4b8f",
    "figures": 3,
    "n_cellules": 2118,
    "titres": [
@@ -5898,6 +6379,8 @@
     "2.6 Les magistrats de l’ordre judiciaire",
     "2.7 Les militaires",
     "2.8 L’équilibre du régime",
+    "2.8.1 Dans les comptes",
+    "2.8.2 Des dépenses de la caisse au chiffre des comptes",
     "2.9 Annexe : les notations du chapitre",
     "2.10 Annexe : les textes modificatifs de la loi n° 85-12"
    ]
@@ -6037,6 +6520,41 @@
     "Table des matières",
     "La santé",
     "1 Présentation"
+   ]
+  },
+  "fr/series-longues.html": {
+   "empreinte": "87f45a68ac919c37f6ea2c03f18b6ad900c9d96e",
+   "figures": 4,
+   "n_cellules": 4683,
+   "titres": [
+    "Sommaire",
+    "Séries longues des finances publiques et des paiements extérieurs",
+    "L’exécution du budget de l’État d’après les lois de règlement",
+    "Les recettes ordinaires de l’État dans les rapports de la Banque centrale",
+    "🔗 Sources",
+    "Deux mesures du même budget",
+    "La balance des paiements avant le MBP5",
+    "🔗 Sources",
+    "Les écarts au MBP5 sur les années communes",
+    "Les références"
+   ]
+  },
+  "fr/sommaire-comptes.html": {
+   "empreinte": "d8b7e223e97ba51efb6c3319f9c23799dd3e94dd",
+   "figures": 0,
+   "n_cellules": 429,
+   "titres": [
+    "Table des matières",
+    "Sommaire par les comptes",
+    "Compte de production",
+    "Production ou Compte extérieur Biens & Services",
+    "Compte d’exploitation",
+    "Compte d’affectation des revenus primaires",
+    "Compte de distribution secondaire du revenu",
+    "Compte d’utilisation du revenu disponible",
+    "Compte de capital",
+    "Compte extérieur Biens & Services",
+    "Références"
    ]
   },
   "fr/transport/_aerien_maritime.html": {

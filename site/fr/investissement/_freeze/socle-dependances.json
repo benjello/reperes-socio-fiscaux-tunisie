@@ -1,0 +1,10 @@
+{
+ "index.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
+  "site/fr/encadres-comptes/equipement-etat.md": "f7c3c84abad47091b87abdd86ddeed6dd0c6e014",
+  "site/fr/encadres-comptes/passage-fbcf.md": "edd87adb24d88c06ead2ca1aa14d4ba9aae14401",
+  "site/fr/encadres-comptes/transferts-capital-etat.md": "390763b624cf795298304cbd14183d12db05e45b",
+  "site/fr/investissement/figures/investissement.py": "d2b4efc19dc8a1e841a33e940177f4ac1f9b0378"
+ }
+}

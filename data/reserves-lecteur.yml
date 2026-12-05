@@ -351,3 +351,76 @@ entreprises-publiques-resultats-agreges:
       - ["`signe_restitue` : les éditions LF 2023 et LF 2025 impriment les sommes de pertes sans signe.", "Signe restitué : les éditions LF 2023 et LF 2025 impriment les sommes de pertes sans signe."]
       - ["Écarts déclarés dans le script.", "Écarts déclarés."]
       - [" LU À L'IMAGE.", ""]
+
+# Annexes « budget de l'État » et « dette publique » (pages générales portées du précis, 2026-12-04).
+finances-publiques-indicateurs:
+  caveats:
+    remplacer:
+      - [" Les ratios étaient stockés en fractions dans le XLS, remis en pourcent.", " Les ratios, publiés en fractions, sont remis en pourcent."]
+      - ["PIB IMPLICITE : `dette_MDT`/`dette_pct_pib`×100 redonne le PIB employé par le ministère", "PIB IMPLICITE : l'encours de la dette divisé par son ratio au PIB (×100) redonne le PIB employé par le ministère"]
+      - [" Voir docs/finances-publiques-indicateurs.md.", ""]
+  perimetre:
+    remplacer:
+      - ["Colonnes d'EXÉCUTION une par année : déficit (`deficit_MDT`, `deficit_pct_pib`), pression fiscale (`pression_fiscale_pct_pib`), encours de la dette publique (`dette_MDT`, `dette_pct_pib`)", "Données d'EXÉCUTION, une valeur par année : déficit (en millions de dinars et en % du PIB), pression fiscale (% du PIB), encours de la dette publique (en millions de dinars et en % du PIB)"]
+
+change-dinar:
+  perimetre:
+    remplacer:
+      - [" (`dinar_par_usd`)", " (dinars pour un dollar)"]
+
+dette-exterieure-echeancier:
+  caveats:
+    remplacer:
+      - ["Les années `projeté` (au-delà", "Les années projetées (au-delà"]
+      - [" Les fichiers bruts ne sont pas versionnés ; un nouveau téléchargement peut changer les valeurs. Voir docs/dette-exterieure-echeancier.md.", " Une nouvelle extraction peut changer les valeurs."]
+
+dette-exterieure-echeancier-creanciers:
+  caveats:
+    remplacer:
+      - ["MÊME SOURCE ET MÊMES PIÈGES que `dette-exterieure-echeancier`, ventilés par créancier.", "MÊME SOURCE ET MÊMES PIÈGES que l'échéancier agrégé de la dette extérieure, ventilés par créancier."]
+      - ["les années `projeté` décroissent", "les années projetées décroissent"]
+      - ["l'agrégat WLD de `dette-exterieure-echeancier`.", "l'agrégat de l'échéancier (WLD)."]
+      - [" Voir docs/dette-exterieure-echeancier.md.", ""]
+
+finances-publiques-execution:
+  caveats:
+    remplacer:
+      - [" Voir docs/finances-publiques-indicateurs.md.", ""]
+
+finances-publiques-charge-interet:
+  caveats:
+    remplacer:
+      - [" Voir docs/finances-publiques-indicateurs.md.", ""]
+
+# Chaîne des comptes et séries longues (portage du précis, lot A, 2026-12-05).
+cnat-tof:
+  caveats:
+    remplacer:
+      - [" (scripts/controler_cnat_tof.py)", ""]
+      - [" (scripts/sonder_cnat_tof.py)", ""]
+      - [", listés dans cnat_tof_controles.csv (statut ecart)", ", listés dans les contrôles de la série"]
+
+echanges-rapprochement:
+  caveats:
+    remplacer:
+      - [" Le fichier data/processed/bct/balance_commerciale.csv, sans script ni fiche et aux lignes mensuelles décalées, n'est pas utilisé.", " Une autre extraction de la balance commerciale, sans documentation et aux lignes mensuelles décalées, n'est pas utilisée."]
+
+bct-ra-bdp-1978-1996:
+  caveats:
+    remplacer:
+      - ["; `couche_texte` dit si le nombre s'y retrouve", "; une colonne dit si le nombre s'y retrouve"]
+      - [" Voir sources/bct-balance-paiements.md.", ""]
+
+bct-ra-bdp-1978-1996-raccord:
+  perimetre:
+    remplacer:
+      - ["même année d'édition (`meme_edition`) et valeurs retenues (`retenu`)", "même année d'édition et valeurs retenues"]
+
+bct-ra-recettes-ordinaires:
+  caveats:
+    remplacer:
+      - ["(`lecture` = « illisible »)", "(marquées « illisible »)"]
+      - [" Voir sources/bct-rapports-annuels-tableaux.md.", ""]
+  unite:
+    remplacer:
+      - ["millions de dinars courants (`valeur_mdt`) ;", "millions de dinars courants ;"]

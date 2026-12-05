@@ -1,6 +1,6 @@
 {
  "_secteur_prive.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/cnss-regimes-taux-equilibre.csv": "075d863e83a45615a5ae7531874c79d0f92366bb",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
@@ -10,6 +10,7 @@
   "data/seriescache/retraites-smig-planchers.csv": "9b984e23a3d95e88b7c8ccb7f39ecc68d7d46d5d",
   "data/seriescache/retraites-taux-liquidation.csv": "f046d64acdeac346c47df28c6a50d5b92b91e911",
   "data/seriescache/rsna-actualisation-salaires.csv": "e9e101398b3b333e1114d271cb956c904af16d2f",
+  "site/fr/encadres-comptes/pensions.md": "ef99934a2279da87603a3441eef8820bebd469bc",
   "site/fr/retraites/figures/bareme_actualisation.py": "d31618fdd7d1e9583e7681e115ac1090a79eb0b7",
   "site/fr/retraites/figures/bareme_planchers.py": "668eccbbd68ca390844c1a9ebbad5b7d17686854",
   "site/fr/retraites/figures/rsna_resultat_1990_2004.py": "172fec0e52f919b871706fb6c0f57d7c529108af",
@@ -17,15 +18,18 @@
   "site/fr/retraites/figures/taux_equilibre_rsna.py": "d9a337762ad9516fb83dcac7292e32766dbca6a1"
  },
  "_secteur_public.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/retraites-deputes-retenue.csv": "cab8ed64cb41683979d6dbaf3bba38a2a62a49ed",
+  "site/fr/encadres-comptes/pensions-cnrps-2014-2018.md": "7aaf5706039e95bf7d0ea8e291d1ed8946281d4f",
+  "site/fr/encadres-comptes/pensions-cnrps-tous-regimes-2000-2013.md": "1193d81bccf869f0e6c7cbdea851462fbd806469",
+  "site/fr/encadres-comptes/pensions-cnrps.md": "3f3fe710ad402121a27d6ecdf9f53af02608e920",
   "site/fr/retraites/figures/regimes_speciaux.py": "4e4eaae07959ae3a6864058b85328988b5b804d3",
   "site/fr/retraites/figures/taux_equilibre.py": "0ca6217da6d04335f2420d05c2ffce417b3736b4"
  },
  "index.qmd": {
   "data/seriescache/caisses-effectifs-minfin.csv": "6a024370ea12690e14c67fa487197fa5eec962af",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-effectifs.csv": "1ff914e17b4ade2634e69c81171f52c20f3d218d",
   "data/seriescache/cnss-pensionnes-par-nature.csv": "2224f7ea0af667c19cd6e7e30a2b5bf7b1485a67",

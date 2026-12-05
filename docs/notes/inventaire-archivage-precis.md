@@ -181,6 +181,15 @@ l'archive, à son rythme.
   suivies identiques à `origin/master`, le reste régénérable) et 21 branches locales sans commit
   propre ; bandeau d'archivage (PR #958, `c715bfba`) : encadré dans le README, bandeau FR/AR injecté
   par `deploy.yml` en haut de chaque page du site.
-- **Reste** : attendre la fin du déploiement de `c715bfba` (~20 min), vérifier le bandeau en
-  ligne, puis archiver le dépôt GitHub (un dépôt archivé ne lance plus d'Actions) ; pousser `main`
-  du socle (`3cd2f29`, entraîne `230a2f4` d'une autre session).
+- **Précis archivé sur GitHub** (lecture seule, réversible) après le déploiement de `c715bfba` :
+  bandeau vérifié en ligne (350 pages, accueil, `/fr/`, `/ar/`). Un contrôle « Fraîcheur des
+  tableaux » était encore en cours, sans conséquence.
+- **Reste** : pousser `main` du socle (`3cd2f29`, entraîne `230a2f4` d'une autre session).
+- **Portage commencé (2026-12-05, suite)** : méthode et lots dans `portage-precis.md`. Lot 1 (les
+  71 fichiers existants hors `entreprises_publiques`) fusionné en 3 voies dans `site/`, **non commité
+  et non rendu** : 26 de ces fichiers dépendent de la chaîne des comptes (lot A : `encadres-comptes/`,
+  `passage_comptes.py`, `reconstruire_comptes.py`, registres, `compte-apu`), qui doit venir avant tout
+  rendu. `precis-a-porter.tsv` ne couvre pas `scripts/` (35 scripts modifiés ou nouveaux) ni `tests/`.
+  Décisions à prendre : vocabulaire « ouvrage » / « recueil » ; scripts des comptes au socle ou aux
+  repères ; publication des pages `dev-qa-*` ; sous-parties de volume dans le socle ; coordination
+  `industrie` avec la session entreprises publiques.

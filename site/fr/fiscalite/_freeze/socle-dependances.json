@@ -1,6 +1,6 @@
 {
  "_depenses_fiscales.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/compensation-parts.csv": "d4f17375512688e5f49271e765891ae75114c617",
   "data/seriescache/depenses-fiscales-detail.csv": "f7018223afcff074ab688cf9953973723123fb5d",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
@@ -10,20 +10,24 @@
   "site/fr/fiscalite/incitations/depenses-fiscales-agregats-rapports.csv": "fad4a87febcd697e0ab41caaa7399bd95be1c741"
  },
  "_droits_consommation.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "site/fr/encadres-comptes/droits-consommation.md": "150221170071f68e5c8893c98130426586ac06cf",
+  "site/fr/encadres-comptes/passage-autres_impots_produits.md": "e6d071098c3a787c617bcc685077e1467a40e6c7",
   "site/fr/fiscalite/figures/droits_consommation.py": "2f3c4f60a91525c1bf110e0b4b343e97975880f0",
   "site/fr/fiscalite/tarifs/tarifs-releves-droits-consommation.csv": "c003623b3e853b856dbb83b5d6c5f9337505aa6b"
  },
  "_droits_douane.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ins-commerce-exterieur-par-regime.csv": "e7a021a879241b5d48cbdd3475be3fea85ef7842",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
   "docs/notes/relecture-entreprises-publiques/recettes.json": "ba765c84c94ba4309e35fbf357f1cd40dfd26e6d",
   "site/ar/fiscalite/douane/importations-perception.csv": "f8d1d13a320d60b977490cb992694752bdf69f72",
   "site/ar/fiscalite/douane/rendement-droits-douane.csv": "58997594c84e28e89ff21d88c7e7297cb4bf69a9",
+  "site/fr/encadres-comptes/droits-douane.md": "a9e48edd6608fc69fe7cf1dabf93c76942a4e6bd",
+  "site/fr/encadres-comptes/passage-impots_importations.md": "8b5c5e1c1335481711746bafb4d03db6ba3c624a",
   "site/fr/fiscalite/douane/importations-perception.csv": "f8d1d13a320d60b977490cb992694752bdf69f72",
   "site/fr/fiscalite/douane/rendement-droits-douane.csv": "58997594c84e28e89ff21d88c7e7297cb4bf69a9",
   "site/fr/fiscalite/douane/tarifs-releves-droits-douane.csv": "414ab16ca6d88a1b1e3bb4fa9d6eb5c3a40b4927",
@@ -33,7 +37,7 @@
   "data/seriescache/bic-forfait-tarifs.csv": "6f162109fdb87fa7f23a9de8f6b260860131f272",
   "data/seriescache/bic-hypotheses-benefice.csv": "7a64fa0f7e2121e38afdb80530770a5dce579d38",
   "data/seriescache/bic-minimum-impot.csv": "8fc543ecfcd42266f8744241082e4c764d3a198e",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cpe-bareme.csv": "c34ae93797e218505cf528a348217b7637dc80aa",
   "data/seriescache/depenses-fiscales-detail.csv": "f7018223afcff074ab688cf9953973723123fb5d",
   "data/seriescache/irpp-bareme.csv": "6c56c129f8f71e9734095a40c296f603ddb39542",
@@ -41,20 +45,24 @@
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
   "dispositifs/irpp.yml": "3828eac2b5ab5c7c7b8aa75aa96c35102f6dee1b",
+  "site/fr/encadres-comptes/irpp.md": "8e4165b7b9e5eda6790fe77b667ffe40fb4b696a",
+  "site/fr/encadres-comptes/passage-impots_courants.md": "75347656571cb034ca0152163fb8c25eafa961a9",
   "site/fr/fiscalite/figures/baremes_revenu.py": "ad6e85b5215cdfa62cc13cfb2ff250ba4b17c848",
   "site/fr/fiscalite/figures/bic_regimes.py": "bcfdfdc1a284c2a9091fe91e96c34026372020a3",
   "site/fr/fiscalite/figures/epargne_capital.py": "ad4ced0e6360edf1c1cbcbb2cb8802e3dec9e278",
   "site/fr/fiscalite/figures/irpp.py": "48d332d5b9ddc870be3139595b06748207fc72e3"
  },
  "_impot_societes.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
+  "site/fr/encadres-comptes/impot-societes.md": "3dc5c5e5fe6d9cdf7989441f56d5ceeec6ca9c14",
+  "site/fr/encadres-comptes/passage-impots_courants.md": "75347656571cb034ca0152163fb8c25eafa961a9",
   "site/fr/fiscalite/figures/impot_societes.py": "f5cfbdf0a1d93d1ab547f46cb2595824cb97ad8f"
  },
  "_patrimoine_immobilier.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/ins-ipim-trimestriel-methode-anterieure.csv": "f99b2c4afe3a62277ead9a00fe93fa7ff9242a34",
   "data/seriescache/ins-ipim-trimestriel.csv": "59e5f3347dab3e19890c864c79af14df95f0344b",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -64,7 +72,7 @@
  },
  "_regimes_incitation.qmd": {
   "data/seriescache/bct-foprodi-fonapra.csv": "ed9db6b709d364ab43634ee9ed220ec4267b6777",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ins-commerce-exterieur-par-regime.csv": "e7a021a879241b5d48cbdd3475be3fea85ef7842",
   "data/seriescache/jort-lf-credits-programmes-incitations.csv": "34037e39815e78c12ce4b32134b66a53d4950cea",
@@ -83,7 +91,7 @@
   "site/fr/fiscalite/incitations/zones-delegations.csv": "4f9d94c8fa21ed3a05a6d35904de2e5b8bc6a499"
  },
  "_timbre_enregistrement.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/pib-courant-par-base.csv": "ad852b6b7897ba912f05e37cbedcb101847aedd8",
   "data/seriescache/timbre-montants-dates.csv": "2343116e5346d75b9f3f70b11033897573f0d225",
@@ -93,7 +101,7 @@
   "site/fr/fiscalite/timbre/rendement-timbre-enregistrement.csv": "7874b97c3b6e07226495bad0f3e16c84006998ce"
  },
  "_tva.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/pib-courant-par-base.csv": "ad852b6b7897ba912f05e37cbedcb101847aedd8",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
@@ -103,6 +111,8 @@
   "data/seriescache/tva-taux.csv": "79d1a1df77f8786fffcb68eaf7323c3fb329d558",
   "docs/notes/relecture-entreprises-publiques/energie.json": "3e567f956686c0ae9cff2f8a8aa800f144d1f9f8",
   "site/ar/fiscalite/tva/recettes-tva-par-regime.csv": "43c838ab29673abd3574d67912cd4e6af22f0a80",
+  "site/fr/encadres-comptes/passage-tva.md": "ed574e470ed6e0d3ed54521e2c9b5a9ed30afb11",
+  "site/fr/encadres-comptes/tva.md": "7e0ab71ff4af600960cc7b5bd763b8a1bee86575",
   "site/fr/fiscalite/figures/tva.py": "7b3b4c92ccbcdf8dbe7e2e179bf5609ba87f763b",
   "site/fr/fiscalite/figures/tva_regimes.py": "09c010432c5f72f4ade98f3bb115c2bd6b255a2c",
   "site/fr/fiscalite/tva/frise-reformes.csv": "5559215968cc8e5baa16c52829f9c4936a36a4f7",
@@ -110,7 +120,7 @@
   "site/fr/fiscalite/tva/recettes-tva-par-regime.csv": "43c838ab29673abd3574d67912cd4e6af22f0a80"
  },
  "index.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/irpp-deductions-famille.csv": "d09e87d96ba5da7723ecd57d408c85a5b60e4a1e",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",

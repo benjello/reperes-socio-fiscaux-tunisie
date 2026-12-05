@@ -1,13 +1,13 @@
 {
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "site/ar/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd"
  },
  "_assiette.qmd": {},
  "_autres_branches.qmd": {},
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",

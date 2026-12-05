@@ -1,15 +1,16 @@
 {
  "_logement_social.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/log-prelevements-fonds.csv": "a57aa0ec6d3d8dec4fad22d71ed0e7a88f88852a",
   "data/seriescache/pib-courant-par-base.csv": "ad852b6b7897ba912f05e37cbedcb101847aedd8",
+  "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "site/fr/prestations_sociales/figures/logement.py": "cacc3c34f8cf0b6d234a67fcc3caacaf67c2d12d"
  },
  "_non_contributives.qmd": {
   "data/seriescache/amen-social-allocataires-tableau.csv": "5fbf8555fd317b7d84732b9b0b39a5505f14428a",
   "data/seriescache/amen-social-effectifs-suivi.csv": "74ea58d15dd92c776760503338647e9141e6c421",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
   "data/seriescache/mas-amen-social-2023-beneficiaires-bruts.csv": "d80205e6d30762426450ab3652b350c5187c1413",
@@ -17,16 +18,20 @@
   "data/seriescache/pnafn-allocation.csv": "b52682adf4270afe877c84783ced9fd6788e6c2e",
   "data/seriescache/pnafn-montants-etudes.csv": "7375f5ea680cb6b42203189c4045a9ba4cf2eec8",
   "data/seriescache/pnafn-transfert-smig-banque-mondiale.csv": "300f6e94322db8e2e130ab066d372ca4e7b92eee",
+  "site/fr/encadres-comptes/assistance-sociale.md": "7c98b2da90b1ebaa011b22c0610e167ca69099b0",
   "site/fr/prestations_sociales/figures/assistance.py": "84bc7307a4990d8b60062954e088449d783d70a4"
  },
  "_prestations_familiales.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
   "data/seriescache/prestations-familiales-parametres.csv": "9960bd9bcf4b8c50fa571c96a6ad464bd3d4bccc",
+  "site/fr/encadres-comptes/prestations-familiales.md": "7c98b2da90b1ebaa011b22c0610e167ca69099b0",
   "site/fr/prestations_sociales/figures/cnss_allocations_familiales.py": "5a8bb2a332737f5a20e9a759ff5be6a1988b41f4",
   "site/fr/prestations_sociales/figures/prestations_familiales.py": "96e9667588a3f2718d85e3518c747db0e2305cc1"
  },
- "_soins.qmd": {}
+ "_soins.qmd": {
+  "site/fr/encadres-comptes/soins-assurance-maladie.md": "06bff9cd7c66e4f5a9cd31662dac9a8949065fce"
+ }
 }

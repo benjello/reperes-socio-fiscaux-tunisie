@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684.29375pt" height="366.538345pt" viewBox="0 0 684.29375 366.538345" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="685.307812pt" height="366.731pt" viewBox="0 0 685.307812 366.731" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-20T09:08:52.057224</dc:date>
+    <dc:date>2026-12-05T12:47:44.546332</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -21,47 +21,47 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 366.538345 
-L 684.29375 366.538345 
-L 684.29375 0 
+   <path d="M 0 366.731 
+L 685.307812 366.731 
+L 685.307812 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 62.0875 345.079752 
-L 677.09375 345.079752 
-L 677.09375 7.768959 
-L 62.0875 7.768959 
+    <path d="M 62.410156 345.031 
+L 678.107812 345.031 
+L 678.107812 7.769036 
+L 62.410156 7.769036 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="patch_3">
-    <path d="M 545.76429 345.079752 
-L 673.890592 345.079752 
-L 673.890592 7.768959 
-L 545.76429 7.768959 
+    <path d="M 546.630709 345.031 
+L 674.901054 345.031 
+L 674.901054 7.769036 
+L 546.630709 7.769036 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #eaeef2; stroke: #eaeef2; stroke-linejoin: miter"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #eaeef2; stroke: #eaeef2; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m9fc21c8220" d="M 0 0 
+       <path id="m6bf19b1511" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m9fc21c8220" x="73.298551" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="73.633811" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 1987 -->
-      <g transform="translate(63.754801 357.77858) scale(0.075 -0.075)">
+      <g transform="translate(64.090061 357.729243) scale(0.075 -0.075)">
        <defs>
-        <path id="DejaVuSans-31" d="M 794 531 
+        <path id="DejaVuSans-14" d="M 794 531 
 L 1825 531 
 L 1825 4091 
 L 703 3866 
@@ -75,7 +75,7 @@ L 794 0
 L 794 531 
 z
 " transform="scale(0.015625)"/>
-        <path id="DejaVuSans-39" d="M 703 97 
+        <path id="DejaVuSans-1c" d="M 703 97 
 L 703 672 
 Q 941 559 1184 500 
 Q 1428 441 1663 441 
@@ -105,7 +105,7 @@ Q 1038 2656 1286 2365
 Q 1534 2075 1959 2075 
 z
 " transform="scale(0.015625)"/>
-        <path id="DejaVuSans-38" d="M 2034 2216 
+        <path id="DejaVuSans-1b" d="M 2034 2216 
 Q 1584 2216 1326 1975 
 Q 1069 1734 1069 1313 
 Q 1069 891 1326 650 
@@ -144,7 +144,7 @@ Q 1625 4250 1398 4047
 Q 1172 3844 1172 3481 
 z
 " transform="scale(0.015625)"/>
-        <path id="DejaVuSans-37" d="M 525 4666 
+        <path id="DejaVuSans-1a" d="M 525 4666 
 L 3525 4666 
 L 3525 4397 
 L 1831 0 
@@ -155,56 +155,56 @@ L 525 4666
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-38" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-37" transform="translate(190.869141 0)"/>
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1b" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1a" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m9fc21c8220" x="105.330127" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="105.701398" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 1989 -->
-      <g transform="translate(95.786377 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-38" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(190.869141 0)"/>
+      <g transform="translate(96.157648 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1b" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m9fc21c8220" x="137.361702" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="137.768984" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 1991 -->
-      <g transform="translate(127.817952 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(190.869141 0)"/>
+      <g transform="translate(128.225234 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m9fc21c8220" x="169.393278" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="169.83657" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 1993 -->
-      <g transform="translate(159.849528 357.77858) scale(0.075 -0.075)">
+      <g transform="translate(160.29282 357.729243) scale(0.075 -0.075)">
        <defs>
-        <path id="DejaVuSans-33" d="M 2597 2516 
+        <path id="DejaVuSans-16" d="M 2597 2516 
 Q 3050 2419 3304 2112 
 Q 3559 1806 3559 1356 
 Q 3559 666 3084 287 
@@ -237,24 +237,24 @@ Q 3006 2619 2597 2516
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-33" transform="translate(190.869141 0)"/>
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-16" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m9fc21c8220" x="201.424854" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="201.904156" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 1995 -->
-      <g transform="translate(191.881104 357.77858) scale(0.075 -0.075)">
+      <g transform="translate(192.360406 357.729243) scale(0.075 -0.075)">
        <defs>
-        <path id="DejaVuSans-35" d="M 691 4666 
+        <path id="DejaVuSans-18" d="M 691 4666 
 L 3169 4666 
 L 3169 4134 
 L 1269 4134 
@@ -280,56 +280,56 @@ L 691 4666
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-35" transform="translate(190.869141 0)"/>
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m9fc21c8220" x="233.456429" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="233.971743" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 1997 -->
-      <g transform="translate(223.912679 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-37" transform="translate(190.869141 0)"/>
+      <g transform="translate(224.427993 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1a" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m9fc21c8220" x="265.488005" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="266.039329" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- 1999 -->
-      <g transform="translate(255.944255 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(190.869141 0)"/>
+      <g transform="translate(256.495579 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m9fc21c8220" x="297.51958" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="298.106915" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- 2001 -->
-      <g transform="translate(287.97583 357.77858) scale(0.075 -0.075)">
+      <g transform="translate(288.563165 357.729243) scale(0.075 -0.075)">
        <defs>
-        <path id="DejaVuSans-32" d="M 1228 531 
+        <path id="DejaVuSans-15" d="M 1228 531 
 L 3431 531 
 L 3431 0 
 L 469 0 
@@ -353,7 +353,7 @@ Q 2828 2175 2409 1742
 Q 1991 1309 1228 531 
 z
 " transform="scale(0.015625)"/>
-        <path id="DejaVuSans-30" d="M 2034 4250 
+        <path id="DejaVuSans-13" d="M 2034 4250 
 Q 1547 4250 1301 3770 
 Q 1056 3291 1056 2328 
 Q 1056 1369 1301 889 
@@ -375,186 +375,186 @@ Q 1250 4750 2034 4750
 z
 " transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(190.869141 0)"/>
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m9fc21c8220" x="329.551156" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="330.174502" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
       <!-- 2003 -->
-      <g transform="translate(320.007406 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-33" transform="translate(190.869141 0)"/>
+      <g transform="translate(320.630752 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-16" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m9fc21c8220" x="361.582731" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="362.242088" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
       <!-- 2005 -->
-      <g transform="translate(352.038981 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-35" transform="translate(190.869141 0)"/>
+      <g transform="translate(352.698338 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_11">
      <g id="line2d_11">
       <g>
-       <use xlink:href="#m9fc21c8220" x="393.614307" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="394.309674" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
       <!-- 2007 -->
-      <g transform="translate(384.070557 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-37" transform="translate(190.869141 0)"/>
+      <g transform="translate(384.765924 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1a" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_12">
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m9fc21c8220" x="425.645882" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="426.37726" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
       <!-- 2009 -->
-      <g transform="translate(416.102132 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(190.869141 0)"/>
+      <g transform="translate(416.83351 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_13">
      <g id="line2d_13">
       <g>
-       <use xlink:href="#m9fc21c8220" x="457.677458" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="458.444847" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_13">
       <!-- 2011 -->
-      <g transform="translate(448.133708 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(190.869141 0)"/>
+      <g transform="translate(448.901097 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_14">
      <g id="line2d_14">
       <g>
-       <use xlink:href="#m9fc21c8220" x="489.709033" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="490.512433" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_14">
       <!-- 2013 -->
-      <g transform="translate(480.165283 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-33" transform="translate(190.869141 0)"/>
+      <g transform="translate(480.968683 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-16" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_15">
      <g id="line2d_15">
       <g>
-       <use xlink:href="#m9fc21c8220" x="521.740609" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="522.580019" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_15">
       <!-- 2015 -->
-      <g transform="translate(512.196859 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-35" transform="translate(190.869141 0)"/>
+      <g transform="translate(513.036269 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_16">
      <g id="line2d_16">
       <g>
-       <use xlink:href="#m9fc21c8220" x="553.772184" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="554.647605" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_16">
       <!-- 2017 -->
-      <g transform="translate(544.228434 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-37" transform="translate(190.869141 0)"/>
+      <g transform="translate(545.103855 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1a" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_17">
      <g id="line2d_17">
       <g>
-       <use xlink:href="#m9fc21c8220" x="585.80376" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="586.715192" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_17">
       <!-- 2019 -->
-      <g transform="translate(576.26001 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-39" transform="translate(190.869141 0)"/>
+      <g transform="translate(577.171442 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-1c" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_18">
      <g id="line2d_18">
       <g>
-       <use xlink:href="#m9fc21c8220" x="617.835335" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="618.782778" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_18">
       <!-- 2021 -->
-      <g transform="translate(608.291585 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-32" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-31" transform="translate(190.869141 0)"/>
+      <g transform="translate(609.239028 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-14" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
     <g id="xtick_19">
      <g id="line2d_19">
       <g>
-       <use xlink:href="#m9fc21c8220" x="649.866911" y="345.079752" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6bf19b1511" x="650.850364" y="345.031" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_19">
       <!-- 2023 -->
-      <g transform="translate(640.323161 357.77858) scale(0.075 -0.075)">
-       <use xlink:href="#DejaVuSans-32"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-32" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-33" transform="translate(190.869141 0)"/>
+      <g transform="translate(641.306614 357.729243) scale(0.075 -0.075)">
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-16" transform="translate(190.875 0)"/>
       </g>
      </g>
     </g>
@@ -562,316 +562,316 @@ z
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_20">
-      <path d="M 62.0875 296.154215 
-L 677.09375 296.154215 
-" clip-path="url(#p7646b0cd60)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 62.410156 296.112547 
+L 678.107812 296.112547 
+" clip-path="url(#pf892baa1e7)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_21">
       <defs>
-       <path id="m239bc8e9ab" d="M 0 0 
+       <path id="m6e6c267ac2" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m239bc8e9ab" x="62.0875" y="296.154215" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6e6c267ac2" x="62.410156" y="296.112547" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_20">
       <!-- 10 -->
-      <g transform="translate(42.3625 299.953434) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
+      <g transform="translate(42.685156 299.911375) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_22">
-      <path d="M 62.0875 201.10255 
-L 677.09375 201.10255 
-" clip-path="url(#p7646b0cd60)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 62.410156 201.07464 
+L 678.107812 201.07464 
+" clip-path="url(#pf892baa1e7)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_23">
       <g>
-       <use xlink:href="#m239bc8e9ab" x="62.0875" y="201.10255" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6e6c267ac2" x="62.410156" y="201.07464" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_21">
       <!-- 100 -->
-      <g transform="translate(36 204.901769) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(127.246094 0)"/>
+      <g transform="translate(36.322656 204.873469) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(127.25 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_24">
-      <path d="M 62.0875 106.050884 
-L 677.09375 106.050884 
-" clip-path="url(#p7646b0cd60)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 62.410156 106.036734 
+L 678.107812 106.036734 
+" clip-path="url(#pf892baa1e7)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_25">
       <g>
-       <use xlink:href="#m239bc8e9ab" x="62.0875" y="106.050884" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6e6c267ac2" x="62.410156" y="106.036734" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_22">
       <!-- 1 000 -->
-      <g transform="translate(27.640625 109.850103) scale(0.1 -0.1)">
+      <g transform="translate(27.963281 109.835562) scale(0.1 -0.1)">
        <defs>
-        <path id="DejaVuSans-202f" transform="scale(0.015625)"/>
+        <path id="DejaVuSans-b11" transform="scale(0.015625)"/>
        </defs>
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-202f" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(83.59375 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(147.216797 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(210.839844 0)"/>
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-b11" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(83.59375 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(147.21875 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(210.84375 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_26">
-      <path d="M 62.0875 10.999219 
-L 677.09375 10.999219 
-" clip-path="url(#p7646b0cd60)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 62.410156 10.998828 
+L 678.107812 10.998828 
+" clip-path="url(#pf892baa1e7)" style="fill: none; stroke: #d0d7de; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_27">
       <g>
-       <use xlink:href="#m239bc8e9ab" x="62.0875" y="10.999219" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m6e6c267ac2" x="62.410156" y="10.998828" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_23">
       <!-- 10 000 -->
-      <g transform="translate(21.278125 14.798437) scale(0.1 -0.1)">
-       <use xlink:href="#DejaVuSans-31"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(63.623047 0)"/>
-       <use xlink:href="#DejaVuSans-202f" transform="translate(127.246094 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(147.216797 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(210.839844 0)"/>
-       <use xlink:href="#DejaVuSans-30" transform="translate(274.462891 0)"/>
+      <g transform="translate(21.600781 14.797656) scale(0.1 -0.1)">
+       <use xlink:href="#DejaVuSans-14"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-b11" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(147.21875 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(210.84375 0)"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(274.46875 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_28">
       <defs>
-       <path id="m146972b474" d="M 0 0 
+       <path id="m580dfdd361" d="M 0 0 
 L -2 0 
 " style="stroke: #000000; stroke-width: 0.6"/>
       </defs>
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="333.979076" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="333.931932" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_29">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="324.767618" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="324.721807" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_7">
      <g id="line2d_30">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="317.241309" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="317.196587" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_31">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="310.877905" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="310.834105" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_9">
      <g id="line2d_32">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="305.365674" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="305.322671" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_10">
      <g id="line2d_33">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="300.503541" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="300.461243" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_11">
      <g id="line2d_34">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="267.540813" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="267.503286" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_12">
      <g id="line2d_35">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="250.803045" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="250.767942" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_13">
      <g id="line2d_36">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="238.92741" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="238.894026" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_14">
      <g id="line2d_37">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="229.715952" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="229.683901" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_15">
      <g id="line2d_38">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="222.189643" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="222.158681" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_16">
      <g id="line2d_39">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="215.826239" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="215.796198" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_17">
      <g id="line2d_40">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="210.314008" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="210.284765" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_18">
      <g id="line2d_41">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="205.451876" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="205.423337" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_19">
      <g id="line2d_42">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="172.489147" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="172.46538" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_20">
      <g id="line2d_43">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="155.75138" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="155.730035" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_21">
      <g id="line2d_44">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="143.875745" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="143.856119" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_22">
      <g id="line2d_45">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="134.664287" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="134.645995" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_23">
      <g id="line2d_46">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="127.137977" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="127.120775" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_24">
      <g id="line2d_47">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="120.774574" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="120.758292" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_25">
      <g id="line2d_48">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="115.262342" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="115.246859" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_26">
      <g id="line2d_49">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="110.40021" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="110.38543" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_27">
      <g id="line2d_50">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="77.437482" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="77.427474" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_28">
      <g id="line2d_51">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="60.699714" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="60.692129" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_29">
      <g id="line2d_52">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="48.824079" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="48.818213" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_30">
      <g id="line2d_53">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="39.612621" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="39.608089" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_31">
      <g id="line2d_54">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="32.086312" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="32.082869" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_32">
      <g id="line2d_55">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="25.722908" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="25.720386" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_33">
      <g id="line2d_56">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="20.210677" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="20.208953" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="ytick_34">
      <g id="line2d_57">
       <g>
-       <use xlink:href="#m146972b474" x="62.0875" y="15.348544" style="stroke: #000000; stroke-width: 0.6"/>
+       <use xlink:href="#m580dfdd361" x="62.410156" y="15.347524" style="stroke: #000000; stroke-width: 0.6"/>
       </g>
      </g>
     </g>
     <g id="text_24">
      <!-- millions de dinars courants (échelle logarithmique) -->
-     <g transform="translate(15.198438 303.932949) rotate(-90) scale(0.1 -0.1)">
+     <g transform="translate(15.198437 303.908612) rotate(-90) scale(0.1 -0.1)">
       <defs>
-       <path id="DejaVuSans-6d" d="M 3328 2828 
+       <path id="DejaVuSans-50" d="M 3328 2828 
 Q 3544 3216 3844 3400 
 Q 4144 3584 4550 3584 
 Q 5097 3584 5394 3201 
@@ -901,7 +901,7 @@ Q 2666 3584 2933 3390
 Q 3200 3197 3328 2828 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-69" d="M 603 3500 
+       <path id="DejaVuSans-4c" d="M 603 3500 
 L 1178 3500 
 L 1178 0 
 L 603 0 
@@ -914,14 +914,14 @@ L 603 4134
 L 603 4863 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-6c" d="M 603 4863 
+       <path id="DejaVuSans-4f" d="M 603 4863 
 L 1178 4863 
 L 1178 0 
 L 603 0 
 L 603 4863 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-6f" d="M 1959 3097 
+       <path id="DejaVuSans-52" d="M 1959 3097 
 Q 1497 3097 1228 2736 
 Q 959 2375 959 1747 
 Q 959 1119 1226 758 
@@ -942,7 +942,7 @@ Q 353 2609 779 3096
 Q 1206 3584 1959 3584 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-6e" d="M 3513 2113 
+       <path id="DejaVuSans-51" d="M 3513 2113 
 L 3513 0 
 L 2938 0 
 L 2938 2094 
@@ -961,7 +961,7 @@ Q 2894 3584 3203 3211
 Q 3513 2838 3513 2113 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-73" d="M 2834 3397 
+       <path id="DejaVuSans-56" d="M 2834 3397 
 L 2834 2853 
 Q 2591 2978 2328 3040 
 Q 2066 3103 1784 3103 
@@ -992,8 +992,8 @@ Q 2034 3584 2315 3537
 Q 2597 3491 2834 3397 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-20" transform="scale(0.015625)"/>
-       <path id="DejaVuSans-64" d="M 2906 2969 
+       <path id="DejaVuSans-3" transform="scale(0.015625)"/>
+       <path id="DejaVuSans-47" d="M 2906 2969 
 L 2906 4863 
 L 3481 4863 
 L 3481 0 
@@ -1019,7 +1019,7 @@ Q 1469 3103 1208 2742
 Q 947 2381 947 1747 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-65" d="M 3597 1894 
+       <path id="DejaVuSans-48" d="M 3597 1894 
 L 3597 1613 
 L 953 1613 
 Q 991 1019 1311 708 
@@ -1044,7 +1044,7 @@ Q 1016 2553 972 2059
 L 3022 2063 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-61" d="M 2194 1759 
+       <path id="DejaVuSans-44" d="M 2194 1759 
 Q 1497 1759 1228 1600 
 Q 959 1441 959 1056 
 Q 959 750 1161 570 
@@ -1077,7 +1077,7 @@ Q 2591 3584 2966 3190
 Q 3341 2797 3341 1997 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-72" d="M 2631 2963 
+       <path id="DejaVuSans-55" d="M 2631 2963 
 Q 2534 3019 2420 3045 
 Q 2306 3072 2169 3072 
 Q 1681 3072 1420 2755 
@@ -1094,7 +1094,7 @@ Q 2541 3569 2628 3553
 L 2631 2963 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-63" d="M 3122 3366 
+       <path id="DejaVuSans-46" d="M 3122 3366 
 L 3122 2828 
 Q 2878 2963 2633 3030 
 Q 2388 3097 2138 3097 
@@ -1115,7 +1115,7 @@ Q 2378 3584 2631 3529
 Q 2884 3475 3122 3366 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-75" d="M 544 1381 
+       <path id="DejaVuSans-58" d="M 544 1381 
 L 544 3500 
 L 1119 3500 
 L 1119 1403 
@@ -1137,7 +1137,7 @@ M 1991 3584
 L 1991 3584 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-74" d="M 1172 4494 
+       <path id="DejaVuSans-57" d="M 1172 4494 
 L 1172 3500 
 L 2356 3500 
 L 2356 3053 
@@ -1158,7 +1158,7 @@ L 594 4494
 L 1172 4494 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-28" d="M 1984 4856 
+       <path id="DejaVuSans-b" d="M 1984 4856 
 Q 1566 4138 1362 3434 
 Q 1159 2731 1159 2009 
 Q 1159 1288 1364 580 
@@ -1171,7 +1171,7 @@ Q 1013 4119 1484 4856
 L 1984 4856 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-e9" d="M 3597 1894 
+       <path id="DejaVuSans-ab" d="M 3597 1894 
 L 3597 1613 
 L 953 1613 
 Q 991 1019 1311 708 
@@ -1195,14 +1195,14 @@ Q 1594 3097 1305 2825
 Q 1016 2553 972 2059 
 L 3022 2063 
 z
-M 2466 5119 
-L 3088 5119 
-L 2070 3944 
-L 1591 3944 
-L 2466 5119 
+M 2468 5119 
+L 3090 5119 
+L 2072 3944 
+L 1593 3944 
+L 2468 5119 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-68" d="M 3513 2113 
+       <path id="DejaVuSans-4b" d="M 3513 2113 
 L 3513 0 
 L 2938 0 
 L 2938 2094 
@@ -1221,7 +1221,7 @@ Q 2894 3584 3203 3211
 Q 3513 2838 3513 2113 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-67" d="M 2906 1791 
+       <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
 Q 2391 3103 1925 3103 
 Q 1463 3103 1205 2759 
@@ -1255,7 +1255,7 @@ L 3481 3500
 L 3481 434 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-71" d="M 947 1747 
+       <path id="DejaVuSans-54" d="M 947 1747 
 Q 947 1113 1208 752 
 Q 1469 391 1925 391 
 Q 2381 391 2643 752 
@@ -1281,7 +1281,7 @@ L 2906 -1331
 L 2906 525 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-29" d="M 513 4856 
+       <path id="DejaVuSans-c" d="M 513 4856 
 L 1013 4856 
 Q 1481 4119 1714 3412 
 Q 1947 2706 1947 2009 
@@ -1295,328 +1295,328 @@ Q 928 4138 513 4856
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#DejaVuSans-6d"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(97.412109 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(125.195312 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(152.978516 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(180.761719 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(208.544922 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(269.726562 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(333.105469 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(385.205078 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(416.992188 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(480.46875 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(541.992188 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(573.779297 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(637.255859 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(665.039062 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(728.417969 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(789.697266 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(830.810547 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(882.910156 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(914.697266 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(969.677734 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(1030.859375 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(1094.238281 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(1135.351562 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(1196.630859 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(1260.009766 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(1299.21875 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1351.318359 0)"/>
-      <use xlink:href="#DejaVuSans-28" transform="translate(1383.105469 0)"/>
-      <use xlink:href="#DejaVuSans-e9" transform="translate(1422.119141 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(1483.642578 0)"/>
-      <use xlink:href="#DejaVuSans-68" transform="translate(1538.623047 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1602.001953 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1663.525391 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1691.308594 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1719.091797 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1780.615234 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1812.402344 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(1840.185547 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(1901.367188 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(1964.84375 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(2026.123047 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(2067.236328 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(2095.019531 0)"/>
-      <use xlink:href="#DejaVuSans-68" transform="translate(2134.228516 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(2197.607422 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(2295.019531 0)"/>
-      <use xlink:href="#DejaVuSans-71" transform="translate(2322.802734 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(2386.279297 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2449.658203 0)"/>
-      <use xlink:href="#DejaVuSans-29" transform="translate(2511.181641 0)"/>
+      <use xlink:href="#DejaVuSans-50"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(97.40625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(125.1875 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(152.96875 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(180.75 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(208.53125 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(269.71875 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(333.09375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(385.1875 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(416.96875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(480.453125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(541.984375 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(573.765625 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(637.25 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(665.03125 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(728.40625 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(789.6875 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(830.796875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(882.890625 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(914.671875 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(969.65625 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(1030.84375 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(1094.21875 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(1135.328125 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(1196.609375 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(1259.984375 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(1299.1875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1351.28125 0)"/>
+      <use xlink:href="#DejaVuSans-b" transform="translate(1383.0625 0)"/>
+      <use xlink:href="#DejaVuSans-ab" transform="translate(1422.078125 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(1483.609375 0)"/>
+      <use xlink:href="#DejaVuSans-4b" transform="translate(1538.59375 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1601.96875 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1663.5 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1691.28125 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1719.0625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1780.59375 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1812.375 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(1840.15625 0)"/>
+      <use xlink:href="#DejaVuSans-4a" transform="translate(1901.34375 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(1964.828125 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(2026.109375 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(2067.21875 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(2095 0)"/>
+      <use xlink:href="#DejaVuSans-4b" transform="translate(2134.203125 0)"/>
+      <use xlink:href="#DejaVuSans-50" transform="translate(2197.578125 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(2294.984375 0)"/>
+      <use xlink:href="#DejaVuSans-54" transform="translate(2322.765625 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(2386.25 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2449.625 0)"/>
+      <use xlink:href="#DejaVuSans-c" transform="translate(2511.15625 0)"/>
      </g>
     </g>
    </g>
    <g id="ib-0">
-    <path d="M 67.532868 95442.871432 
-L 79.064235 95442.871432 
-L 79.064235 312.244851 
-L 67.532868 312.244851 
+    <path d="M 67.861646 95429.056602 
+L 79.405977 95429.056602 
+L 79.405977 312.200853 
+L 67.861646 312.200853 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-1">
-    <path d="M 83.548656 95442.871432 
-L 95.080023 95442.871432 
-L 95.080023 255.164604 
-L 83.548656 255.164604 
+    <path d="M 83.895439 95429.056602 
+L 95.43977 95429.056602 
+L 95.43977 255.128869 
+L 83.895439 255.128869 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-2">
-    <path d="M 99.564443 95442.871432 
-L 111.095811 95442.871432 
-L 111.095811 229.187656 
-L 99.564443 229.187656 
+    <path d="M 99.929232 95429.056602 
+L 111.473563 95429.056602 
+L 111.473563 229.155681 
+L 99.929232 229.155681 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-3">
-    <path d="M 115.580231 95442.871432 
-L 127.111598 95442.871432 
-L 127.111598 275.279851 
-L 115.580231 275.279851 
+    <path d="M 115.963025 95429.056602 
+L 127.507356 95429.056602 
+L 127.507356 275.241204 
+L 115.963025 275.241204 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-4">
-    <path d="M 131.596019 95442.871432 
-L 143.127386 95442.871432 
-L 143.127386 258.430202 
-L 131.596019 258.430202 
+    <path d="M 131.996818 95429.056602 
+L 143.541149 95429.056602 
+L 143.541149 258.393994 
+L 131.996818 258.393994 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-5">
-    <path d="M 147.611807 95442.871432 
-L 159.143174 95442.871432 
-L 159.143174 270.951443 
-L 147.611807 270.951443 
+    <path d="M 148.030612 95429.056602 
+L 159.574943 95429.056602 
+L 159.574943 270.913423 
+L 148.030612 270.913423 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-6">
-    <path d="M 163.627594 95442.871432 
-L 175.158962 95442.871432 
-L 175.158962 263.012101 
-L 163.627594 263.012101 
+    <path d="M 164.064405 95429.056602 
+L 175.608736 95429.056602 
+L 175.608736 262.97523 
+L 164.064405 262.97523 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-7">
-    <path d="M 179.643382 95442.871432 
-L 191.174749 95442.871432 
-L 191.174749 260.692569 
-L 179.643382 260.692569 
+    <path d="M 180.098198 95429.056602 
+L 191.642529 95429.056602 
+L 191.642529 260.656033 
+L 180.098198 260.656033 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-8">
-    <path d="M 195.65917 95442.871432 
-L 207.190537 95442.871432 
-L 207.190537 216.772897 
-L 195.65917 216.772897 
+    <path d="M 196.131991 95429.056602 
+L 207.676322 95429.056602 
+L 207.676322 216.742719 
+L 196.131991 216.742719 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-9">
-    <path d="M 211.674958 95442.871432 
-L 223.206325 95442.871432 
-L 223.206325 224.173288 
-L 211.674958 224.173288 
+    <path d="M 212.165784 95429.056602 
+L 223.710115 95429.056602 
+L 223.710115 224.142039 
+L 212.165784 224.142039 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-10">
-    <path d="M 227.690745 95442.871432 
-L 239.222113 95442.871432 
-L 239.222113 209.994806 
-L 227.690745 209.994806 
+    <path d="M 228.199577 95429.056602 
+L 239.743908 95429.056602 
+L 239.743908 209.965609 
+L 228.199577 209.965609 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-11">
-    <path d="M 243.706533 95442.871432 
-L 255.2379 95442.871432 
-L 255.2379 138.408043 
-L 243.706533 138.408043 
+    <path d="M 244.23337 95429.056602 
+L 255.777701 95429.056602 
+L 255.777701 138.389209 
+L 244.23337 138.389209 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-12">
-    <path d="M 259.722321 95442.871432 
-L 271.253688 95442.871432 
-L 271.253688 235.469303 
-L 259.722321 235.469303 
+    <path d="M 260.267163 95429.056602 
+L 271.811495 95429.056602 
+L 271.811495 235.436419 
+L 260.267163 235.436419 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-13">
-    <path d="M 275.738109 95442.871432 
-L 287.269476 95442.871432 
-L 287.269476 140.580727 
-L 275.738109 140.580727 
+    <path d="M 276.300957 95429.056602 
+L 287.845288 95429.056602 
+L 287.845288 140.561578 
+L 276.300957 140.561578 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-14">
-    <path d="M 291.753896 95442.871432 
-L 303.285264 95442.871432 
-L 303.285264 191.863361 
-L 291.753896 191.863361 
+    <path d="M 292.33475 95429.056602 
+L 303.879081 95429.056602 
+L 303.879081 191.836789 
+L 292.33475 191.836789 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-15">
-    <path d="M 307.769684 95442.871432 
-L 319.301051 95442.871432 
-L 319.301051 114.367503 
-L 307.769684 114.367503 
+    <path d="M 308.368543 95429.056602 
+L 319.912874 95429.056602 
+L 319.912874 114.352149 
+L 308.368543 114.352149 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-16">
-    <path d="M 323.785472 95442.871432 
-L 335.316839 95442.871432 
-L 335.316839 243.890739 
-L 323.785472 243.890739 
+    <path d="M 324.402336 95429.056602 
+L 335.946667 95429.056602 
+L 335.946667 243.856636 
+L 324.402336 243.856636 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-17">
-    <path d="M 339.80126 95442.871432 
-L 351.332627 95442.871432 
-L 351.332627 254.806457 
-L 339.80126 254.806457 
+    <path d="M 340.436129 95429.056602 
+L 351.98046 95429.056602 
+L 351.98046 254.770774 
+L 340.436129 254.770774 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-18">
-    <path d="M 355.817048 95442.871432 
-L 367.348415 95442.871432 
-L 367.348415 210.086869 
-L 355.817048 210.086869 
+    <path d="M 356.469922 95429.056602 
+L 368.014253 95429.056602 
+L 368.014253 210.057659 
+L 356.469922 210.057659 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-19">
-    <path d="M 371.832835 95442.871432 
-L 383.364202 95442.871432 
-L 383.364202 59.206817 
-L 371.832835 59.206817 
+    <path d="M 372.503715 95429.056602 
+L 384.048046 95429.056602 
+L 384.048046 59.199448 
+L 372.503715 59.199448 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-20">
-    <path d="M 387.848623 95442.871432 
-L 399.37999 95442.871432 
-L 399.37999 188.540606 
-L 387.848623 188.540606 
+    <path d="M 388.537509 95429.056602 
+L 400.08184 95429.056602 
+L 400.08184 188.514515 
+L 388.537509 188.514515 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-21">
-    <path d="M 403.864411 95442.871432 
-L 415.395778 95442.871432 
-L 415.395778 155.400315 
-L 403.864411 155.400315 
+    <path d="M 404.571302 95429.056602 
+L 416.115633 95429.056602 
+L 416.115633 155.379021 
+L 404.571302 155.379021 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-22">
-    <path d="M 419.880199 95442.871432 
-L 431.411566 95442.871432 
-L 431.411566 288.142289 
-L 419.880199 288.142289 
+    <path d="M 420.605095 95429.056602 
+L 432.149426 95429.056602 
+L 432.149426 288.10178 
+L 420.605095 288.10178 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #0969da"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #0969da"/>
    </g>
    <g id="ib-23">
-    <path d="M 467.927562 95442.871432 
-L 479.458929 95442.871432 
-L 479.458929 101.929228 
-L 467.927562 101.929228 
+    <path d="M 468.706474 95429.056602 
+L 480.250805 95429.056602 
+L 480.250805 101.915674 
+L 468.706474 101.915674 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #8250df"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #8250df"/>
    </g>
    <g id="ib-24">
-    <path d="M 483.94335 95442.871432 
-L 495.474717 95442.871432 
-L 495.474717 103.242401 
-L 483.94335 103.242401 
+    <path d="M 484.740267 95429.056602 
+L 496.284598 95429.056602 
+L 496.284598 103.228658 
+L 484.740267 103.228658 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #8250df"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #8250df"/>
    </g>
    <g id="ib-25">
-    <path d="M 499.959137 95442.871432 
-L 511.490505 95442.871432 
-L 511.490505 331.466755 
-L 499.959137 331.466755 
+    <path d="M 500.77406 95429.056602 
+L 512.318392 95429.056602 
+L 512.318392 331.419974 
+L 500.77406 331.419974 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #8250df"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #8250df"/>
    </g>
    <g id="ib-26">
-    <path d="M 531.990713 95442.871432 
-L 543.52208 95442.871432 
-L 543.52208 144.196914 
-L 531.990713 144.196914 
+    <path d="M 532.841647 95429.056602 
+L 544.385978 95429.056602 
+L 544.385978 144.177242 
+L 532.841647 144.177242 
 z
-" clip-path="url(#p7646b0cd60)" style="fill: #8250df"/>
+" clip-path="url(#pf892baa1e7)" style="fill: #8250df"/>
    </g>
    <g id="line2d_58">
-    <path d="M 433.653776 345.079752 
-L 433.653776 7.768959 
-" clip-path="url(#p7646b0cd60)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #57606a; stroke-width: 0.8"/>
+    <path d="M 434.394157 345.031 
+L 434.394157 7.769036 
+" clip-path="url(#pf892baa1e7)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #57606a; stroke-width: 0.8"/>
    </g>
    <g id="line2d_59">
     <defs>
-     <path id="m2a5f80130f" d="M -0 3.535534 
+     <path id="m3d6f43c5fa" d="M -0 3.535534 
 L 3.535534 0 
 L 0 -3.535534 
 L -3.535534 -0 
 z
 " style="stroke: #cf222e; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#p7646b0cd60)">
-     <use xlink:href="#m2a5f80130f" x="249.472217" y="136.229724" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
-     <use xlink:href="#m2a5f80130f" x="265.488005" y="216.504654" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
+    <g clip-path="url(#pf892baa1e7)">
+     <use xlink:href="#m3d6f43c5fa" x="250.005536" y="136.211206" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
+     <use xlink:href="#m3d6f43c5fa" x="266.039329" y="216.474515" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="patch_4">
-    <path d="M 62.0875 345.079752 
-L 62.0875 7.768959 
+    <path d="M 62.410156 345.031 
+L 62.410156 7.769036 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
-    <path d="M 62.0875 345.079752 
-L 677.09375 345.079752 
+    <path d="M 62.410156 345.031 
+L 678.107812 345.031 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_25">
     <!-- 0 -->
-    <g style="fill: #8250df" transform="translate(439.434795 340.62397) scale(0.07 -0.07)">
-     <use xlink:href="#DejaVuSans-30"/>
+    <g style="fill: #8250df" transform="translate(440.184178 340.34936) scale(0.07 -0.07)">
+     <use xlink:href="#DejaVuSans-13"/>
     </g>
    </g>
    <g id="text_26">
     <!-- 0 -->
-    <g style="fill: #8250df" transform="translate(455.450583 340.62397) scale(0.07 -0.07)">
-     <use xlink:href="#DejaVuSans-30"/>
+    <g style="fill: #8250df" transform="translate(456.217972 340.34936) scale(0.07 -0.07)">
+     <use xlink:href="#DejaVuSans-13"/>
     </g>
    </g>
    <g id="text_27">
     <!-- 0 -->
-    <g style="fill: #8250df" transform="translate(519.513734 340.62397) scale(0.07 -0.07)">
-     <use xlink:href="#DejaVuSans-30"/>
+    <g style="fill: #8250df" transform="translate(520.353144 340.34936) scale(0.07 -0.07)">
+     <use xlink:href="#DejaVuSans-13"/>
     </g>
    </g>
    <g id="text_28">
     <!-- aucune ligne de privatisation -->
-    <g style="fill: #57606a" transform="translate(607.83977 244.284348) rotate(-90) scale(0.07 -0.07)">
+    <g style="fill: #57606a" transform="translate(608.383557 244.25757) rotate(-90) scale(0.07 -0.07)">
      <defs>
-      <path id="DejaVuSans-70" d="M 1159 525 
+      <path id="DejaVuSans-53" d="M 1159 525 
 L 1159 -1331 
 L 581 -1331 
 L 581 3500 
@@ -1642,7 +1642,7 @@ Q 2594 391 2855 752
 Q 3116 1113 3116 1747 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-76" d="M 191 3500 
+      <path id="DejaVuSans-59" d="M 191 3500 
 L 800 3500 
 L 1894 563 
 L 2988 3500 
@@ -1653,40 +1653,40 @@ L 191 3500
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#DejaVuSans-61"/>
-     <use xlink:href="#DejaVuSans-75" transform="translate(61.279297 0)"/>
-     <use xlink:href="#DejaVuSans-63" transform="translate(124.658203 0)"/>
-     <use xlink:href="#DejaVuSans-75" transform="translate(179.638672 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(243.017578 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(306.396484 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(367.919922 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(399.707031 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(427.490234 0)"/>
-     <use xlink:href="#DejaVuSans-67" transform="translate(455.273438 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(518.75 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(582.128906 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(643.652344 0)"/>
-     <use xlink:href="#DejaVuSans-64" transform="translate(675.439453 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(738.916016 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(800.439453 0)"/>
-     <use xlink:href="#DejaVuSans-70" transform="translate(832.226562 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(895.703125 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(936.816406 0)"/>
-     <use xlink:href="#DejaVuSans-76" transform="translate(964.599609 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(1023.779297 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(1085.058594 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(1124.267578 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(1152.050781 0)"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(1204.150391 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(1265.429688 0)"/>
-     <use xlink:href="#DejaVuSans-69" transform="translate(1304.638672 0)"/>
-     <use xlink:href="#DejaVuSans-6f" transform="translate(1332.421875 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(1393.603516 0)"/>
+     <use xlink:href="#DejaVuSans-44"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(61.28125 0)"/>
+     <use xlink:href="#DejaVuSans-46" transform="translate(124.65625 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(179.640625 0)"/>
+     <use xlink:href="#DejaVuSans-51" transform="translate(243.015625 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(306.390625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(367.921875 0)"/>
+     <use xlink:href="#DejaVuSans-4f" transform="translate(399.703125 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(427.484375 0)"/>
+     <use xlink:href="#DejaVuSans-4a" transform="translate(455.265625 0)"/>
+     <use xlink:href="#DejaVuSans-51" transform="translate(518.75 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(582.125 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(643.65625 0)"/>
+     <use xlink:href="#DejaVuSans-47" transform="translate(675.4375 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(738.921875 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(800.453125 0)"/>
+     <use xlink:href="#DejaVuSans-53" transform="translate(832.234375 0)"/>
+     <use xlink:href="#DejaVuSans-55" transform="translate(895.71875 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(936.828125 0)"/>
+     <use xlink:href="#DejaVuSans-59" transform="translate(964.609375 0)"/>
+     <use xlink:href="#DejaVuSans-44" transform="translate(1023.796875 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(1085.078125 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(1124.28125 0)"/>
+     <use xlink:href="#DejaVuSans-56" transform="translate(1152.0625 0)"/>
+     <use xlink:href="#DejaVuSans-44" transform="translate(1204.15625 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(1265.4375 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(1304.640625 0)"/>
+     <use xlink:href="#DejaVuSans-52" transform="translate(1332.421875 0)"/>
+     <use xlink:href="#DejaVuSans-51" transform="translate(1393.609375 0)"/>
     </g>
     <!-- dans les recettes du budget -->
-    <g style="fill: #57606a" transform="translate(615.678238 242.25927) rotate(-90) scale(0.07 -0.07)">
+    <g style="fill: #57606a" transform="translate(616.785471 242.234132) rotate(-90) scale(0.07 -0.07)">
      <defs>
-      <path id="DejaVuSans-62" d="M 3116 1747 
+      <path id="DejaVuSans-45" d="M 3116 1747 
 Q 3116 2381 2855 2742 
 Q 2594 3103 2138 3103 
 Q 1681 3103 1420 2742 
@@ -1713,49 +1713,49 @@ L 1159 2969
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#DejaVuSans-64"/>
-     <use xlink:href="#DejaVuSans-61" transform="translate(63.476562 0)"/>
-     <use xlink:href="#DejaVuSans-6e" transform="translate(124.755859 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(188.134766 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(240.234375 0)"/>
-     <use xlink:href="#DejaVuSans-6c" transform="translate(272.021484 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(299.804688 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(361.328125 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(413.427734 0)"/>
-     <use xlink:href="#DejaVuSans-72" transform="translate(445.214844 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(484.078125 0)"/>
-     <use xlink:href="#DejaVuSans-63" transform="translate(545.601562 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(600.582031 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(662.105469 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(701.314453 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(740.523438 0)"/>
-     <use xlink:href="#DejaVuSans-73" transform="translate(802.046875 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(854.146484 0)"/>
-     <use xlink:href="#DejaVuSans-64" transform="translate(885.933594 0)"/>
-     <use xlink:href="#DejaVuSans-75" transform="translate(949.410156 0)"/>
-     <use xlink:href="#DejaVuSans-20" transform="translate(1012.789062 0)"/>
-     <use xlink:href="#DejaVuSans-62" transform="translate(1044.576172 0)"/>
-     <use xlink:href="#DejaVuSans-75" transform="translate(1108.052734 0)"/>
-     <use xlink:href="#DejaVuSans-64" transform="translate(1171.431641 0)"/>
-     <use xlink:href="#DejaVuSans-67" transform="translate(1234.908203 0)"/>
-     <use xlink:href="#DejaVuSans-65" transform="translate(1298.384766 0)"/>
-     <use xlink:href="#DejaVuSans-74" transform="translate(1359.908203 0)"/>
+     <use xlink:href="#DejaVuSans-47"/>
+     <use xlink:href="#DejaVuSans-44" transform="translate(63.484375 0)"/>
+     <use xlink:href="#DejaVuSans-51" transform="translate(124.765625 0)"/>
+     <use xlink:href="#DejaVuSans-56" transform="translate(188.140625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(240.234375 0)"/>
+     <use xlink:href="#DejaVuSans-4f" transform="translate(272.015625 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(299.796875 0)"/>
+     <use xlink:href="#DejaVuSans-56" transform="translate(361.328125 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(413.421875 0)"/>
+     <use xlink:href="#DejaVuSans-55" transform="translate(445.203125 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(484.109375 0)"/>
+     <use xlink:href="#DejaVuSans-46" transform="translate(545.640625 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(600.625 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(662.15625 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(701.359375 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(740.5625 0)"/>
+     <use xlink:href="#DejaVuSans-56" transform="translate(802.09375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(854.1875 0)"/>
+     <use xlink:href="#DejaVuSans-47" transform="translate(885.96875 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(949.453125 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1012.828125 0)"/>
+     <use xlink:href="#DejaVuSans-45" transform="translate(1044.609375 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(1108.09375 0)"/>
+     <use xlink:href="#DejaVuSans-47" transform="translate(1171.46875 0)"/>
+     <use xlink:href="#DejaVuSans-4a" transform="translate(1234.953125 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(1298.4375 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(1359.96875 0)"/>
     </g>
    </g>
    <g id="legend_1">
     <g id="patch_6">
-     <path d="M 68.8375 20.517787 
-L 83.8375 20.517787 
-L 83.8375 15.267787 
-L 68.8375 15.267787 
+     <path d="M 69.160156 20.517864 
+L 84.160156 20.517864 
+L 84.160156 15.267864 
+L 69.160156 15.267864 
 z
 " style="fill: #0969da; stroke: #0969da; stroke-linejoin: miter"/>
     </g>
     <g id="text_29">
      <!-- produit des cessions, relevé de la Direction générale de la privatisation -->
-     <g transform="translate(89.8375 20.517787) scale(0.075 -0.075)">
+     <g transform="translate(90.160156 20.517864) scale(0.075 -0.075)">
       <defs>
-       <path id="DejaVuSans-2c" d="M 750 794 
+       <path id="DejaVuSans-f" d="M 750 794 
 L 1409 794 
 L 1409 256 
 L 897 -744 
@@ -1764,7 +1764,7 @@ L 750 256
 L 750 794 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-44" d="M 1259 4147 
+       <path id="DejaVuSans-27" d="M 1259 4147 
 L 1259 519 
 L 2022 519 
 Q 2988 519 3436 956 
@@ -1784,94 +1784,94 @@ L 628 4666
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#DejaVuSans-70"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(63.476562 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(102.339844 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(163.521484 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(226.998047 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(290.376953 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(318.160156 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(357.369141 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(389.15625 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(452.632812 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(514.15625 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(566.255859 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(598.042969 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(653.023438 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(714.546875 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(766.646484 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(818.746094 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(846.529297 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(907.710938 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(971.089844 0)"/>
-      <use xlink:href="#DejaVuSans-2c" transform="translate(1023.189453 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1054.976562 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(1086.763672 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1125.626953 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1187.150391 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1214.933594 0)"/>
-      <use xlink:href="#DejaVuSans-76" transform="translate(1276.457031 0)"/>
-      <use xlink:href="#DejaVuSans-e9" transform="translate(1335.636719 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1397.160156 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(1428.947266 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1492.423828 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1553.947266 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1585.734375 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(1613.517578 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1674.796875 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1706.583984 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(1783.585938 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(1811.369141 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1850.232422 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(1911.755859 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(1966.736328 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(2005.945312 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(2033.728516 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(2094.910156 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2158.289062 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(2190.076172 0)"/>
-      <use xlink:href="#DejaVuSans-e9" transform="translate(2253.552734 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(2315.076172 0)"/>
-      <use xlink:href="#DejaVuSans-e9" transform="translate(2378.455078 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(2439.978516 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(2481.091797 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(2542.371094 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2570.154297 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2631.677734 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(2663.464844 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2726.941406 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2788.464844 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(2820.251953 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(2848.035156 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2909.314453 0)"/>
-      <use xlink:href="#DejaVuSans-70" transform="translate(2941.101562 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(3004.578125 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(3045.691406 0)"/>
-      <use xlink:href="#DejaVuSans-76" transform="translate(3073.474609 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(3132.654297 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(3193.933594 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(3233.142578 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(3260.925781 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(3313.025391 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(3374.304688 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(3413.513672 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(3441.296875 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(3502.478516 0)"/>
+      <use xlink:href="#DejaVuSans-53"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(63.484375 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(102.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(163.578125 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(227.0625 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(290.4375 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(318.21875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(357.421875 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(389.203125 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(452.6875 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(514.21875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(566.3125 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(598.09375 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(653.078125 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(714.609375 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(766.703125 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(818.796875 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(846.578125 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(907.765625 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(971.140625 0)"/>
+      <use xlink:href="#DejaVuSans-f" transform="translate(1023.234375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1055.015625 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(1086.796875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1125.703125 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1187.234375 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1215.015625 0)"/>
+      <use xlink:href="#DejaVuSans-59" transform="translate(1276.546875 0)"/>
+      <use xlink:href="#DejaVuSans-ab" transform="translate(1335.734375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1397.265625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1429.046875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1492.53125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1554.0625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1585.84375 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(1613.625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1674.90625 0)"/>
+      <use xlink:href="#DejaVuSans-27" transform="translate(1706.6875 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(1783.6875 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(1811.46875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1850.375 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(1911.90625 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(1966.890625 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(2006.09375 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(2033.875 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(2095.0625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2158.4375 0)"/>
+      <use xlink:href="#DejaVuSans-4a" transform="translate(2190.21875 0)"/>
+      <use xlink:href="#DejaVuSans-ab" transform="translate(2253.703125 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(2315.234375 0)"/>
+      <use xlink:href="#DejaVuSans-ab" transform="translate(2378.609375 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(2440.140625 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(2481.25 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(2542.53125 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2570.3125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2631.84375 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(2663.625 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2727.109375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2788.640625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(2820.421875 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(2848.203125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2909.484375 0)"/>
+      <use xlink:href="#DejaVuSans-53" transform="translate(2941.265625 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(3004.75 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(3045.859375 0)"/>
+      <use xlink:href="#DejaVuSans-59" transform="translate(3073.640625 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(3132.828125 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(3194.109375 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(3233.3125 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(3261.09375 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(3313.1875 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(3374.46875 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(3413.671875 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(3441.453125 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(3502.640625 0)"/>
      </g>
     </g>
     <g id="patch_7">
-     <path d="M 68.8375 31.826381 
-L 83.8375 31.826381 
-L 83.8375 26.576381 
-L 68.8375 26.576381 
+     <path d="M 69.160156 32.06845 
+L 84.160156 32.06845 
+L 84.160156 26.81845 
+L 69.160156 26.81845 
 z
 " style="fill: #8250df; stroke: #8250df; stroke-linejoin: miter"/>
     </g>
     <g id="text_30">
      <!-- recette de privatisation inscrite au budget, rapport de clôture de la Cour des comptes -->
-     <g transform="translate(89.8375 31.826381) scale(0.075 -0.075)">
+     <g transform="translate(90.160156 32.06845) scale(0.075 -0.075)">
       <defs>
-       <path id="DejaVuSans-f4" d="M 1959 3097 
+       <path id="DejaVuSans-b6" d="M 1959 3097 
 Q 1497 3097 1228 2736 
 Q 959 2375 959 1747 
 Q 959 1119 1226 758 
@@ -1891,17 +1891,17 @@ Q 353 888 353 1747
 Q 353 2609 779 3096 
 Q 1206 3584 1959 3584 
 z
-M 1729 5119 
-L 2191 5119 
-L 2957 3944 
-L 2523 3944 
-L 1960 4709 
-L 1398 3944 
-L 963 3944 
-L 1729 5119 
+M 1728 5119 
+L 2190 5119 
+L 2956 3944 
+L 2522 3944 
+L 1959 4709 
+L 1397 3944 
+L 962 3944 
+L 1728 5119 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-43" d="M 4122 4306 
+       <path id="DejaVuSans-26" d="M 4122 4306 
 L 4122 3641 
 Q 3803 3938 3442 4084 
 Q 3081 4231 2675 4231 
@@ -1923,125 +1923,129 @@ Q 3797 4528 4122 4306
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#DejaVuSans-72"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(38.863281 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(100.386719 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(155.367188 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(216.890625 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(256.099609 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(295.308594 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(356.832031 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(388.619141 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(452.095703 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(513.619141 0)"/>
-      <use xlink:href="#DejaVuSans-70" transform="translate(545.40625 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(608.882812 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(649.996094 0)"/>
-      <use xlink:href="#DejaVuSans-76" transform="translate(677.779297 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(736.958984 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(798.238281 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(837.447266 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(865.230469 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(917.330078 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(978.609375 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(1017.818359 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(1045.601562 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(1106.783203 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1170.162109 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(1201.949219 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(1229.732422 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(1293.111328 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(1345.210938 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(1400.191406 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(1441.304688 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(1469.087891 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1508.296875 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1569.820312 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(1601.607422 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(1662.886719 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1726.265625 0)"/>
-      <use xlink:href="#DejaVuSans-62" transform="translate(1758.052734 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(1821.529297 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(1884.908203 0)"/>
-      <use xlink:href="#DejaVuSans-67" transform="translate(1948.384766 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2011.861328 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(2073.384766 0)"/>
-      <use xlink:href="#DejaVuSans-2c" transform="translate(2112.59375 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2144.380859 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(2176.167969 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(2217.28125 0)"/>
-      <use xlink:href="#DejaVuSans-70" transform="translate(2278.560547 0)"/>
-      <use xlink:href="#DejaVuSans-70" transform="translate(2342.037109 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(2405.513672 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(2466.695312 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(2507.808594 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2547.017578 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(2578.804688 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2642.28125 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2703.804688 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(2735.591797 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(2790.572266 0)"/>
-      <use xlink:href="#DejaVuSans-f4" transform="translate(2818.355469 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(2879.537109 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(2918.746094 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(2982.125 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(3020.988281 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(3082.511719 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(3114.298828 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(3177.775391 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(3239.298828 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(3271.085938 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(3298.869141 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(3360.148438 0)"/>
-      <use xlink:href="#DejaVuSans-43" transform="translate(3391.935547 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(3461.759766 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(3522.941406 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(3586.320312 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(3627.433594 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(3659.220703 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(3722.697266 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(3784.220703 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(3836.320312 0)"/>
-      <use xlink:href="#DejaVuSans-63" transform="translate(3868.107422 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(3923.087891 0)"/>
-      <use xlink:href="#DejaVuSans-6d" transform="translate(3984.269531 0)"/>
-      <use xlink:href="#DejaVuSans-70" transform="translate(4081.681641 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(4145.158203 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(4184.367188 0)"/>
-      <use xlink:href="#DejaVuSans-73" transform="translate(4245.890625 0)"/>
+      <use xlink:href="#DejaVuSans-55"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(38.90625 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(100.4375 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(155.421875 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(216.953125 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(256.15625 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(295.359375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(356.890625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(388.671875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(452.15625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(513.6875 0)"/>
+      <use xlink:href="#DejaVuSans-53" transform="translate(545.46875 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(608.953125 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(650.0625 0)"/>
+      <use xlink:href="#DejaVuSans-59" transform="translate(677.84375 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(737.03125 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(798.3125 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(837.515625 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(865.296875 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(917.390625 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(978.671875 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(1017.875 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(1045.65625 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(1106.84375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1170.21875 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(1202 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(1229.78125 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(1293.15625 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(1345.25 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(1400.234375 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(1441.34375 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(1469.125 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1508.328125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1569.859375 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(1601.640625 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(1662.921875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1726.296875 0)"/>
+      <use xlink:href="#DejaVuSans-45" transform="translate(1758.078125 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(1821.5625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1884.9375 0)"/>
+      <use xlink:href="#DejaVuSans-4a" transform="translate(1948.421875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2011.90625 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(2073.4375 0)"/>
+      <use xlink:href="#DejaVuSans-f" transform="translate(2112.640625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2144.421875 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(2176.203125 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(2217.3125 0)"/>
+      <use xlink:href="#DejaVuSans-53" transform="translate(2278.59375 0)"/>
+      <use xlink:href="#DejaVuSans-53" transform="translate(2342.078125 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(2405.5625 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(2466.75 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(2507.859375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2547.0625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(2578.84375 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2642.328125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2703.859375 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(2735.640625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(2790.625 0)"/>
+      <use xlink:href="#DejaVuSans-b6" transform="translate(2818.40625 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(2879.59375 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(2918.796875 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(2982.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(3021.078125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(3082.609375 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(3114.390625 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(3177.875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(3239.40625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(3271.1875 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(3298.96875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(3360.25 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(3392.03125 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(3461.859375 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(3523.046875 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(3586.421875 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(3627.53125 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(3659.3125 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(3722.796875 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(3784.328125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(3836.421875 0)"/>
+      <use xlink:href="#DejaVuSans-46" transform="translate(3868.203125 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(3923.1875 0)"/>
+      <use xlink:href="#DejaVuSans-50" transform="translate(3984.375 0)"/>
+      <use xlink:href="#DejaVuSans-53" transform="translate(4081.78125 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(4145.265625 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(4184.46875 0)"/>
+      <use xlink:href="#DejaVuSans-56" transform="translate(4246 0)"/>
      </g>
     </g>
     <g id="line2d_60">
      <g>
-      <use xlink:href="#m2a5f80130f" x="76.3375" y="40.509975" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
+      <use xlink:href="#m3d6f43c5fa" x="76.660156" y="40.994036" style="fill: #ffffff; stroke: #cf222e; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_31">
      <!-- valeur de l'édition 1987-2005, quand elle diffère -->
-     <g transform="translate(89.8375 43.134975) scale(0.075 -0.075)">
+     <g transform="translate(90.160156 43.619036) scale(0.075 -0.075)">
       <defs>
-       <path id="DejaVuSans-27" d="M 1147 4666 
+       <path id="DejaVuSans-a" d="M 1147 4666 
 L 1147 2931 
 L 616 2931 
 L 616 4666 
 L 1147 4666 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-2d" d="M 313 2009 
+       <path id="DejaVuSans-10" d="M 313 2009 
 L 1997 2009 
 L 1997 1497 
 L 313 1497 
 L 313 2009 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-66" d="M 2375 4863 
-L 2375 4384 
-L 1825 4384 
-Q 1516 4384 1395 4259 
-Q 1275 4134 1275 3809 
-L 1275 3500 
-L 2222 3500 
-L 2222 3053 
+       <path id="DejaVuSans-13ae" d="M 4531 4863 
+L 4531 4384 
+L 3981 4384 
+Q 3672 4384 3551 4259 
+Q 3431 4134 3431 3809 
+L 3431 3500 
+L 4378 3500 
+L 4378 3053 
+L 3431 3053 
+L 3431 0 
+L 2853 0 
+L 2853 3053 
 L 1275 3053 
 L 1275 0 
 L 697 0 
@@ -2053,9 +2057,19 @@ L 697 3744
 Q 697 4328 969 4595 
 Q 1241 4863 1831 4863 
 L 2375 4863 
+L 2375 4384 
+L 1825 4384 
+Q 1516 4384 1394 4259 
+Q 1275 4134 1275 3809 
+L 1275 3500 
+L 2853 3500 
+L 2853 3744 
+Q 2853 4328 3125 4595 
+Q 3397 4863 3988 4863 
+L 4531 4863 
 z
 " transform="scale(0.015625)"/>
-       <path id="DejaVuSans-e8" d="M 3597 1894 
+       <path id="DejaVuSans-aa" d="M 3597 1894 
 L 3597 1613 
 L 953 1613 
 Q 991 1019 1311 708 
@@ -2079,71 +2093,70 @@ Q 1594 3097 1305 2825
 Q 1016 2553 972 2059 
 L 3022 2063 
 z
-M 1579 5119 
-L 2460 3950 
-L 1982 3950 
-L 963 5119 
-L 1579 5119 
+M 1581 5119 
+L 2462 3950 
+L 1984 3950 
+L 965 5119 
+L 1581 5119 
 z
 " transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#DejaVuSans-76"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(59.179688 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(120.458984 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(148.242188 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(209.765625 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(273.144531 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(314.257812 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(346.044922 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(409.521484 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(471.044922 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(502.832031 0)"/>
-      <use xlink:href="#DejaVuSans-27" transform="translate(530.615234 0)"/>
-      <use xlink:href="#DejaVuSans-e9" transform="translate(558.105469 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(619.628906 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(683.105469 0)"/>
-      <use xlink:href="#DejaVuSans-74" transform="translate(710.888672 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(750.097656 0)"/>
-      <use xlink:href="#DejaVuSans-6f" transform="translate(777.880859 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(839.0625 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(902.441406 0)"/>
-      <use xlink:href="#DejaVuSans-31" transform="translate(934.228516 0)"/>
-      <use xlink:href="#DejaVuSans-39" transform="translate(997.851562 0)"/>
-      <use xlink:href="#DejaVuSans-38" transform="translate(1061.474609 0)"/>
-      <use xlink:href="#DejaVuSans-37" transform="translate(1125.097656 0)"/>
-      <use xlink:href="#DejaVuSans-2d" transform="translate(1188.720703 0)"/>
-      <use xlink:href="#DejaVuSans-32" transform="translate(1224.804688 0)"/>
-      <use xlink:href="#DejaVuSans-30" transform="translate(1288.427734 0)"/>
-      <use xlink:href="#DejaVuSans-30" transform="translate(1352.050781 0)"/>
-      <use xlink:href="#DejaVuSans-35" transform="translate(1415.673828 0)"/>
-      <use xlink:href="#DejaVuSans-2c" transform="translate(1479.296875 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1511.083984 0)"/>
-      <use xlink:href="#DejaVuSans-71" transform="translate(1542.871094 0)"/>
-      <use xlink:href="#DejaVuSans-75" transform="translate(1606.347656 0)"/>
-      <use xlink:href="#DejaVuSans-61" transform="translate(1669.726562 0)"/>
-      <use xlink:href="#DejaVuSans-6e" transform="translate(1731.005859 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(1794.384766 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(1857.861328 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(1889.648438 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1951.171875 0)"/>
-      <use xlink:href="#DejaVuSans-6c" transform="translate(1978.955078 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2006.738281 0)"/>
-      <use xlink:href="#DejaVuSans-20" transform="translate(2068.261719 0)"/>
-      <use xlink:href="#DejaVuSans-64" transform="translate(2100.048828 0)"/>
-      <use xlink:href="#DejaVuSans-69" transform="translate(2163.525391 0)"/>
-      <use xlink:href="#DejaVuSans-66" transform="translate(2191.308594 0)"/>
-      <use xlink:href="#DejaVuSans-66" transform="translate(2226.513672 0)"/>
-      <use xlink:href="#DejaVuSans-e8" transform="translate(2261.71875 0)"/>
-      <use xlink:href="#DejaVuSans-72" transform="translate(2323.242188 0)"/>
-      <use xlink:href="#DejaVuSans-65" transform="translate(2362.105469 0)"/>
+      <use xlink:href="#DejaVuSans-59"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(59.1875 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(120.46875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(148.25 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(209.78125 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(273.15625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(314.265625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(346.046875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(409.53125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(471.0625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(502.84375 0)"/>
+      <use xlink:href="#DejaVuSans-a" transform="translate(530.625 0)"/>
+      <use xlink:href="#DejaVuSans-ab" transform="translate(558.109375 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(619.640625 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(683.125 0)"/>
+      <use xlink:href="#DejaVuSans-57" transform="translate(710.90625 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(750.109375 0)"/>
+      <use xlink:href="#DejaVuSans-52" transform="translate(777.890625 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(839.078125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(902.453125 0)"/>
+      <use xlink:href="#DejaVuSans-14" transform="translate(934.234375 0)"/>
+      <use xlink:href="#DejaVuSans-1c" transform="translate(997.859375 0)"/>
+      <use xlink:href="#DejaVuSans-1b" transform="translate(1061.484375 0)"/>
+      <use xlink:href="#DejaVuSans-1a" transform="translate(1125.109375 0)"/>
+      <use xlink:href="#DejaVuSans-10" transform="translate(1188.734375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1224.8125 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1288.4375 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1352.0625 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1415.6875 0)"/>
+      <use xlink:href="#DejaVuSans-f" transform="translate(1479.3125 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1511.09375 0)"/>
+      <use xlink:href="#DejaVuSans-54" transform="translate(1542.875 0)"/>
+      <use xlink:href="#DejaVuSans-58" transform="translate(1606.359375 0)"/>
+      <use xlink:href="#DejaVuSans-44" transform="translate(1669.734375 0)"/>
+      <use xlink:href="#DejaVuSans-51" transform="translate(1731.015625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1794.390625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1857.875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1889.65625 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1951.1875 0)"/>
+      <use xlink:href="#DejaVuSans-4f" transform="translate(1978.96875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2006.75 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(2068.28125 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(2100.0625 0)"/>
+      <use xlink:href="#DejaVuSans-4c" transform="translate(2163.546875 0)"/>
+      <use xlink:href="#DejaVuSans-13ae" transform="translate(2191.328125 0)"/>
+      <use xlink:href="#DejaVuSans-aa" transform="translate(2260.21875 0)"/>
+      <use xlink:href="#DejaVuSans-55" transform="translate(2321.75 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(2360.65625 0)"/>
      </g>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p7646b0cd60">
-   <rect x="62.0875" y="7.768959" width="615.00625" height="337.310793"/>
+  <clipPath id="pf892baa1e7">
+   <rect x="62.410156" y="7.769036" width="615.697656" height="337.261964"/>
   </clipPath>
  </defs>
 </svg>

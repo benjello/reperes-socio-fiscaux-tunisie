@@ -1,7 +1,7 @@
 {
  "_depense.qmd": {
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/env-esthetique-previsions.csv": "2f2310701db1c83ea5ac894a7ec2d14844b36d29",
   "data/seriescache/env-fodep-previsions.csv": "47c84a7f9eddb2b73e070b5251d89614289c8105",
   "data/seriescache/env-transferts-etablissements.csv": "a7fd98104dace149e1944241d3607bdeb2373a81",
@@ -9,7 +9,7 @@
  },
  "_depollution.qmd": {
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/env-esthetique-previsions.csv": "2f2310701db1c83ea5ac894a7ec2d14844b36d29",
   "data/seriescache/env-fodep-previsions.csv": "47c84a7f9eddb2b73e070b5251d89614289c8105",
   "data/seriescache/env-transferts-etablissements.csv": "a7fd98104dace149e1944241d3607bdeb2373a81",

@@ -1,0 +1,16 @@
+{
+ "index.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/echanges-rapprochement.csv": "655d4482681bd2bb6b91166977c71ad5627f47e2",
+  "site/fr/echanges/figures/echanges.py": "a963b59f68da995ab8eddfdc7a890295b424fc20",
+  "site/fr/encadres-comptes/exportations-biens.md": "85341aab6ab952c9fa36b19b8d981e118d1daa05",
+  "site/fr/encadres-comptes/exportations-services.md": "5cd66e4c34f1506ecadc2c78cc6b87029fabe08b",
+  "site/fr/encadres-comptes/importations-biens.md": "a80c161d50b941bf2e2fb6f053b0be1a7b3f0b5a",
+  "site/fr/encadres-comptes/importations-services.md": "795d4a432e001e2d4523f735422f6863674808e6",
+  "site/fr/encadres-comptes/redevance-gazoduc.md": "ded8100a9fb3ab9a766731c15e0eedfd332b8deb",
+  "site/fr/encadres-comptes/remunerations-recues-du-rdm.md": "b59beaaca7f44bb1bae124c501a67e1c835a5afa",
+  "site/fr/encadres-comptes/remunerations-versees-au-rdm.md": "14a156450e44873b8cb9021f518cc758e506e7b1",
+  "site/fr/encadres-comptes/transferts-courants-verses-au-rdm.md": "96b2dad1b3ac0b7ec7bb8a74b60103560f7c8412",
+  "site/fr/encadres-comptes/transferts-personnels-recus-du-rdm.md": "318a815130fc995c696a27478635f213d543198b"
+ }
+}

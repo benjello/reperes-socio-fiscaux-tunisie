@@ -34,9 +34,22 @@ site:
   pages_generales:
   - index
   - a-propos
+  - comment-lire
+  - principes-structure
   - annexe-pib
   - annexe-comptes-nation
+  - annexe-budget-etat
+  - annexe-dette-publique
+  - annexe-sources
   - comment-constitue
+  - index-institutions
+  - parcours-atmp
+  - correspondance-instruments
+  - correspondance-comptes
+  - compte-apu
+  - compte-secteurs
+  - sommaire-comptes
+  - series-longues
   number_depth: 4
   toc_depth: 4
   freeze: true
@@ -341,4 +354,49 @@ parties:
     - _annexe_liste.qmd
     - _annexe_registre.qmd
     - _annexe_couverture.qmd
+    - _glossaire.qmd
+# Partie provisoire (portage du précis, lot C) : volumes du précis que la chaîne des comptes cite.
+# Leur place définitive suivra le plan A (par les comptes) : voir docs/notes/portage-precis.md.
+- titre: VI. Le cadre et les comptes de la nation
+  resume: 'Les grandeurs contre lesquelles se lisent tous les volumes, puis l''utilisation du revenu,
+    l''accumulation et le reste du monde : la population et les comptes de la nation, la consommation,
+    l''investissement, les échanges extérieurs.'
+  volumes:
+  - slug: cadre
+    titre: Le cadre
+    resume: La population aux recensements depuis 1956, les bases successives des comptes nationaux, et
+      les chapitres à venir sur la monnaie, le crédit et les régions. Ce volume, une ébauche, n'existe
+      pour l'instant qu'en français.
+    chapitres:
+    - index.qmd
+    - _population.qmd
+    - _comptabilite_nationale.qmd
+    - _lire_comptes.qmd
+    - _monnaie_credit.qmd
+    - _regions.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: consommation
+    titre: La consommation et les niveaux de vie
+    resume: La consommation finale par famille de produits depuis 2015 ; à venir, la dépense des ménages
+      selon leur niveau de vie. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: investissement
+    titre: L'investissement
+    resume: La formation brute de capital fixe par secteur institutionnel, 2005-2025, en deux bases. Ce
+      volume, une ébauche, n'existe pour l'instant qu'en français.
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: echanges
+    titre: Les échanges extérieurs
+    resume: Exportations et importations selon les comptes nationaux, la douane et la balance des
+      paiements, périmètres déclarés. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
+    chapitres:
+    - index.qmd
+    annexes:
     - _glossaire.qmd

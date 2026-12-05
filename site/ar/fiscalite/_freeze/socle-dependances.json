@@ -1,13 +1,13 @@
 {
  "_droits_consommation.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
   "site/ar/fiscalite/figures/droits_consommation.py": "2f3c4f60a91525c1bf110e0b4b343e97975880f0",
   "site/ar/fiscalite/tarifs/tarifs-releves-droits-consommation.csv": "c003623b3e853b856dbb83b5d6c5f9337505aa6b"
  },
  "_impot_revenu.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/irpp-deductions-famille.csv": "d09e87d96ba5da7723ecd57d408c85a5b60e4a1e",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
@@ -15,13 +15,13 @@
   "site/ar/fiscalite/figures/irpp.py": "48d332d5b9ddc870be3139595b06748207fc72e3"
  },
  "_impot_societes.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
   "site/ar/fiscalite/figures/impot_societes.py": "f5cfbdf0a1d93d1ab547f46cb2595824cb97ad8f"
  },
  "_tva.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/pib-courant-par-base.csv": "ad852b6b7897ba912f05e37cbedcb101847aedd8",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
@@ -34,7 +34,7 @@
   "site/ar/fiscalite/tva/frise-reformes.csv.yml": "0c8478bfc2a5b78bfdb1517dc0e770923c94e017"
  },
  "index.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/irpp-deductions-famille.csv": "d09e87d96ba5da7723ecd57d408c85a5b60e4a1e",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",

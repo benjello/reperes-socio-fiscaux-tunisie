@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-09
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-04
 # séries (tunisia_data) : dette-exterieure-echeancier-creanciers
 # sources (citation) : @wb-ids
 # fiches : docs/dette-exterieure-echeancier.md
-# méthode/hypothèses : MÊME SOURCE ET MÊMES PIÈGES que `dette-exterieure-echeancier`, ventilés par créancier. ÉCHÉANCIER = DETTE DÉJÀ CONTRACTÉE : les années `projeté` décroissent faute d'inclure les emprunts futurs. Le créancier est la maille la PLUS FINE publiée (jamais l'emprunt individuel) ; « Bondholders » agrège les porteurs d'obligations de marché. La somme des créanciers d'une année égale l'agrégat WLD de `dette-exterieure-echeancier`. Dollars courants, périmètre PPG extérieur seul. Voir docs/dette-exterieure-echeancier.md.
+# méthode/hypothèses : MÊME SOURCE ET MÊMES PIÈGES que l'échéancier agrégé de la dette extérieure, ventilés par créancier. ÉCHÉANCIER = DETTE DÉJÀ CONTRACTÉE : les années projetées décroissent faute d'inclure les emprunts futurs. Le créancier est la maille la PLUS FINE publiée (jamais l'emprunt individuel) ; « Bondholders » agrège les porteurs d'obligations de marché. La somme des créanciers d'une année égale l'agrégat de l'échéancier (WLD). Dollars courants, périmètre PPG extérieur seul.
 # note : Le service de la dette extérieure publique et garantie par grand créancier, années récentes et horizon projeté, en millions de dollars courants
 annee,creancier,principal_MUSD,interets_MUSD,service_MUSD,statut
 2016,African Dev. Bank,167.5,58.3,225.8,réalisé

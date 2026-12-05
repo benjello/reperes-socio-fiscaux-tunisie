@@ -2,14 +2,14 @@
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
   "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "site/fr/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd",
   "site/fr/cotisations_sociales/figures/atmp_sinistres.py": "4cbe609a5f491c4a089b67b3a25ac1541d668ce0"
  },
  "_assiette.qmd": {},
  "_autres_branches.qmd": {},
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
@@ -18,11 +18,24 @@
   "site/fr/cotisations_sociales/figures/cotisations_branches_1990_2004.py": "2db44fb51fb0490cd82b4a7e6906c95a6743eb94",
   "site/fr/cotisations_sociales/figures/cotisations_encaissees.py": "4c1f247cbe9852afbc9e7c8dc92aa9ec7d42a58d",
   "site/fr/cotisations_sociales/figures/effectifs_par_regime.py": "ad185e6101a8e63394d5f591546ca8040c8369b1",
-  "site/fr/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a"
+  "site/fr/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a",
+  "site/fr/encadres-comptes/cotisations-sociales.md": "98a4c41ba976d65518358b885ebfcb6e035bedd2"
  },
- "_maladie.qmd": {},
- "_pensions.qmd": {},
- "_prelevements_salaires.qmd": {},
+ "_maladie.qmd": {
+  "site/fr/encadres-comptes/cotisations-cnam.md": "d8c8377a85fb6d94388be79dbe58dda54a84c0f3"
+ },
+ "_pensions.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/cnrps-regime-general-finances.csv": "48402192fb0e448a08d4be3112c4a02cbbb1d877",
+  "data/seriescache/minfin-ep-caisses.csv": "ea907ff4ad2b49bcd47e76296b7b9255ab5d6d69",
+  "site/fr/encadres-comptes/cotisations-cnrps-2014-2018.md": "cc235d1272d502e827ccc972fe55059c11bccd1a",
+  "site/fr/encadres-comptes/cotisations-cnrps-2021-2023.md": "a700060657803566394e7a2b0ee9cfeaaacdf1a9",
+  "site/fr/encadres-comptes/cotisations-cnrps.md": "c0fee887b50b2497d56f7d436b7a3fdaf6058c28"
+ },
+ "_prelevements_salaires.qmd": {
+  "site/fr/encadres-comptes/foprolos.md": "dd3f77c2487f9dc2177a6fcb04ab331b66272b34",
+  "site/fr/encadres-comptes/taxe-formation-professionnelle.md": "dd3f77c2487f9dc2177a6fcb04ab331b66272b34"
+ },
  "_regimes.qmd": {},
  "_taux_global.qmd": {},
  "index.qmd": {

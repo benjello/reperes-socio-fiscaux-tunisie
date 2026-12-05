@@ -1,6 +1,6 @@
 {
  "_comptes_longue_periode.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnrps-ratios-charges-produits.csv": "9b44af18ebf173e19ef551c9a6a1854f675f90ec",
   "data/seriescache/cnrps-ue-jumelage-2021.csv": "f87362ddd88b50051dcbf6efb97c744f32622304",
   "data/seriescache/cnss-produits-charges-techniques.csv": "d690e42402f53c79ecda7174a129c55a9a7b39f0",
@@ -9,12 +9,14 @@
   "data/seriescache/ins-comptes-organismes-securite-sociale.csv": "4746f0a868320598ea321b9f47cba24c41ae6d52",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/lf-tableau-a-caisses.csv": "b3dee15ca9f7eafaab2832859df90d79ce1f78fd",
+  "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
   "site/fr/caisses/figures/cnrps_css_2018_2023.py": "0ab13a1358a9d91bb059131d36cab126ae8f1f2f",
   "site/fr/caisses/figures/cnss_assurances_sociales_1990_2004.py": "e2c783f1625bc5433b25cc1f6ee98a3ce39c4fc6",
   "site/fr/caisses/figures/cnss_atmp_pst_1995_2004.py": "af2cff220a523714b2ee81adab57642141fd56db",
   "site/fr/caisses/figures/cnss_comptes_post_2004.py": "5654a0cba6812d17f38c8d6f5c2ad97c39a3004b",
   "site/fr/caisses/figures/cnss_regimes_1990_2004.py": "e1487fb046309868cec30637f10aff1f530c778a",
   "site/fr/caisses/figures/s1314_organismes_2001_2025.py": "23805c49ded594ca4c1684ea5488a21c752ace62",
-  "site/fr/caisses/figures/tableau_a_caisses_1985_2005.py": "e908fdb6d9476d7f3a6c16a41086f90927adfc21"
+  "site/fr/caisses/figures/tableau_a_caisses_1985_2005.py": "e908fdb6d9476d7f3a6c16a41086f90927adfc21",
+  "site/fr/encadres-comptes/cotisations-cnss-2021-2023.md": "a700060657803566394e7a2b0ee9cfeaaacdf1a9"
  }
 }

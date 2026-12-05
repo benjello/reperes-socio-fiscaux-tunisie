@@ -1,6 +1,6 @@
 {
  "_secteur_prive.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/cnss-regimes-taux-equilibre.csv": "075d863e83a45615a5ae7531874c79d0f92366bb",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
@@ -17,13 +17,13 @@
   "site/ar/retraites/figures/taux_equilibre_rsna.py": "d9a337762ad9516fb83dcac7292e32766dbca6a1"
  },
  "_secteur_public.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "site/ar/retraites/figures/taux_equilibre.py": "0ca6217da6d04335f2420d05c2ffce417b3736b4"
  },
  "index.qmd": {
   "data/seriescache/caisses-effectifs-minfin.csv": "6a024370ea12690e14c67fa487197fa5eec962af",
-  "data/seriescache/catalog.snapshot.yml": "7949d4efb91b31e47112cdf0e005e0fd19b68eab",
+  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-effectifs.csv": "1ff914e17b4ade2634e69c81171f52c20f3d218d",
   "data/seriescache/cnss-pensionnes-par-nature.csv": "2224f7ea0af667c19cd6e7e30a2b5bf7b1485a67",

@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-09
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-04
 # séries (tunisia_data) : dette-exterieure-echeancier
 # sources (citation) : @wb-ids
 # fiches : docs/dette-exterieure-echeancier.md
-# méthode/hypothèses : ÉCHÉANCIER = DETTE DÉJÀ CONTRACTÉE. Les années `projeté` (au-delà de la dernière année d'encours renseigné) donnent le service du stock EXISTANT, qui décroît mécaniquement car il n'inclut aucun emprunt futur : ce n'est pas une prévision du service total à venir. PÉRIMÈTRE PPG EXTÉRIEUR SEUL : ni la dette privée non garantie, ni la dette intérieure en dinars (bons du Trésor). EN DOLLARS COURANTS : un encours extérieur en devises se réévalue en dinars avec la dépréciation, sans emprunt nouveau ; aucune conversion en dinars n'est faite ici. Source Debtor Reporting System de la Banque mondiale (déclarations du pays), niveau créancier au plus fin — jamais l'emprunt individuel. Les fichiers bruts ne sont pas versionnés ; un nouveau téléchargement peut changer les valeurs. Voir docs/dette-exterieure-echeancier.md.
+# méthode/hypothèses : ÉCHÉANCIER = DETTE DÉJÀ CONTRACTÉE. Les années projetées (au-delà de la dernière année d'encours renseigné) donnent le service du stock EXISTANT, qui décroît mécaniquement car il n'inclut aucun emprunt futur : ce n'est pas une prévision du service total à venir. PÉRIMÈTRE PPG EXTÉRIEUR SEUL : ni la dette privée non garantie, ni la dette intérieure en dinars (bons du Trésor). EN DOLLARS COURANTS : un encours extérieur en devises se réévalue en dinars avec la dépréciation, sans emprunt nouveau ; aucune conversion en dinars n'est faite ici. Source Debtor Reporting System de la Banque mondiale (déclarations du pays), niveau créancier au plus fin — jamais l'emprunt individuel. Une nouvelle extraction peut changer les valeurs.
 # note : Le coût apparent de la dette extérieure publique et garantie : intérêts de l'année rapportés à l'encours de l'année précédente, 1971-2025
 annee,interets_MUSD,encours_MUSD,cout_apparent_pct
 1971,20.3,624.7,3.72
