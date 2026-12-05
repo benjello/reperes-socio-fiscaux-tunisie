@@ -65,7 +65,7 @@ Sources nationales d'abord. CLEISS / FMI / Banque mondiale
 seulement en dernière extrémité, statut `annonce`, documenté comme « source non nationale ».
 Voir `docs/conventions/sources-citations-datation.md`.
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de
 dépréciation au profit de ce dépôt). Tu ne modifies aucun fichier.

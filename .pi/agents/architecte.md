@@ -101,7 +101,7 @@ si le matériau ne suffit pas à classer un texte, tu le dis (question au docume
   plusieurs chantiers tournent).
 - Compte rendu : les deux fichiers et un résumé de quelques lignes, pas ton raisonnement.
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de
 dépréciation au profit de ce dépôt). L'ouvrage analyse les politiques publiques de la Tunisie,

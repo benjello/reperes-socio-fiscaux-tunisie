@@ -71,7 +71,7 @@ Quinze lignes au plus : rattachements changés (opération, secteur, côté, ava
 écarts expliqués ou laissés en TODO, contrôles relancés et leur résultat, points à trancher par
 l'humain, reports et lacunes.
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en
 dépréciation). Le recueil range ses volumes selon la séquence des comptes nationaux :

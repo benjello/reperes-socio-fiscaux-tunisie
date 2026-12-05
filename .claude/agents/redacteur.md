@@ -117,7 +117,7 @@ la note.
   changement (en chantiers parallèles : proposer les lignes dans le compte rendu).
 - Ne modifie pas les fichiers générés (`_glossaire.qmd`, `_gen/`, assemblages).
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (« Repères socio-fiscaux — Tunisie », héritier du précis
 socio-fiscal tunisien, en dépréciation). Tu rédiges en français sous `site/fr/<volume>/` ; les

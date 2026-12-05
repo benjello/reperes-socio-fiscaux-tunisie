@@ -79,7 +79,7 @@ définition s'écrit mieux quand la prose existe et montre l'usage de la notion 
 Entrées ajoutées ou modifiées ; celles laissées `provisoire` et pourquoi ; clés manquantes à
 transmettre au bibliographe ; ancres orphelines ; reports et lacunes rencontrés.
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie`. Glossaire : `glossaire.yml` à la racine, **bilingue**
 (`fr` et `ar`), entrées reprises du précis (`precis/glossaire.yml`). Toute entrée a un `terme` FR
