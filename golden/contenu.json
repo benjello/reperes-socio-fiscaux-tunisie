@@ -2233,7 +2233,7 @@
    ]
   },
   "fr/annexe-budget-etat.html": {
-   "empreinte": "d3249113c1971bed2ff0433172cdd45feb1077ae",
+   "empreinte": "b184765eb1aee55439b091ecea2635ef43be3127",
    "figures": 24,
    "n_cellules": 7315,
    "titres": [
@@ -2265,7 +2265,7 @@
    ]
   },
   "fr/annexe-comptes-nation.html": {
-   "empreinte": "1e2bc76c54057e23c0f2222b1af27fa63b868ba7",
+   "empreinte": "249961bf4742c0815e2434be292f4b6f96bfe081",
    "figures": 0,
    "n_cellules": 401,
    "titres": [
@@ -2300,7 +2300,7 @@
    ]
   },
   "fr/annexe-dette-publique.html": {
-   "empreinte": "77a847a8e61228f6fefbe176ac7d93fa06bacdd9",
+   "empreinte": "51522e6a6ddd0a79473f9f7cbf61657e48a1994e",
    "figures": 17,
    "n_cellules": 5913,
    "titres": [
@@ -2327,7 +2327,7 @@
    ]
   },
   "fr/annexe-pib.html": {
-   "empreinte": "cd5eb560ac1a60071efb2ff99cbe0a9ac6df3d9e",
+   "empreinte": "276a18d30578ee7a1419bb500ab0b36994c6a36d",
    "figures": 0,
    "n_cellules": 12619,
    "titres": [
@@ -2670,7 +2670,7 @@
    ]
   },
   "fr/compensation/_carburants.html": {
-   "empreinte": "e5299e1bfb7bfe0b96df416d9397f9610533dbdd",
+   "empreinte": "28ad924b9d26a7acc08e4f5d6d7082bc985521ef",
    "figures": 0,
    "n_cellules": 12187,
    "titres": [
@@ -2712,7 +2712,7 @@
    ]
   },
   "fr/compensation/_depense.html": {
-   "empreinte": "699425b6a4a57ba7581ee64964363084d967f099",
+   "empreinte": "609a64b152d2e44c8783430e40aaac427287109e",
    "figures": 0,
    "n_cellules": 8104,
    "titres": [
@@ -2730,7 +2730,7 @@
    ]
   },
   "fr/compensation/_electricite_gaz.html": {
-   "empreinte": "cfe4431fd0c0de309521e34bedd9120bd4fcd889",
+   "empreinte": "800ed9078b2a71391f5e61b03db884b22ea17313",
    "figures": 0,
    "n_cellules": 12889,
    "titres": [
@@ -2873,7 +2873,7 @@
    ]
   },
   "fr/compensation/_produits_base.html": {
-   "empreinte": "01510f94d2249f44acd52e3ba629aba7e077521a",
+   "empreinte": "c58073750bdbf6d9541632fc8753ba0a666b4c6c",
    "figures": 0,
    "n_cellules": 15316,
    "titres": [
@@ -3056,7 +3056,7 @@
    ]
   },
   "fr/cotisations_sociales/_accidents_travail.html": {
-   "empreinte": "460bc42763a21e2da834cefdcf0b051685b5ab56",
+   "empreinte": "0ce6e1b3301cc741648900c4d700d77ce977ee33",
    "figures": 0,
    "n_cellules": 1828,
    "titres": [
@@ -3079,9 +3079,7 @@
     "7.6 Le classement des employeurs dans le barème",
     "7.7 Les travailleuses agricoles",
     "7.8 La longue période",
-    "7.9 🔗 Sources",
-    "7.10 ⚖️ Base législative",
-    "7.11 Les accidents et les maladies déclarés, 2012-2022"
+    "7.9 Les accidents et les maladies déclarés, 2012-2022"
    ]
   },
   "fr/cotisations_sociales/_assiette.html": {
@@ -3672,35 +3670,34 @@
    ]
   },
   "fr/energie/_energie.html": {
-   "empreinte": "ee7a411606f4379f533ae7453eb112d3e5c527bc",
+   "empreinte": "36b7b421677e624c026031b1d0f28f87d83d3d90",
    "figures": 1,
    "n_cellules": 19697,
    "titres": [
     "Table des matières",
     "3 Les entreprises publiques de l’énergie",
     "3.1 La Société tunisienne de l’électricité et du gaz (STEG)",
-    "3.2 🔗 Sources",
-    "3.2.1 Les rapports annuels en ligne",
-    "3.2.2 L’opinion des commissaires aux comptes",
-    "3.2.3 Les participations",
-    "3.3 Les énergies renouvelables et le photovoltaïque",
-    "3.3.1 L’antécédent et la mise en place",
-    "3.3.2 Les grandes réformes, 2015-2024",
-    "3.3.3 Le bilan et l’état du droit au 1 er janvier 2026",
-    "3.3.4 La STEG Énergies renouvelables",
-    "3.3.5 La commission technique de production privée",
-    "3.3.6 L’autoproduction photovoltaïque",
-    "3.3.7 La longue période",
-    "3.4 L’Entreprise tunisienne d’activités pétrolières (ETAP)",
-    "3.4.1 Les rapports annuels en ligne",
-    "3.4.2 L’opinion des commissaires aux comptes",
-    "3.4.3 Les participations",
-    "3.5 La Société tunisienne des industries de raffinage (STIR)",
-    "3.6 La Société nationale de distribution des pétroles (SNDP)",
-    "3.7 La Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
-    "3.7.1 Les rapports annuels en ligne",
-    "3.7.2 L’opinion des commissaires aux comptes",
-    "3.8 La Compagnie tunisienne de forage (CTF)"
+    "3.1.1 Les rapports annuels en ligne",
+    "3.1.2 L’opinion des commissaires aux comptes",
+    "3.1.3 Les participations",
+    "3.2 Les énergies renouvelables et le photovoltaïque",
+    "3.2.1 L’antécédent et la mise en place",
+    "3.2.2 Les grandes réformes, 2015-2024",
+    "3.2.3 Le bilan et l’état du droit au 1 er janvier 2026",
+    "3.2.4 La STEG Énergies renouvelables",
+    "3.2.5 La commission technique de production privée",
+    "3.2.6 L’autoproduction photovoltaïque",
+    "3.2.7 La longue période",
+    "3.3 L’Entreprise tunisienne d’activités pétrolières (ETAP)",
+    "3.3.1 Les rapports annuels en ligne",
+    "3.3.2 L’opinion des commissaires aux comptes",
+    "3.3.3 Les participations",
+    "3.4 La Société tunisienne des industries de raffinage (STIR)",
+    "3.5 La Société nationale de distribution des pétroles (SNDP)",
+    "3.6 La Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
+    "3.6.1 Les rapports annuels en ligne",
+    "3.6.2 L’opinion des commissaires aux comptes",
+    "3.7 La Compagnie tunisienne de forage (CTF)"
    ]
   },
   "fr/energie/_etudes.html": {
@@ -3843,7 +3840,7 @@
    ]
   },
   "fr/entreprises_publiques/_eau_communications.html": {
-   "empreinte": "1daae7ac4e2ce1e9d46ddb775a4eafce894e1be8",
+   "empreinte": "bf21381c76b13e5c8fd0535bb9dffa6e7f4c6ab2",
    "figures": 0,
    "n_cellules": 11383,
    "titres": [
@@ -3858,7 +3855,7 @@
    ]
   },
   "fr/entreprises_publiques/_emploi_comptes.html": {
-   "empreinte": "55d2ac0bc2b040c6456b5d68b3f1a6f9043bc723",
+   "empreinte": "3ebffa096358eb282cbbc271f9e12be4cfb357fe",
    "figures": 3,
    "n_cellules": 2209,
    "titres": [
@@ -3989,7 +3986,7 @@
    ]
   },
   "fr/entreprises_publiques/_longue_periode.html": {
-   "empreinte": "8a2344942d712d9ae6d2e69a69b5ec5e6400b27f",
+   "empreinte": "88e013961bc5cbf4b29be0f3170f10e4c6d94eae",
    "figures": 0,
    "n_cellules": 585,
    "titres": [
@@ -4000,7 +3997,7 @@
    ]
   },
   "fr/entreprises_publiques/_offices.html": {
-   "empreinte": "9e2b0d55a9b087a2ace275864a3f9b020cd3abc2",
+   "empreinte": "bf4cb4aeb0a6e79f6573f556ae17333daf36f7d0",
    "figures": 0,
    "n_cellules": 23367,
    "titres": [
@@ -4020,7 +4017,7 @@
    ]
   },
   "fr/entreprises_publiques/_recettes.html": {
-   "empreinte": "cfcddda354c99fbe91d2f22eca72d00769d7b525",
+   "empreinte": "6eda8a0f13d3afb5bb5eb899e7da5bb910f0018f",
    "figures": 3,
    "n_cellules": 1666,
    "titres": [
@@ -4030,8 +4027,7 @@
     "5.2 Les versements au budget et les transferts reçus, sur un échantillon",
     "5.3 Les versements au budget depuis 2003",
     "5.4 Les revenus des participations du budget, 1983-2016, d’après la Banque centrale",
-    "5.5 🔗 Sources",
-    "5.6 Les versements au budget, gestions 2010 à 2024"
+    "5.5 Les versements au budget, gestions 2010 à 2024"
    ]
   },
   "fr/entreprises_publiques/_restructuration.html": {
@@ -4053,7 +4049,7 @@
    ]
   },
   "fr/entreprises_publiques/_secteur_financier.html": {
-   "empreinte": "7c3735900246fb792050afee9dbf8ada6e3b8bc7",
+   "empreinte": "043a4f3dd69a7aadff785e5bad46c746ef8d8b9f",
    "figures": 7,
    "n_cellules": 22530,
    "titres": [
@@ -4126,7 +4122,7 @@
    ]
   },
   "fr/entreprises_publiques/_transports.html": {
-   "empreinte": "bef5463b85c782716f6759c133d6d06c88c015e7",
+   "empreinte": "4167243ac406199d446465d007f4d4db79c8f6ec",
    "figures": 1,
    "n_cellules": 28256,
    "titres": [
@@ -5132,7 +5128,7 @@
    ]
   },
   "fr/fiscalite/_timbre_enregistrement.html": {
-   "empreinte": "0e786ba2ff56dc3b37a80aae7f4ea8f5768d2b5e",
+   "empreinte": "3dd3b655a03ab57161e939a7e6c2a7267d5b7280",
    "figures": 12,
    "n_cellules": 9602,
    "titres": [
@@ -5314,7 +5310,7 @@
    ]
   },
   "fr/industrie/_industrie.html": {
-   "empreinte": "0876f091d66f5cc62a9b437777d5d7fb37a8db42",
+   "empreinte": "6e35bef027cd065e4c1a4d2e05717488072f96fa",
    "figures": 0,
    "n_cellules": 19877,
    "titres": [
@@ -5506,7 +5502,7 @@
    ]
   },
   "fr/logement/_habitat.html": {
-   "empreinte": "263df0dcf9625077a605136c0d53dd1401750ccf",
+   "empreinte": "bcb83c4ac1ba5ce9e2595ce502e2deb6604bbef0",
    "figures": 0,
    "n_cellules": 13162,
    "titres": [
@@ -5729,7 +5725,7 @@
    ]
   },
   "fr/marche_travail/_politiques_emploi.html": {
-   "empreinte": "8d476915f5e95b80c1b6758dd050430b703b225c",
+   "empreinte": "41448547ab8581b0555a77f46ed246ad6e8eddec",
    "figures": 2,
    "n_cellules": 1637,
    "titres": [
@@ -6817,7 +6813,7 @@
    ]
   },
   "fr/series-longues.html": {
-   "empreinte": "87f45a68ac919c37f6ea2c03f18b6ad900c9d96e",
+   "empreinte": "350e872014b57402d9e34f5e87ef8cb9aa53ab6b",
    "figures": 4,
    "n_cellules": 4683,
    "titres": [
@@ -6825,10 +6821,8 @@
     "Séries longues des finances publiques et des paiements extérieurs",
     "L’exécution du budget de l’État d’après les lois de règlement",
     "Les recettes ordinaires de l’État dans les rapports de la Banque centrale",
-    "🔗 Sources",
     "Deux mesures du même budget",
     "La balance des paiements avant le MBP5",
-    "🔗 Sources",
     "Les écarts au MBP5 sur les années communes",
     "Les références"
    ]

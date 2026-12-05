@@ -1,0 +1,10 @@
+{
+ "_habitat.qmd": {
+  "site/fr/logement/figures/ep.py": "572b8688dc0316c8ca19e48398bb97848802e8a0"
+ },
+ "index.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",
+  "site/fr/logement/figures/logement.py": "552f34227ed4965e6f85497c35bc61cbfcbbe57c"
+ }
+}

@@ -266,17 +266,39 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [x] Parties de `structure-fr.yml` refondues : plan par les comptes du précis (9 parties).
 - [x] Ancre `sec-ep-comptes` dans `entreprises_publiques/_emploi_comptes` (portée avec l'option 1).
 - [x] A2 (plans, vues, `qa_reconstruction_couverture`) et volume `synthese` (voir « A2 et parties »).
-- [ ] `structure-ar.yml` : encore l'ancien ordre (5 parties) ; l'aligner sur le plan par les comptes
-      (titres arabes des 9 parties à traduire) : lot D.
-- [ ] Sous-parties de volume (`part:` du précis dans `fiscalite` et `entreprises_publiques`) : le
-      socle ne les gère pas (`Volume.chapitres: list[str]`) ; évolution du socle à proposer.
+- [ ] `structure-ar.yml` : encore l'ancien ordre (5 parties) ; l'aligner sur le plan par les comptes :
+      lot D. Proposition du terminologue (titres et résumés arabes des 9 parties, place des 11 volumes
+      AR, titres des volumes sans AR) : `docs/notes/lot-d-titres-parties-ar.md`, **à relire** ; trancher
+      d'abord ses deux choix de vocabulaire (§ 0 : أقسام/أجزاء, الحسابات الوطنية) et le sort des parties
+      I, VI à IX sans volume arabe (masquées ou liens vers le français). Ses lacunes (§ 5 : pas de source
+      arabe des comptes nationaux dans tunisia-data, FBCF glossaire ≠ INS, JORT arabe trop court) au
+      backlog du terminologue.
+- [x] Sous-parties de volume : socle (`structure.SousPartie`, `partie:` + `chapitres:` dans le
+      manifeste, test), commité (`d796e39`) ; `structure-fr.yml` : sous-parties du précis dans
+      `fiscalite` (3) et `entreprises_publiques` (6). `structure-ar.yml` : à faire au lot D (titres AR).
 - [x] Lot B : scripts, sorties `_dev`, pages `dev-qa-*` hors menu, tests, notes, issues (voir « Lot B fait »).
-- [ ] `qa_raccord_bases.py` n'est pas dans les sondes de `qa_tout` (comme dans le précis) : l'y ajouter ?
+- [x] `qa_raccord_bases.py` ajouté aux sondes de `qa_tout` (0,3 s, sorties inchangées ; `--verifier` OK).
 - [x] Questions « Réglée » (11 sur 41) : aucune n'a d'issue (vérifié) ; les 30 issues sont les questions au comptable.
 - [ ] Pages `dev-qa-*` arabes (relais) : à décider au lot D.
-- [ ] `series-longues` : pandoc signale des divs non fermées (lignes 335 à 966 du markdown
-      intermédiaire) ; le source est équilibré, la cause est dans la sortie `asis` de ses blocs Python.
-      Page rendue et recette OK ; à corriger (héritée du précis, A1).
+- [x] Recette avec le socle local : le contrôle de jargon échouait sur les pages internes `dev-qa-*`.
+      Fait (2026-12-05) : `socle-recette` exempte du jargon et du vocabulaire les pages qui répondent
+      à `[recette] pages_internes` du `socle.toml` (ou `--pages-internes`), commité ;
+      `socle.toml` des repères : `pages_internes = ["dev-qa-*"]`. Recette socle local : OK, 339 pages
+      dont 8 internes. Commité au socle (`d796e39`). (Suite du socle : 2 échecs préexistants dans
+      `docs/heritage/precis-traduction/tests/`, fichiers du précis absents, sans lien.)
+- [x] Rendu complet du 2026-12-05 soir (socle local) : 0 div non fermée, golden recapturé (339) ;
+      écarts vérifiés : titres d'onglets « 🔗 Sources » qui devenaient des sections (renumérotation),
+      logo SVG d'itables qui s'affichait en texte brut (corrigé), apostrophes droites dans le tableau de
+      repli d'itables (le tableau JS les avait déjà), intitulés des sous-parties EP/fiscalité.
+- [x] `series-longues` : divs non fermées. Cause : pandoc 3.4 lit le markdown des cellules du
+      tableau de repli d'itables (« III. - Autres droits » devient une liste) et avale le `</div>`.
+      Correctif au socle (`figure_tabs` : tableau dans un bloc ```` ```{=html} ````), commité (`d796e39`) ;
+      même défaut corrigé dans `_accidents_travail` et EP `_recettes`. Gel purgé des pages
+      touchées et des 12 grosses pages (pandoc > 15 s sur leur markdown gelé).
+- [x] **Verrou du socle monté** (2026-12-05) : socle commité et poussé (`d796e39` : itables en bloc
+      brut, sous-parties, pages internes de la recette), `uv lock --upgrade-package socle-socio-fiscal`
+      (`82ef464` → `d796e39`). Avec le socle verrouillé : recette OK (339 pages, 8 internes), golden
+      identique. Plus besoin de `--with-editable ../socle-socio-fiscal`.
 - [ ] Style `.selecteur-plan` absent d'`accueil.html` (précis aussi) : le sélecteur des vues est un
       paragraphe simple.
 - [ ] 26 entrées de catalogue ajoutées sans règle de `data/reserves-lecteur.yml` : leurs `caveats`

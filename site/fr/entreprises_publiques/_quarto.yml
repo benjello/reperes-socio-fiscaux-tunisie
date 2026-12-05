@@ -13,25 +13,37 @@ book:
       · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   chapters:
   - index.qmd
-  - _statut.qmd
-  - _transferts.qmd
-  - _garanties.qmd
-  - _recettes.qmd
-  - _cessions.qmd
-  - _restructuration.qmd
-  - _cotees.qmd
-  - _grandes_entreprises.qmd
-  - _energie.qmd
-  - _transports.qmd
-  - _offices.qmd
-  - _eau_communications.qmd
-  - _secteur_financier.qmd
-  - _habitat.qmd
-  - _industrie.qmd
-  - _autres_entreprises.qmd
-  - _emploi_comptes.qmd
-  - _longue_periode.qmd
-  - _etudes.qmd
+  - part: I. Le statut
+    chapters:
+    - _statut.qmd
+  - part: II. L'État et les entreprises
+    chapters:
+    - _transferts.qmd
+    - _garanties.qmd
+    - _recettes.qmd
+    - _cessions.qmd
+    - _restructuration.qmd
+    - _cotees.qmd
+  - part: III. Les entreprises
+    chapters:
+    - _grandes_entreprises.qmd
+    - _energie.qmd
+    - _transports.qmd
+    - _offices.qmd
+    - _eau_communications.qmd
+    - _secteur_financier.qmd
+    - _habitat.qmd
+    - _industrie.qmd
+    - _autres_entreprises.qmd
+  - part: IV. L'emploi et les comptes
+    chapters:
+    - _emploi_comptes.qmd
+  - part: V. La longue période
+    chapters:
+    - _longue_periode.qmd
+  - part: VI. Rapports et études
+    chapters:
+    - _etudes.qmd
   appendices:
   - _annexe_liste.qmd
   - _annexe_registre.qmd

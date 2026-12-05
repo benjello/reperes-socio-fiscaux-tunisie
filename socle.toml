@@ -11,3 +11,8 @@ voisins = ["../socle-socio-fiscal", "../tunisia-data"]
 relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
 nb_relais = 3
 nb_fichiers = 5
+
+# Recette du site rendu (lu par `socle-recette`) : pages de contrôle hors menu, exemptées du
+# contrôle de jargon (elles citent scripts et ancres) ; tous les autres contrôles s'y appliquent.
+[recette]
+pages_internes = ["dev-qa-*"]
