@@ -13,6 +13,25 @@ book:
       · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   chapters:
   - index.qmd
+  - _statut.qmd
+  - _transferts.qmd
+  - _garanties.qmd
+  - _recettes.qmd
+  - _cessions.qmd
+  - _restructuration.qmd
+  - _cotees.qmd
+  - _grandes_entreprises.qmd
+  - _energie.qmd
+  - _transports.qmd
+  - _offices.qmd
+  - _eau_communications.qmd
+  - _secteur_financier.qmd
+  - _habitat.qmd
+  - _industrie.qmd
+  - _autres_entreprises.qmd
+  - _emploi_comptes.qmd
+  - _longue_periode.qmd
+  - _etudes.qmd
   appendices:
   - _annexe_liste.qmd
   - _annexe_registre.qmd
@@ -43,4 +62,6 @@ crossref:
   tbl-prefix: tableau
   title-delim:  —
 execute:
+  echo: false
+  warning: false
   freeze: auto
