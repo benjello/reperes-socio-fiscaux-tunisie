@@ -1,5 +1,5 @@
 {
- "n_pages": 319,
+ "n_pages": 339,
  "pages": {
   "ar/a-propos.html": {
    "empreinte": "f0ba9afa293ad45244837576637ca92eb10b65e2",
@@ -2978,7 +2978,7 @@
    ]
   },
   "fr/compte-secteurs.html": {
-   "empreinte": "25c4cc8b086d9b8b806160310debb32999ff7915",
+   "empreinte": "eac85a08f1135c16e69515a339f6fa5e79001ce5",
    "figures": 0,
    "n_cellules": 10478,
    "titres": [
@@ -3286,6 +3286,99 @@
     "1.4 La datation des taux",
     "1.5 Le plan du volume",
     "1.6 Ce que ce livre traite et ne traite pas"
+   ]
+  },
+  "fr/dev-qa-annees.html": {
+   "empreinte": "7052041992329b950b8c6850a3cca5238520a81a",
+   "figures": 0,
+   "n_cellules": 826,
+   "titres": [
+    "QA — reconstruction année par année",
+    "Base 2015, années 2015-2025",
+    "Lecture automatique, base 2015",
+    "Base 1997, années 2005-2017",
+    "Lecture automatique, base 1997",
+    "Base 1983, années 2001-2008",
+    "Lecture automatique, base 1983",
+    "Opérations sans aucune année reconstruite, toutes bases"
+   ]
+  },
+  "fr/dev-qa-couverture.html": {
+   "empreinte": "4b0c2e63c8e28e5694dc6a8058383c93db231855",
+   "figures": 0,
+   "n_cellules": 333,
+   "titres": [
+    "Table of contents",
+    "QA · Couverture du registre — compare-t-on la bonne année, la bonne base ?",
+    "Ce que la passe trouve",
+    "Lignes à millésime périmé — le défaut TVA n’est pas isolé",
+    "Impact sur la couverture, opération par opération",
+    "L’aspect budgétaire — un second axe, à ne pas confondre avec le millésime",
+    "Verdict de la passe"
+   ]
+  },
+  "fr/dev-qa-d61.html": {
+   "empreinte": "35008ad06ff468636c6973b34f600b0457f3c680",
+   "figures": 0,
+   "n_cellules": 95,
+   "titres": [
+    "QA — D.61 cotisations sociales (cas sale)",
+    "Variante : CNRPS ramenée aux cotisations seules",
+    "Attendu décomposé : cotisations effectives et imputées (INS)",
+    "Nature de l’écart"
+   ]
+  },
+  "fr/dev-qa-d62-fin.html": {
+   "empreinte": "1593fa2ea0c19c88da45e54141213d4c5da813c4",
+   "figures": 0,
+   "n_cellules": 56,
+   "titres": [
+    "QA — D.62 à grain fin (2018-2020)",
+    "Amen social (indicateur, crédits et non réalisations)",
+    "Nature de l’écart"
+   ]
+  },
+  "fr/dev-qa-d62.html": {
+   "empreinte": "e4ec39c232de2afb20b612f04eb15bf5cf1c7697",
+   "figures": 0,
+   "n_cellules": 85,
+   "titres": [
+    "QA — D.62 prestations en espèces (proxy)",
+    "Attendu décomposé (INS)",
+    "Nature de l’écart"
+   ]
+  },
+  "fr/dev-qa-raccord-bases.html": {
+   "empreinte": "eca38521fa9f923657cdbcef15e6c56b62fc9632",
+   "figures": 0,
+   "n_cellules": 269,
+   "titres": [
+    "QA — écart entre bases de l’INS sur les années communes",
+    "Base 2015 contre base 1997",
+    "Base 1997 contre base 1983"
+   ]
+  },
+  "fr/dev-qa-secteurs.html": {
+   "empreinte": "83261448d1736bfab4bc1be343b85e881a15b531",
+   "figures": 0,
+   "n_cellules": 405,
+   "titres": [
+    "QA — reconstruction par secteur"
+   ]
+  },
+  "fr/dev-qa-tva.html": {
+   "empreinte": "48318e534fbc05de2102fdf00629a9850f31ea97",
+   "figures": 0,
+   "n_cellules": 69,
+   "titres": [
+    "Table of contents",
+    "QA · Reconstruction de la TVA (D.211) — les comptes se font-ils ?",
+    "Verdict",
+    "Le « 69 % » est un artefact de millésime, pas un trou",
+    "Décomposition de l’écart apparent",
+    "Cascade de contrôle — attendu INS vs reconstruit budgétaire, par année",
+    "Limites — ne pas surconclure",
+    "Correctif suggéré (hors de cette sonde)"
    ]
   },
   "fr/echanges/_glossaire.html": {
@@ -5170,18 +5263,21 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "8c33d408d387df1bd8a9e4a90f0a951d2abd0def",
+   "empreinte": "49cca6c8ff40c20d158f2bd7d2e4f274c7e71807",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Tunisie",
     "Les parties",
-    "I. Les revenus primaires",
-    "II. Les prélèvements",
-    "III. Les transferts sociaux : prestations en espèces et prestations en nature",
-    "IV. Les politiques sectorielles",
-    "V. Les institutions",
-    "VI. Le cadre et les comptes de la nation"
+    "I. Le cadre",
+    "II. Les activités productives",
+    "III. Les revenus du travail et de l’activité",
+    "IV. Impôts, cotisations et prestations",
+    "V. Santé et éducation",
+    "VI. Consommer et épargner",
+    "VII. L’investissement et les entreprises publiques",
+    "VIII. Les échanges avec l’étranger",
+    "IX. La vue d’ensemble"
    ]
   },
   "fr/industrie/_depense.html": {
@@ -5801,6 +5897,38 @@
    "n_cellules": 0,
    "titres": [
     "Parcours de lecture : les accidents du travail et les maladies professionnelles"
+   ]
+  },
+  "fr/plan-comptes.html": {
+   "empreinte": "ec71a56fdfe7c6d7f299a4b2134e757f3ef99da5",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Le recueil par les comptes",
+    "I. Le cadre",
+    "II. Les activités productives",
+    "III. Les revenus du travail et de l’activité",
+    "IV. Impôts, cotisations et prestations",
+    "V. Santé et éducation",
+    "VI. Consommer et épargner",
+    "VII. L’investissement et les entreprises publiques",
+    "VIII. Les échanges avec l’étranger",
+    "IX. La vue d’ensemble"
+   ]
+  },
+  "fr/plan-thematique.html": {
+   "empreinte": "4fc317d0a94012bc0634a7ae94e7bb5b1a5a97cf",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Le recueil par thème",
+    "1. Le cadre",
+    "2. La production",
+    "3. L’emploi et les revenus",
+    "4. Les prélèvements",
+    "5. La protection sociale et les services publics",
+    "6. La consommation, l’investissement et les échanges",
+    "7. Les finances publiques et la vue d’ensemble"
    ]
   },
   "fr/prestations_sociales/_annexe_circulaire_42.html": {
@@ -6723,6 +6851,80 @@
     "Références"
    ]
   },
+  "fr/synthese/_apu.html": {
+   "empreinte": "9095260644a416062a452b7b03d09e661df17a3f",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "2 Le compte des administrations publiques"
+   ]
+  },
+  "fr/synthese/_depense_fonction.html": {
+   "empreinte": "38d0c5746533b00fff6f4c865a6ef06c393047d2",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "4 La dépense publique par fonction"
+   ]
+  },
+  "fr/synthese/_etat_art.html": {
+   "empreinte": "1b55d31162d146b209a24c31f01dd6081b82ad05",
+   "figures": 0,
+   "n_cellules": 42,
+   "titres": [
+    "8 L’état de l’art, volume par volume"
+   ]
+  },
+  "fr/synthese/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/synthese/_prelevements.html": {
+   "empreinte": "3c7c808ee5ed365798fcc48fc690635bd3bb1b81",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "3 Les prélèvements obligatoires"
+   ]
+  },
+  "fr/synthese/_recoupements.html": {
+   "empreinte": "da9b8f9d179d9fa78c942956414f66618761c4e5",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "7 Recoupements et manques"
+   ]
+  },
+  "fr/synthese/_redistribution.html": {
+   "empreinte": "db7d03ab825a424d3601b7574a98a09214484d98",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "5 La redistribution"
+   ]
+  },
+  "fr/synthese/_soldes_dette.html": {
+   "empreinte": "44810c9f56217e663eb2d34b7fa3b4061265e812",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "6 Les soldes et la dette"
+   ]
+  },
+  "fr/synthese/index.html": {
+   "empreinte": "7dd2412b716626c96aee71af0afe410fed83c7d6",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "La synthèse",
+    "1 Présentation"
+   ]
+  },
   "fr/transport/_aerien_maritime.html": {
    "empreinte": "7a7c90fcd1d89bdc9aa1de4853559cb0aaa32a3c",
    "figures": 0,
@@ -6861,6 +7063,44 @@
     "1.4 Le plan du livre",
     "1.5 Les conventions de lecture",
     "1.6 Le voisinage"
+   ]
+  },
+  "fr/vue-comptes.html": {
+   "empreinte": "9f2c29eea821adda771b0cde7cfe17206621cd26",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "La vue par opération des comptes",
+    "Compte de production",
+    "P.2 · Consommation intermédiaire",
+    "Compte d’exploitation",
+    "D.1 · Rémunération des salariés",
+    "D.29 · Autres Impôts sur la production",
+    "Compte d’affectation des revenus primaires",
+    "D.2 · Impôts sur la production et les importations",
+    "D.211 · TVA non déductible",
+    "D.212 · Droits et impôts sur les importations (hors TVA)",
+    "D.214 · Autres impôts sur les produits",
+    "D.31 · Subventions sur les produits",
+    "D.41 · Correction SIFIM",
+    "D.45 · Loyers nets des terres et redevances",
+    "Compte de distribution secondaire du revenu",
+    "D.5 · Impôts courants sur les revenus et le patrimoine",
+    "D.61 · Cotisations sociales",
+    "D.62 · Prestations sociales en espece",
+    "D.7 · Autres transferts courants",
+    "D.73 · Transferts courants entre admini. publiques",
+    "D.75 · Autres transferts courants divers",
+    "Compte d’utilisation du revenu disponible",
+    "P.3 · Dépense de consommation finale",
+    "Compte de capital",
+    "D.9 · Transferts en capital",
+    "P.51g · Formation Brute de capitale Fixe",
+    "Compte extérieur Biens & Services",
+    "P.61 · Exportation de biens",
+    "P.62 · Exportation de services",
+    "P.71 · Importation de biens",
+    "P.72 · Importation de services"
    ]
   },
   "index.html": {

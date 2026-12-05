@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>QA — D.61 cotisations sociales (cas sale)</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="dev-qa-d61_files/libs/clipboard/clipboard.min.js"></script>
+<script src="dev-qa-d61_files/libs/quarto-html/quarto.js"></script>
+<script src="dev-qa-d61_files/libs/quarto-html/popper.min.js"></script>
+<script src="dev-qa-d61_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="dev-qa-d61_files/libs/quarto-html/anchor.min.js"></script>
+<link href="dev-qa-d61_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="dev-qa-d61_files/libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="dev-qa-d61_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="dev-qa-d61_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="dev-qa-d61_files/libs/bootstrap/bootstrap-3cf5eee5d6acef3b0e22bb8a373e8d5e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<!-- Style de la page d'accueil du précis, partagé par le français et l'arabe.
+     Inclus par `include-in-header: ../accueil.html` dans precis/<langue>/index.qmd.
+     Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
+<style>
+  .lien-langue {
+    text-align: end;
+    font-size: 0.95rem;
+    margin-block: -0.5rem 1rem;
+  }
+  .lien-langue a {
+    text-decoration: none;
+    padding-block: 0.15rem;
+    padding-inline: 0.6rem;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 999px;
+  }
+  .lien-langue a:hover,
+  .lien-langue a:focus-visible {
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.08);
+  }
+
+  .objet-precis {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-block-end: 1.5rem;
+  }
+
+  /* Les parties : une liste par partie, sans numéro de ligne. */
+  .sommaire-parties > ul {
+    list-style: none;
+    padding: 0;
+    margin-block: 0.25rem 1.5rem;
+  }
+  .sommaire-parties > ul > li {
+    position: relative;
+    padding: 0.6rem 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties > ul > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties > ul > li > p {
+    margin: 0;
+  }
+  .sommaire-parties > ul > li > p:first-of-type {
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+  .sommaire-parties > ul > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-parties > ul > li a {
+    text-decoration: none;
+  }
+  .sommaire-parties > ul > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-parties > ul > li:hover,
+  .sommaire-parties > ul > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+  .sommaire-parties .a-venir {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sommaire numéroté des volumes */
+  .sommaire-volumes > ol {
+    list-style: none;
+    counter-reset: volume;
+    padding: 0;
+    margin-block: 0.5rem 1.5rem;
+  }
+  .sommaire-volumes > ol > li {
+    counter-increment: volume;
+    position: relative;
+    display: grid;
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+    padding-block: 0.75rem;
+    padding-inline: 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+    transition: background-color 0.15s ease-in-out;
+  }
+  .sommaire-volumes > ol > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-volumes > ol > li::before {
+    content: counter(volume, upper-roman);
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    text-align: end;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--bs-secondary-color, #6c757d);
+    font-variant-numeric: lining-nums;
+  }
+  .sommaire-volumes > ol > li > p {
+    grid-column: 2;
+    margin: 0;
+  }
+  .sommaire-volumes > ol > li > p:first-of-type {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .sommaire-volumes > ol > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-volumes > ol > li a {
+    text-decoration: none;
+  }
+  /* Toute la ligne du volume est cliquable. */
+  .sommaire-volumes > ol > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-volumes > ol > li:hover,
+  .sommaire-volumes > ol > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+
+  .lecture-precis ul {
+    padding-inline-start: 1.25rem;
+  }
+  .lecture-precis li {
+    margin-block-end: 0.35rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .sommaire-volumes > ol > li {
+      grid-template-columns: 2.4rem minmax(0, 1fr);
+      column-gap: 0.5rem;
+      padding-inline: 0.4rem;
+    }
+    .sommaire-volumes > ol > li::before {
+      font-size: 1.15rem;
+    }
+    .sommaire-volumes > ol > li > p:first-of-type {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+
+<!-- La page d'accueil est rendue seule, hors des `_quarto.yml` qui portent `dir: rtl` pour les
+     livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
+     L'orientation se déduit donc de l'URL. -->
+<script>
+  if (/\/ar\//.test(location.pathname)) {
+    document.documentElement.setAttribute("lang", "ar");
+    document.documentElement.setAttribute("dir", "rtl");
+  }
+</script>
+
+
+</head>
+
+<body class="fullcontent">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">QA — D.61 cotisations sociales (cas sale)</h1>
+<p class="subtitle lead">Page de développement : attendu INS, trois caisses, écart et nature</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-warning callout-titled" title="Page de contrôle interne">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Page de contrôle interne
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Page de développement, hors du parcours de lecture et reliée à aucun menu : elle mesure si les comptes reconstruits retrouvent l’attendu de l’INS. Ses montants et ses écarts sont des résultats de travail, révisables ; ils ne valent pas affirmation du recueil.</p>
+</div>
+</div>
+<p>Page <strong>hors menu</strong>, sonde du chantier 1. Reconstruit = somme des <em>recettes techniques</em> de la CNSS, de la CNRPS et de la CNAM (rapport du ministère sur les entreprises publiques). C’est un <strong>majorant</strong> de la cotisation stricte : la CNRPS y inclut la péréquation.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Année</th>
+<th style="text-align: right;">Attendu INS</th>
+<th style="text-align: right;">CNSS</th>
+<th style="text-align: right;">CNRPS</th>
+<th style="text-align: right;">CNAM</th>
+<th style="text-align: right;">Reconstruit</th>
+<th style="text-align: right;">Écart</th>
+<th style="text-align: right;">Couverture</th>
+<th>Statut (minfin)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020</td>
+<td style="text-align: right;">13 272,2</td>
+<td style="text-align: right;">3 430,0</td>
+<td style="text-align: right;">5 518,8</td>
+<td style="text-align: right;">3 525,2</td>
+<td style="text-align: right;">12 474,0</td>
+<td style="text-align: right;">798,2</td>
+<td style="text-align: right;">94.0 %</td>
+<td>sans mention</td>
+</tr>
+<tr class="even">
+<td>2021</td>
+<td style="text-align: right;">13 970,4</td>
+<td style="text-align: right;">3 749,2</td>
+<td style="text-align: right;">5 807,8</td>
+<td style="text-align: right;">3 838,3</td>
+<td style="text-align: right;">13 395,3</td>
+<td style="text-align: right;">575,1</td>
+<td style="text-align: right;">95.9 %</td>
+<td>réalisé</td>
+</tr>
+<tr class="odd">
+<td>2022</td>
+<td style="text-align: right;">15 839,9</td>
+<td style="text-align: right;">4 168,7</td>
+<td style="text-align: right;">6 197,6</td>
+<td style="text-align: right;">4 130,5</td>
+<td style="text-align: right;">14 496,8</td>
+<td style="text-align: right;">1 343,1</td>
+<td style="text-align: right;">91.5 %</td>
+<td>réalisé</td>
+</tr>
+<tr class="even">
+<td>2023</td>
+<td style="text-align: right;">16 594,3</td>
+<td style="text-align: right;">4 556,9</td>
+<td style="text-align: right;">6 666,4</td>
+<td style="text-align: right;">4 543,5</td>
+<td style="text-align: right;">15 766,8</td>
+<td style="text-align: right;">827,5</td>
+<td style="text-align: right;">95.0 %</td>
+<td>estimation/provisoire</td>
+</tr>
+</tbody>
+</table>
+<p>Montants en millions de dinars courants.</p>
+<section id="variante-cnrps-ramenée-aux-cotisations-seules" class="level3">
+<h3 class="anchored" data-anchor-id="variante-cnrps-ramenée-aux-cotisations-seules">Variante : CNRPS ramenée aux cotisations seules</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Année</th>
+<th style="text-align: right;">Reconstruit (cotisations seules)</th>
+<th style="text-align: right;">Couverture</th>
+<th>Nature de la valeur CNRPS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020</td>
+<td style="text-align: right;">11 288,2</td>
+<td style="text-align: right;">85.1 %</td>
+<td>mesuré</td>
+</tr>
+<tr class="even">
+<td>2021</td>
+<td style="text-align: right;">12 147,4</td>
+<td style="text-align: right;">87.0 %</td>
+<td>hypothèse (part 2020)</td>
+</tr>
+<tr class="odd">
+<td>2022</td>
+<td style="text-align: right;">13 165,1</td>
+<td style="text-align: right;">83.1 %</td>
+<td>hypothèse (part 2020)</td>
+</tr>
+<tr class="even">
+<td>2023</td>
+<td style="text-align: right;">14 334,4</td>
+<td style="text-align: right;">86.4 %</td>
+<td>hypothèse (part 2020)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="attendu-décomposé-cotisations-effectives-et-imputées-ins" class="level3">
+<h3 class="anchored" data-anchor-id="attendu-décomposé-cotisations-effectives-et-imputées-ins">Attendu décomposé : cotisations effectives et imputées (INS)</h3>
+<p>L’INS publie la ventilation (tableau « Opérations agrégées (suite) », clé <code>ins-cnat-2015</code>, <code>docs/notes/qa-collecte-autres-regimes-2026-11-29.md</code>). Les cotisations imputées ne passent par aucune caisse : le terme de comparaison des caisses est la ligne des cotisations effectives.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Année</th>
+<th style="text-align: right;">Attendu</th>
+<th style="text-align: right;">dont effectives</th>
+<th style="text-align: right;">dont imputées</th>
+<th style="text-align: right;">Recettes techniques / effectives</th>
+<th style="text-align: right;">Cotisations seules / effectives</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020</td>
+<td style="text-align: right;">13 272,2</td>
+<td style="text-align: right;">12 270,9</td>
+<td style="text-align: right;">1 001,3</td>
+<td style="text-align: right;">101.7 %</td>
+<td style="text-align: right;">92.0 %</td>
+</tr>
+<tr class="even">
+<td>2021</td>
+<td style="text-align: right;">13 970,4</td>
+<td style="text-align: right;">12 848,7</td>
+<td style="text-align: right;">1 121,7</td>
+<td style="text-align: right;">104.3 %</td>
+<td style="text-align: right;">94.5 %</td>
+</tr>
+<tr class="odd">
+<td>2022</td>
+<td style="text-align: right;">15 839,9</td>
+<td style="text-align: right;">14 424,5</td>
+<td style="text-align: right;">1 415,4</td>
+<td style="text-align: right;">100.5 %</td>
+<td style="text-align: right;">91.3 %</td>
+</tr>
+<tr class="even">
+<td>2023</td>
+<td style="text-align: right;">16 594,3</td>
+<td style="text-align: right;">14 902,1</td>
+<td style="text-align: right;">1 692,3</td>
+<td style="text-align: right;">105.8 %</td>
+<td style="text-align: right;">96.2 %</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux colonnes de couverture encadrent les cotisations effectives : les recettes techniques sont un majorant, les cotisations seules (2021-2023 sous hypothèse) un minorant probable.</p>
+</section>
+<section id="nature-de-lécart" class="level2">
+<h2 class="anchored" data-anchor-id="nature-de-lécart">Nature de l’écart</h2>
+<ul>
+<li><strong>Cotisation stricte vs recettes totales (CNRPS, 2020)</strong> : cotisations seules 4 333,0 MD sur 5 245,5 MD de recettes du régime général, soit 83 % ; le reste est la péréquation et d’autres produits. Le reconstruit ci-dessus ne retranche pas cette part : il surestime donc la cotisation stricte.</li>
+<li><strong>Ce que l’attendu inclut en plus</strong> (à documenter, non quantifié ici) : cotisations des régimes hors CNSS, CNRPS et CNAM, et cotisations imputées. D’où un écart de signe opposé.</li>
+<li><strong>Millésime</strong> : le registre fige CNSS et CNAM sur 2020 et le CNRPS sur 2019-2020 ; cette page lit chaque caisse à l’année de l’attendu.</li>
+<li><strong>Imputées</strong> : l’écart à l’attendu contient les cotisations sociales imputées (1 001 MD en 2020, soit 7,5 %), publiées par l’INS ; avec elles écartées, les caisses couvrent les cotisations effectives à 92-96 % (cotisations seules) et 101-106 % (recettes techniques).</li>
+<li><strong>Verdict</strong> : en recettes techniques la couverture est de 92 à 96 % (majorant) ; ramenée aux cotisations seules du CNRPS elle tombe à 83-87 % (2020 mesuré, 2021-2023 sous hypothèse de part constante). Le reste, de l’ordre de 13 à 17 % de l’attendu, tient à un périmètre : régimes hors CNSS, CNRPS et CNAM, cotisations imputées. D.61 ne boucle PAS à tolérance faible ; ces deux blocs sont à chiffrer (annuaires des régimes, compte des administrations).</li>
+</ul>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

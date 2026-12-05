@@ -33,6 +33,168 @@ ul.task-list li input[type="checkbox"] {
 <script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="index_files/libs/bootstrap/bootstrap-3cf5eee5d6acef3b0e22bb8a373e8d5e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<!-- Style de la page d'accueil du précis, partagé par le français et l'arabe.
+     Inclus par `include-in-header: ../accueil.html` dans precis/<langue>/index.qmd.
+     Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
+<style>
+  .lien-langue {
+    text-align: end;
+    font-size: 0.95rem;
+    margin-block: -0.5rem 1rem;
+  }
+  .lien-langue a {
+    text-decoration: none;
+    padding-block: 0.15rem;
+    padding-inline: 0.6rem;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 999px;
+  }
+  .lien-langue a:hover,
+  .lien-langue a:focus-visible {
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.08);
+  }
+
+  .objet-precis {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-block-end: 1.5rem;
+  }
+
+  /* Les parties : une liste par partie, sans numéro de ligne. */
+  .sommaire-parties > ul {
+    list-style: none;
+    padding: 0;
+    margin-block: 0.25rem 1.5rem;
+  }
+  .sommaire-parties > ul > li {
+    position: relative;
+    padding: 0.6rem 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties > ul > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties > ul > li > p {
+    margin: 0;
+  }
+  .sommaire-parties > ul > li > p:first-of-type {
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+  .sommaire-parties > ul > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-parties > ul > li a {
+    text-decoration: none;
+  }
+  .sommaire-parties > ul > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-parties > ul > li:hover,
+  .sommaire-parties > ul > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+  .sommaire-parties .a-venir {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sommaire numéroté des volumes */
+  .sommaire-volumes > ol {
+    list-style: none;
+    counter-reset: volume;
+    padding: 0;
+    margin-block: 0.5rem 1.5rem;
+  }
+  .sommaire-volumes > ol > li {
+    counter-increment: volume;
+    position: relative;
+    display: grid;
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+    padding-block: 0.75rem;
+    padding-inline: 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+    transition: background-color 0.15s ease-in-out;
+  }
+  .sommaire-volumes > ol > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-volumes > ol > li::before {
+    content: counter(volume, upper-roman);
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    text-align: end;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--bs-secondary-color, #6c757d);
+    font-variant-numeric: lining-nums;
+  }
+  .sommaire-volumes > ol > li > p {
+    grid-column: 2;
+    margin: 0;
+  }
+  .sommaire-volumes > ol > li > p:first-of-type {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .sommaire-volumes > ol > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-volumes > ol > li a {
+    text-decoration: none;
+  }
+  /* Toute la ligne du volume est cliquable. */
+  .sommaire-volumes > ol > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-volumes > ol > li:hover,
+  .sommaire-volumes > ol > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+
+  .lecture-precis ul {
+    padding-inline-start: 1.25rem;
+  }
+  .lecture-precis li {
+    margin-block-end: 0.35rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .sommaire-volumes > ol > li {
+      grid-template-columns: 2.4rem minmax(0, 1fr);
+      column-gap: 0.5rem;
+      padding-inline: 0.4rem;
+    }
+    .sommaire-volumes > ol > li::before {
+      font-size: 1.15rem;
+    }
+    .sommaire-volumes > ol > li > p:first-of-type {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+
+<!-- La page d'accueil est rendue seule, hors des `_quarto.yml` qui portent `dir: rtl` pour les
+     livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
+     L'orientation se déduit donc de l'URL. -->
+<script>
+  if (/\/ar\//.test(location.pathname)) {
+    document.documentElement.setAttribute("lang", "ar");
+    document.documentElement.setAttribute("dir", "rtl");
+  }
+</script>
 
 
 </head>
@@ -67,61 +229,29 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="../ar/index.html" lang="ar">العربية</a></p>
 </div>
 <div class="objet-precis">
-<p>Ce recueil analyse les politiques publiques de la Tunisie, principalement depuis l’indépendance, en 1956, sous quatre angles : leur histoire ; les textes qui les mettent en œuvre, chacun rattaché à sa source au <em>Journal officiel</em> ; les chiffres et les faits qui les caractérisent, quand des séries existent ; et ce qu’en disent les enseignements de l’économie publique. Il s’adresse aux juristes, aux économistes et aux responsables de politiques publiques.</p>
+<p>Ce recueil analyse les politiques publiques de la Tunisie, principalement depuis l’indépendance, en 1956, sous quatre angles : leur histoire ; les textes qui les mettent en œuvre, chacun rattaché à sa source au <em>Journal officiel</em> ; les chiffres et les faits qui les caractérisent, quand des séries existent ; et ce qu’en disent les enseignements de l’économie publique. Il s’adresse aux juristes, aux économistes et aux responsables de politiques publiques. Ses volumes suivent la séquence des comptes nationaux ; il se parcourt aussi <a href="plan-thematique.html">par thème</a> et <a href="vue-comptes.html">opération par opération des comptes</a>.</p>
 </div>
 <section id="les-parties" class="level2">
 <h2 class="anchored" data-anchor-id="les-parties">Les parties</h2>
 <div class="sommaire-parties">
-<section id="i.-les-revenus-primaires" class="level3">
-<h3 class="anchored" data-anchor-id="i.-les-revenus-primaires">I. Les revenus primaires</h3>
-<p>Ce que gagnent ceux qui travaillent : le salaire minimum et la négociation salariale dans le secteur privé, la rémunération des agents de l’État.</p>
+<section id="i.-le-cadre" class="level3">
+<h3 class="anchored" data-anchor-id="i.-le-cadre">I. Le cadre</h3>
+<p>Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la nation, les finances publiques.</p>
 <ul>
-<li><p><a href="./marche_travail/">Le marché du travail</a></p>
-<p>Le salaire minimum, les conventions collectives et les négociations salariales du secteur privé : leurs institutions, leurs textes et leur évolution sur la longue période.</p></li>
-<li><p><a href="./remunerations_publiques/">Les rémunérations dans le secteur public</a></p>
-<p>Le périmètre du secteur public, puis, régime par régime, la construction de la rémunération des agents et les prélèvements qui la frappent.</p></li>
-<li><p><a href="./informel/">L’informel : définitions et mesures</a></p>
-<p>Le secteur informel, l’emploi informel et l’économie informelle selon la statistique internationale, les manières de les mesurer et les estimations publiées pour la Tunisie. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+<li><p><a href="./cadre/">Le cadre</a></p>
+<p>La population aux recensements depuis 1956, les bases successives des comptes nationaux, et les chapitres à venir sur la monnaie, le crédit et les régions. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
 </ul>
 </section>
-<section id="ii.-les-prélèvements" class="level3">
-<h3 class="anchored" data-anchor-id="ii.-les-prélèvements">II. Les prélèvements</h3>
-<p>Ce que l’État et les collectivités prélèvent, et ce qui finance la protection sociale : les impôts, les budgets locaux, les cotisations.</p>
+<section id="ii.-les-activités-productives" class="level3">
+<h3 class="anchored" data-anchor-id="ii.-les-activités-productives">II. Les activités productives</h3>
+<p><em>Le compte de production.</em> La valeur ajoutée des branches d’activité, et ce que l’État y verse, y finance ou y tarifie.</p>
 <ul>
-<li><p><a href="./fiscalite/">Fiscalité</a></p>
-<p>L’impôt sur le revenu des personnes physiques, l’impôt sur les sociétés, l’impôt sur la fortune, la taxe sur la valeur ajoutée et les droits de consommation : ce qui les précédait, leur institution et leurs réformes ; puis les régimes d’incitation et les dépenses fiscales, ce qu’ils coûtent et qui en bénéficie.</p></li>
-<li><p><a href="./finances_locales/">Les finances locales</a></p>
-<p>Les collectivités locales et ce qui les finance : les notions d’abord, puis les institutions, les impôts locaux et les transferts de l’État, et leur évolution sur la longue période.</p></li>
-<li><p><a href="./cotisations_sociales/">Cotisations sociales</a></p>
-<p>Qui cotise, sur quelle assiette et à quel taux : le cadre commun, chaque branche des origines à l’état actuel, et ce qui distingue les régimes.</p></li>
-</ul>
-</section>
-<section id="iii.-les-transferts-sociaux-prestations-en-espèces-et-prestations-en-nature" class="level3">
-<h3 class="anchored" data-anchor-id="iii.-les-transferts-sociaux-prestations-en-espèces-et-prestations-en-nature">III. Les transferts sociaux : prestations en espèces et prestations en nature</h3>
-<p>Ce que l’État et les caisses servent aux ménages, en argent ou en nature : les pensions, les prestations sociales et le droit aux soins.</p>
-<ul>
-<li><p><a href="./retraites/">Retraites</a></p>
-<p>La pension, dans le secteur public et dans le secteur privé : qui y a droit, comment elle se calcule, ce qu’elle devient au décès de son titulaire et comment elle évolue.</p></li>
-<li><p><a href="./prestations_sociales/">Prestations sociales</a></p>
-<p>Les prestations autres que les pensions, en espèces et en nature : celles que servent les caisses de sécurité sociale, le droit aux soins et sa construction de 1951 à 2004 (assurance maladie, assistance médicale), et celles de l’assistance sociale, attribuées sous condition de ressources.</p></li>
-</ul>
-</section>
-<section id="iv.-les-politiques-sectorielles" class="level3">
-<h3 class="anchored" data-anchor-id="iv.-les-politiques-sectorielles">IV. Les politiques sectorielles</h3>
-<p>Les politiques d’un secteur : la santé, la compensation des prix, l’éducation et la formation, le soutien à l’agriculture, l’industrie, l’énergie et le logement.</p>
-<ul>
-<li><p><a href="./sante/">La santé</a></p>
-<p>L’évolution de la politique sanitaire et de la couverture ; l’étendue de la couverture et la dépense de soins ; l’hôpital public, la médecine de ville et la rémunération des soignants. Le droit aux soins et son histoire (assurance maladie, assistance médicale) sont dans les prestations sociales.</p></li>
-<li><p><a href="./compensation/">La compensation</a></p>
-<p>La Caisse générale de compensation et les subventions aux prix — produits de base, carburants, transport : les mécanismes d’avant 1970, la Caisse et son compte, les réformes, la dépense budgétaire sur la longue période, les carburants et leurs prix à la pompe, les tarifs de l’électricité et du gaz, les rapports extérieurs et la répartition entre les ménages.</p></li>
-<li><p><a href="./education/">L’éducation et la formation</a></p>
-<p>L’enseignement public comme dépense de l’État et comme droit : l’histoire des lois du système éducatif, les aides aux élèves et aux étudiants (bourses, prêts, restauration, hébergement) et la dépense publique d’éducation. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
+<li><p><a href="./agriculture/">L’agriculture</a></p>
+<p>Ce que l’État verse, prête, garantit ou abandonne au producteur agricole : le crédit bonifié et les abandons de créances, les encouragements à l’investissement, l’eau d’irrigation, les calamités et l’assurance, les intrants, et la dépense du ministère de l’Agriculture sur la longue période. Les prix des produits de base sont à la compensation, les régimes agricoles aux retraites et aux cotisations, les offices aux entreprises publiques. Volume en cours de constitution, rattaché pour l’instant à cette partie IV.</p></li>
 <li><p><a href="./transport/">Le transport</a></p>
 <p>Ce que l’État paie pour que les personnes et les marchandises circulent : l’infrastructure qu’il finance (routes, autoroutes concédées, rail, ports, aéroports), les contrats-programmes et subventions qu’il passe avec les opérateurs publics, et la dépense des missions « Transport » et « Équipement » sur la longue période. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
 <li><p><a href="./environnement/">L’environnement</a></p>
 <p>Ce que l’État dépense, prélève et tarifie pour l’assainissement des eaux usées, la gestion des déchets et la dépollution industrielle : les institutions sous tutelle de l’environnement, la dépense publique sur la longue période, et ce qu’en disent les rapports. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
-<li><p><a href="./agriculture/">L’agriculture</a></p>
-<p>Ce que l’État verse, prête, garantit ou abandonne au producteur agricole : le crédit bonifié et les abandons de créances, les encouragements à l’investissement, l’eau d’irrigation, les calamités et l’assurance, les intrants, et la dépense du ministère de l’Agriculture sur la longue période. Les prix des produits de base sont à la compensation, les régimes agricoles aux retraites et aux cotisations, les offices aux entreprises publiques. Volume en cours de constitution, rattaché pour l’instant à cette partie IV.</p></li>
 <li><p><a href="./industrie/">L’industrie et les mines</a></p>
 <p>L’industrie manufacturière et les mines vues de l’action publique : leur valeur ajoutée, les entreprises publiques de la branche (phosphates, chimie, sidérurgie, ciment, cellulose), ce que l’État y dépense et y prélève. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
 <li><p><a href="./energie/">L’énergie</a></p>
@@ -130,28 +260,80 @@ ul.task-list li input[type="checkbox"] {
 <p>La construction vue de l’action publique : sa valeur ajoutée, les entreprises publiques de l’habitat et de l’équipement, ce que l’État y dépense ; le logement social reste aux prestations sociales. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
 </ul>
 </section>
-<section id="v.-les-institutions" class="level3">
-<h3 class="anchored" data-anchor-id="v.-les-institutions">V. Les institutions</h3>
-<p>Les entités publiques elles-mêmes : les caisses de sécurité sociale et les entreprises publiques, leur statut, leurs comptes et leur relation financière avec l’État.</p>
+<section id="iii.-les-revenus-du-travail-et-de-lactivité" class="level3">
+<h3 class="anchored" data-anchor-id="iii.-les-revenus-du-travail-et-de-lactivité">III. Les revenus du travail et de l’activité</h3>
+<p><em>La formation des revenus : compte d’exploitation, puis revenus de la propriété.</em> Les salaires et les rémunérations publiques, le revenu des entreprises individuelles et de l’informel, et les subventions sur les produits (la compensation).</p>
 <ul>
-<li><p><a href="./caisses/">Les caisses de sécurité sociale</a></p>
-<p>La CNSS, la CNRPS et la CNAM : les caisses dont elles procèdent depuis le Protectorat, leur statut commun, leurs comptes par régime et leurs relations avec l’État.</p></li>
-<li><p><a href="./entreprises_publiques/">Les entreprises publiques</a></p>
-<p>La relation financière entre l’État et les entreprises publiques : ce que le budget leur verse, ce que l’État garantit de leur dette, ce que l’État et elles se doivent, ce qu’elles lui versent, et ce que l’État a tiré de leur cession. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
+<li><p><a href="./marche_travail/">Le marché du travail</a></p>
+<p>Le salaire minimum, les conventions collectives et les négociations salariales du secteur privé : leurs institutions, leurs textes et leur évolution sur la longue période.</p></li>
+<li><p><a href="./remunerations_publiques/">Les rémunérations dans le secteur public</a></p>
+<p>Le périmètre du secteur public, puis, régime par régime, la construction de la rémunération des agents et les prélèvements qui la frappent.</p></li>
+<li><p><a href="./informel/">L’informel : définitions et mesures</a></p>
+<p>Le secteur informel, l’emploi informel et l’économie informelle selon la statistique internationale, les manières de les mesurer et les estimations publiées pour la Tunisie. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+<li><p><a href="./compensation/">La compensation</a></p>
+<p>La Caisse générale de compensation et les subventions aux prix — produits de base, carburants, transport : les mécanismes d’avant 1970, la Caisse et son compte, les réformes, la dépense budgétaire sur la longue période, les carburants et leurs prix à la pompe, les tarifs de l’électricité et du gaz, les rapports extérieurs et la répartition entre les ménages.</p></li>
 </ul>
 </section>
-<section id="vi.-le-cadre-et-les-comptes-de-la-nation" class="level3">
-<h3 class="anchored" data-anchor-id="vi.-le-cadre-et-les-comptes-de-la-nation">VI. Le cadre et les comptes de la nation</h3>
-<p>Les grandeurs contre lesquelles se lisent tous les volumes, puis l’utilisation du revenu, l’accumulation et le reste du monde : la population et les comptes de la nation, la consommation, l’investissement, les échanges extérieurs.</p>
+<section id="iv.-impôts-cotisations-et-prestations" class="level3">
+<h3 class="anchored" data-anchor-id="iv.-impôts-cotisations-et-prestations">IV. Impôts, cotisations et prestations</h3>
+<p><em>La distribution secondaire du revenu.</em> Ce que l’État, les collectivités et les caisses prélèvent sur les revenus, et ce qu’ils servent aux ménages en espèces : les impôts sur le revenu et le patrimoine, les impôts et les budgets locaux, les cotisations et les caisses de sécurité sociale qui les gèrent, les retraites et les prestations sociales.</p>
 <ul>
-<li><p><a href="./cadre/">Le cadre</a></p>
-<p>La population aux recensements depuis 1956, les bases successives des comptes nationaux, et les chapitres à venir sur la monnaie, le crédit et les régions. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+<li><p><a href="./fiscalite/">Fiscalité</a></p>
+<p>L’impôt sur le revenu des personnes physiques, l’impôt sur les sociétés, l’impôt sur la fortune, la taxe sur la valeur ajoutée et les droits de consommation : ce qui les précédait, leur institution et leurs réformes ; puis les régimes d’incitation et les dépenses fiscales, ce qu’ils coûtent et qui en bénéficie.</p></li>
+<li><p><a href="./finances_locales/">Les finances locales</a></p>
+<p>Les collectivités locales et ce qui les finance : les notions d’abord, puis les institutions, les impôts locaux et les transferts de l’État, et leur évolution sur la longue période.</p></li>
+<li><p><a href="./cotisations_sociales/">Cotisations sociales</a></p>
+<p>Qui cotise, sur quelle assiette et à quel taux : le cadre commun, chaque branche des origines à l’état actuel, et ce qui distingue les régimes.</p></li>
+<li><p><a href="./caisses/">Les caisses de sécurité sociale</a></p>
+<p>La CNSS, la CNRPS et la CNAM : les caisses dont elles procèdent depuis le Protectorat, leur statut commun, leurs comptes par régime et leurs relations avec l’État.</p></li>
+<li><p><a href="./retraites/">Retraites</a></p>
+<p>La pension, dans le secteur public et dans le secteur privé : qui y a droit, comment elle se calcule, ce qu’elle devient au décès de son titulaire et comment elle évolue.</p></li>
+<li><p><a href="./prestations_sociales/">Prestations sociales</a></p>
+<p>Les prestations autres que les pensions, en espèces et en nature : celles que servent les caisses de sécurité sociale, le droit aux soins et sa construction de 1951 à 2004 (assurance maladie, assistance médicale), et celles de l’assistance sociale, attribuées sous condition de ressources.</p></li>
+</ul>
+</section>
+<section id="v.-santé-et-éducation" class="level3">
+<h3 class="anchored" data-anchor-id="v.-santé-et-éducation">V. Santé et éducation</h3>
+<p><em>La redistribution du revenu en nature.</em> Les transferts sociaux en nature : les soins et l’enseignement que l’État fournit ou rembourse.</p>
+<ul>
+<li><p><a href="./sante/">La santé</a></p>
+<p>L’évolution de la politique sanitaire et de la couverture ; l’étendue de la couverture et la dépense de soins ; l’hôpital public, la médecine de ville et la rémunération des soignants. Le droit aux soins et son histoire (assurance maladie, assistance médicale) sont dans les prestations sociales.</p></li>
+<li><p><a href="./education/">L’éducation et la formation</a></p>
+<p>L’enseignement public comme dépense de l’État et comme droit : l’histoire des lois du système éducatif, les aides aux élèves et aux étudiants (bourses, prêts, restauration, hébergement) et la dépense publique d’éducation. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
+</ul>
+</section>
+<section id="vi.-consommer-et-épargner" class="level3">
+<h3 class="anchored" data-anchor-id="vi.-consommer-et-épargner">VI. Consommer et épargner</h3>
+<p><em>L’utilisation du revenu.</em> Ce que les ménages consomment et épargnent.</p>
+<ul>
 <li><p><a href="./consommation/">La consommation et les niveaux de vie</a></p>
 <p>La consommation finale par famille de produits depuis 2015 ; à venir, la dépense des ménages selon leur niveau de vie. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+</ul>
+</section>
+<section id="vii.-linvestissement-et-les-entreprises-publiques" class="level3">
+<h3 class="anchored" data-anchor-id="vii.-linvestissement-et-les-entreprises-publiques">VII. L’investissement et les entreprises publiques</h3>
+<p><em>L’accumulation : compte de capital et compte financier.</em> L’investissement, et les entités publiques qui détiennent le capital.</p>
+<ul>
+<li><p><a href="./entreprises_publiques/">Les entreprises publiques</a></p>
+<p>La relation financière entre l’État et les entreprises publiques : ce que le budget leur verse, ce que l’État garantit de leur dette, ce que l’État et elles se doivent, ce qu’elles lui versent, et ce que l’État a tiré de leur cession. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
 <li><p><a href="./investissement/">L’investissement</a></p>
 <p>La formation brute de capital fixe par secteur institutionnel, 2005-2025, en deux bases. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+</ul>
+</section>
+<section id="viii.-les-échanges-avec-létranger" class="level3">
+<h3 class="anchored" data-anchor-id="viii.-les-échanges-avec-létranger">VIII. Les échanges avec l’étranger</h3>
+<p><em>Le reste du monde.</em> Ce que le pays échange avec l’extérieur.</p>
+<ul>
 <li><p><a href="./echanges/">Les échanges extérieurs</a></p>
 <p>Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, périmètres déclarés. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+</ul>
+</section>
+<section id="ix.-la-vue-densemble" class="level3">
+<h3 class="anchored" data-anchor-id="ix.-la-vue-densemble">IX. La vue d’ensemble</h3>
+<p><em>La synthèse.</em> Où les instruments se rencontrent : la redistribution d’ensemble et l’état de l’art.</p>
+<ul>
+<li><p><a href="./synthese/">La synthèse</a></p>
+<p>Le compte des administrations publiques, les prélèvements obligatoires, la dépense, la redistribution mesurée par les études d’incidence, les soldes et la dette, les recoupements ; et l’index de l’état de l’art, qui vit dans chaque volume. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
 </ul>
 </section>
 </div>

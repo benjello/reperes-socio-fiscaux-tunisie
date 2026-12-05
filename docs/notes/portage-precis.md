@@ -166,10 +166,67 @@ N.B. le README (« `socle-rendre --racine . --site site` ») est périmé pour l
 il échoue (« not a Quarto project ») et laisse `site/_glossaire.qmd`, `site/precis.csl`. La commande
 est `socle-assembler` (ci-dessus).
 
+### A2 et parties (2026-12-05, suite) : plan par les comptes, `synthese`, plans et vue
+
+Décisions (humaines) : (1) parties du manifeste = plan par les comptes du précis ; (2) pages
+`plan-comptes`, `plan-thematique`, `vue-comptes` engendrées, accueil = plan par les comptes ;
+(3) sous-parties de volume (`fiscalite`, `entreprises_publiques`) : listes plates, évolution du
+socle au backlog ; (4) un rendu complet à la fin.
+
+Fait :
+- `structure-fr.yml` : 9 parties (I. Le cadre … IX. La vue d'ensemble), chapôs du précis en
+  résumé ; blocs de volume déplacés tels quels (commentaires gardés) ; `include_in_header:
+  ../accueil.html` activé (l'accueil des repères n'avait pas le style du précis, `site/accueil.html`
+  existait sans être inclus) ; objet de l'accueil : une phrase renvoie aux plans.
+- Volume `synthese` porté d'`origin/master` (13 fichiers) ; filtres, légendes, CSL copiés ;
+  glossaire (vide) : phrase des volumes sans édition arabe ; « l'ouvrage » → « le recueil » ;
+  `figures/etat_art.py` : le titre du livre est lu sans guillemets (format du socle).
+- `scripts/engendrer_plans.py`, `vues.py`, `qa_reconstruction_couverture.py` (chemins adaptés) ;
+  `site/fr/parties.yml` (vocabulaire « recueil », parties du plan A numérotées). `engendrer_plans`
+  vérifie que le plan A suit le manifeste (sinon arrêt) ; sélecteur « Vues du recueil » sans « RFC ».
+  `vues.py` : liens titrés (titre de section, non l'ancre), titre de volume ou de page générale,
+  secteurs en toutes lettres, sources en citations (`[@clé]`, repli pour `cnam-etats-financiers-2011-2015`
+  et `cnrps-guides-rapports`, sans notice), plus de « scripts/vues.py » dans la page.
+- Tests : `test_plans_vues.py` (pages à jour, plan A = manifeste, pas d'identifiant visible) ;
+  `test_qa_reconstruction.py` (7 tests du précis ; ceux de `qa_tout` et `qa_nomenclatures`,
+  lot B, non portés). pytest 78 OK.
+
+Rendu complet + `--sans-rendu --optimiser` : **recette OK (331 pages)** ; golden recapturé
+(`socle-golden capturer --site site/_site --sortie golden/contenu.json`, 331 pages : 12 nouvelles,
+accueil et `compte-secteurs` modifiés). Avertissement hérité : `?@tbl-ep-enr-jalons`.
+
+Régénération : `uv run python scripts/engendrer_plans.py && uv run python scripts/vues.py`
+(`--verifier` pour contrôler), après `socle-structurer` si le manifeste change.
+
 ## Lot B : `_dev` et pages `dev-qa-*` (26 fichiers FR, 7 AR)
 
-Pages de contrôle qualité de la reconstruction. Décision : les publier (hors manifeste ?) ou les
-laisser dans l'archive.
+Pages de contrôle qualité de la reconstruction.
+
+### Lot B fait (2026-12-05, suite)
+
+Décisions (humaines) : (1) pages `dev-qa-*` **rendues hors menu**, avec avertissement ; (2) pas de
+renvois arabes (simples relais, à voir au lot D) ; (3) issues QC sur le dépôt des repères, fermées
+côté précis ; (4) notes `qa-*` portées ; (5) `qa-questions.html` interne (dans `_dev`, régénérée).
+
+Fait :
+- 11 scripts `qa_*` portés (chemins `site/fr`, `data/seriescache`, dépôt des repères) ;
+  `scripts/qa_commun.py` : encadré « Page de contrôle interne » (montants révisables, pas
+  affirmation du recueil) en tête des 6 pages qui n'en avaient pas. `qa_tout --verifier` : les
+  commits cités par `qa-essais.csv` sont cherchés aussi dans le précis voisin (essais antérieurs au
+  portage).
+- `site/fr/_dev/` (19 fichiers) et 8 pages `dev-qa-*.qmd` ; régénérés par `qa_tout` et
+  `qa_raccord_bases` : sorties identiques au précis (seul écart : chemin `site/fr/_dev/` cité).
+- `structure-fr.yml` : les 8 pages en `pages_generales` (rendues, reliées à aucun menu ; aucune page
+  du site n'y renvoie, vérifié). `_dev/` n'est pas publié.
+- Tests : `tests/test_qa_reconstruction.py` = version du précis (qa_tout, qa_nomenclatures, secteurs) ;
+  pytest 84 OK.
+- Notes : 23 `docs/notes/qa-*.md` + `journal-chantier1-qa.md` copiées telles quelles (historique : elles
+  citent les chemins `precis/fr/…` du précis).
+- Issues : les 30 issues QC étaient **déjà transférées** du précis vers les repères (#15 à #44 ;
+  l'ancienne adresse redirige, rien à fermer côté précis). `qa-questions-issues.csv` réécrit avec
+  les numéros des repères ; `qa_issues.py` (simulation) : rien à créer.
+
+Rendu (8 pages) + `--sans-rendu --optimiser` : recette OK (339 pages), golden recapturé (339).
 
 ## Lot C : nouveaux volumes et manifeste
 
@@ -194,7 +251,7 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 
 - [x] Volumes `cadre`, `consommation`, `investissement`, `echanges` copiés (partie VI provisoire).
 - [x] `energie`, `industrie`, `logement` : option 1 faite (voir « Option 1 faite »).
-- [ ] Volumes `industrie`, `energie`, `logement` en partie IV provisoire : place définitive avec le plan A.
+- [x] Volumes `industrie`, `energie`, `logement` : partie II (activités productives) du plan par les comptes.
 - [x] `glossaire.yml` des repères : porte les 26 entrées des glossaires des trois volumes, définitions
       identiques (vérifié 2026-12-05). Les `_glossaire.qmd` restent au format du précis (équivalent
       arabe, source) : le socle ne sait pas engendrer un glossaire restreint à un volume.
@@ -206,9 +263,22 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [x] README : build du site par `socle-structurer`/`socle-assembler`/`socle-recette`.
 - [ ] Script de réécriture des renvois d'un chapitre déplacé (`@sec-…` → lien vers un autre livre) :
       candidat au socle si d'autres déplacements suivent (plan A, lot E).
-- [ ] Partie VI provisoire de `structure-fr.yml` : à refondre avec le plan A (lot C/E).
+- [x] Parties de `structure-fr.yml` refondues : plan par les comptes du précis (9 parties).
 - [x] Ancre `sec-ep-comptes` dans `entreprises_publiques/_emploi_comptes` (portée avec l'option 1).
-- [ ] A2 (plans, vues, `qa_reconstruction_couverture`) avec le lot C.
+- [x] A2 (plans, vues, `qa_reconstruction_couverture`) et volume `synthese` (voir « A2 et parties »).
+- [ ] `structure-ar.yml` : encore l'ancien ordre (5 parties) ; l'aligner sur le plan par les comptes
+      (titres arabes des 9 parties à traduire) : lot D.
+- [ ] Sous-parties de volume (`part:` du précis dans `fiscalite` et `entreprises_publiques`) : le
+      socle ne les gère pas (`Volume.chapitres: list[str]`) ; évolution du socle à proposer.
+- [x] Lot B : scripts, sorties `_dev`, pages `dev-qa-*` hors menu, tests, notes, issues (voir « Lot B fait »).
+- [ ] `qa_raccord_bases.py` n'est pas dans les sondes de `qa_tout` (comme dans le précis) : l'y ajouter ?
+- [x] Questions « Réglée » (11 sur 41) : aucune n'a d'issue (vérifié) ; les 30 issues sont les questions au comptable.
+- [ ] Pages `dev-qa-*` arabes (relais) : à décider au lot D.
+- [ ] `series-longues` : pandoc signale des divs non fermées (lignes 335 à 966 du markdown
+      intermédiaire) ; le source est équilibré, la cause est dans la sortie `asis` de ses blocs Python.
+      Page rendue et recette OK ; à corriger (héritée du précis, A1).
+- [ ] Style `.selecteur-plan` absent d'`accueil.html` (précis aussi) : le sélecteur des vues est un
+      paragraphe simple.
 - [ ] 26 entrées de catalogue ajoutées sans règle de `data/reserves-lecteur.yml` : leurs `caveats`
       sont le texte amont ; relire pour le lecteur.
 - [ ] Extraction éventuelle au socle du noyau générique des comptes (quand un deuxième pays en aura besoin).
