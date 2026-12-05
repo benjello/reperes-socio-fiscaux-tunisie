@@ -1,7 +1,10 @@
-# Édition arabe (RTL) — miroir de structure-fr.yml, restreint aux 11 volumes à source AR
-# (precis/ar/). Volume titles + résumés recopiés verbatim de precis/ar (index + _quarto.yml).
-# Les intitulés de parties (chrome de navigation) sont en arabe, calqués sur les parties FR ;
-# les 5 volumes sans résumé arabe au précis gardent un résumé vide (cf. backlog).
+# Édition arabe (RTL) — même plan que structure-fr.yml (9 parties, plan par les comptes ; lot D).
+# Les 11 volumes à source arabe (precis/ar/) sont rendus ; les autres (`edition: fr`) sont listés
+# dans l'accueil avec un lien vers l'édition française. Titres et résumés des parties, titres des
+# volumes sans édition arabe et sous-parties de `fiscalite` : propositions du terminologue
+# (docs/notes/lot-d-titres-parties-ar.md), à relire par un arabophone. Titres et résumés des
+# 11 volumes arabes : verbatim de precis/ar ; 5 résumés arabes manquent (cf. backlog).
+# Vocabulaire : parties = أقسام, volumes = أجزاء ; comptes nationaux = الحسابات الوطنية.
 site:
   titre: الملخّص الاجتماعي والجبائي في تونس
   sous_titre: تاريخ وإطار تشريعي للسياسات العمومية في تونس
@@ -27,16 +30,58 @@ site:
   - references.json
   - ../references.json
   - ../references.bib
-  objet: 'يوثّق هذا الملخّص، نصًا بنص، تطور التشريعات الاجتماعية والجبائية في تونس، أساسًا منذ الاستقلال عام 1956، ويربط كل قاعدة بمصدرها في *الرائد الرسمي*. وهو موجه للحقوقيين والاقتصاديين ومسؤولي السياسات العمومية.'
+  objet: يوثّق هذا الملخّص، نصًا بنص، تطور التشريعات الاجتماعية والجبائية في تونس، أساسًا منذ الاستقلال
+    عام 1956، ويربط كل قاعدة بمصدرها في *الرائد الرسمي*. وهو موجه للحقوقيين والاقتصاديين ومسؤولي السياسات
+    العمومية.
   pages_generales:
   - index
   - a-propos
   number_depth: 4
   toc_depth: 4
   freeze: true
+  mention_autre_edition: (النسخة الفرنسية)
 parties:
-- titre: 'I. الدخل الأولي'
-  resume: ''
+- titre: I. الإطار
+  resume: 'المقادير التي تُقرأ على ضوئها كلّ الأجزاء: السكان، والحسابات الوطنية، والمالية العمومية.'
+  volumes:
+  - slug: cadre
+    titre: الإطار
+    edition: fr
+- titre: II. الأنشطة المنتجة
+  resume: '*حساب الإنتاج.* القيمة المضافة لفروع النشاط، وما تدفعه الدولة فيها أو تموّله أو تضبط تعريفاته.'
+  volumes:
+  - slug: agriculture
+    titre: الفلاحة
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _institution.qmd
+    - _depense.qmd
+    - _credit.qmd
+    - _investissement.qmd
+    - _eau.qmd
+    - _calamites.qmd
+    - _etudes.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: transport
+    titre: النقل
+    edition: fr
+  - slug: environnement
+    titre: البيئة
+    edition: fr
+  - slug: industrie
+    titre: الصناعة والمناجم
+    edition: fr
+  - slug: energie
+    titre: الطاقة
+    edition: fr
+  - slug: logement
+    titre: السكن والبناء
+    edition: fr
+- titre: III. مداخيل العمل والنشاط
+  resume: '*تكوين المداخيل: حساب الاستغلال، ثم مداخيل الملكية.* الأجور والتأجير في القطاع العمومي، ودخل
+    المؤسسات الفردية والقطاع غير المنظّم، والدعم على المنتجات (منظومة الدعم).'
   volumes:
   - slug: marche_travail
     titre: سوق الشغل
@@ -58,7 +103,7 @@ parties:
     - _glossaire.qmd
   - slug: remunerations_publiques
     titre: الأجور في القطاع العام
-    resume: 'نطاق القطاع العام، ثم، نظامًا بنظام، بناء أجور الأعوان والاقتطاعات التي تطالها.'
+    resume: نطاق القطاع العام، ثم، نظامًا بنظام، بناء أجور الأعوان والاقتطاعات التي تطالها.
     chapitres:
     - index.qmd
     - _regime_indiciaire.qmd
@@ -69,26 +114,54 @@ parties:
     annexes:
     - _glossaire.qmd
     - _references.qmd
-- titre: 'II. الاقتطاعات'
-  resume: ''
+  - slug: informel
+    titre: 'الاقتصاد غير المنظّم: التعريفات والقياسات'
+    edition: fr
+  - slug: compensation
+    titre: الدعم
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _institution.qmd
+    - _reformes.qmd
+    - _depense.qmd
+    - _produits_base.qmd
+    - _carburants.qmd
+    - _electricite_gaz.qmd
+    - _transport.qmd
+    - _exterieurs.qmd
+    - _incidence.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: IV. الأداءات والمساهمات والمنافع
+  resume: '*التوزيع الثانوي للدخل.* ما تقتطعه الدولة والجماعات المحلية والصناديق من المداخيل، وما تسديه
+    للأسر نقدًا: الأداءات على الدخل وعلى الممتلكات، والجباية المحلية والميزانيات المحلية، والمساهمات وصناديق
+    الضمان الاجتماعي التي تتصرّف فيها، وجرايات التقاعد والمنافع الاجتماعية.'
   volumes:
   - slug: fiscalite
     titre: الجباية
-    resume: 'الضريبة على دخل الأشخاص الطبيعيين، الضريبة على الشركات، الأداء على القيمة المضافة ومعاليم الاستهلاك: ما سبقها، إرساؤها وإصلاحاتها.'
+    resume: 'الضريبة على دخل الأشخاص الطبيعيين، الضريبة على الشركات، الأداء على القيمة المضافة ومعاليم
+      الاستهلاك: ما سبقها، إرساؤها وإصلاحاتها.'
     chapitres:
     - index.qmd
-    - _impot_revenu.qmd
-    - _impot_societes.qmd
-    - _impot_fortune.qmd
-    - _contributions_conjoncturelles.qmd
-    - _patrimoine_immobilier.qmd
-    - _timbre_enregistrement.qmd
-    - _tva.qmd
-    - _droits_consommation.qmd
-    - _droits_douane.qmd
-    - _taxes_fonds_speciaux.qmd
-    - _regimes_incitation.qmd
-    - _depenses_fiscales.qmd
+    - partie: I. الضرائب الجارية على الدخل والثروة (D.5)
+      chapitres:
+      - _impot_revenu.qmd
+      - _impot_societes.qmd
+      - _impot_fortune.qmd
+      - _contributions_conjoncturelles.qmd
+    - partie: II. الضرائب على المنتجات وعلى الإنتاج (D.2)، والضرائب على رأس المال (D.91)
+      chapitres:
+      - _patrimoine_immobilier.qmd
+      - _timbre_enregistrement.qmd
+      - _tva.qmd
+      - _droits_consommation.qmd
+      - _droits_douane.qmd
+      - _taxes_fonds_speciaux.qmd
+    - partie: III. الآليات المشتركة بين الضرائب
+      chapitres:
+      - _regimes_incitation.qmd
+      - _depenses_fiscales.qmd
     annexes:
     - _tva_tableaux.qmd
     - _glossaire.qmd
@@ -109,7 +182,8 @@ parties:
     - _glossaire.qmd
   - slug: cotisations_sociales
     titre: المساهمات الاجتماعية
-    resume: 'من يساهم، على أي أساس وبأي نسبة: الإطار المشترك، كل فرع من الأصول إلى الوضع الحالي، وما يميز الأنظمة.'
+    resume: 'من يساهم، على أي أساس وبأي نسبة: الإطار المشترك، كل فرع من الأصول إلى الوضع الحالي، وما يميز
+      الأنظمة.'
     chapitres:
     - index.qmd
     - _assiette.qmd
@@ -125,12 +199,25 @@ parties:
     - _notations.qmd
     - _textes_modificatifs.qmd
     - _glossaire.qmd
-- titre: 'III. التحويلات الاجتماعية'
-  resume: ''
-  volumes:
+  - slug: caisses
+    titre: صناديق الضمان الاجتماعي
+    resume: 'الصندوق الوطني للضمان الاجتماعي، الصندوق الوطني للتقاعد والحيطة الاجتماعية والصندوق الوطني
+      للتأمين على المرض: الصناديق التي انبثقت عنها منذ فترة الحماية، وضعها المشترك، حساباتها حسب النظام
+      وعلاقاتها بالدولة.'
+    chapitres:
+    - index.qmd
+    - _histoire.qmd
+    - _statut_cadre.qmd
+    - _comptes_regimes.qmd
+    - _etat_caisses.qmd
+    - _comptes_longue_periode.qmd
+    annexes:
+    - _chronologie.qmd
+    - _glossaire.qmd
   - slug: retraites
     titre: التقاعد
-    resume: 'الجراية، في القطاع العام والقطاع الخاص: من له الحق فيها، كيف تُحسب، ماذا يؤول إليها عند وفاة صاحبها وكيف تتطور.'
+    resume: 'الجراية، في القطاع العام والقطاع الخاص: من له الحق فيها، كيف تُحسب، ماذا يؤول إليها عند وفاة
+      صاحبها وكيف تتطور.'
     chapitres:
     - index.qmd
     - _secteur_public.qmd
@@ -140,7 +227,8 @@ parties:
     - _glossaire.qmd
   - slug: prestations_sociales
     titre: المنافع الاجتماعية
-    resume: 'المنافع غير الجرايات: تلك التي تقدمها صناديق الضمان الاجتماعي، وتلك المتعلقة بالمساعدة الاجتماعية، الممنوحة بشروط الموارد.'
+    resume: 'المنافع غير الجرايات: تلك التي تقدمها صناديق الضمان الاجتماعي، وتلك المتعلقة بالمساعدة الاجتماعية،
+      الممنوحة بشروط الموارد.'
     chapitres:
     - index.qmd
     - _matrice.qmd
@@ -152,8 +240,9 @@ parties:
     annexes:
     - _annexe_circulaire_42.qmd
     - _glossaire.qmd
-- titre: 'IV. السياسات القطاعية'
-  resume: ''
+- titre: V. الصحة والتربية
+  resume: '*إعادة توزيع الدخل عينيًا.* التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة
+    أو تتكفّل بمصاريفهما.'
   volumes:
   - slug: sante
     titre: الصحة
@@ -166,49 +255,33 @@ parties:
     - _medecine_ville.qmd
     annexes:
     - _glossaire.qmd
-  - slug: compensation
-    titre: الدعم
-    resume: ''
-    chapitres:
-    - index.qmd
-    - _institution.qmd
-    - _reformes.qmd
-    - _depense.qmd
-    - _produits_base.qmd
-    - _carburants.qmd
-    - _electricite_gaz.qmd
-    - _transport.qmd
-    - _exterieurs.qmd
-    - _incidence.qmd
-    annexes:
-    - _glossaire.qmd
-  - slug: agriculture
-    titre: الفلاحة
-    resume: ''
-    chapitres:
-    - index.qmd
-    - _institution.qmd
-    - _depense.qmd
-    - _credit.qmd
-    - _investissement.qmd
-    - _eau.qmd
-    - _calamites.qmd
-    - _etudes.qmd
-    annexes:
-    - _glossaire.qmd
-- titre: 'V. المؤسسات'
-  resume: ''
+  - slug: education
+    titre: التربية والتكوين
+    edition: fr
+- titre: VI. الاستهلاك والادّخار
+  resume: '*استعمال الدخل.* ما تستهلكه الأسر وما تدّخره.'
   volumes:
-  - slug: caisses
-    titre: صناديق الضمان الاجتماعي
-    resume: 'الصندوق الوطني للضمان الاجتماعي، الصندوق الوطني للتقاعد والحيطة الاجتماعية والصندوق الوطني للتأمين على المرض: الصناديق التي انبثقت عنها منذ فترة الحماية، وضعها المشترك، حساباتها حسب النظام وعلاقاتها بالدولة.'
-    chapitres:
-    - index.qmd
-    - _histoire.qmd
-    - _statut_cadre.qmd
-    - _comptes_regimes.qmd
-    - _etat_caisses.qmd
-    - _comptes_longue_periode.qmd
-    annexes:
-    - _chronologie.qmd
-    - _glossaire.qmd
+  - slug: consommation
+    titre: الاستهلاك ومستوى العيش
+    edition: fr
+- titre: VII. الاستثمار والمنشآت العمومية
+  resume: '*التراكم: حساب رأس المال والحساب المالي.* الاستثمار، والهياكل العمومية التي تمتلك رأس المال.'
+  volumes:
+  - slug: entreprises_publiques
+    titre: المنشآت العمومية
+    edition: fr
+  - slug: investissement
+    titre: الاستثمار
+    edition: fr
+- titre: VIII. المبادلات مع الخارج
+  resume: '*بقية العالم.* ما تتبادله البلاد مع الخارج.'
+  volumes:
+  - slug: echanges
+    titre: المبادلات الخارجية
+    edition: fr
+- titre: IX. النظرة الشاملة
+  resume: '*الحوصلة.* حيث تلتقي الأدوات: إعادة التوزيع في مجملها وحالة المعارف.'
+  volumes:
+  - slug: synthese
+    titre: الحوصلة
+    edition: fr

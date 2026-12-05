@@ -10,18 +10,24 @@ book:
     center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)'
   chapters:
   - index.qmd
-  - _impot_revenu.qmd
-  - _impot_societes.qmd
-  - _impot_fortune.qmd
-  - _contributions_conjoncturelles.qmd
-  - _patrimoine_immobilier.qmd
-  - _timbre_enregistrement.qmd
-  - _tva.qmd
-  - _droits_consommation.qmd
-  - _droits_douane.qmd
-  - _taxes_fonds_speciaux.qmd
-  - _regimes_incitation.qmd
-  - _depenses_fiscales.qmd
+  - part: I. الضرائب الجارية على الدخل والثروة (D.5)
+    chapters:
+    - _impot_revenu.qmd
+    - _impot_societes.qmd
+    - _impot_fortune.qmd
+    - _contributions_conjoncturelles.qmd
+  - part: II. الضرائب على المنتجات وعلى الإنتاج (D.2)، والضرائب على رأس المال (D.91)
+    chapters:
+    - _patrimoine_immobilier.qmd
+    - _timbre_enregistrement.qmd
+    - _tva.qmd
+    - _droits_consommation.qmd
+    - _droits_douane.qmd
+    - _taxes_fonds_speciaux.qmd
+  - part: III. الآليات المشتركة بين الضرائب
+    chapters:
+    - _regimes_incitation.qmd
+    - _depenses_fiscales.qmd
   appendices:
   - _tva_tableaux.qmd
   - _glossaire.qmd

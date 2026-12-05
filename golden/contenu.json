@@ -766,7 +766,7 @@
    ]
   },
   "ar/fiscalite/_droits_consommation.html": {
-   "empreinte": "91187a1607a6a6c3ff1100aa51814bc980e6af1e",
+   "empreinte": "769c292358f72a200a111f60beb4b146debb81a2",
    "figures": 0,
    "n_cellules": 1287,
    "titres": [
@@ -1014,7 +1014,7 @@
    ]
   },
   "ar/fiscalite/_impot_revenu.html": {
-   "empreinte": "84eaf8cf980104e46a7893f612fec2587f45b88f",
+   "empreinte": "17bfd8892bcc64b30951c7d9d47e035bc2cd5e81",
    "figures": 0,
    "n_cellules": 1508,
    "titres": [
@@ -1054,7 +1054,7 @@
    ]
   },
   "ar/fiscalite/_impot_societes.html": {
-   "empreinte": "b15678f86825e32f5a107a9a530f8d8faa065cd1",
+   "empreinte": "8c762496374a477f2b5e050f6970382c8917c359",
    "figures": 0,
    "n_cellules": 733,
    "titres": [
@@ -1118,7 +1118,7 @@
    ]
   },
   "ar/fiscalite/_tva.html": {
-   "empreinte": "8c6a31917a6732367efabdb78bbfa76d50c375a9",
+   "empreinte": "71d177ddb29f4d6e6409d859a533b83b633663ef",
    "figures": 0,
    "n_cellules": 663,
    "titres": [
@@ -1146,7 +1146,7 @@
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "ec8a45a2d41149685372a61ab2669011b2584ecd",
+   "empreinte": "8ddd849ba586581bb6782976e81dbaf6aa9f0d82",
    "figures": 1,
    "n_cellules": 306,
    "titres": [
@@ -1159,17 +1159,21 @@
    ]
   },
   "ar/index.html": {
-   "empreinte": "4476d54c69fa0b8a7057e6a70df87233e406a5ab",
+   "empreinte": "474c01de2bf5901a81693714387d164131724c13",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "الملخّص الاجتماعي والجبائي في تونس",
     "Les parties",
-    "I. الدخل الأولي",
-    "II. الاقتطاعات",
-    "III. التحويلات الاجتماعية",
-    "IV. السياسات القطاعية",
-    "V. المؤسسات"
+    "I. الإطار",
+    "II. الأنشطة المنتجة",
+    "III. مداخيل العمل والنشاط",
+    "IV. الأداءات والمساهمات والمنافع",
+    "V. الصحة والتربية",
+    "VI. الاستهلاك والادّخار",
+    "VII. الاستثمار والمنشآت العمومية",
+    "VIII. المبادلات مع الخارج",
+    "IX. النظرة الشاملة"
    ]
   },
   "ar/marche_travail/_annexe_conventions.html": {

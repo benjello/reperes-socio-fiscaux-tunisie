@@ -266,20 +266,19 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [x] Parties de `structure-fr.yml` refondues : plan par les comptes du précis (9 parties).
 - [x] Ancre `sec-ep-comptes` dans `entreprises_publiques/_emploi_comptes` (portée avec l'option 1).
 - [x] A2 (plans, vues, `qa_reconstruction_couverture`) et volume `synthese` (voir « A2 et parties »).
-- [ ] `structure-ar.yml` : encore l'ancien ordre (5 parties) ; l'aligner sur le plan par les comptes :
-      lot D. Proposition du terminologue (titres et résumés arabes des 9 parties, place des 11 volumes
-      AR, titres des volumes sans AR) : `docs/notes/lot-d-titres-parties-ar.md`, **à relire** ; trancher
-      d'abord ses deux choix de vocabulaire (§ 0 : أقسام/أجزاء, الحسابات الوطنية) et le sort des parties
-      I, VI à IX sans volume arabe (masquées ou liens vers le français). Ses lacunes (§ 5 : pas de source
-      arabe des comptes nationaux dans tunisia-data, FBCF glossaire ≠ INS, JORT arabe trop court) au
-      backlog du terminologue.
+- [x] `structure-ar.yml` aligné sur le plan par les comptes (lot D, 2026-12-05) : 9 parties, 11 volumes
+      arabes rendus, 13 volumes FR listés avec lien (`edition: fr`, socle `00ce708`, verrouillé), sous-parties
+      arabes de `fiscalite`. Choix : أقسام/أجزاء, الحسابات الوطنية. Rendu `ar` (pages générales +
+      `fiscalite`), recette OK, golden recapturé (339 ; `ar/index` et 5 pages `ar/fiscalite` : gel
+      réexécuté, tableaux itables en bloc brut, titres identiques). Relecture arabophone et suites :
+      `docs/notes/backlog-edition-ar.md`.
 - [x] Sous-parties de volume : socle (`structure.SousPartie`, `partie:` + `chapitres:` dans le
       manifeste, test), commité (`d796e39`) ; `structure-fr.yml` : sous-parties du précis dans
       `fiscalite` (3) et `entreprises_publiques` (6). `structure-ar.yml` : à faire au lot D (titres AR).
 - [x] Lot B : scripts, sorties `_dev`, pages `dev-qa-*` hors menu, tests, notes, issues (voir « Lot B fait »).
 - [x] `qa_raccord_bases.py` ajouté aux sondes de `qa_tout` (0,3 s, sorties inchangées ; `--verifier` OK).
 - [x] Questions « Réglée » (11 sur 41) : aucune n'a d'issue (vérifié) ; les 30 issues sont les questions au comptable.
-- [ ] Pages `dev-qa-*` arabes (relais) : à décider au lot D.
+- [x] Pages `dev-qa-*` arabes : non (pages internes de contrôle, décidé au lot D).
 - [x] Recette avec le socle local : le contrôle de jargon échouait sur les pages internes `dev-qa-*`.
       Fait (2026-12-05) : `socle-recette` exempte du jargon et du vocabulaire les pages qui répondent
       à `[recette] pages_internes` du `socle.toml` (ou `--pages-internes`), commité ;
@@ -306,7 +305,8 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [ ] Extraction éventuelle au socle du noyau générique des comptes (quand un deuxième pays en aura besoin).
 - [x] Vocabulaire : « recueil » (appliqué ; à refaire sur les fichiers portés ensuite).
 - [x] Commit de la branche EP, fusion, puis déplacement de `_energie`, `_industrie`, `_habitat` (option 1).
-- [ ] Édition arabe des pages A1 (`precis/ar/compte-apu.qmd`…) : lot D.
+- [ ] Édition arabe des pages A1 (`precis/ar/compte-apu.qmd`…) et des pages de plan : suite du lot D
+      (`docs/notes/backlog-edition-ar.md`).
 
 ## Séparation des chantiers (2026-12-05)
 

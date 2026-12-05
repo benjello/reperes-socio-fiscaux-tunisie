@@ -1,8 +1,8 @@
 # Lot D : intitulés arabes des 9 parties (proposition)
 
-État : **proposition du terminologue, non appliquée**. Aucun fichier existant n'a été modifié
-(`structure-ar.yml` garde l'ancien plan en 5 parties). À relire par un arabophone avant de
-l'appliquer au lot D (`docs/notes/portage-precis.md`, « Lot D : édition arabe »).
+État : **appliquée le 2026-12-05** à `structure-ar.yml` (§ 1 à 3 ; choix du § 0 retenus tels que
+proposés ; parties sans volume arabe : volumes listés avec un lien vers le français). Reste **à
+relire par un arabophone** ; suivi dans `docs/notes/backlog-edition-ar.md`.
 
 Sources lues :
 
