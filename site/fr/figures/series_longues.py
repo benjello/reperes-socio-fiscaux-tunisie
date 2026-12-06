@@ -37,6 +37,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
@@ -492,6 +493,7 @@ def fig_bdp():
                 label=figtools.fig_text(lib_bdp(p)))
     ax.axhline(0, color=GRIS, lw=0.8)
     ax.set_ylabel(_f("millions de dinars courants (soldes)"))
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))  # années entières (pas 1977,5)
     ax.grid(axis="y", alpha=0.3)
     ax.legend(fontsize=7, loc="lower left", frameon=False, ncol=2)
     for s in ("top", "right"):

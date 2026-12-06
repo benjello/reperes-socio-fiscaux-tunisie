@@ -194,6 +194,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="أنت هنا"><ol><li><a href="../index.html" data-socle-href="../index.html">الملخّص الاجتماعي والجبائي في تونس</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. الأداءات والمساهمات والمنافع</a></li><li><a href="index.html" data-socle-href="index.html">التقاعد</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -306,7 +366,7 @@ l'image) ; elle n'énonce aucune date d'effet et le fascicule porte plusieurs da
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_effectifs_cnss.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_d9424233_410f_42ea_ba4a_a59abf7d7ee3" hidden="hidden">
+<table id="itables_4131ca1f_c07c_4224_b7e1_8aca9e2f1f2e" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -372,7 +432,7 @@ l'image) ; elle n'énonce aucune date d'effet et le fascicule porte plusieurs da
     </tr>
   </tbody>
 </table>
-<div id="itables_d9424233_410f_42ea_ba4a_a59abf7d7ee3_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_4131ca1f_c07c_4224_b7e1_8aca9e2f1f2e_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">النشطون</th>
       <th style="border:1px solid #ddd;padding:8px">أصحاب الجرايات</th>
@@ -399,12 +459,12 @@ l'image) ; elle n'énonce aucune date d'effet et le fascicule porte plusieurs da
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">2364623</td><td style="border:1px solid #ddd;padding:8px">821688</td><td style="border:1px solid #ddd;padding:8px">2.88</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2402269</td><td style="border:1px solid #ddd;padding:8px">871152</td><td style="border:1px solid #ddd;padding:8px">2.76</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2353743</td><td style="border:1px solid #ddd;padding:8px">904621</td><td style="border:1px solid #ddd;padding:8px">2.60</td></tr>
-</tbody></table></div><script>document.getElementById("itables_d9424233_410f_42ea_ba4a_a59abf7d7ee3")?.removeAttribute("hidden");document.getElementById("itables_d9424233_410f_42ea_ba4a_a59abf7d7ee3_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_4131ca1f_c07c_4224_b7e1_8aca9e2f1f2e")?.removeAttribute("hidden");document.getElementById("itables_4131ca1f_c07c_4224_b7e1_8aca9e2f1f2e_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_d9424233_410f_42ea_ba4a_a59abf7d7ee3:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_4131ca1f_c07c_4224_b7e1_8aca9e2f1f2e:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -480,7 +540,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_effectifs_cnrps.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_29b15095_5acb_4ce9_9cef_5499f9796065" hidden="hidden">
+<table id="itables_efe59828_8a89_48f2_8d4b_4ca34939e556" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -546,7 +606,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
     </tr>
   </tbody>
 </table>
-<div id="itables_29b15095_5acb_4ce9_9cef_5499f9796065_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_efe59828_8a89_48f2_8d4b_4ca34939e556_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">المنخرطون (بالآلاف)</th>
       <th style="border:1px solid #ddd;padding:8px">أصحاب الجرايات (بالآلاف)</th>
@@ -558,12 +618,12 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">764.4</td><td style="border:1px solid #ddd;padding:8px">393.0</td><td style="border:1px solid #ddd;padding:8px">1.95</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">776.5</td><td style="border:1px solid #ddd;padding:8px">398.6</td><td style="border:1px solid #ddd;padding:8px">1.95</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">773.8</td><td style="border:1px solid #ddd;padding:8px">407.4</td><td style="border:1px solid #ddd;padding:8px">1.90</td></tr>
-</tbody></table></div><script>document.getElementById("itables_29b15095_5acb_4ce9_9cef_5499f9796065")?.removeAttribute("hidden");document.getElementById("itables_29b15095_5acb_4ce9_9cef_5499f9796065_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_efe59828_8a89_48f2_8d4b_4ca34939e556")?.removeAttribute("hidden");document.getElementById("itables_efe59828_8a89_48f2_8d4b_4ca34939e556_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_29b15095_5acb_4ce9_9cef_5499f9796065:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_efe59828_8a89_48f2_8d4b_4ca34939e556:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -636,7 +696,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
 <p><a href="figdata/fig_ratio_demographique.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_599e3853_0cbe_45b7_a96c_5063afd6a18d" hidden="hidden">
+<table id="itables_6315899a_61eb_499f_b4a9_613a929245d5" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -702,7 +762,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
     </tr>
   </tbody>
 </table>
-<div id="itables_599e3853_0cbe_45b7_a96c_5063afd6a18d_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_6315899a_61eb_499f_b4a9_613a929245d5_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">النشطون</th>
       <th style="border:1px solid #ddd;padding:8px">أصحاب الجرايات</th>
@@ -729,12 +789,12 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">2364623</td><td style="border:1px solid #ddd;padding:8px">821688</td><td style="border:1px solid #ddd;padding:8px">2.88</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2402269</td><td style="border:1px solid #ddd;padding:8px">871152</td><td style="border:1px solid #ddd;padding:8px">2.76</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2353743</td><td style="border:1px solid #ddd;padding:8px">904621</td><td style="border:1px solid #ddd;padding:8px">2.60</td></tr>
-</tbody></table></div><script>document.getElementById("itables_599e3853_0cbe_45b7_a96c_5063afd6a18d")?.removeAttribute("hidden");document.getElementById("itables_599e3853_0cbe_45b7_a96c_5063afd6a18d_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_6315899a_61eb_499f_b4a9_613a929245d5")?.removeAttribute("hidden");document.getElementById("itables_6315899a_61eb_499f_b4a9_613a929245d5_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_599e3853_0cbe_45b7_a96c_5063afd6a18d:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_6315899a_61eb_499f_b4a9_613a929245d5:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -806,7 +866,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_ratio_regime.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_bde5b34c_93bb_49f0_a7d6_b35222a14400" hidden="hidden">
+<table id="itables_368a2c12_467a_4e4b_b834_8b5b861ac761" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -872,7 +932,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
     </tr>
   </tbody>
 </table>
-<div id="itables_bde5b34c_93bb_49f0_a7d6_b35222a14400_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_368a2c12_467a_4e4b_b834_8b5b861ac761_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>النظام (الرمز)</th>
       <th style="border:1px solid #ddd;padding:8px">النشطون</th>
       <th style="border:1px solid #ddd;padding:8px">أصحاب الجرايات</th>
@@ -886,12 +946,12 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <tr><td style="border:1px solid #ddd;padding:8px">TNSN.A</td><td style="border:1px solid #ddd;padding:8px">431316</td><td style="border:1px solid #ddd;padding:8px">117916</td><td style="border:1px solid #ddd;padding:8px">3.66</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">RSAA</td><td style="border:1px solid #ddd;padding:8px">192881</td><td style="border:1px solid #ddd;padding:8px">19866</td><td style="border:1px solid #ddd;padding:8px">9.71</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">RTFR</td><td style="border:1px solid #ddd;padding:8px">313152</td><td style="border:1px solid #ddd;padding:8px">31889</td><td style="border:1px solid #ddd;padding:8px">9.82</td></tr>
-</tbody></table></div><script>document.getElementById("itables_bde5b34c_93bb_49f0_a7d6_b35222a14400")?.removeAttribute("hidden");document.getElementById("itables_bde5b34c_93bb_49f0_a7d6_b35222a14400_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_368a2c12_467a_4e4b_b834_8b5b861ac761")?.removeAttribute("hidden");document.getElementById("itables_368a2c12_467a_4e4b_b834_8b5b861ac761_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_bde5b34c_93bb_49f0_a7d6_b35222a14400:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_368a2c12_467a_4e4b_b834_8b5b861ac761:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -963,7 +1023,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
 <p><a href="figdata/fig_pensionnes_par_nature.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_ba83fbd4_e5b7_41f0_8df1_219b4a3e17d3" hidden="hidden">
+<table id="itables_7aca4d68_aea9_46c1_9c93_c8917ef45085" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1029,7 +1089,7 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
     </tr>
   </tbody>
 </table>
-<div id="itables_ba83fbd4_e5b7_41f0_8df1_219b4a3e17d3_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_7aca4d68_aea9_46c1_9c93_c8917ef45085_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>نوع الجراية</th>
       <th style="border:1px solid #ddd;padding:8px">أصحاب الجرايات 2000</th>
       <th style="border:1px solid #ddd;padding:8px">أصحاب الجرايات 2020</th>
@@ -1040,12 +1100,12 @@ refaire cette figure sur vingt et un ans à partir d'هم. -->
 <tr><td style="border:1px solid #ddd;padding:8px">البقاء</td><td style="border:1px solid #ddd;padding:8px">63919</td><td style="border:1px solid #ddd;padding:8px">216987</td><td style="border:1px solid #ddd;padding:8px">22.22</td><td style="border:1px solid #ddd;padding:8px">23.99</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">الأيتام</td><td style="border:1px solid #ddd;padding:8px">43984</td><td style="border:1px solid #ddd;padding:8px">95847</td><td style="border:1px solid #ddd;padding:8px">15.29</td><td style="border:1px solid #ddd;padding:8px">10.60</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">العجز</td><td style="border:1px solid #ddd;padding:8px">7635</td><td style="border:1px solid #ddd;padding:8px">18151</td><td style="border:1px solid #ddd;padding:8px">2.65</td><td style="border:1px solid #ddd;padding:8px">2.01</td></tr>
-</tbody></table></div><script>document.getElementById("itables_ba83fbd4_e5b7_41f0_8df1_219b4a3e17d3")?.removeAttribute("hidden");document.getElementById("itables_ba83fbd4_e5b7_41f0_8df1_219b4a3e17d3_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_7aca4d68_aea9_46c1_9c93_c8917ef45085")?.removeAttribute("hidden");document.getElementById("itables_7aca4d68_aea9_46c1_9c93_c8917ef45085_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_ba83fbd4_e5b7_41f0_8df1_219b4a3e17d3:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_7aca4d68_aea9_46c1_9c93_c8917ef45085:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

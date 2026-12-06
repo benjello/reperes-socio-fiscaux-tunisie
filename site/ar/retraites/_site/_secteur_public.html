@@ -268,6 +268,66 @@ window.Quarto = {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="أنت هنا"><ol><li><a href="../index.html" data-socle-href="../index.html">الملخّص الاجتماعي والجبائي في تونس</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. الأداءات والمساهمات والمنافع</a></li><li><a href="index.html" data-socle-href="index.html">التقاعد</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -2244,7 +2304,7 @@ N_c\,\bar w = \frac{C}{\kappa}
 <div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
 <p><a href="figdata/fig_cnrps_taux_equilibre.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_b34adb01_9ada_4c13_be45_61859ca9f6b1" hidden="hidden">
+<table id="itables_d96622e4_263a_4d2e_9c1b_7e6d5867392f" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2310,7 +2370,7 @@ N_c\,\bar w = \frac{C}{\kappa}
     </tr>
   </tbody>
 </table>
-<div id="itables_b34adb01_9ada_4c13_be45_61859ca9f6b1_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_d96622e4_263a_4d2e_9c1b_7e6d5867392f_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">المقام</th>
       <th style="border:1px solid #ddd;padding:8px">نسبة التوازن (%)</th>
@@ -2362,12 +2422,12 @@ N_c\,\bar w = \frac{C}{\kappa}
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">تقدير: نفقات مستنتجة من أعباء الصندوق بأكمله × حصّة الجرايات 2019-2020؛ كتلة أجور الدولة × نسبة القاعدة إلى الكتلة لسنة 2020</td><td style="border:1px solid #ddd;padding:8px">33.92</td><td style="border:1px solid #ddd;padding:8px">23.70</td><td style="border:1px solid #ddd;padding:8px">10.22</td><td style="border:1px solid #ddd;padding:8px">64.43</td><td style="border:1px solid #ddd;padding:8px">52.65</td><td style="border:1px solid #ddd;padding:8px">1333.1</td><td style="border:1px solid #ddd;padding:8px">2069.0</td><td style="border:1px solid #ddd;padding:8px">6517.3</td><td style="border:1px solid #ddd;padding:8px">19211.5</td><td style="border:1px solid #ddd;padding:8px">407400</td><td style="border:1px solid #ddd;padding:8px">773800</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">33.87</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">Ministère des finances, rapport sur les entreprises publiques (annexe 9 au projet de loi de finances), rapport EP, LF 2025 (ar), p. 44 ; part : Ministère des finances, rapport sur les entreprises publiques (annexe 9 au projet de loi de finances), charges : rapport EP, LF 2023 (ar), tableau 23, p. 78 (2019), rapport EP, LF 2024 (ar), tableau 28, p. 68 (2020) ; dépenses du régime : CNRPS, rapport d'activité 2020, p. 59</td><td style="border:1px solid #ddd;padding:8px">Ministère des finances, répartition économique des dépenses du budget de l'État, ligne « Rémunérations publiques » (série masse-salariale-ratios) ; rapport de 2020 : calcul</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">تقدير: نفقات مستنتجة من أعباء الصندوق بأكمله × حصّة الجرايات 2019-2020؛ كتلة أجور الدولة × نسبة القاعدة إلى الكتلة لسنة 2020</td><td style="border:1px solid #ddd;padding:8px">33.31</td><td style="border:1px solid #ddd;padding:8px">23.70</td><td style="border:1px solid #ddd;padding:8px">9.61</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">6699.1</td><td style="border:1px solid #ddd;padding:8px">20114.0</td><td style="border:1px solid #ddd;padding:8px">420500</td><td style="border:1px solid #ddd;padding:8px"><na></na></td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">32.63</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">Ministère des finances, rapport sur les entreprises publiques (annexe 9 au projet de loi de finances), rapport EP, LF 2025 (ar), p. 44 ; part : Ministère des finances, rapport sur les entreprises publiques (annexe 9 au projet de loi de finances), charges : rapport EP, LF 2023 (ar), tableau 23, p. 78 (2019), rapport EP, LF 2024 (ar), tableau 28, p. 68 (2020) ; dépenses du régime : CNRPS, rapport d'activité 2020, p. 59</td><td style="border:1px solid #ddd;padding:8px">Ministère des finances, répartition économique des dépenses du budget de l'État, ligne « Rémunérations publiques » (série masse-salariale-ratios) ; rapport de 2020 : calcul</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">تقدير: نفقات مستنتجة من أعباء الصندوق بأكمله × حصّة الجرايات 2019-2020؛ كتلة أجور الدولة × نسبة القاعدة إلى الكتلة لسنة 2020</td><td style="border:1px solid #ddd;padding:8px">35.74</td><td style="border:1px solid #ddd;padding:8px">23.70</td><td style="border:1px solid #ddd;padding:8px">12.04</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">7383.6</td><td style="border:1px solid #ddd;padding:8px">20660.0</td><td style="border:1px solid #ddd;padding:8px">444300</td><td style="border:1px solid #ddd;padding:8px"><na></na></td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">33.43</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">Ministère des finances, rapport sur les entreprises publiques (annexe 9 au projet de loi de finances), rapport EP, LF 2025 (ar), p. 44 ; part : Ministère des finances, rapport sur les entreprises publiques (annexe 9 au projet de loi de finances), charges : rapport EP, LF 2023 (ar), tableau 23, p. 78 (2019), rapport EP, LF 2024 (ar), tableau 28, p. 68 (2020) ; dépenses du régime : CNRPS, rapport d'activité 2020, p. 59</td><td style="border:1px solid #ddd;padding:8px">Ministère des finances, répartition économique des dépenses du budget de l'État, ligne « Rémunérations publiques » (série masse-salariale-ratios) ; rapport de 2020 : calcul</td></tr>
-</tbody></table></div><script>document.getElementById("itables_b34adb01_9ada_4c13_be45_61859ca9f6b1")?.removeAttribute("hidden");document.getElementById("itables_b34adb01_9ada_4c13_be45_61859ca9f6b1_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_d96622e4_263a_4d2e_9c1b_7e6d5867392f")?.removeAttribute("hidden");document.getElementById("itables_d96622e4_263a_4d2e_9c1b_7e6d5867392f_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_b34adb01_9ada_4c13_be45_61859ca9f6b1:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_d96622e4_263a_4d2e_9c1b_7e6d5867392f:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2446,7 +2506,7 @@ N_c\,\bar w = \frac{C}{\kappa}
 <div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
 <p><a href="figdata/fig_cnrps_taux_equilibre_decomposition.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_6a5980c9_78f3_49ea_93de_5bf52eb658c0" hidden="hidden">
+<table id="itables_cf24617e_6c0e_4e18_98dc_a71884965357" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2512,7 +2572,7 @@ N_c\,\bar w = \frac{C}{\kappa}
     </tr>
   </tbody>
 </table>
-<div id="itables_6a5980c9_78f3_49ea_93de_5bf52eb658c0_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_cf24617e_6c0e_4e18_98dc_a71884965357_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">المقام</th>
       <th style="border:1px solid #ddd;padding:8px">سنة الأساس (= 100)</th>
@@ -2550,12 +2610,12 @@ N_c\,\bar w = \frac{C}{\kappa}
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">أجور مستنتجة من مساهمات معاد تركيبها (مستوى 2018 + الزيادات المنشورة)</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">196.9</td><td style="border:1px solid #ddd;padding:8px">112.5</td><td style="border:1px solid #ddd;padding:8px">175.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">أجور مستنتجة من مساهمات معاد تركيبها (مستوى 2018 + الزيادات المنشورة)</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">189.4</td><td style="border:1px solid #ddd;padding:8px">108.4</td><td style="border:1px solid #ddd;padding:8px">174.7</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">تقدير: نفقات مستنتجة من أعباء الصندوق بأكمله × حصّة الجرايات 2019-2020؛ كتلة أجور الدولة × نسبة القاعدة إلى الكتلة لسنة 2020</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">198.3</td><td style="border:1px solid #ddd;padding:8px">110.6</td><td style="border:1px solid #ddd;padding:8px">179.2</td></tr>
-</tbody></table></div><script>document.getElementById("itables_6a5980c9_78f3_49ea_93de_5bf52eb658c0")?.removeAttribute("hidden");document.getElementById("itables_6a5980c9_78f3_49ea_93de_5bf52eb658c0_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_cf24617e_6c0e_4e18_98dc_a71884965357")?.removeAttribute("hidden");document.getElementById("itables_cf24617e_6c0e_4e18_98dc_a71884965357_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_6a5980c9_78f3_49ea_93de_5bf52eb658c0:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_cf24617e_6c0e_4e18_98dc_a71884965357:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2633,7 +2693,7 @@ N_c\,\bar w = \frac{C}{\kappa}
 <div id="tabset-11-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-11-2-tab">
 <p><a href="figdata/fig_cnrps_pension_salaire_niveaux.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_222004df_ef3a_40bd_9778_f3f37e891397" hidden="hidden">
+<table id="itables_7107f95e_7b75_4d4f_a224_bf4473c2e053" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2699,7 +2759,7 @@ N_c\,\bar w = \frac{C}{\kappa}
     </tr>
   </tbody>
 </table>
-<div id="itables_222004df_ef3a_40bd_9778_f3f37e891397_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_7107f95e_7b75_4d4f_a224_bf4473c2e053_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">المقام</th>
       <th style="border:1px solid #ddd;padding:8px">معدّل الجراية (د/شهر)</th>
@@ -2736,12 +2796,12 @@ N_c\,\bar w = \frac{C}{\kappa}
 <tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">أجور مستنتجة من مساهمات معاد تركيبها (مستوى 2018 + الزيادات المنشورة)</td><td style="border:1px solid #ddd;padding:8px">1190.3</td><td style="border:1px solid #ddd;padding:8px">1816.6</td><td style="border:1px solid #ddd;padding:8px">65.5</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">أجور مستنتجة من مساهمات معاد تركيبها (مستوى 2018 + الزيادات المنشورة)</td><td style="border:1px solid #ddd;padding:8px">1238.7</td><td style="border:1px solid #ddd;padding:8px">1962.1</td><td style="border:1px solid #ddd;padding:8px">63.1</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">تقدير: نفقات مستنتجة من أعباء الصندوق بأكمله × حصّة الجرايات 2019-2020؛ كتلة أجور الدولة × نسبة القاعدة إلى الكتلة لسنة 2020</td><td style="border:1px solid #ddd;padding:8px">1333.1</td><td style="border:1px solid #ddd;padding:8px">2069.0</td><td style="border:1px solid #ddd;padding:8px">64.4</td></tr>
-</tbody></table></div><script>document.getElementById("itables_222004df_ef3a_40bd_9778_f3f37e891397")?.removeAttribute("hidden");document.getElementById("itables_222004df_ef3a_40bd_9778_f3f37e891397_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_7107f95e_7b75_4d4f_a224_bf4473c2e053")?.removeAttribute("hidden");document.getElementById("itables_7107f95e_7b75_4d4f_a224_bf4473c2e053_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_222004df_ef3a_40bd_9778_f3f37e891397:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_7107f95e_7b75_4d4f_a224_bf4473c2e053:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

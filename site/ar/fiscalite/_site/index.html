@@ -280,6 +280,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="أنت هنا"><ol><li><a href="../index.html" data-socle-href="../index.html">الملخّص الاجتماعي والجبائي في تونس</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. الأداءات والمساهمات والمنافع</a></li><li><a href="index.html" data-socle-href="index.html">الجباية</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -395,7 +455,7 @@ div.csl-indent {
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_recettes_composition.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_ec3705b5_632a_4f3d_8132_b7a7db217d3c" hidden="hidden">
+<table id="itables_e63d377a_4022_4401_8008_16a05f73a325" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -461,7 +521,7 @@ div.csl-indent {
     </tr>
   </tbody>
 </table>
-<div id="itables_ec3705b5_632a_4f3d_8132_b7a7db217d3c_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_e63d377a_4022_4401_8008_16a05f73a325_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">الضريبة على الدخل</th>
       <th style="border:1px solid #ddd;padding:8px">الضريبة على الشركات</th>
@@ -510,12 +570,12 @@ div.csl-indent {
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">29.90</td><td style="border:1px solid #ddd;padding:8px">12.24</td><td style="border:1px solid #ddd;padding:8px">27.51</td><td style="border:1px solid #ddd;padding:8px">10.01</td><td style="border:1px solid #ddd;padding:8px">4.86</td><td style="border:1px solid #ddd;padding:8px">15.47</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">29.66</td><td style="border:1px solid #ddd;padding:8px">13.00</td><td style="border:1px solid #ddd;padding:8px">26.97</td><td style="border:1px solid #ddd;padding:8px">9.55</td><td style="border:1px solid #ddd;padding:8px">4.96</td><td style="border:1px solid #ddd;padding:8px">15.85</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">28.86</td><td style="border:1px solid #ddd;padding:8px">14.55</td><td style="border:1px solid #ddd;padding:8px">26.20</td><td style="border:1px solid #ddd;padding:8px">9.47</td><td style="border:1px solid #ddd;padding:8px">5.09</td><td style="border:1px solid #ddd;padding:8px">15.83</td></tr>
-</tbody></table></div><script>document.getElementById("itables_ec3705b5_632a_4f3d_8132_b7a7db217d3c")?.removeAttribute("hidden");document.getElementById("itables_ec3705b5_632a_4f3d_8132_b7a7db217d3c_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_e63d377a_4022_4401_8008_16a05f73a325")?.removeAttribute("hidden");document.getElementById("itables_e63d377a_4022_4401_8008_16a05f73a325_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_ec3705b5_632a_4f3d_8132_b7a7db217d3c:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_e63d377a_4022_4401_8008_16a05f73a325:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
