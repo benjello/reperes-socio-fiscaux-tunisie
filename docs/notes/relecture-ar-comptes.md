@@ -182,3 +182,17 @@ part du montant / du compte couverte = حصة المبلغ / الحساب الم
 الموحّدة ; fonds de concours = موارد الأموال المشاركة ; comptes spéciaux du Trésor = الصناديق الخاصة
 للخزينة ; remboursement de crédit de TVA = استرجاع فائض الأداء ; péréquation, rachats, bonification
 (CNRPS) = التعديل والاسترجاع والتنفيل.
+
+## Libellés des postes (ajout du 2026-12-06)
+
+43 libellés de postes (domaine `poste` de `site/ar/libelles-comptes.csv`, statuts et sources dans
+la table) ; les pages affichent désormais ces libellés au lieu des identifiants. Points à trancher :
+
+- titres budgétaires : « moyens des services » (وسائل المصالح, non relu au JORT), « dépenses
+  d'équipement » (نفقات التجهيز), « rémunérations publiques » (تأجير أعوان …) : libellé officiel ?
+- intérêts : فوائض (forme de la table, opération D.41) ou فوائد (glossaire des finances locales) ?
+- soins de l'assurance maladie : « منافع العلاج للصندوق الوطني للتأمين على المرض » convient-il ?
+- intitulés arabes de la balance des paiements de la BCT pour la rémunération des salariés
+  (reçue du / versée au reste du monde) et les transferts personnels ;
+- cotisations : « المساهمات الاجتماعية لفائدة + caisse » (la forme courte « مساهمات الصندوق » ferait
+  croire que la caisse cotise) ; noms des caisses écrits en entier (pas de sigle latin).
