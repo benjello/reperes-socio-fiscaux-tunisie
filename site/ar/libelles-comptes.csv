@@ -1,0 +1,156 @@
+domaine,cle,code,fr,fr_variantes,ar,statut,source,decision,variante
+compte,Compte de production,I,Compte de production,,حساب الإنتاج,vérifié,sna2008-ar p. 93,,
+compte,Compte d'exploitation,II.1.1,Compte d'exploitation,,حساب الاستغلال,à vérifier,glossaire (فائض الاستغلال),,حساب توليد الدخل (sna2008-ar p. 17)
+compte,Compte d'affectation des revenus primaires,II.1.2,Compte d'affectation des revenus primaires,,حساب تخصيص الدخل الأولي,vérifié,sna2008-ar p. 17,,
+compte,Compte de distribution secondaire du revenu,II.2,Compte de distribution secondaire du revenu,,حساب التوزيع الثانوي للدخل,vérifié,sna2008-ar p. 19,,
+compte,Compte d'utilisation du revenu disponible,II.4.1,Compte d'utilisation du revenu disponible,,حساب استعمال الدخل المتاح,probable,sna2008-ar p. 22 ; ins-annuaire p. 277,,حساب استخدام الدخل المتاح (sna2008-ar)
+compte,Compte de revenu,,Compte de revenu (base 1983),,حساب الدخل,probable,construit,,
+compte,Compte de capital,III.1,Compte de capital,,حساب رأس المال,vérifié,sna2008-ar p. 23,,
+compte,Compte financier,III.2,Compte financier,,الحساب المالي,vérifié,sna2008-ar p. 26 ; glossaire compte-financier,,
+compte,Compte extérieur des biens et services,V.I,Compte extérieur des biens et services,,الحساب الخارجي للسلع والخدمات,vérifié,"sna2008-ar p. 31, 101",,
+compte,Compte extérieur Biens & Services,V.I,Compte extérieur Biens & Services,,الحساب الخارجي للسلع والخدمات,vérifié,"sna2008-ar p. 31, 101",,
+compte,Compte extérieur des revenus primaires,V.II,Compte extérieur des revenus primaires,,الحساب الخارجي للدخل الأولي,probable,"sna2008-ar p. 521, 734",,
+compte,Compte extérieur des transferts courants,V.II,Compte extérieur des transferts courants,,الحساب الخارجي للتحويلات الجارية,probable,sna2008-ar p. 809 (construit),,
+compte,Production ou Compte extérieur Biens & Services,,Production ou Compte extérieur Biens & Services,,حساب الإنتاج أو الحساب الخارجي للسلع والخدمات,probable,construit,,
+compte,Compte des opérations avec l'extérieur,,Compte des opérations avec l'extérieur (INS),,حساب العمليات مع الخارج,vérifié,ins-annuaire p. 287,,
+cote,ressources,,ressources,,الموارد,vérifié,ins-annuaire p. 288 ; sna2008-ar p. 93,,
+cote,emplois,,emplois,,الاستعمالات,vérifié,"ins-annuaire p. 277, 287",,الاستخدامات (sna2008-ar p. 93)
+colonne,total-ressources-emplois,,Total ressources – emplois,,مجموع الموارد والاستعمالات,vérifié,ins-annuaire p. 277,,
+colonne,secteur,,secteur,,القطاع,vérifié,sna2008-ar p. 11,,
+colonne,sous-secteur,,sous-secteur,,القطاع الفرعي,vérifié,sna2008-ar p. 11,,
+colonne,dont,,dont,,منها,vérifié,ins-annuaire p. 285,,
+colonne,total,,Total,,المجموع,vérifié,ins-annuaire p. 287-288,,
+colonne,total-financier,,Total financier,,المجموع المالي,vérifié,ins-annuaire p. 287-288,,
+colonne,ajustement,,Ajustement,,التعديلات,vérifié,ins-annuaire p. 287,,
+colonne,bs,,BS (biens et services),,السلع والخدمات,vérifié,ins-annuaire p. 277,,
+colonne,consolide,,consolidé,,الموحَّد,probable,sna2008-ar p. 10,,
+colonne,prix-courants,,prix courants,,الأسعار الجارية,vérifié,ins-annuaire p. 277,,
+colonne,md,,millions de dinars (MD),,مليون دينار,vérifié,ins-annuaire p. 277,,
+secteur,secteur-institutionnel,,Secteur institutionnel,,القطاع المؤسسي,vérifié,"sna2008-ar p. 3, 11 ; glossaire",,
+secteur,s1,S1,Économie totale,,مجموع الاقتصاد,vérifié,sna2008-ar p. 802,,
+secteur,snf,S11,Sociétés non financières,sociétés non financières,الشركات غير المالية,vérifié,ins-annuaire p. 280-281 ; sna2008-ar p. 802,,
+secteur,sf,S12,Sociétés financières,sociétés financières,الشركات المالية,probable,sna2008-ar p. 802 ; imfgfsm2014-ar,,"المؤسسات المالية (ins-annuaire p. 280-281, libellé fr « Institutions financières »)"
+secteur,apu,S13,Administrations publiques,administrations publiques,الإدارات العمومية,vérifié,ins-annuaire p. 281 ; INS portail tab. 74,,الحكومة العامة (sna2008-ar ; imfgfsm2014-ar)
+secteur,apu-consolide,S13-consolide,Administrations publiques (consolidé),,الإدارات العمومية (الموحَّد),probable,construit,,
+secteur,apu_centrale,S1311,Administration centrale,administration centrale,الإدارة المركزية,probable,JORT (sommaires 2010-2013),,الحكومة المركزية (sna2008-ar p. 805)
+secteur,apu_locale,S1313,Collectivités locales,collectivités locales,الجماعات المحلية,vérifié,JORT ; glossaire collectivite-locale,,
+secteur,apu_secu,S1314,Administrations de sécurité sociale,sécurité sociale,الصناديق الاجتماعية,probable,"JORT, lf-2013 art. 32",,صناديق الضمان الاجتماعي (imfgfsm2014-ar)
+secteur,menages,S14,Ménages,ménages,الأسر,vérifié,ins-annuaire p. 280-281,,الأسر المعيشية (sna2008-ar)
+secteur,isbl,S15,Institutions sans but lucratif au service des ménages,,المؤسسات غير الهادفة للربح التي تخدم الأسر,vérifié,ins-annuaire p. 283 ; sna2008-ar p. 806,,
+secteur,rdm,S2,Reste du monde,reste du monde,بقية العالم,vérifié,sna2008-ar p. 806 ; imfgfsm2014-ar,,الخارج (ins-annuaire p. 287)
+operation,production,P.1,Production (des biens et services),,الإنتاج (إنتاج السلع والخدمات),vérifié,sna2008-ar p. 806,,
+operation,production_bs_marchands,P.1,Production des biens et services marchands,,إنتاج السلع والخدمات المسوَّقة,probable,ins-annuaire p. 283 (construit),,
+operation,production_marchande,P.11,Production marchande,,الإنتاج المسوَّق,probable,ins-annuaire p. 283,,المخرج السوقي (sna2008-ar p. 806)
+operation,production_non_marchande,P.13,Production non marchande,,الإنتاج غير المسوَّق,probable,ins-annuaire p. 283,,
+operation,production_sifim,P.1,Production de SIFIM,,إنتاج خدمات الوساطة المالية المقاسة بصورة غير مباشرة,vérifié,sna2008-ar p. 851,,
+operation,production_services_assurance,P.1,Production de services d'assurance,,إنتاج خدمات التأمين,probable,sna2008-ar p. 22,,
+operation,consommation_intermediaire,P.2,Consommation intermédiaire,,الاستهلاك الوسيط,vérifié,"sna2008-ar p. 93, 806",,
+operation,consommation_finale,P.3,Dépense de consommation finale,,الإنفاق الاستهلاكي النهائي,vérifié,sna2008-ar p. 806,,الاستهلاك النهائي (ins-annuaire p. 277)
+operation,fbcf,P.51g,Formation brute de capital fixe,,تكوين رأس المال الثابت الإجمالي,vérifié,ins-annuaire p. 285 ; sna2008-ar p. 807,B,"إجمالي تكوين رأس المال الثابت (INS portail tab. 73, 76) ; التكوين الخام لرأس المال الثابت (glossaire)"
+operation,variation_stocks,P.52,Variation de stocks,,تغيّر المخزون,vérifié,ins-annuaire p. 277,,
+operation,exportations,P.6,Exportations de biens et services,,صادرات السلع والخدمات,vérifié,"ins-annuaire p. 277, 287 ; sna2008-ar p. 807",,
+operation,exportations_biens,P.61,Exportations de biens,,صادرات السلع,vérifié,ins-annuaire p. 287,,
+operation,exportations_services,P.62,Exportations de services,,صادرات الخدمات,vérifié,ins-annuaire p. 287,,
+operation,importations,P.7,Importations de biens et services,,واردات السلع والخدمات,vérifié,"ins-annuaire p. 277, 288",,
+operation,importations_biens,P.71,Importations de biens,,واردات السلع,vérifié,ins-annuaire p. 288,,
+operation,importations_services,P.72,Importations de services,,واردات الخدمات,vérifié,ins-annuaire p. 288,,
+operation,actifs_non_produits,NP,Acquisitions moins cessions d'actifs non produits,,اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها,probable,sna2008-ar p. 807 ; glossaire (التفويت),,
+operation,remuneration_salaries,D.1,Rémunération des salariés,,تأجير الأجراء,à vérifier,JORT ; glossaire,,تعويضات العاملين (sna2008-ar p. 808) ; الأجور (ins-annuaire p. 287)
+operation,salaires_bruts,D.11,Salaires et traitements bruts,,الأجور والمرتبات الخام,probable,sna2008-ar p. 18 ; glossaire salaire-brut,B,
+operation,cotisations_employeurs,D.12,Cotisations sociales à la charge des employeurs,,المساهمات الاجتماعية المحمولة على المؤجر,vérifié,lf-2013 art. 32,,
+operation,impots_production_importations,D.2,Impôts sur la production et les importations,,الأداءات على الإنتاج والتوريد,probable,JORT ; sna2008-ar p. 808,C,الضرائب على الإنتاج والواردات (sna2008-ar)
+operation,tva,D.211,TVA (non déductible),,الأداء على القيمة المضافة (غير القابل للطرح),vérifié,JORT,,
+operation,impots_importations,D.212,Droits et impôts sur les importations (hors TVA),,المعاليم والأداءات على التوريد (باستثناء الأداء على القيمة المضافة),probable,JORT ; sna2008-ar p. 808,C,
+operation,impots_exportations,D.213,Impôts sur les exportations,,الأداءات على التصدير,probable,JORT ; sna2008-ar p. 808,C,
+operation,autres_impots_produits,D.214,Autres impôts sur les produits,,أداءات أخرى على المنتجات,probable,sna2008-ar p. 808,C,
+operation,autres_impots_production,D.29,Autres impôts sur la production,,أداءات أخرى على الإنتاج,probable,sna2008-ar p. 808,C,ضرائب أخرى على الإنتاج
+operation,subventions,D.3,Subventions,,الدعم,vérifié,ins-annuaire p. 283 ; glossaire,,الإعانات (sna2008-ar)
+operation,subventions_produits,D.31,Subventions sur les produits,,الدعم على المنتجات,probable,INS portail tab. 72 ; sna2008-ar p. 808,,
+operation,autres_subventions_production,D.39,Subventions sur la production,,دعم آخر على الإنتاج,probable,sna2008-ar p. 808,,
+operation,impots_nets_production_importations,D.2-D.3,Impôts moins subventions,,الأداءات الصافية من الدعم,vérifié,ins-annuaire p. 283-284,C,
+operation,impots_nets_produits,D.21-D.31,Impôts moins subventions sur les produits,,الأداءات الصافية من الدعم على المنتجات,vérifié,ins-annuaire p. 283-284,C,الضرائب على المنتجات صافية من الدعم (glossaire)
+operation,impots_nets_production,D.29-D.39,Impôts moins subventions sur la production,,الأداءات الصافية من الدعم على الإنتاج,probable,ins-annuaire p. 283 (construit),C,
+operation,revenus_propriete,D.4,Revenus de la propriété,,مداخيل الملكية,probable,sna2008-ar p. 808 ; ins-annuaire p. 280,,
+operation,interets,D.41,Intérêts,,الفوائض,vérifié,ins-annuaire p. 287-288 ; lf-2013,,الفائدة (sna2008-ar)
+operation,correction_sifim,D.41,Correction SIFIM,,تصحيح خدمات الوساطة المالية المقاسة بصورة غير مباشرة,probable,sna2008-ar p. 851,,
+operation,revenus_distribues,D.42,Revenus distribués des sociétés,,المداخيل الموزعة للشركات,probable,ins-annuaire p. 287 ; sna2008-ar p. 808,,
+operation,revenus_propriete_assures,D.44,Revenus de la propriété attribués aux assurés,,مداخيل الملكية الراجعة للمؤمَّن لهم,à vérifier,sna2008-ar p. 19,,
+operation,loyers,D.45,Loyers (des terrains et gisements),,الريوع (ريوع الأراضي والمكامن),probable,sna2008-ar p. 19,,
+operation,impots_courants,D.5,Impôts courants sur le revenu et le patrimoine,,الأداءات الجارية على الدخل والثروة,probable,JORT ; sna2008-ar p. 809 ; ins-annuaire p. 287,C,الضرائب الجارية على الدخل والثروة (sna2008-ar)
+operation,cotisations_sociales,D.61,Cotisations sociales,,المساهمات الاجتماعية,vérifié,glossaire cotisations-sociales ; sna2008-ar p. 809,,
+operation,prestations_especes,D.62,Prestations sociales en espèces,,المنافع الاجتماعية النقدية,vérifié,sna2008-ar p. 809 ; glossaire prestation-monetaire,,المنافع الاجتماعية غير التحويلات الاجتماعية العينية
+operation,transferts_sociaux_nature,D.63,Transferts sociaux en nature,,التحويلات الاجتماعية العينية,vérifié,sna2008-ar p. 810,,
+operation,autres_transferts_courants,D.7,Autres transferts courants,,التحويلات الجارية الأخرى,vérifié,sna2008-ar p. 809 ; ins-annuaire p. 287,,
+operation,primes_assurance_dommages,D.71,Primes nettes d'assurance-dommages,,صافي أقساط التأمين ضد الأضرار,vérifié,ins-annuaire p. 287-288,,
+operation,indemnites_assurance_dommages,D.72,Indemnités d'assurance-dommages,,تعويضات التأمين ضد الأضرار,probable,sna2008-ar p. 809,,منح التأمين ضد الأضرار (ins-annuaire p. 287-288)
+operation,transferts_entre_administrations,D.73,Transferts courants entre administrations publiques,,التحويلات الجارية بين الإدارات العمومية,probable,sna2008-ar p. 809 (construit),,
+operation,cooperation_internationale,D.74,Coopération internationale courante,,التعاون الدولي الجاري,vérifié,"sna2008-ar p. 21, 809",,
+operation,transferts_courants_divers,D.75,Transferts courants divers,,تحويلات جارية متنوعة,vérifié,sna2008-ar p. 809,,
+operation,transferts_capital,D.9,Transferts en capital,,التحويلات الرأسمالية,vérifié,"sna2008-ar p. 26, 811 ; imfgfsm2014-ar",,تحويلات لرأس المال (ins-annuaire p. 281)
+operation,transferts_capital_a_recevoir,D.9r,Transferts en capital à recevoir (+),,التحويلات الرأسمالية المستحقة القبض (+),probable,sna2008-ar p. 811,,
+operation,impots_capital,D.91,Impôts en capital,,الأداءات على رأس المال,probable,"JORT ; sna2008-ar p. 26, 811",C,الضرائب على رأس المال
+operation,aides_investissement,D.92,Aides à l'investissement,,منح الاستثمار,vérifié,sna2008-ar p. 26 ; JORT,,
+operation,autres_transferts_capital,D.99,Autres transferts en capital,,التحويلات الرأسمالية الأخرى,vérifié,sna2008-ar p. 811,,
+operation,or_dts,F.1,Or monétaire et DTS,,الذهب النقدي وحقوق السحب الخاصة,vérifié,ins-annuaire p. 288 ; sna2008-ar p. 811,,
+operation,numeraire_depots,F.2,Numéraire et dépôts,,العملة والودائع,vérifié,ins-annuaire p. 287-288,,
+operation,titres_creance,F.3,Titres de créance,,سندات الدين,vérifié,sna2008-ar p. 811 ; imfgfsm2014-ar,,
+operation,credits,F.4,Crédits,,القروض,vérifié,ins-annuaire p. 287 ; sna2008-ar p. 811,,
+operation,actions_opc,F.5,Actions et titres d'OPC,,الأسهم وصناديق الاستثمار المشترك,vérifié,ins-annuaire p. 287-288,,
+operation,provisions_assurance,F.6,Provisions techniques d'assurance,,الاحتياطيات الفنية للتأمين,probable,imfgfsm2014-ar ; sna2008-ar p. 812,,
+operation,autres_comptes,F.8,Autres comptes à recevoir ou à payer,,حسابات القبض أو الدفع الأخرى,vérifié,ins-annuaire p. 287-288,,
+operation,valeur_ajoutee_brute,B.1g,Valeur ajoutée brute,,القيمة المضافة الإجمالية,vérifié,sna2008-ar p. 813 ; INS portail tab. 72,B,القيمة المضافة (الخام) (glossaire)
+operation,revenu_exploitation,B.2g/B.3g,Revenu d'exploitation,,فائض الاستغلال الإجمالي / الدخل المختلط,probable,glossaire revenu-exploitation-mixte ; sna2008-ar p. 813,B,فائض التشغيل الإجمالي (sna2008-ar)
+operation,solde_revenus_primaires,B.5g,Solde des revenus primaires / Revenu national,,رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي,probable,sna2008-ar p. 813 ; ins-annuaire p. 280,A;B,… / الدخل القومي الإجمالي (ins-annuaire p. 280)
+operation,revenu_disponible_brut,B.6g,Revenu disponible brut,,الدخل المتاح الإجمالي,vérifié,ins-annuaire p. 280 ; sna2008-ar p. 813,B,الدخل المتاح الخام (glossaire)
+operation,revenu_disponible_ajuste,B.7g,Revenu disponible ajusté,,الدخل المتاح المعدَّل الإجمالي,vérifié,"sna2008-ar p. 20, 813",B,
+operation,epargne_brute,B.8g,Épargne brute,,الادخار الخام,vérifié,ins-annuaire p. 281,B,الادخار الإجمالي (sna2008-ar p. 813)
+operation,capacite_financement,B.9,Capacité ou besoin de financement,,القدرة أو الحاجة إلى التمويل,probable,"ins-annuaire p. 281, 288 ; glossaire",,القدرة على التمويل أو الحاجة إليه (glossaire)
+operation,solde_creances_dettes,B.9f,Solde des créances et dettes,,رصيد المستحقات والديون,à vérifier,"ins-annuaire p. 281, 287 (rédactions divergentes)",,
+operation,ecart_statistique,B.9-B.9f,Écart statistique,,التباين الإحصائي,vérifié,sna2008-ar p. 618,,
+operation,solde_echanges_exterieurs,B.11,Solde des échanges extérieurs de biens et services,,رصيد المبادلات الخارجية من السلع والخدمات,probable,ins-annuaire p. 279 ; sna2008-ar p. 813,,الميزان الخارجي للسلع والخدمات (sna2008-ar)
+operation,solde_operations_courantes,B.12,Solde des opérations courantes avec l'extérieur,,رصيد العمليات الجارية مع الخارج,probable,ins-annuaire p. 287 ; sna2008-ar p. 813,,
+agregat,pib,B.1*g,Produit intérieur brut,,الناتج المحلي الإجمالي,vérifié,ins-annuaire p. 277 ; glossaire pib,,
+agregat,revenu_national_brut,,Revenu national brut,,الدخل الوطني الإجمالي,vérifié,ins-annuaire p. 280 (forme القومي),A;B,الدخل القومي الإجمالي (ins-annuaire) ; الدخل الوطني الخام (glossaire)
+agregat,revenu_national_disponible_brut,B.6g (S1),Revenu national disponible brut,,الدخل الوطني المتاح الإجمالي,vérifié,ins-annuaire p. 280 (forme القومي),A;B,الدخل القومي المتاح الإجمالي (ins-annuaire) ; الدخل الوطني المتاح الخام (glossaire)
+agregat,epargne_nationale_brute,B.8g (S1),Épargne nationale brute,,الادخار الوطني الخام,vérifié,ins-annuaire p. 280-281 (forme القومي),A;B,الادخار القومي الخام (ins-annuaire)
+agregat,consommation_finale_agregat,P.3/P.4,Consommation finale,,الاستهلاك النهائي,vérifié,"ins-annuaire p. 277, 280 ; glossaire",,
+agregat,formation_brute_capital,P.5,Formation brute de capital,,تكوين رأس المال,vérifié,ins-annuaire p. 281,,
+agregat,raccord_financier,,Raccord financier,,التسوية المالية,à vérifier,,,
+agregat,transferts_courants_publics_prives,,Transferts courants publics / privés (INS),,تحويلات جارية عمومية / خاصة,vérifié,ins-annuaire p. 287-288,,
+agregat,variations_creances_dettes,,Variations des créances / des dettes,,تغيّرات المستحقات / تغيّرات الديون,probable,"ins-annuaire p. 247, 287-288",,"تغييرات الديون (ins-annuaire, sens inversé pour « créances »)"
+etat,statut:égal,,égal,,متساوٍ,à vérifier,,,
+etat,statut:égal aux arrondis près,,égal aux arrondis près,,متساوٍ مع فارق التقريب,à vérifier,,,
+etat,statut:écart,,écart,,فارق,à vérifier,,,
+etat,statut:non calculable,,non calculable,,غير قابل للاحتساب,à vérifier,,,
+etat,statut:établi,,établi,,ثابت,à vérifier,,,
+etat,statut:plausible,,plausible,,مرجَّح,à vérifier,,,
+etat,statut:écarté,,écarté,,مستبعَد,à vérifier,,,
+etat,statut:sans terme,,sans terme,,دون حدّ للمقارنة,à vérifier,,,
+etat,hypothese:périmètre,,périmètre,,النطاق,à vérifier,,,
+etat,hypothese:moment d'enregistrement,,moment d'enregistrement,,توقيت التسجيل,à vérifier,sna2008-ar p. 10 (توقيت التسجيل),,
+etat,hypothese:classement,,classement,,التصنيف,à vérifier,,,
+etat,hypothese:restitutions,,restitutions,,الاسترجاعات,à vérifier,,,
+etat,hypothese:source du budget,,source du budget,,مصدر الميزانية,à vérifier,,,
+etat,hypothese:définition (rapport stable),,définition (rapport stable),,التعريف (نسبة مستقرة),à vérifier,,,
+etat,controle:consolidation,,consolidation,,التوحيد,à vérifier,,,
+etat,controle:equilibre,,equilibre,,التوازن,à vérifier,,,
+etat,controle:solde,,solde,,الرصيد,à vérifier,,,
+etat,controle:total,,total,,المجموع,à vérifier,,,
+etat,controle:sous-secteurs - consolidé,,sous-secteurs - consolidé,,القطاعات الفرعية − الموحَّد,à vérifier,,,
+etat,controle:solde B.1g recalculé,,solde B.1g recalculé,,الرصيد B.1g المعاد احتسابه,à vérifier,,,
+etat,controle:equilibre_compte,,equilibre_compte,,توازن الحساب,à vérifier,,,
+etat,couverture:domicile,,domicile,,موطن,à vérifier,,,
+etat,couverture:renvoi,,renvoi,,إحالة,à vérifier,,,
+etat,couverture:solde,,solde,,رصيد,à vérifier,,,
+etat,couverture:vide,,vide,,فارغ,à vérifier,,,
+etat,nature:lu,,lu,,مقروء,à vérifier,,,
+etat,nature:dont,,dont,,منها,à vérifier,,,
+etat,nature:financier,,financier,,مالي,à vérifier,,,
+etat,nature:operation,,operation,,عملية,à vérifier,,,
+etat,nature:solde,,solde,,رصيد,à vérifier,,,
+etat,nature:sans_libelle,,sans_libelle,,دون تسمية,à vérifier,,,
+etat,contrepartie_statut:sans objet,,sans objet,,لا ينطبق,à vérifier,,,
+etat,contrepartie_statut:sans montant,,sans montant,,دون مبلغ,à vérifier,,,
+etat,contrepartie_statut:marges publiées,,marges publiées,,هوامش منشورة,à vérifier,,,
+etat,contrepartie_statut:établie,,établie,,ثابتة,à vérifier,,,
+etat,lien:à valider,,à valider,,للتثبت,à vérifier,,,

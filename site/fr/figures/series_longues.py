@@ -53,6 +53,50 @@ S_BDP_RAC = "bct-ra-bdp-1978-1996-raccord"
 GRIS = "#57606a"
 
 
+# --- édition arabe -------------------------------------------------------------
+# Branche arabe (figtools.lang() == "ar", rendu depuis site/ar) : libellés des figures et des
+# tableaux traduits ; la sortie française est inchangée (fig_text est l'identité en français).
+def _ar() -> bool:
+    return figtools.lang() == "ar"
+
+
+_AR = {
+    # lois de règlement
+    "budget unique": "الميزانية الموحّدة",
+    "budget général": "الميزانية العامة",
+    "titre I": "العنوان الأول",
+    "budget unique d'exercice": "الميزانية الموحّدة حسب الدورة المالية",
+    "titre I (budget ordinaire)": "العنوان الأول (الميزانية الاعتيادية)",
+    "budget général et budgets annexes": "الميزانية العامة والميزانيات الملحقة",
+    "titre I (budget ordinaire) seul": "العنوان الأول (الميزانية الاعتيادية) وحده",
+    "titres I et II": "العنوانان الأول والثاني",
+    "exercice": "دورة مالية",
+    "gestion": "تصرّف",
+    "gestion de 9 mois": "تصرّف لمدّة 9 أشهر",
+    "recouvrements": "المقابيض المستخلصة",
+    "paiements": "الدفوعات",
+    "paiements, titre II (sections I et II)": "الدفوعات، العنوان الثاني (القسمان الأول والثاني)",
+    "9 mois": "9 أشهر",
+    "millions de dinars courants": "ملايين الدنانير الجارية",
+    "millions de dinars courants (soldes)": "ملايين الدنانير الجارية (أرصدة)",
+    # recettes ordinaires
+    "Recettes fiscales et total": "المداخيل الجبائية والمجموع",
+    "Recettes non fiscales et budgets annexes": "المداخيل غير الجبائية والميزانيات الملحقة",
+    "monopoles au budget": "إدراج الاحتكارات في الميزانية",
+    "budgets annexes hors du tableau": "خروج الميزانيات الملحقة من الجدول",
+}
+
+
+def _l(s: str) -> str:
+    """Libellé de tableau dans la langue du rendu."""
+    return _AR.get(s, s) if _ar() else s
+
+
+def _f(s: str) -> str:
+    """Libellé de figure dans la langue du rendu (mise en forme RTL en arabe)."""
+    return figtools.fig_text(_l(s))
+
+
 # --- formats -----------------------------------------------------------------
 def nb(v: float, nd: int = 1) -> str:
     """Nombre à la française, espace insécable des milliers, signe moins typographique."""
@@ -167,6 +211,7 @@ def fig_reglement():
     t = table_reglement()
     x = range(len(t))
     t = t.assign(x=list(x))
+    figtools.apply_lang_font()
     fig, ax = plt.subplots(figsize=(9, 4.6))
     styles = {"BU": "o", "BG": "s", "T1": "D"}
     noms = {"BU": "budget unique d'exercice", "BG": "budget général",
@@ -174,23 +219,25 @@ def fig_reglement():
     for bloc_lib, g in t.groupby("bloc", sort=False):
         cle = [k for k, v in _BLOC_PRINCIPAL.items() if v == bloc_lib][0]
         ax.plot(g.x, g.recouvrements_md, color="#1f4e79", marker=styles[cle], ms=3.5, lw=1.6,
-                label=f"recouvrements, {noms[cle]}")
+                label=(figtools.fig_text(f"{_l('recouvrements')}، {_l(noms[cle])}") if _ar()
+                       else f"recouvrements, {noms[cle]}"))
         ax.plot(g.x, g.paiements_md, color="#c0392b", marker=styles[cle], ms=3.5, lw=1.6,
-                ls="--", label=f"paiements, {noms[cle]}")
+                ls="--", label=(figtools.fig_text(f"{_l('paiements')}، {_l(noms[cle])}") if _ar()
+                                else f"paiements, {noms[cle]}"))
     t2 = t[t.t2_paiements_md.notna()]
     ax.plot(t2.x, t2.t2_paiements_md, color="#1a9850", marker="^", ms=3.5, lw=1.6,
-            label="paiements, titre II (sections I et II)")
+            label=_f("paiements, titre II (sections I et II)"))
     # ruptures de présentation, entre deux gestions
     for p in t.presentation.drop_duplicates().iloc[1:]:
         i = int(t[t.presentation == p].x.iloc[0])
         ax.axvline(i - 0.5, color=GRIS, ls=(0, (2, 2)), lw=1, zorder=1)
     neuf = t[t.duree.str.contains("9 mois")]
     for _, r in neuf.iterrows():
-        ax.annotate("9 mois", xy=(r.x, r.recouvrements_md), xytext=(0, 8),
+        ax.annotate(_f("9 mois"), xy=(r.x, r.recouvrements_md), xytext=(0, 8),
                     textcoords="offset points", ha="center", fontsize=7, color=GRIS)
     ax.set_xticks(list(t.x))
     ax.set_xticklabels(t.gestion, rotation=90, fontsize=7)
-    ax.set_ylabel("millions de dinars courants")
+    ax.set_ylabel(_f("millions de dinars courants"))
     ax.grid(axis="y", alpha=0.3)
     ax.legend(fontsize=7, loc="upper left", frameon=False)
     for s in ("top", "right"):
@@ -199,8 +246,30 @@ def fig_reglement():
     return fig
 
 
+def _jort_ar(j: str) -> str:
+    """« JORT 1966 n° 5, p. 150 » -> « الرائد الرسمي 1966 عدد 5، ص 150 »."""
+    import re
+    m = re.fullmatch(r"JORT (\d{4}) n° ([^,]+), p\. (.+)", str(j))
+    return f"الرائد الرسمي {m.group(1)} عدد {m.group(2)}، ص {m.group(3)}" if m else str(j)
+
+
+def _md_reglement_ar(t: pd.DataFrame) -> str:
+    lignes = ["| التصرّف | العرض | القانون (الرائد الرسمي) | المقابيض المستخلصة | الدفوعات | "
+              "العنوان الثاني، القسم الأول: الدفوعات | العنوان الثاني، القسم الثاني: الدفوعات |",
+              "|---|---|---|--:|--:|--:|--:|"]
+    for _, r in t.iterrows():
+        g = r.gestion + (f" ({_l(r.duree)})" if "mois" in r.duree else "")
+        lignes.append(
+            f"| {g} | {_l(r.bloc)} | عدد {r.loi} ({_jort_ar(r.jort)}) | {r.recouvrements_imprime} | "
+            f"{r.paiements_imprime} | {r.t2s1_paiements_imprime or ''} | "
+            f"{r.t2s2_paiements_imprime or ''} |")
+    return "\n".join(lignes)
+
+
 def md_reglement() -> str:
     t = table_reglement()
+    if _ar():
+        return _md_reglement_ar(t)
     lignes = ["| Gestion | Présentation | Loi (JORT) | Recouvrements | Paiements | "
               "Titre II, section I : paiements | Titre II, section II : paiements |",
               "|---|---|---|--:|--:|--:|--:|"]
@@ -232,6 +301,28 @@ LIB_REC = {
     "budget_annexe_monopoles": "Budget annexe des monopoles",
     "total": "Total des recettes ordinaires",
 }
+LIB_REC_AR = {
+    "impots_directs": "الأداءات المباشرة",
+    "impots_indirects": "الأداءات غير المباشرة",
+    "autres_droits_taxes": "معاليم وأداءات أخرى",
+    "total_recettes_fiscales": "المداخيل الجبائية",
+    "produits_domaine": "مداخيل الأملاك",
+    "produits_concessions": "مداخيل اللزمات",
+    "revenus_domaine_services": "مداخيل الأملاك والخدمات بمقابل",
+    "participations_financieres": "مداخيل المساهمات المالية",
+    "produits_divers": "مداخيل مختلفة",
+    "total_recettes_non_fiscales": "المداخيل غير الجبائية",
+    "budget_annexe_ptt": "الميزانية الملحقة للبريد والبرق والهاتف",
+    "budget_annexe_rtt": "الميزانية الملحقة للإذاعة والتلفزة التونسية",
+    "budget_annexe_monopoles": "الميزانية الملحقة للاحتكارات",
+    "total": "مجموع المداخيل الاعتيادية",
+}
+
+
+def lib_rec(poste: str) -> str:
+    return (LIB_REC_AR if _ar() else LIB_REC)[poste]
+
+
 VUE_FISCALE = ["total", "impots_indirects", "impots_directs", "autres_droits_taxes"]
 VUE_AUTRES = ["participations_financieres", "revenus_domaine_services", "produits_domaine",
               "produits_concessions", "produits_divers", "budget_annexe_ptt",
@@ -250,29 +341,30 @@ def recettes_retenues() -> pd.DataFrame:
 
 def _vue(postes, titre):
     r = recettes_retenues()
+    figtools.apply_lang_font()
     fig, ax = plt.subplots(figsize=(9, 4.4))
     for p, c in zip(postes, _COUL):
         s = r[r.poste == p].sort_values("annee")
         if s.empty:
             continue
         ax.plot(s.annee, s.valeur_mdt, marker="o", ms=2.5, lw=2.2 if p == "total" else 1.5,
-                color=c, label=LIB_REC[p])
+                color=c, label=figtools.fig_text(lib_rec(p)))
     rp = ruptures_recettes()
-    figtools.marque_rupture(ax, rp["monopoles_premier_exercice"], "monopoles au budget")
-    figtools.marque_rupture(ax, rp["annexes_premier_exercice_sans"], "budgets annexes hors du tableau")
-    ax.set_ylabel("millions de dinars courants")
+    figtools.marque_rupture(ax, rp["monopoles_premier_exercice"], _f("monopoles au budget"))
+    figtools.marque_rupture(ax, rp["annexes_premier_exercice_sans"], _f("budgets annexes hors du tableau"))
+    ax.set_ylabel(_f("millions de dinars courants"))
     ax.grid(axis="y", alpha=0.3)
     ax.legend(fontsize=7, loc="upper left", bbox_to_anchor=(0, 0.9), frameon=False)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
-    ax.set_title(titre, fontsize=9, loc="left")
+    ax.set_title(_f(titre), fontsize=9, loc="right" if _ar() else "left")
     fig.tight_layout()
     return fig
 
 
 def vues_recettes():
-    return [("Recettes fiscales et total", _vue(VUE_FISCALE, "Recettes fiscales et total")),
-            ("Recettes non fiscales et budgets annexes",
+    return [(_l("Recettes fiscales et total"), _vue(VUE_FISCALE, "Recettes fiscales et total")),
+            (_l("Recettes non fiscales et budgets annexes"),
              _vue(VUE_AUTRES, "Recettes non fiscales et budgets annexes"))]
 
 
@@ -333,10 +425,15 @@ def md_recettes() -> str:
                       aggfunc="first")
     e = r.pivot_table(index=["annee", "exercice"], columns="poste", values="edition",
                       aggfunc="first")
-    entete = "| Exercice | " + " | ".join(LIB_REC[c] for c in cols) + " | Éditions |"
+    if _ar():
+        entete = "| السنة المالية | " + " | ".join(lib_rec(c) for c in cols) + " | الطبعات |"
+    else:
+        entete = "| Exercice | " + " | ".join(LIB_REC[c] for c in cols) + " | Éditions |"
     lignes = [entete, "|---|" + "--:|" * len(cols) + "---|"]
     for (an, ex), row in p.iterrows():
         eds = sorted({int(v) for v in e.loc[(an, ex)].dropna()})
+        if _ar():
+            ex = ex.replace("mois", "أشهر")
         lignes.append(f"| {ex} | " + " | ".join(_cell(row.get(c), 3) for c in cols)
                       + f" | {', '.join(map(str, eds))} |")
     return "\n".join(lignes)
@@ -356,6 +453,21 @@ LIB_BDP = {
 }
 
 
+LIB_BDP_AR = {
+    "paiements_courants": "المدفوعات الجارية",
+    "marchandises": "البضائع (فوب)",
+    "services": "الخدمات",
+    "revenus": "المداخيل",
+    "transferts": "التحويلات",
+    "mouvements_capitaux": "حركة رؤوس الأموال",
+    "solde_general": "الرصيد العام",
+}
+
+
+def lib_bdp(poste: str) -> str:
+    return (LIB_BDP_AR if _ar() else LIB_BDP)[poste]
+
+
 def bdp() -> pd.DataFrame:
     return figtools.series(S_BDP)
 
@@ -368,6 +480,7 @@ def soldes_retenus() -> pd.DataFrame:
 
 def fig_bdp():
     r = soldes_retenus()
+    figtools.apply_lang_font()
     fig, ax = plt.subplots(figsize=(9, 4.6))
     styles = {"paiements_courants": ("#1f4e79", 2.4, "-"), "solde_general": ("#000000", 2.0, "-"),
               "mouvements_capitaux": ("#1a9850", 1.6, "-"), "marchandises": ("#c0392b", 1.4, "--"),
@@ -376,9 +489,9 @@ def fig_bdp():
     for p, (c, lw, ls) in styles.items():
         s = r[r.poste == p].sort_values("annee")
         ax.plot(s.annee, s.valeur_md, color=c, lw=lw, ls=ls, marker="o", ms=2.5,
-                label=LIB_BDP[p])
+                label=figtools.fig_text(lib_bdp(p)))
     ax.axhline(0, color=GRIS, lw=0.8)
-    ax.set_ylabel("millions de dinars courants (soldes)")
+    ax.set_ylabel(_f("millions de dinars courants (soldes)"))
     ax.grid(axis="y", alpha=0.3)
     ax.legend(fontsize=7, loc="lower left", frameon=False, ncol=2)
     for s in ("top", "right"):
@@ -409,8 +522,12 @@ def md_bdp() -> str:
     cols = list(LIB_BDP)
     p = r.pivot_table(index="annee", columns="poste", values="valeur_md", aggfunc="first")
     e = r.pivot_table(index="annee", columns="poste", values="edition", aggfunc="first")
-    lignes = ["| Année | " + " | ".join(LIB_BDP[c] for c in cols) + " | Édition |",
-              "|---|" + "--:|" * len(cols) + "---|"]
+    if _ar():
+        lignes = ["| السنة | " + " | ".join(lib_bdp(c) for c in cols) + " | الطبعة |",
+                  "|---|" + "--:|" * len(cols) + "---|"]
+    else:
+        lignes = ["| Année | " + " | ".join(LIB_BDP[c] for c in cols) + " | Édition |",
+                  "|---|" + "--:|" * len(cols) + "---|"]
     for an, row in p.iterrows():
         eds = sorted({int(v) for v in e.loc[an, cols].dropna()})
         lignes.append(f"| {an} | " + " | ".join(_cell(row.get(c), 0) for c in cols)
@@ -445,6 +562,12 @@ LIB_MBP5 = {"paiements_courants": "Paiements courants (solde)",
             "recettes": "Recettes courantes", "depenses": "Dépenses courantes"}
 
 
+LIB_MBP5_AR = {"paiements_courants": "المدفوعات الجارية (الرصيد)",
+               "marchandises": "البضائع (الرصيد)", "services": "الخدمات (الرصيد)",
+               "revenus": "المداخيل (الرصيد)", "transferts": "التحويلات (الرصيد)",
+               "recettes": "المقابيض الجارية", "depenses": "النفقات الجارية"}
+
+
 def mbp5() -> pd.DataFrame:
     d = raccord()
     return d[d.reference == "mbp5"].copy()
@@ -453,9 +576,13 @@ def mbp5() -> pd.DataFrame:
 def md_mbp5() -> str:
     m = mbp5()
     ans = sorted(m.annee.unique())
-    lignes = ["| Poste | " + " | ".join(f"{a} : rapport annuel / MBP5 / écart" for a in ans) + " |",
-              "|---|" + "--:|" * len(ans)]
-    for p, lib in LIB_MBP5.items():
+    if _ar():
+        lignes = ["| البند | " + " | ".join(f"{a}: التقرير السنوي / MBP5 / الفارق" for a in ans) + " |",
+                  "|---|" + "--:|" * len(ans)]
+    else:
+        lignes = ["| Poste | " + " | ".join(f"{a} : rapport annuel / MBP5 / écart" for a in ans) + " |",
+                  "|---|" + "--:|" * len(ans)]
+    for p, lib in (LIB_MBP5_AR if _ar() else LIB_MBP5).items():
         x = m[m.poste == p].set_index("annee")
         cells = []
         for a in ans:

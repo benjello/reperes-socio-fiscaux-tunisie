@@ -14586,6 +14586,85 @@
       "title-short": "Loi n° 90-27 du 2 avril 1990",
       "URL": "https://www.pist.tn/jort/1990/1990A/Ja02490.pdf",
       "note": "citation-key: reglement-1985\nLoi de règlement ; JORT n° 24 du 6 avril 1990, tome 133, pages 472-477 (jort_cache.db, recid 113617). Article unique lu (tunisia-data, série jort-lois-reglement-1954-1985 : transcription montant par montant, page et mode de lecture, fiche sources/jort-lois-reglement.md). Montants imprimés en dinars. Montants lus dans l'édition française (https://www.pist.tn/jort/1990/1990F/Jo02490.pdf) ; adresse de l'édition arabe tirée de jort_cache.db, contrôlée le 26 novembre 2026 (HTTP 206, application/pdf), fichier non ouvert ; pagination de l'édition arabe non relevée."
+    },
+    {
+      "id": "sna2008-ar",
+      "type": "book",
+      "title": "نظام الحسابات القومية 2008",
+      "title-short": "SCN 2008, version arabe",
+      "author": [
+        {
+          "literal": "Nations Unies, Commission européenne, FMI, OCDE, Banque mondiale"
+        }
+      ],
+      "publisher": "Nations Unies",
+      "publisher-place": "New York",
+      "URL": "https://unstats.un.org/unsd/nationalaccount/docs/SNA2008ArabicWC.pdf",
+      "issued": {
+        "date-parts": [
+          [
+            2015
+          ]
+        ]
+      },
+      "language": "ar",
+      "note": "citation-key: sna2008-ar\n\nVersion arabe de travail du System of National Accounts 2008 (clé sna2008 pour l'édition anglaise). Fichier SNA2008ArabicWC.pdf, 887 pages, créé le 20 janvier 2015 (date retenue faute de date d'édition imprimée). Annexe 1, section B : hiérarchie des classifications (codes S, P, NP, D, F, B), p. PDF 802-813 ; tableau 2.1 (§ 2.86), p. PDF 93. Couche texte à ligatures lam-alif inversées. Source des libellés arabes des opérations de la séquence des comptes (docs/notes/termes-comptes-ar.md). URL vérifiée le 6 décembre 2026 (HTTP 200, PDF)."
+    },
+    {
+      "id": "imfgfsm2014-ar",
+      "type": "book",
+      "title": "دليل إحصاءات مالية الحكومة 2014",
+      "title-short": "MSFP 2014, édition arabe",
+      "author": [
+        {
+          "literal": "Fonds monétaire international"
+        }
+      ],
+      "publisher": "Fonds monétaire international",
+      "publisher-place": "Washington, D.C.",
+      "ISBN": "978-1-4843-8355-1",
+      "URL": "https://www.imf.org/external/Pubs/FT/GFS/Manual/2014/GFSM_2014_ARA.pdf",
+      "issued": {
+        "date-parts": [
+          [
+            2014
+          ]
+        ]
+      },
+      "language": "ar",
+      "note": "citation-key: imfgfsm2014-ar\n\nÉdition arabe du Government Finance Statistics Manual 2014 (clé imfgfsm2014 pour l'édition anglaise). Page de copyright : « الطبعة العربية © صندوق النقد الدولي 2014 », ISBN 978-1-4843-8355-1 (édition arabe papier) ; 473 pages ; fichier créé le 30 septembre 2020. Source des libellés arabes des sous-secteurs des administrations et des opérations de finances publiques (docs/notes/termes-comptes-ar.md). URL vérifiée le 6 décembre 2026 (HTTP 200, PDF)."
+    },
+    {
+      "id": "bct-ra-2024",
+      "type": "report",
+      "title": "Rapport annuel 2024",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      },
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/RA_2024_fr.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            6
+          ]
+        ]
+      },
+      "title-short": "BCT, Rapport annuel 2024",
+      "note": "citation-key: bct-ra-2024\nTitre (« Rapport Annuel 2024 ») et date (« Juin 2025 ») lus sur la couverture, couche texte de la page 1 du PDF. Le PDF de bct.gov.tn (HTTP 200 le 6 octobre 2026, 6 410 934 octets, 246 pages) est identique en taille à la copie locale de tunisia-data. Lu à l'image le 6 octobre 2026 : Tableau 2-11 « Dépenses hors service de la dette », p. 65 imprimée (75e page du PDF), colonnes 2023, 2024, 2025* (« * Provisoires (LF 2025) ») : « Dont : Compensation » 11 479,5 ; 11 347,5 ; 11 593,0 (produits de base 3 809,5 ; 3 601,5 ; 3 801,0 — carburants 7 030,0 ; 7 086,0 ; 7 112,0 — transport 640,0 ; 660,0 ; 680,0). Utilisé pour la série 2012-2025 de la compensation (docs/notes/compensation.md, § 10). Distincte de bct-ra (jeu de données générique « Rapport Annuel 2024 ») et de bct-ra-1984. Consulté le 6 octobre 2026."
     }
   ]
 }

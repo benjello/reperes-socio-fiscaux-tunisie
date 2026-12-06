@@ -82,6 +82,11 @@ site:
   pages_generales:
   - index
   - a-propos
+  - correspondance-comptes
+  - compte-apu
+  - compte-secteurs
+  - sommaire-comptes
+  - series-longues
   - plan-comptes
   - plan-thematique
   number_depth: 4

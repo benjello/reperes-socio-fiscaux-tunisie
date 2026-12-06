@@ -1,0 +1,96 @@
+---
+title: "الفهرس حسب الحسابات"
+subtitle: "كلّ عملية من عمليات الحسابات الوطنية، وقطاعاتها، ومبالغها، وفقرات المؤلَّف التي توثّقها"
+metadata-files: [_metadonnees-pages.yml]
+format:
+  html:
+    toc: true
+    page-layout: full
+    include-in-header: ../accueil.html
+bibliography:
+  - references.json
+---
+
+[الحساب المعاد بناؤه للإدارات العمومية](compte-apu.html) · [حسابات القطاعات](compte-secteurs.html) · [الحسابات الوطنية والأجزاء](correspondance-comptes.html)
+
+<!-- Édition arabe : traduction de site/fr/sommaire-comptes.qmd. Registre sommaire-comptes.csv
+     lu dans site/fr ; opérations, comptes, secteurs et côtés libellés par libelles-comptes.csv. -->
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, "../../scripts")
+import csv
+from pathlib import Path
+from libelles_comptes import Libelles, fr
+L = Libelles("libelles-comptes.csv")
+_s = list(csv.DictReader(open(fr("sommaire-comptes.csv"), encoding="utf-8")))
+
+
+def n(v):
+    return "" if v in ("", None) else f"{float(v):,.1f}".replace(",", " ").replace(".", ",")
+
+
+def sec(c: str) -> str:
+    # le registre écrit « SNF », « SF », « APU » (sigles) : la table les connaît en minuscules
+    try:
+        return L.secteur(c)
+    except KeyError:
+        return L.secteur(c.lower())
+
+
+def secteurs(cles: str) -> str:
+    return "، ".join(sec(c) for c in cles.split(";") if c.strip())
+
+
+# Lien arabe si le chapitre et l'ancre existent dans site/ar, sinon lien vers l'édition française.
+VOLUMES_AR = ["agriculture", "caisses", "compensation", "cotisations_sociales", "finances_locales",
+              "fiscalite", "marche_travail", "prestations_sociales", "remunerations_publiques",
+              "retraites", "sante"]
+
+
+def lien(s):
+    poste, vol, chap, ancre = s.split("|")
+    page = f"{vol}.html" if not chap else f"{vol}/{chap}.html"
+    qmd = Path(vol) / f"{chap}.qmd"
+    if chap and vol in VOLUMES_AR and qmd.exists() and "{#" + ancre in qmd.read_text(encoding="utf-8"):
+        return f"[`{poste}`]({page}#{ancre})"
+    return f'[`{poste}`](../fr/{page}#{ancre}){{hreflang="fr"}}'
+
+
+S = {k: L.secteur(k) for k in ("snf", "sf", "apu", "menages", "rdm")}
+```
+
+يقرأ هذا الفهرس المؤلَّف حسب ترتيب الحسابات الوطنية، دون أن يغيّر شيئًا في خطّته. فهو يعطي، لكلّ عملية من عمليات حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء [@ins-cnat-2015]، القطاعات التي تقيّدها في `{python} L.cote("emplois")` وفي `{python} L.cote("ressources")`، ومبلغها سنة 2020، وهي سنة الأساس، وسنة 2023، و**البنود** التي ترتبط بها في المؤلَّف، مع رابط إلى الفقرة التي تتناولها.
+
+- **مبلغ العملية** هو مجموع القطاعات المقيمة (`{python} S["snf"]`، و`{python} S["sf"]`، و`{python} S["apu"]`، و`{python} S["menages"]`) في جانب `{python} L.cote("emplois")`، أو في جانب `{python} L.cote("ressources")` حين لا يقيّدها أيّ قطاع مقيم في `{python} L.cote("emplois")`. أمّا بالنسبة إلى `{python} L.operation("exportations")` و`{python} L.operation("importations")`، فهو مبلغ `{python} S["rdm"]`، من وجهة نظره.
+- **المبلغ المعاد بناؤه** هو مجموع البنود المرقّمة للعملية، يُحتسب كلّ منها مرّة واحدة. و**الحصّة المعاد بناؤها** هي نسبة هذا المبلغ إلى مبلغ العملية، و**الباقي** هو الفرق بينهما.
+- يُقارَن البند المرتبط بمجمّع، مثل البند `autres-impots-indirects` المرتبط بـ`{python} L.operation("impots_production_importations")` (D.2)، بالمجمّع كلّه: فحصّته لا تبيّن ما تغطّيه المكوّنات.
+
+يُستخرج الفهرس من سجلّ البنود ومن حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء؛ والمبالغ بملايين الدنانير الجارية، حسب أحدث طبعة تكون فيها السنة نهائية. وتظهر البنود بمعرّفاتها في سجلّ البنود، وتحيل روابط الفقرات التي لا نسخة عربية لها إلى النسخة الفرنسية.
+
+```{python}
+#| echo: false
+#| output: asis
+comptes = []
+for l in _s:
+    if l["compte"] not in comptes:
+        comptes.append(l["compte"])
+for c in comptes:
+    print(f"\n## {L.compte(c)}\n")
+    print(f"| الرمز | العملية | {L.cote('emplois')} | {L.cote('ressources')} | 2020 | 2023 | "
+          f"المبلغ المعاد بناؤه 2020 | الحصّة 2020 | الباقي 2020 | الفقرات |")
+    print("|---|---|---|---|--:|--:|--:|--:|--:|---|")
+    for l in [x for x in _s if x["compte"] == c]:
+        secs = "، ".join(lien(s) for s in l["sections"].split(";") if s)
+        part = (n(l["part_2020_pct"]) + " %") if l["part_2020_pct"] else ""
+        print(f"| {l['code_scn']} | {L.operation(l['operation'])} | {secteurs(l['emplois'])} | "
+              f"{secteurs(l['ressources'])} | {n(l['montant_2020_md'])} | {n(l['montant_2023_md'])} | "
+              f"{n(l['reconstruit_2020_md'])} | {part} | {n(l['residu_2020_md'])} | {secs} |")
+nb = sum(bool(l["sections"]) for l in _s)
+print(f"\nلـ{nb} عملية من بين {len(_s)} فقرة واحدة على الأقلّ في المؤلَّف.")
+```
+
+## المراجع {.unnumbered}
+
+::: {#refs}
+:::

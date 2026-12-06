@@ -1,0 +1,126 @@
+---
+title: "الحسابات الوطنية والأجزاء"
+subtitle: "عمليةً بعملية وقطاعًا بقطاع، الجزء الذي يوثّقها أو غيابه: نسخة عمل بتاريخ 24 نوفمبر 2026."
+metadata-files: [_metadonnees-pages.yml]
+format:
+  html:
+    toc: true
+    page-layout: full
+    include-in-header: ../accueil.html
+bibliography:
+  - references.json
+---
+
+[الحسابات الوطنية](../fr/annexe-comptes-nation.html){hreflang="fr"} (النسخة الفرنسية)
+
+<!-- Édition arabe : traduction de site/fr/correspondance-comptes.qmd. Les tableaux sont
+     construits ici à partir du registre correspondance-comptes.csv (site/fr), libellés par la
+     table libelles-comptes.csv ; le module figures/annexe_comptes_nation.py n'est pas modifié. -->
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, "../fr"); sys.path.insert(0, "../../scripts")
+import csv
+from pathlib import Path
+from figures import annexe_comptes_nation as acn
+from libelles_comptes import Libelles, fr
+L = Libelles("libelles-comptes.csv")
+_d = list(csv.DictReader(open(fr("correspondance-comptes.csv"), encoding="utf-8")))
+
+# Volumes et pages : titre arabe (structure-ar.yml et pages générales), lien arabe si le
+# chapitre (et l'ancre) existent dans site/ar, sinon lien vers l'édition française.
+VOLUMES_AR = ["agriculture", "caisses", "compensation", "cotisations_sociales", "finances_locales",
+              "fiscalite", "marche_travail", "prestations_sociales", "remunerations_publiques",
+              "retraites", "sante"]
+TITRES = {"cadre": "الإطار", "agriculture": "الفلاحة", "transport": "النقل", "environnement": "البيئة",
+          "industrie": "الصناعة والمناجم", "energie": "الطاقة", "logement": "السكن والبناء",
+          "marche_travail": "سوق الشغل", "remunerations_publiques": "الأجور في القطاع العام",
+          "compensation": "الدعم", "fiscalite": "الجباية", "finances_locales": "المالية المحلية",
+          "cotisations_sociales": "المساهمات الاجتماعية", "caisses": "صناديق الضمان الاجتماعي",
+          "retraites": "التقاعد", "prestations_sociales": "المنافع الاجتماعية", "sante": "الصحة",
+          "education": "التربية والتكوين", "consommation": "الاستهلاك ومستوى العيش",
+          "entreprises_publiques": "المنشآت العمومية", "investissement": "الاستثمار",
+          "echanges": "المبادلات الخارجية",
+          "annexe-budget-etat": "ميزانية الدولة", "annexe-dette-publique": "الدين العمومي",
+          "annexe-comptes-nation": "الحسابات الوطنية"}
+
+
+def cible(chemin: str) -> tuple[str, bool]:
+    """(lien depuis site/ar, vrai si le lien mène à l'édition française)."""
+    page, _, ancre = chemin.partition("#")
+    vol, _, reste = page.partition("/")
+    if "/" in page and vol in VOLUMES_AR:
+        qmd = Path(vol) / (reste.replace(".html", ".qmd") if reste else "index.qmd")
+        if qmd.exists() and (not ancre or "{#" + ancre in qmd.read_text(encoding="utf-8")):
+            return chemin, False
+    return "../fr/" + chemin, True
+
+
+def titre(chemin: str) -> str:
+    page = chemin.partition("#")[0]
+    return TITRES[page.split("/")[0] if "/" in page else page.removesuffix(".html")]
+
+
+def liens(pages: str) -> str:
+    out = []
+    for p in [p.strip() for p in pages.split(" ; ") if p.strip()]:
+        lien, vers_fr = cible(p)
+        out.append(f"[{titre(p)}]({lien})" + ('{hreflang="fr"}' if vers_fr else ""))
+    return " ؛ ".join(out)
+
+
+def tableau(lignes) -> str:
+    out = [f"| العملية | {L.colonne('secteur')} | الجانب | المستوى ({L.colonne('md')}) | السنة | الارتباط | الأجزاء |",
+           "|---|---|---|---:|---:|---|---|"]
+    for r in lignes:
+        out.append(f"| {L.operation(r['operation'])} | {L.secteur(r['secteur'])} | {L.cote(r['cote'])} | "
+                   f"{acn._fr(float(r['niveau_md']))} | {int(r['annee'])} | "
+                   f"{L.etat('couverture', r['couverture'])} | {liens(r['pages'])} |")
+    return "\n".join(out)
+
+
+COUV = {k: L.etat("couverture", k) for k in ("domicile", "renvoi", "vide", "solde")}
+```
+
+تقاطع هذه الصفحة حسابات القطاعات المؤسسية التي ينشرها المعهد الوطني للإحصاء (INS) مع أجزاء المؤلَّف. فكلّ سطر فيها عملية من عمليات الحسابات، لقطاع ولجانب (`{python} L.cote("emplois")` أو `{python} L.cote("ressources")`): يعطي مستواها في أحدث سنة نهائية أو شبه نهائية، والجزء الذي يوثّقها.
+
+ويُقرأ الارتباط على النحو التالي:
+
+- **`{python} COUV["domicile"]`**: يوثّق الجزء الآلية التي تقوم بهذه العملية (جزء الجباية بالنسبة إلى الأداء على القيمة المضافة الذي تقبضه `{python} L.secteur("apu")`، وجزءا التقاعد والمنافع الاجتماعية بالنسبة إلى `{python} L.operation("prestations_especes")`)؛
+- **`{python} COUV["renvoi"]`**: يتناول جزءٌ قسمًا منها، أو يعطي مقدارها في الميزانية (نفقات الصحة ونفقات التربية بالنسبة إلى `{python} L.operation("consommation_finale")` لـ`{python} L.secteur("apu")`)؛
+- **`{python} COUV["vide"]`**: لم توثَّق العملية بعدُ في أيّ موضع من المؤلَّف، وهذه الأسطر هي قائمة النقائص؛
+- **`{python} COUV["solde"]`**: رصيد من أرصدة الحسابات، يُقرأ في تسلسل الحسابات الذي يعرضه ملحق الحسابات الوطنية.
+
+والمستويات هي مستويات سلسلة حسابات القطاعات، وقد تمّ التحقّق منها بإعادة الحساب (انظر ملحق [الحسابات الوطنية](../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs){hreflang="fr"}) [@ins-cnat-2015]. ويُقرأ قطاع « `{python} L.secteur("rdm")` » من وجهة نظره. وتحيل روابط الأجزاء التي لا نسخة عربية لها إلى النسخة الفرنسية.
+
+```{python}
+#| echo: false
+#| output: asis
+r = acn.correspondance_resume()
+total = sum(r.values())
+print(f"تضمّ المصفوفة {total} سطرًا: منها {r.get('domicile', 0)} لها جزء يمثّل موطنها، "
+      f"و{r.get('renvoi', 0)} يتناولها جزء تناولًا جزئيًا، و{r.get('solde', 0)} أرصدة، "
+      f"و{r.get('vide', 0)} لا يوثّقها أيّ جزء.")
+```
+
+## العمليات التي لا يتناولها أيّ جزء {#sec-cc-vides}
+
+```{python}
+#| echo: false
+#| output: asis
+print(tableau([x for x in _d if x["couverture"] == "vide"]))
+print()
+print(": عمليات حسابات القطاعات التي لا يوثّقها أيّ جزء بعدُ {#tbl-cc-vides}")
+```
+
+## المصفوفة، حسابًا بحساب {#sec-cc-matrice}
+
+```{python}
+#| echo: false
+#| output: asis
+for i, compte in enumerate(acn.correspondance_comptes(), 1):
+    print(f"\n### {L.compte(compte)}\n")
+    print(tableau([x for x in _d if x["compte"] == compte]))
+    print()
+    print(f": {L.compte(compte)}: العمليات والقطاعات والأجزاء {{#tbl-cc-{i}}}")
+```

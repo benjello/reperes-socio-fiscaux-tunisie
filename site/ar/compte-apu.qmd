@@ -1,0 +1,667 @@
+---
+title: "الحساب المعاد بناؤه للإدارات العمومية"
+subtitle: "حساب تجريبي: بنود المؤلَّف في مواجهة حساب الإدارات العمومية الصادر عن المعهد الوطني للإحصاء، عمليةً بعملية، مع الباقي المنشور"
+metadata-files: [_metadonnees-pages.yml]
+format:
+  html:
+    toc: true
+    page-layout: full
+    include-in-header: ../accueil.html
+bibliography:
+  - references.json
+---
+
+[الحسابات الوطنية](../fr/annexe-comptes-nation.html){hreflang="fr"} (النسخة الفرنسية) · [الحسابات الوطنية والأجزاء](correspondance-comptes.html) · [حسابات القطاعات الأخرى](compte-secteurs.html) · [الفهرس حسب الحسابات](sommaire-comptes.html)
+
+```{python}
+#| echo: false
+import csv
+import re
+import sys
+from pathlib import Path
+sys.path.insert(0, "../../scripts")
+from couverture_comptes import SEUIL_CONTREPARTIE as SEUIL  # convention du recueil (justesse)
+from libelles_comptes import Libelles, fr
+L = Libelles("libelles-comptes.csv")
+SEUIL_PCT = f"{100 * SEUIL:g}".replace(".", ",")
+_r = list(csv.DictReader(open(fr("compte-apu-reconstruit.csv"), encoding="utf-8")))
+_f = list(csv.DictReader(open(fr("compte-apu-flux.csv"), encoding="utf-8")))
+_c = list(csv.DictReader(open(fr("compte-apu-controles.csv"), encoding="utf-8")))
+AN, ED = _r[0]["annee"], _r[0]["edition"]
+_cva = list(csv.DictReader(open(fr("compte-couverture-annees.csv"), encoding="utf-8")))
+_ans_ins = sorted({int(l["annee"]) for l in _cva})
+AN0, AN1 = _ans_ins[0], _ans_ins[-1]  # années de la part du montant, toutes bases
+_ans_b = {b: sorted({int(l["annee"]) for l in _cva if l["base"] == b}) for b in ("1983", "1997", "2015")}
+B83, B97, B15 = _ans_b["1983"], _ans_b["1997"], _ans_b["2015"]  # années mesurées en base 1983, 1997, 2015
+_eds = {b: sorted({l["edition"] for l in _cva if l["base"] == b}) for b in ("1983", "1997")}
+_eds83, _eds97 = _eds["1983"], _eds["1997"]
+S13_0 = min(int(l["annee"]) for l in _cva if l["secteur"] == "S13")  # première année où les trois sous-secteurs sont mesurés
+_base_an = {l["annee"]: l["base"] for l in _cva}
+ED15 = next(l["edition"] for l in _cva if int(l["annee"]) == B15[0])  # édition de la première année en base 2015
+_pa = list(csv.DictReader(open(fr("compte-couverture-postes-annees.csv"), encoding="utf-8")))
+PA0 = min(int(l["annee"]) for l in _pa)  # première année chiffrée d'un poste de la sécurité sociale
+def n(v):
+    return "" if v in ("", None) else f"{float(v):,.1f}".replace(",", " ").replace(".", ",")
+def _liste(xs):
+    """Énumération arabe : « أ، ب وج »."""
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else "، ".join(xs[:-1]) + " و" + xs[-1]
+def _op(cle):
+    return L.operation(cle)
+def _cote_op(objet):
+    """« revenus_propriete (emplois) » → libellé de l'opération et du côté ; un code de secteur → son libellé."""
+    m = re.match(r"^(\w+) \((emplois|ressources)\)$", objet)
+    if m:
+        return f"{_op(m.group(1))} ({L.cote(m.group(2))})"
+    return L.secteur(objet)
+```
+
+يقارن هذا الحساب، بالنسبة إلى الإدارات العمومية، بين ما يقدّره المؤلَّف بالأرقام آليةً بآلية والحسابَ الذي ينشره المعهد الوطني للإحصاء (INS) لهذا القطاع [@ins-cnat-2015]. ويربط كلُّ **بند** فقرةً من المؤلَّف بخانة من خانات الحسابات (عملية، وجانب، وقطاع)؛ والصفحة **مولَّدة آليًا** انطلاقًا من سجلّ البنود ومن السلاسل المستشهد بها، دون أيّ قيمة مُدخلة يدويًا.
+
+::: {.callout-note}
+هذا الحساب **تجريبي**: لا يتناول إلّا الإدارات العمومية (S13) وقطاعاتها الفرعية، ولا يشمل إلّا الآليات التي تتوفّر لها سلسلة مُتحقَّق منها. وتبقى الآلية التي لا سلسلة لها مربوطة بخانتها، بمبلغ فارغ؛ ولا يُقدَّر مبلغها أبدًا.
+:::
+
+## سنة المرجع {#sec-capu-annee}
+
+```{python}
+#| echo: false
+#| output: asis
+print(f"سنة المرجع هي **{AN}** (طبعة {ED} من الحسابات الوطنية، وهي فيها نهائية). "
+      "وليست هذه السنة آخر سنة منشورة، بل هي آخر سنة تتوفّر فيها جميع مصادر إعادة البناء، بما في ذلك الميزانية "
+      "المنجزة وحسابات صناديق الضمان الاجتماعي الثلاثة. ذلك أنّ حسابات الصناديق وتقاريرها تصدر بتأخير يمتدّ سنوات "
+      "عدّة. فبالنسبة إلى الصندوق الوطني للتقاعد والحيطة الاجتماعية (CNRPS)، جاءت القوائم المالية لسنتي 2017 و2019 "
+      "مبتورة في الملفات المنشورة، ولا تُعرف قوائم سنة 2020 إلّا من خلال تقرير نشاطه، ومنه أُخذت مبالغه.")
+```
+
+::: {.callout-warning}
+سنة 2020 هي سنة جائحة كوفيد-19: إذ تبتعد فيها المداخيل والتحويلات والمنافع عن منحاها المعتاد. ولهذا السبب تُعرض التغطية أيضًا سنةً بسنة، من `{python} AN0` إلى `{python} AN1`، في ما يلي.
+:::
+
+يحمل كلّ مبلغ من مبالغ المؤلَّف طبيعةَ مصدره: سلسلة إحصائية، أو قوائم مالية، أو تقرير نشاط، أو تقرير الوزارة (عمود «المصدر» في جدول «من يدفع لمن»).
+
+وتقيس ثلاثة مؤشرات إعادةَ البناء، لكلّ قطاع ولكلّ سنة:
+
+- **حصة المبلغ المغطّاة**، وهي المؤشر الرئيسي: مجموع البنود الخاصة بالقطاع، عمليةً بعملية، في حدود مبلغ المعهد الوطني للإحصاء للعملية، منسوبًا إلى مجموع مبالغ المعهد في الحساب (`{python} L.cote("emplois")` و`{python} L.cote("ressources")`، باستثناء الأرصدة والحساب المالي، ودون احتساب العملية ومكوّناتها مرّتين). ولا يغطّي البند الجزئي إلّا مبلغه الخاص؛ أمّا البند الذي يقدّر عمليةً لعدّة قطاعات معًا (كالأداء على القيمة المضافة، الذي تدفعه الأسر والشركات) فلا يُحتسب؛
+- **حصة الحساب المغطّاة**: مبلغ المعهد الوطني للإحصاء للعمليات التي لها بند واحد مُرقَّم على الأقلّ (أي بند له مبلغ)، منسوبًا إلى المجموع نفسه. وهي تحتسب العملية كاملةً بمجرّد أن يقدّرها بند، ولو جزئيًا؛
+- **الدقّة**: مجموع البنود منسوبًا إلى مبلغ المعهد الوطني للإحصاء، على العمليات المرقَّمة وحدها التي تكون جميع بنودها خاصة بالقطاع وتغطّي طرفها المقابل، أي القطاعات التي لها، حسب المعهد، مبلغ في الطرف الآخر من العملية (باستثناء القطاع نفسه). وحسب اصطلاح المؤلَّف، تبقى العملية ضمن حساب الدقّة إذا لم تتجاوز الأطراف المقابلة غير المغطّاة `{python} SEUIL_PCT` % من مبلغها. ولا يدخل فيها `{python} _op("remuneration_salaries")` الذي تتلقّاه الأسر، والمقدَّر بكتل الأجور للإدارات ولبقية العالم وحدها: إذ لا بند للشركات، وهي أكبر المؤجّرين.
+
+وتنخفض الحصّتان كلّما فقد بند مبلغه؛ ويتحقّق من ذلك اختبار آلي.
+
+ويُربط البند بالقطاع الذي يدفع، في جانب `{python} L.cote("emplois")`، وبالقطاع الذي يتلقّى، في جانب `{python} L.cote("ressources")`؛ ويقيّد المعهد الوطني للإحصاء `{python} _op("subventions")` التي تمنحه الإدارات في موارد سالبة للجهة الدافعة.
+
+```{python}
+#| echo: false
+#| output: asis
+_y = list(csv.DictReader(open(fr("compte-couverture-annees.csv"), encoding="utf-8")))
+_S = ["S13", "S1311", "S1313", "S1314", "S14", "S11", "S12", "S2"]
+_d = {(l["annee"], l["secteur"]): l for l in _y}
+_ans = sorted({l["annee"] for l in _y})
+_ech = list(csv.DictReader(open(fr("compte-couverture-controles-echec.csv"), encoding="utf-8")))
+_ans_ech = sorted({l["annee"] for l in _ech if l["secteur"].startswith("apu")})  # contrôles du compte des APU en échec
+for _ind, _n, _titre, _id in (
+        ("part_montant_couverte_pct", "operations_chiffrees", "حصة المبلغ المغطّاة، بالنسبة المائوية من مبالغ المعهد الوطني للإحصاء (العمليات المرقَّمة من مجموع عمليات الحساب)", "tbl-capu-part-montant"),
+        ("part_couverte_pct", "operations_chiffrees", "حصة الحساب المغطّاة، بالنسبة المائوية من مبالغ المعهد الوطني للإحصاء (العمليات المرقَّمة من مجموع عمليات الحساب)", "tbl-capu-part-couverte"),
+        ("justesse_pct", "operations_justesse", f"الدقّة، أي مجموع البنود بالنسبة المائوية من مبلغ المعهد الوطني للإحصاء، على العمليات المرقَّمة الخاصة بالقطاع التي تغطّي بنودها القطاعات المقابلة حسب المعهد، في حدود {SEUIL_PCT} % (عدد هذه العمليات)", "tbl-capu-justesse")):
+    print("| السنة | الأساس | " + " | ".join(L.secteur(s) for s in _S) + " |")
+    print("|---|---|" + "--:|" * len(_S))
+    for an in _ans:
+        cells = []
+        for s in _S:
+            l = _d.get((an, s))
+            _cons = ""
+            if not l and s == "S13" and _ind == "part_montant_couverte_pct" and _base_an[an] == "1983":
+                l = _d.get((an, "S13-consolide"))  # base 1983 : pas de somme des sous-secteurs, compte consolidé
+                _cons = "&nbsp;†"
+            if not l:
+                cells.append("—")
+                continue
+            v = (n(l[_ind]) + " %") if l[_ind] else "—"
+            cells.append(f"{v} ({l[_n]}/{l['operations']}){_cons}" if _ind.startswith("part") else f"{v} ({l[_n]})")
+        print(f"| {an}{'&nbsp;(ت)' if an in _ans_ech else ''} | {_base_an[an]} | " + " | ".join(cells) + " |")
+    print(f"\n: {_titre}؛ الأساس: أساس حسابات المعهد الوطني للإحصاء الذي قُرئت فيه السنة؛ (ت): تثبّت من حساب "
+          f"الإدارات العمومية لم يتحقّق في المصدر، انظر @tbl-capu-controles-echec {{#{_id}}}\n")
+```
+
+```{python}
+#| echo: false
+#| output: asis
+def _med(v):
+    v = sorted(v)
+    return v[len(v) // 2] if len(v) % 2 else (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2
+_ec = {}
+for b in ("1997", "2015"):
+    _e = [float(_d[(a, "S13-consolide")]["part_montant_couverte_pct"]) - float(_d[(a, "S13")]["part_montant_couverte_pct"])
+          for a in _ans if _base_an[a] == b and (a, "S13") in _d and (a, "S13-consolide") in _d]
+    _ec[b] = (min(_e), max(_e), _med(_e))
+def _pt(x):
+    return f"{x:+.1f}".replace("-", "−").replace(".", ",")
+_cons_ans = [a for a in _ans if _base_an[a] == "1983" and (a, "S13") not in _d and (a, "S13-consolide") in _d]
+print(f"† من {_cons_ans[0]} إلى {_cons_ans[-1]}، عمود {L.secteur('S13')} في @tbl-capu-part-montant: حصة المبلغ في **الحساب الموحَّد** "
+      "للإدارات، وهو الحساب الوحيد للإدارات العمومية الذي تقدّمه الطبعات المعتمدة في أساس&nbsp;1983، وليس مجموع القطاعات "
+      "الفرعية الثلاثة كما في السنوات الأخرى. ولا يُقارَن القياسان مباشرةً، إذ لا يتعلّقان بالعمليات نفسها. وحيث يتوفّر "
+      "القياسان معًا، تتراوح حصة الحساب الموحَّد مطروحًا منها حصة مجموع القطاعات الفرعية "
+      f"بين {_pt(_ec['2015'][0])} و{_pt(_ec['2015'][1])}&nbsp;نقطة (الوسيط "
+      f"{_pt(_ec['2015'][2])}) من {B15[0]} إلى {B15[-1]}، وبين {_pt(_ec['1997'][0])} و{_pt(_ec['1997'][1])}&nbsp;نقطة "
+      f"(الوسيط {_pt(_ec['1997'][2])}) من {B97[0]} إلى {B97[-1]}، حيث يكون الفارق أقلّ استقرارًا. ولا يمكن قياس أيّ فارق "
+      "في أساس&nbsp;1983، إذ الحساب الوحيد فيه هو الحساب الموحَّد. وتحتفظ السنوات المعلَّمة بـ(ت) بحصّتها.\n")
+```
+
+::: {.callout-note}
+من `{python} B83[0]` إلى `{python} B83[-1]`، تُقاس حصة المبلغ على حسابات القطاعات في أساس&nbsp;1983 (الطبعات `{python} "، ".join(_eds83)`)، ومن `{python} B97[0]` إلى `{python} B97[-1]` على الحسابات في أساس&nbsp;1997 (الطبعات من `{python} _eds97[0]` إلى `{python} _eds97[-1]`)، ومن `{python} B15[0]` إلى `{python} B15[-1]` على الحسابات في أساس&nbsp;2015، وسنة `{python} B15[0]` هي أولى سنواته (طبعة `{python} ED15`) [@ins-cnat-2015]. وتُقرأ كلّ سنة في أحدث أساس ينشرها، وفي آخر طبعة تكون فيها نهائية. ولا يُجرى أيّ ربط بين الأُسس ([الأُسس المتعاقبة](../fr/annexe-pib.html#sec-pib-bases){hreflang="fr"}، النسخة الفرنسية): فمن `{python} B83[-1]` إلى `{python} B97[0]` ومن `{python} B97[-1]` إلى `{python} B15[0]`، يمتزج في تطوّر الحصة أثرُ تغيير الأساس وأثرُ البنود. وفي أساس&nbsp;1983 وأساس&nbsp;1997، تُستبعد من الحساب العملياتُ التي لا يرتبط رمزها برمز نظام الحسابات القومية لسنة 2008 بعلاقة تطابق: فهي لا تُعدّ مغطّاة ولا تُحتسب في المجموع. ولا تُحتسب إتاوة أنبوب الغاز ضمن `{python} _op("loyers")` (D.45) في أساس&nbsp;1997: إذ كان المعهد الوطني للإحصاء، قبل أساس&nbsp;2015، يحتسبها إنتاجًا لقطاع النقل [@ins-cnat-2015, éd. 2015-2020, vol. A, p. 17].
+:::
+
+```{python}
+#| echo: false
+#| output: asis
+_exc = [l for l in csv.DictReader(open(fr("compte-couverture-operations-exclues.csv"), encoding="utf-8")) if l["base"] == "1983"]
+_exc_ops = sorted({(l["code_scn2008"], l["operation"]) for l in _exc})
+_exc_ch = sorted({(l["code_scn2008"], l["operation"]) for l in _exc if l["poste_chiffre"] == "oui"})
+_sans_s13 = [a for a in B83 if a < S13_0]
+print(f"في أساس&nbsp;1983، لا تتضمّن حسابات القطاعات المجمَّعة هنا حسابَ الإدارة المركزية: فمن {_sans_s13[0]} إلى "
+      f"{_sans_s13[-1]}، لا تُقاس الدولة ولا الإدارات العمومية، أي مجموع القطاعات الفرعية الثلاثة؛ ولا تُقاس إلّا "
+      f"{L.secteur('S1313')} و{L.secteur('S1314')}. ولا يرتبط رمز {len(_exc_ops)}&nbsp;عمليات من حساباتهما برمز نظام "
+      "الحسابات القومية لسنة 2008 بعلاقة تطابق: "
+      + "، ".join(f"{_op(op)} ({c})" for c, op in _exc_ops) + ". "
+      + (("ومن بينها، " + ("تحمل " if len(_exc_ch) == 1 else "تحمل كلٌّ من ")
+          + _liste([f"{_op(op)} ({c})" for c, op in _exc_ch])
+          + " بندًا مرقَّمًا، سُحب من الحساب مع العملية.\n") if _exc_ch else "\n"))
+```
+
+```{python}
+#| echo: false
+#| output: asis
+_ech_apu = [l for l in _ech if l["secteur"].startswith("apu")]
+_ans_c = {b: [a for a in _ans_ech if _base_an[a] == b] for b in ("1983", "1997")}
+_n_c = {a: sum(1 for l in _ech_apu if l["annee"] == a) for a in _ans_ech}
+_n_e = {a: sum(1 for l in _ech if l["annee"] == a and l["controle"] == "equilibre")
+        for a in sorted({l["annee"] for l in _ech if l["controle"] == "equilibre"})}
+_ss = {a: [l for l in _ech_apu if l["annee"] == a and l["touche_total"] == "compte"] for a in _ans_ech}
+# Libellés SCN 2008 des contrôles en échec → clé de la table (opération, compte et côté, agrégat).
+_LIB_ECH = {
+    "Autres impôts sur la production": ("operation", "autres_impots_production"),
+    "Autres subventions sur la production": ("operation", "autres_subventions_production"),
+    "Autres transferts en capital": ("operation", "autres_transferts_capital"),
+    "Capacité ou besoin de financement": ("operation", "capacite_financement"),
+    "Coopération internationale courante": ("operation", "cooperation_internationale"),
+    "Cotisations sociales": ("operation", "cotisations_sociales"),
+    "Cotisations sociales à la charge des employeurs": ("operation", "cotisations_employeurs"),
+    "Impôts courants sur le revenu et le patrimoine": ("operation", "impots_courants"),
+    "Impôts en capital": ("operation", "impots_capital"),
+    "Indemnités d'assurance-dommages": ("operation", "indemnites_assurance_dommages"),
+    "Intérêts": ("operation", "interets"),
+    "Loyers": ("operation", "loyers"),
+    "Prestations sociales autres que transferts en nature": ("operation", "prestations_especes"),
+    "Production": ("operation", "production"),
+    "Production des biens et services marchands": ("operation", "production_bs_marchands"),
+    "Raccord financier": ("agregat", "raccord_financier"),
+    "Revenu disponible brut": ("operation", "revenu_disponible_brut"),
+    "Revenus distribués des sociétés": ("operation", "revenus_distribues"),
+    "Rémunération des salariés": ("operation", "remuneration_salaries"),
+    "Salaires et traitements bruts": ("operation", "salaires_bruts"),
+    "Solde des revenus primaires": ("operation", "solde_revenus_primaires"),
+    "Transferts courants divers": ("operation", "transferts_courants_divers"),
+    "Transferts courants entre administrations publiques": ("operation", "transferts_entre_administrations"),
+    "Transferts en capital": ("operation", "transferts_capital"),
+    "Valeur ajoutée brute": ("operation", "valeur_ajoutee_brute"),
+}
+def _lib_ech(lib):
+    m = re.match(r"^(Compte .+), (emplois|ressources)$", lib)
+    if m:
+        return f"{L.compte(m.group(1))}، {L.cote(m.group(2))}"
+    dom, cle = _LIB_ECH[lib]
+    return L.ar(dom, cle)
+_t = [f"تحتفظ السنوات المعلَّمة بـ(ت)، أي {_liste(_ans_ech)}، بحصّتها من المبلغ."]
+if _ans_c["1997"]:
+    _t.append(f"ففي أساس&nbsp;1997 ({_liste(_ans_c['1997'])})، تتعلّق عمليات التثبّت التي لم تتحقّق "
+              f"({'، '.join(f'{_n_c[a]}&nbsp;في&nbsp;{a}' for a in _ans_c['1997'])}) بالحساب الموحَّد للإدارات "
+              "وبأرصدته، وهي لا تدخل في المجموع المقيس: إذ تُعدّ الإدارات فيه مجموعَ قطاعاتها الفرعية الثلاثة، "
+              "والأرصدة خارجة عن المجموع.")
+if _ans_c["1983"]:
+    _t.append(f"وفي أساس&nbsp;1983 ({_liste(_ans_c['1983'])})، يبتعد المجموع المطبوع لموارد {L.compte('Compte de revenu')} "
+              "في الحساب الموحَّد للإدارات، كلّ سنة، عن مجموع أسطره؛ وهذا الحساب خارج عن المجموع المقيس.")
+    _ssa = [a for a in _ans_c["1983"] if _ss[a]]
+    if _ssa:
+        _t.append("ويطال الفارق أيضًا حسابَ قطاع فرعي مقيس، دون تعيين العملية المعنية: "
+                  + "؛ ".join(f"{a}، {_liste(sorted({L.secteur(l['secteur']) for l in _ss[a]}))} "
+                              f"({_liste(sorted({_lib_ech(l['libelle_scn2008']) for l in _ss[a]}))}، "
+                              f"{_liste([n(l['ecart_md']) for l in _ss[a]])}&nbsp;م.د)" for a in _ssa) + ".")
+if _n_e:
+    _t.append("وتُضاف إليها، في كلّ سنوات أساس&nbsp;1997 تقريبًا، فوارق توازن بين استعمالات العملية ومواردها، "
+              "لجميع القطاعات مجتمعةً "
+              f"({'، '.join(f'{v}&nbsp;في&nbsp;{a}' for a, v in _n_e.items())}): وهي لا تعيّن القطاع الذي "
+              "يكون مبلغه موضع الفارق.")
+_t.append("ويعرضها @tbl-capu-controles-echec جميعًا.")
+print(" ".join(_t) + "\n")
+```
+
+::: {.callout-note collapse="true" title="عمليات التثبّت من المصدر التي لم تتحقّق، أساس 1983 وأساس 1997"}
+```{python}
+#| echo: false
+#| output: asis
+_portee = {"non": "خارج المجموع", "oui": "داخل المجموع", "indetermine": "القطاع غير معيَّن",
+           "compte": "حساب القطاع الفرعي، العملية غير معيَّنة"}
+_ctl = {"equilibre": f"{L.etat('controle', 'equilibre')} بين {L.cote('emplois')} و{L.cote('ressources')}",
+        "solde": f"{L.etat('controle', 'solde')} المعاد احتسابه",
+        "consolidation": f"{L.etat('controle', 'consolidation')} (القطاعات الفرعية)",
+        "total": f"{L.etat('controle', 'total')} لأحد جانبي الحساب",
+        "equilibre_compte": L.etat("controle", "equilibre_compte")}
+_sec = {"": "الكلّ", "apu": L.secteur("S13-consolide"), "apu_centrale": L.secteur("S1311"),
+        "apu_locale": L.secteur("S1313"), "apu_secu": L.secteur("S1314")}
+print("| السنة | الأساس | الطبعة | التثبّت | القطاع | الموضوع | المنشور | المعاد احتسابه | الفارق | النطاق |")
+print("|---|---|---|---|---|---|--:|--:|--:|---|")
+for l in _ech:
+    print(f"| {l['annee']} | {l['base']} | {l['edition']} | {_ctl[l['controle']]} | {_sec.get(l['secteur'], l['secteur'])} | {_lib_ech(l['libelle_scn2008'])} | "
+          f"{n(l['publie_md'])} | {n(l['recalcule_md'])} | {n(l['ecart_md'])} | {_portee[l['touche_total']]} |")
+print("\n: عمليات التثبّت الحسابي التي لم تتحقّق في سلاسل حسابات القطاعات في أساس 1983 وأساس 1997، للسنوات والطبعات "
+      "المعتمدة: في أساس 1997، بالنسبة إلى حساب الإدارات (الرصيد، التوحيد) وإلى توازن العمليات المعتمدة في مجموعه؛ "
+      "وفي أساس 1983، عمليات تثبّت خاصة بعرض نظام الحسابات القومية لسنة 1968 (مجموع كلّ جانب من حساب للإدارات مقارنةً "
+      "بمجموع أسطره، وتوازن الحساب)؛ بملايين الدنانير الجارية؛ الفارق = المنشور − المعاد احتسابه {#tbl-capu-controles-echec}\n")
+```
+:::
+
+تُقاس `{python} L.secteur("S13")` بوصفها مجموعَ قطاعاتها الفرعية الثلاثة، دون توحيد: ففي الحساب الموحَّد، يبدو `{python} _op("consommation_finale")` مرقَّمًا بمجرّد أن تُرقَّم علاجات التأمين على المرض، في حين أنّ استهلاك الدولة ليس مرقَّمًا.
+
+```{python}
+#| echo: false
+#| output: asis
+_jm = [(int(l["annee"]), float(l["justesse_pct"])) for l in _y if l["secteur"] == "S14" and l["justesse_pct"]]
+if _jm:
+    _jmin, _jmax = min(_jm, key=lambda x: x[1]), max(_jm, key=lambda x: x[1])
+    print(f"تتراوح دقّة {L.secteur('S14')} بين {n(_jmin[1])} % سنة {_jmin[0]} و{n(_jmax[1])} % سنة {_jmax[0]}، "
+          f"على السنوات من {_jm[0][0]} إلى {_jm[-1][0]}.\n")
+else:
+    print(f"لا تُقاس دقّة {L.secteur('S14')} لأيّ سنة: ففي كلّ عملية مرقَّمة من عمليات {L.secteur('S14')}، لا تغطّي "
+          "البنودُ جميعَ القطاعات التي تُعدّ، حسب المعهد الوطني للإحصاء، طرفها المقابل.\n")
+```
+
+```{python}
+#| echo: false
+#| output: asis
+_a, _b = _d[(str(AN), "S13")], _d[(_ans[-1], "S13")]
+_fin = {s: max(int(l["annee"]) for l in _pa if l["secteur"] == s and int(l["postes_chiffres"]) > 0) for s in ("S1313", "S1314")}
+print(f"تنتقل حصة المبلغ المغطّاة في حساب {L.secteur('S13')} من {n(_a['part_montant_couverte_pct'])} % سنة {AN} إلى "
+      f"{n(_b['part_montant_couverte_pct'])} % سنة {_ans[-1]}: إذ تتوقّف بنود الضمان الاجتماعي "
+      f"سنة {_fin['S1314']}، وبنود {L.secteur('S1313')} سنة {_fin['S1313']}، وتبقى عمليات هذين القطاعين "
+      "الفرعيين دون مبلغ في السنوات الموالية.")
+```
+
+تُرقَّم الجرايات التي يصرفها الضمان الاجتماعي (D.62) إلى غاية سنة 2020 من خلال منشورات الصندوقين؛ ومن 2021 إلى 2023، تُرقَّم المساهمات استنادًا إلى تقرير وزارة المالية حول المنشآت العمومية، غير أنّ D.62 يبقى لتلك السنوات دون مبلغ.
+
+<!-- TODO (documentaliste) : pensions CNSS et CNRPS 2021-2023 cherchées le 25/11/2026 (sites des caisses, archives du web) sans résultat (docs/notes/collecte-sources-manquantes-2026-11-25.md) ; décision du 25/11/2026 (M17) : laisser non chiffré, aucun poste estimé. -->
+
+وتمتدّ التغطية، من حيث البنود، إلى أبعد ممّا تمتدّ إليه حسابات القطاعات. ويعطي @tbl-capu-longue-periode، لكلّ سنة من `{python} PA0` إلى `{python} AN1`، عدد البنود المرقَّمة من بين البنود المربوطة بكلّ قطاع؛ وسنة `{python} PA0` هي أوّل سنة يُرقَّم فيها بند من بنود الضمان الاجتماعي. وتَرِد فيه حصة المبلغ المغطّاة ابتداءً من `{python} AN0` بالنسبة إلى `{python} L.secteur("S1313")` والضمان الاجتماعي، وابتداءً من `{python} S13_0` بالنسبة إلى الدولة و`{python} L.secteur("S13")`؛ وهي مقيسة كما في الملاحظة أعلاه. <!-- TODO (comptable-national) : comptes des secteurs en base 1983 versés en brouillon dans l'entrepôt (éditions 2001-2005, 2002-2006, 2004-2008), sans l'édition 2003-2007 ni le compte de l'administration centrale : vérifier si l'INS a publié ce compte (règle docs/procedures/affirmer-une-absence.md) ; les 50 correspondances « à valider » du SCN 1968 restent exclues du calcul jusqu'à ce qu'elles soient tranchées (question M10, docs/notes/questions-mahdi.md). La base 2015 est rétropolée jusqu'en 2010 pour le PIB (annexe-pib, tbl-pib-bases) : vérifier si des comptes des secteurs 2010-2014 en base 2015 sont publiés (règle docs/procedures/affirmer-une-absence.md). -->
+
+::: {.callout-note collapse="true" title="التغطية سنةً بسنة، على كامل فترة السلاسل"}
+```{python}
+#| echo: false
+#| output: asis
+_SL = ["S13", "S1311", "S1313", "S1314"]
+_dp = {(int(l["annee"]), l["secteur"]): l for l in _pa}
+_dm = {(int(l["annee"]), l["secteur"]): l for l in _y}
+print("| السنة | " + " | ".join(f"{L.secteur(s)}، البنود المرقَّمة" for s in _SL) + " | "
+      + " | ".join(f"{L.secteur(s)}، حصة المبلغ" for s in _SL) + " |")
+print("|---|" + "--:|" * (2 * len(_SL)))
+for an in sorted({a for a, _ in _dp}):
+    cells = [f"{_dp[(an, s)]['postes_chiffres']}/{_dp[(an, s)]['postes']}" for s in _SL]
+    cells += [(n(_dm[(an, s)]["part_montant_couverte_pct"]) + " %")
+              if (an, s) in _dm and _dm[(an, s)]["part_montant_couverte_pct"] else "—" for s in _SL]
+    print(f"| {an} | " + " | ".join(cells) + " |")
+print(f"\n: تغطية الإدارات العمومية وقطاعاتها الفرعية ببنود المؤلَّف، سنةً بسنة: البنود المرقَّمة من مجموع "
+      "البنود المربوطة بالقطاع (الذي يدفع أو الذي يتلقّى)؛ وحصة المبلغ المغطّاة، بالنسبة المائوية من مبالغ المعهد "
+      f"الوطني للإحصاء، ابتداءً من {AN0}، كلّ سنة في أساس واحد، دون ربط بين الأُسس ({L.secteur('S13')}: مجموع "
+      "القطاعات الفرعية الثلاثة، غير موحَّد) "
+      "{#tbl-capu-longue-periode}\n")
+```
+:::
+
+
+## عمليات الإدارات العمومية {#sec-capu-operations}
+
+يعطي الجدول، لكلّ عملية من عمليات حساب الإدارات العمومية الموحَّدة، قيمةَ المعهد الوطني للإحصاء، ومجموعَ بنود المؤلَّف المربوطة بها، و**الباقي** (قيمة المعهد مطروحًا منها مجموع البنود)، والتغطية. وتجمع العملية المجمَّعة (`{python} _op("impots_production_importations")`، و`{python} _op("subventions")`، و`{python} _op("revenus_propriete")`) أيضًا بنودَ مكوّناتها. ولا تُدرج هنا العمليات التي لا بند مرقَّمًا لها؛ فهي ترد في الجدول الكامل للحساب المعاد بناؤه.
+
+```{python}
+#| echo: false
+#| output: asis
+# Résidus nommés du registre → libellé arabe (les opérations viennent de la table).
+_RN = {  # LIBELLÉ HORS TABLE (colonne residu_nomme de compte-apu-reconstruit.csv)
+    "": "",
+    "FBCF des comptes face aux dépenses d'équipement du budget":
+        f"{_op('fbcf')} في الحسابات مقابل نفقات التجهيز في الميزانية",
+    "droits et taxes sur les importations des comptes face aux droits de douane du budget":
+        f"{_op('impots_importations')} في الحسابات مقابل المعاليم الديوانية في الميزانية",
+    "impôts courants des comptes face à l'IRPP et à l'IS du budget":
+        f"{_op('impots_courants')} في الحسابات مقابل الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات في الميزانية",
+}
+print("| العملية | الاستعمالات أو الموارد | المعهد الوطني للإحصاء | البنود | الباقي | الدقّة | الباقي المسمّى |")
+print("|---|---|--:|--:|--:|--:|---|")
+for l in _r:
+    if l["secteur"] == "S13" and l["somme_postes_md"] != "":
+        print(f"| {l['code_scn']} {_op(l['operation'])} | {L.cote(l['cote'])} | {n(l['cible_ins_md'])} | "
+              f"{n(l['somme_postes_md'])} | {n(l['residu_md'])} | {n(l['justesse_pct'])} % | {_RN[l['residu_nomme']]} |")
+print(f"\n: حساب الإدارات العمومية الموحَّدة، {AN}: المعهد الوطني للإحصاء وبنود المؤلَّف ({L.colonne('md')}، بالأسعار الجارية) {{#tbl-capu-s13}}")
+```
+
+تقدّر ميزانيات الدولة `{python} L.secteur("S1311")`؛ أمّا القطاعات الفرعية فهي مفصَّلة في الجدول الكامل للحساب المعاد بناؤه (S1311 `{python} L.secteur("S1311")`، وS1313 `{python} L.secteur("S1313")`، وS1314 `{python} L.secteur("S1314")`).
+
+## من يدفع لمن {#sec-capu-flux}
+
+```{python}
+#| echo: false
+#| output: asis
+_nat = {r["poste"]: r.get("nature_source", "") for r in csv.DictReader(open(fr("postes-comptables.csv"), encoding="utf-8"))}
+# Nature de la source (colonne nature_source de postes-comptables.csv) → arabe.  # LIBELLÉ HORS TABLE
+_NAT = {
+    "": "",
+    "série statistique": "سلسلة إحصائية",
+    "série statistique (CNSS en chiffres) ; CNSS seule": "سلسلة إحصائية (CNSS بالأرقام)؛ الصندوق الوطني للضمان الاجتماعي وحده",
+    "états financiers (CNAM), prestations décaissées": "قوائم مالية (CNAM)، المنافع المصروفة",
+    "rapport d'activité (CNRPS) ; recettes totales du régime général, pas les seules cotisations":
+        "تقرير نشاط (CNRPS)؛ المداخيل الجملية للنظام العام، لا المساهمات وحدها",
+    "rapport d'activité (CNRPS) ; dépenses totales du régime général, pensions et autres charges":
+        "تقرير نشاط (CNRPS)؛ النفقات الجملية للنظام العام، الجرايات وسائر الأعباء",
+    "rapport du ministère (rapport sur les entreprises publiques) ; recettes techniques de la CNAM, statut imprimé (réalisé, provisoire, estimation)":
+        "تقرير الوزارة (التقرير حول المنشآت العمومية)؛ المداخيل الفنية للصندوق الوطني للتأمين على المرض، بالصفة المطبوعة (منجز، وقتي، تقديري)",
+    "série statistique (balance des paiements, BCT) ; biens plus produits transformés, montants du texte du rapport au dixième de milliard ; 1994-2021 en présentation MBP5 : exportations de marchandises FOB, en brut, travail à façon compris":
+        "سلسلة إحصائية (ميزان المدفوعات، BCT)؛ السلع مضافًا إليها المنتجات المحوَّلة، مبالغ نصّ التقرير بعُشر المليار؛ "
+        "1994-2021 حسب عرض الطبعة الخامسة من دليل ميزان المدفوعات (MBP5): صادرات البضائع بالقيمة عند الشحن (FOB)، بالخام، بما في ذلك العمل لحساب الغير",
+    "série statistique (balance des paiements, BCT) ; biens plus importations pour fabrication ; 1994-2021 en présentation MBP5 : importations de marchandises FOB, en brut, travail à façon compris ; 2022 vide":
+        "سلسلة إحصائية (ميزان المدفوعات، BCT)؛ السلع مضافًا إليها الواردات بغرض التصنيع؛ "
+        "1994-2021 حسب عرض الطبعة الخامسة من دليل ميزان المدفوعات (MBP5): واردات البضائع بالقيمة عند الشحن (FOB)، بالخام، بما في ذلك العمل لحساب الغير؛ سنة 2022 فارغة",
+    "série statistique (balance des paiements, BCT) ; services moins services de fabrication et redevance gaz ; 1995-2018 en présentation MBP5 : services (recettes) moins redevance gaz ; hors du compte des bases 1997 et 1983, où l'INS compte la redevance en production de transport":
+        "سلسلة إحصائية (ميزان المدفوعات، BCT)؛ الخدمات مطروحًا منها خدمات التصنيع وإتاوة الغاز؛ "
+        "1995-2018 حسب عرض الطبعة الخامسة من دليل ميزان المدفوعات (MBP5): الخدمات (المقابيض) مطروحًا منها إتاوة الغاز؛ "
+        "خارج حساب أساسي 1997 و1983، حيث يحتسب المعهد الوطني للإحصاء الإتاوة إنتاجًا للنقل",
+    "série statistique (balance des paiements, BCT) ; 1994-2018 en présentation MBP5 : services (dépenses), assurance comptée en brut ; hors du compte de la base 1983, où le fret et l'assurance des importations sont dans P.71 (CAF)":
+        "سلسلة إحصائية (ميزان المدفوعات، BCT)؛ 1994-2018 حسب عرض الطبعة الخامسة من دليل ميزان المدفوعات (MBP5): "
+        "الخدمات (النفقات)، مع احتساب التأمين بالخام؛ خارج حساب أساس 1983، حيث يدخل شحن الواردات وتأمينها في P.71 "
+        "(بالقيمة شاملةً الكلفة والتأمين والشحن، CAF)",
+    "série statistique (balance des paiements, BCT) ; rémunération des salariés, crédits":
+        f"سلسلة إحصائية (ميزان المدفوعات، BCT)؛ {_op('remuneration_salaries')}، الجانب الدائن",
+    "série statistique (balance des paiements, BCT) ; rémunération des salariés, débits ; 1994-2018 en présentation MBP5 : autres revenus du travail (dépenses)":
+        f"سلسلة إحصائية (ميزان المدفوعات، BCT)؛ {_op('remuneration_salaries')}، الجانب المدين؛ "
+        "1994-2018 حسب عرض الطبعة الخامسة من دليل ميزان المدفوعات (MBP5): مداخيل العمل الأخرى (النفقات)",
+    "rapport du ministère (série des recettes non fiscales, rubrique « Redevance Gazoduc »), réalisations":
+        "تقرير الوزارة (سلسلة المداخيل غير الجبائية، باب «إتاوة أنبوب الغاز»)، إنجازات",
+    "comptes des communes (DGCT, données ouvertes) : agrégats de la Direction générale, 2008-2019 ; somme des budgets par commune, 2022-2023":
+        "حسابات البلديات (DGCT، البيانات المفتوحة): مجاميع الإدارة العامة، 2008-2019؛ مجموع الميزانيات حسب البلدية، 2022-2023",
+    "comptes des communes (DGCT, données ouvertes) : somme des budgets par commune, 2018-2023":
+        "حسابات البلديات (DGCT، البيانات المفتوحة): مجموع الميزانيات حسب البلدية، 2018-2023",
+    "rapport du ministère (rapport sur les entreprises publiques), statut imprimé (réalisé 2021-2022, provisoire 2023) ; recettes techniques de la CNSS, égales en 2020 aux cotisations publiées par la caisse ; relais 2021-2023 du poste cotisations-sociales, 2020 exclue":
+        "تقرير الوزارة (التقرير حول المنشآت العمومية)، بالصفة المطبوعة (منجز 2021-2022، وقتي 2023)؛ المداخيل الفنية "
+        "للصندوق الوطني للضمان الاجتماعي، المساوية سنة 2020 للمساهمات التي نشرها الصندوق؛ مواصلة للبند "
+        "`cotisations-sociales` في 2021-2023، باستثناء 2020",
+    "rapport du ministère (rapport sur les entreprises publiques), statut imprimé (réalisé 2021-2022, provisoire 2023) ; recettes techniques de la caisse entière, plus large que le régime général du poste cotisations-cnrps (+5,2 % en 2020) ; relais 2021-2023, 2020 exclue":
+        "تقرير الوزارة (التقرير حول المنشآت العمومية)، بالصفة المطبوعة (منجز 2021-2022، وقتي 2023)؛ المداخيل الفنية "
+        "للصندوق بأكمله، وهي أوسع من النظام العام للبند `cotisations-cnrps` (+5,2 % سنة 2020)؛ مواصلة في 2021-2023، باستثناء 2020",
+    "états financiers (CNRPS), lecture texte ; cotisations salariales et patronales du régime général seules, hors péréquation, rachats et bonification : grandeur plus étroite que les recettes totales du régime général du poste cotisations-cnrps (2019-2020) ; 2017 tiré de la colonne de comparaison des états 2018, provisoires ; cotisations 2019-2020 reconstituées dans la série, non retenues ; relais 2014-2018":
+        "قوائم مالية (CNRPS)، قراءة النصّ؛ مساهمات الأجراء والمؤجّرين في النظام العام وحدها، باستثناء التعديل والاسترجاع "
+        "والتنفيل: وهي مقدار أضيق من المداخيل الجملية للنظام العام للبند `cotisations-cnrps` (2019-2020)؛ سنة 2017 مأخوذة "
+        "من عمود المقارنة في قوائم 2018، وهي وقتية؛ ومساهمات 2019-2020 المعاد تكوينها في السلسلة غير معتمدة؛ مواصلة في 2014-2018",
+    "états financiers (CNRPS), lecture texte ; dépenses totales du régime général, pensions et autres charges, même grandeur que le poste pensions-cnrps (rapport d'activité, 2019-2020) ; 2017 tiré de la colonne de comparaison des états 2018, provisoires ; relais 2014-2018":
+        "قوائم مالية (CNRPS)، قراءة النصّ؛ النفقات الجملية للنظام العام، الجرايات وسائر الأعباء، وهي المقدار نفسه الذي "
+        "يقيسه البند `pensions-cnrps` (تقرير النشاط، 2019-2020)؛ سنة 2017 مأخوذة من عمود المقارنة في قوائم 2018، وهي وقتية؛ مواصلة في 2014-2018",
+    "guides statistiques (CNRPS), lecture image ; dépenses de l'ensemble des régimes de retraite gérés par la caisse (régime général, régimes spéciaux, retraites anticipées financées par l'État), grandeur plus large que le régime général des postes pensions-cnrps (de 0,9 à 2,6 % de plus en 2014-2020) ; relais 2000-2013, rupture de champ en 2014":
+        "أدلّة إحصائية (CNRPS)، قراءة الصورة؛ نفقات مجموع أنظمة التقاعد التي يتصرّف فيها الصندوق (النظام العام، والأنظمة "
+        "الخاصة، والتقاعد المبكّر الذي تموّله الدولة)، وهي مقدار أوسع من النظام العام لبنود `pensions-cnrps` (أكثر بنسبة "
+        "0,9 إلى 2,6 % في 2014-2020)؛ مواصلة في 2000-2013، مع قطيعة في المجال سنة 2014",
+    "série statistique (balance des paiements, BCT) ; revenu secondaire, débits ; la balance des paiements ne porte aucun débit des administrations publiques (0,0 ou 0,1)":
+        "سلسلة إحصائية (ميزان المدفوعات، BCT)؛ الدخل الثانوي، الجانب المدين؛ ولا يتضمّن ميزان المدفوعات أيّ مبلغ مدين "
+        "للإدارات العمومية (0,0 أو 0,1)",
+    "balance des paiements (BCT), revenu secondaire, transferts personnels, crédits ; passage SCN 2008 § 8.133":
+        "ميزان المدفوعات (BCT)، الدخل الثانوي، التحويلات الشخصية، الجانب الدائن؛ المرور وفق نظام الحسابات القومية لسنة 2008، الفقرة 8.133",
+    "rapport du ministère (rapport sur les entreprises publiques), fiches par entreprise : charges de personnel de 19 entreprises publiques non financières dont les ventes couvrent au moins la moitié des charges d'exploitation chaque année de 2020 à 2023 (SCN 2008, § 22.29 et 22.34-22.35), hors offices à mission de régulation ou de politique publique ; dernière édition de chaque exercice (LF 2022 : 2018-2019 ; LF 2024 : 2020 ; LF 2025 : 2021-2023)":
+        "تقرير الوزارة (التقرير حول المنشآت العمومية)، بطاقات حسب المنشأة: أعباء الأعوان لـ19 منشأة عمومية غير مالية "
+        "تغطّي مبيعاتها نصف أعباء الاستغلال على الأقلّ كلّ سنة من 2020 إلى 2023 (نظام الحسابات القومية لسنة 2008، "
+        "الفقرات 22.29 و22.34-22.35)، باستثناء الدواوين المكلّفة بمهمّة تعديلية أو بسياسة عمومية؛ آخر طبعة لكلّ سنة مالية "
+        "(قانون المالية لسنة 2022: 2018-2019؛ قانون المالية لسنة 2024: 2020؛ قانون المالية لسنة 2025: 2021-2023)",
+}
+# Repli : nature seule (début du libellé), si une nouvelle nature apparaît dans le registre.
+_NAT_TETE = [("série statistique", "سلسلة إحصائية"), ("états financiers", "قوائم مالية"),
+             ("rapport d'activité", "تقرير نشاط"), ("rapport du ministère", "تقرير الوزارة"),
+             ("balance des paiements", "ميزان المدفوعات"), ("comptes des communes", "حسابات البلديات"),
+             ("guides statistiques", "أدلّة إحصائية")]
+def _nature(s):
+    if s in _NAT:
+        return _NAT[s]
+    print(f"nature de source non traduite : {s}", file=sys.stderr)
+    return next((ar for f_, ar in _NAT_TETE if s.startswith(f_)), "—")
+# Titres des volumes (repris de structure-ar.yml) et des annexes (repris de plan-comptes.qmd).
+_VOL = {"fiscalite": "الجباية", "finances_locales": "المالية المحلية", "cotisations_sociales": "المساهمات الاجتماعية",
+        "caisses": "صناديق الضمان الاجتماعي", "retraites": "التقاعد", "prestations_sociales": "المنافع الاجتماعية",
+        "sante": "الصحة", "compensation": "الدعم", "remunerations_publiques": "الأجور في القطاع العام",
+        "education": "التربية والتكوين", "entreprises_publiques": "المنشآت العمومية", "investissement": "الاستثمار",
+        "echanges": "المبادلات الخارجية", "annexe-budget-etat": "ميزانية الدولة", "annexe-dette-publique": "الدين العمومي"}
+def _lien(vol, sec, titre):
+    """Lien vers la section : chapitre arabe s'il existe et porte l'ancre, sinon page française."""
+    p = Path(vol + ".qmd")
+    if p.exists() and re.search(r"#" + re.escape(sec) + r"[\s}.]", p.read_text(encoding="utf-8")):
+        return f"[{titre}]({vol}.html#{sec})"
+    return f"[{titre}](../fr/{vol}.html#{sec}){{hreflang=\"fr\"}}"
+print("| البند | العملية | يدفع | يتلقّى | المبلغ | المصدر | الطرف المقابل | الفقرة |")
+print("|---|---|---|---|--:|---|---|---|")
+for l in _f:
+    vol, sec = l["section"].split("#")
+    lien = _lien(vol, sec, _VOL[l["volume"]])
+    _cp = L.etat("contrepartie_statut", l["contrepartie"]) if l.get("contrepartie") else ""
+    if l.get("contrepartie_secteur"):
+        _cp += f" ({L.secteur(l['contrepartie_secteur'])})"
+    print(f"| `{l['poste']}` | {l['code_scn']} | {L.secteurs(l['verse'], sep='، ')} | {L.secteurs(l['recoit'], sep='، ')} | "
+          f"{n(l['montant_md'])} | {_nature(_nat.get(l['poste'], ''))} | {_cp} | {lien} |")
+print(f"\n: البنود وقطاعاتها وطرفها المقابل وفقرتها الأصلية، {AN} ({L.colonne('md')}، بالأسعار الجارية؛ المبلغ الفارغ: لا سلسلة "
+      f"مُتحقَّق منها؛ الطرف المقابل «{L.etat('contrepartie_statut', 'établie')}» حين يعيّن المصدر القطاعَ الذي يدفع، "
+      f"و«{L.etat('contrepartie_statut', 'marges publiées')}» حين تعطي الحسابات ما يدفعه كلّ قطاع وما يتلقّاه في المجمل، دون "
+      f"مصفوفة من يدفع لمن، و«{L.etat('contrepartie_statut', 'sans objet')}» بالنسبة إلى عملية على المنتجات أو أداء على "
+      "المنتجات؛ الفقرات التي لا نسخة عربية لها تُحيل إلى النسخة الفرنسية) {#tbl-capu-flux}")
+```
+
+## من يدفع لمن {#sec-capu-qui-verse}
+
+يعطي الجدول، لكلّ عملية من عمليات البنود، ما يدفعه كلّ قطاع (الاستعمالات) وما يتلقّاه (الموارد) في حسابات القطاعات الصادرة عن المعهد الوطني للإحصاء؛ ويفصّل أيضًا، بالنسبة إلى الإدارات العمومية، القطاعات الفرعية.
+
+```{python}
+#| echo: false
+#| output: asis
+_q = list(csv.DictReader(open(fr("compte-apu-qui-verse.csv"), encoding="utf-8")))
+print(f"| العملية | {L.colonne('secteur')} | يدفع ({L.cote('emplois')}) | يتلقّى ({L.cote('ressources')}) |")
+print("|---|---|--:|--:|")
+cases = {}
+for l in _q:
+    # Clé par opération (et non par libellé imprimé de l'INS, dont la graphie varie d'une ligne à l'autre).
+    cases.setdefault((l["code_scn"] + " " + _op(l["operation"]), L.secteur(l["secteur"])), {})[l["cote"]] = l["valeur_md"]
+for (op, sec), v in cases.items():
+    print(f"| {op} | {sec} | {n(v.get('emplois', ''))} | {n(v.get('ressources', ''))} |")
+print(f"\n: من يدفع لمن، {AN} ({L.colonne('md')}، بالأسعار الجارية) {{#tbl-capu-qui-verse}}")
+```
+
+## عمليات التثبّت {#sec-capu-controles}
+
+```{python}
+#| echo: false
+#| output: asis
+_NOTE = {  # LIBELLÉ HORS TABLE (colonne note de compte-apu-controles.csv)
+    "écart attendu pour les transferts entre administrations (consolidation)":
+        f"فارق منتظر بسبب {_op('transferts_entre_administrations')} ({L.etat('controle', 'consolidation')})",
+    "ok": "سليم",
+}
+print("| التثبّت | الموضوع | الفارق | ملاحظة |")
+print("|---|---|--:|---|")
+for l in _c:
+    print(f"| {L.etat('controle', l['controle'])} | {_cote_op(l['objet'])} | {n(l['ecart_md'])} | {_NOTE[l['note']]} |")
+print(f"\n: عمليات التثبّت من إعادة البناء ({L.colonne('md')}) {{#tbl-capu-controles}}")
+```
+
+أمّا الفوارق المعروفة بين الحسابات والميزانية، أي `{python} _op("impots_importations")`، و`{python} _op("impots_courants")`، و`{python} _op("fbcf")` في مواجهة نفقات التجهيز، فتظهر في شكل بواقٍ مسمّاة، دون تصحيح؛ وهي محلّ نقاش في [الملحق المتعلّق بالحسابات الوطنية](../fr/annexe-comptes-nation.html#sec-cn-recoupements){hreflang="fr"} (النسخة الفرنسية).
+
+## فهم بواقي سنة 2023 {#sec-capu-residus}
+
+```{python}
+#| echo: false
+_x = list(csv.DictReader(open(fr("compte-apu-residus.csv"), encoding="utf-8")))
+_s = list(csv.DictReader(open(fr("compte-apu-residus-series.csv"), encoding="utf-8")))
+_cible = {l["operation"]: l for l in _r if l["secteur"] == "S13"}
+def cite(src):
+    return "; ".join(f"[@{k.strip()}]" for k in src.split(";"))
+# Explications des résidus (colonne explication, texte engendré en français) → arabe, par gabarit :
+# les nombres sont repris tels quels du registre.  # LIBELLÉ HORS TABLE
+_N = r"(-?\d[\d \u00a0\u202f]*(?:,\d+)?)"
+def _nb(x):
+    return x.replace("-", "−") if x.startswith("-") else x
+def _compte(k, un, deux, pl, acc):
+    k = int(k)
+    return un if k == 1 else deux if k == 2 else f"{k} {pl}" if 3 <= k <= 10 else f"{k} {acc}"
+def _fois(k):
+    return _compte(k, "مرّة واحدة", "مرّتين", "مرّات", "مرّة")
+def _ans_(k):
+    return _compte(k, "سنة واحدة", "سنتين", "سنوات", "سنة")
+_FB = _op("fbcf")
+def _parts(s):
+    out = []
+    for p in s.split(";"):
+        m = re.match(r"^\s*(.+?) " + _N + r" MD\s*$", p)
+        out.append(f"{L.secteur(m.group(1))} {_nb(m.group(2))} م.د")
+    return "؛ ".join(out)
+_GAB = [
+    (r"^S13 et S1311 portent la même valeur \(" + _N + r" MD\) : les collectivités et la sécurité sociale n'y prennent aucune part\.$",
+     lambda m: f"يحمل S13 وS1311 القيمة نفسها ({_nb(m[1])} م.د): فلا تساهم فيها {L.secteur('S1313')} ولا {L.secteur('S1314')}."),
+    (r"^Face à S1311, l'écart change (\d+) fois de signe sur (\d+) ans \((\d+) positifs\), de " + _N + " à " + _N
+     + r" MD : profil d'un décalage entre encaissement ou paiement et droits constatés, que les séries présentes ne mesurent pas\.$",
+     lambda m: f"مقارنةً بـS1311، يغيّر الفارق إشارته {_fois(m[1])} على امتداد {_ans_(m[2])} (منها {m[3]} موجبة)، "
+               f"من {_nb(m[4])} إلى {_nb(m[5])} م.د: وهو نمط فارق زمني بين القبض أو الدفع من جهة والحقوق المعاينة من "
+               "جهة أخرى، لا تقيسه السلاسل المتوفّرة."),
+    (r"^La série budgétaire de (\d{4}) est une série de réalisations du ministère des Finances, pas une prévision de loi de finances\.$",
+     lambda m: f"السلسلة الميزانية لسنة {m[1]} سلسلة إنجازات صادرة عن وزارة المالية، وليست تقديرات قانون المالية."),
+    (r"^Les autres sous-secteurs portent " + _N + r" MD \((.+)\) ; face à l'administration centrale \(S1311\), l'écart est de "
+     + _N + " MD au lieu de " + _N + r" MD\.$",
+     lambda m: f"تحمل القطاعات الفرعية الأخرى {_nb(m[1])} م.د ({_parts(m[2])})؛ ومقارنةً مع {L.secteur('S1311')} (S1311)، "
+               f"يبلغ الفارق {_nb(m[3])} م.د عوضًا عن {_nb(m[4])} م.د."),
+    (r"^Face à S1311, l'écart garde le même signe (\d+) années sur (\d+) \(de " + _N + " à " + _N
+     + r" MD\) : un décalage dans le temps s'annulerait d'une année à l'autre ; le profil désigne plutôt un périmètre ou un classement\.$",
+     lambda m: f"مقارنةً بـS1311، يحافظ الفارق على الإشارة نفسها {_ans_(m[1])} من أصل {m[2]} (من {_nb(m[3])} إلى "
+               f"{_nb(m[4])} م.د): والحال أنّ الفارق الزمني يُلغي نفسه من سنة إلى أخرى؛ فهذا النمط يشير بالأحرى إلى "
+               "مسألة نطاق أو تصنيف."),
+    (r"^Le budget compte-t-il la TVA nette des restitutions et des remboursements de crédits, comme les comptes \? "
+     r"La série ne le dit pas ; les recettes brutes et les restitutions trancheraient\.$",
+     lambda m: "هل تحتسب الميزانية الأداء على القيمة المضافة صافيًا من الاسترجاعات ومن استرجاع فائض الأداء، كما تفعل "
+               "الحسابات؟ لا تبيّن السلسلة ذلك؛ ومن شأن المداخيل الخام والاسترجاعات أن تحسم المسألة."),
+    (r"^Le rapport entre D\.212 et les droits de douane reste entre " + _N + " et " + _N + r" sur (\d{4})-(\d{4}) : "
+     r"stabilité d'une différence de définition \(D\.212 couvrirait des taxes à l'importation que le budget range ailleurs\) ; "
+     r"la ventilation des recettes douanières par nature trancherait\.$",
+     lambda m: f"تبقى النسبة بين D.212 والمعاليم الديوانية بين {m[1]} و{m[2]} خلال {m[3]}-{m[4]}: وهو استقرار يدلّ على "
+               "فارق في التعريف (قد يشمل D.212 معاليم عند التوريد تصنّفها الميزانية في موضع آخر)؛ ومن شأن توزيع "
+               "المداخيل الديوانية حسب طبيعتها أن يحسم المسألة."),
+    (r"^Le rapport entre D\.214 et les droits de consommation va de " + _N + " à " + _N
+     + r" : D\.214 réunit d'autres impôts sur les produits que le budget classe dans d'autres rubriques\.$",
+     lambda m: f"تتراوح النسبة بين D.214 ومعاليم الاستهلاك بين {m[1]} و{m[2]}: إذ يجمع D.214 "
+               f"{_op('autres_impots_produits')} تصنّفها الميزانية في أبواب أخرى."),
+    (r"^La rubrique budgétaire « autres impôts indirects » réunit, selon la série, fonds spéciaux du Trésor, fonds de "
+     r"concours et reliquat : des recettes que les comptes ne rangent pas nécessairement parmi les impôts ; la série ne les sépare pas\.$",
+     lambda m: "يجمع الباب الميزاني «الأداءات غير المباشرة الأخرى»، حسب السلسلة، الصناديق الخاصة للخزينة وموارد "
+               "الأموال المشاركة وما تبقّى: وهي مداخيل لا تصنّفها الحسابات بالضرورة ضمن "
+               f"{_op('impots_production_importations')}؛ ولا تفصل السلسلة بينها."),
+    (r"^Les retenues à la source et les impôts directs autres que l'IRPP et l'IS \(impôts sur le patrimoine\) peuvent être "
+     r"rangés différemment ; la série budgétaire ne les isole pas\.$",
+     lambda m: "قد تُصنَّف الخصوم من المورد والأداءات المباشرة غير الضريبة على دخل الأشخاص الطبيعيين والضريبة على "
+               "الشركات (الأداءات على الثروة) تصنيفًا مختلفًا؛ ولا تُفردها السلسلة الميزانية."),
+    (r"^Les comptes peuvent ajouter aux salaires des cotisations imputées \(D\.122\) que le budget ne paie pas ; "
+     r"les comptes des secteurs n'impriment pas cette ligne à part\.$",
+     lambda m: "قد تضيف الحسابات إلى الأجور مساهمات محتسبة (D.122) لا تدفعها الميزانية؛ ولا تطبع حسابات القطاعات "
+               "هذا السطر منفصلًا."),
+    (r"^La ligne « intérêts » des comptes précède la correction SIFIM, imprimée à part \(" + _N
+     + r" MD pour S1311\) : le SIFIM n'entre pas dans l'écart\.$",
+     lambda m: f"يسبق سطرُ «{_op('interets')}» في الحسابات {_op('correction_sifim')}، المطبوع منفصلًا ({_nb(m[1])} م.د "
+               "بالنسبة إلى S1311): فلا تدخل خدمات الوساطة المالية المقاسة بصورة غير مباشرة في الفارق."),
+    (r"^La compensation de (\d{4}) \(" + _N + r" MD\) est lue dans le rapport annuel (\d{4}) de la BCT, colonne « (\d{4}) » "
+     r"non qualifiée : rien n'établit qu'il s'agit de l'exécution définitive\.$",
+     lambda m: f"قُرئت نفقات منظومة الدعم لسنة {m[1]} ({_nb(m[2])} م.د) في التقرير السنوي للبنك المركزي التونسي (BCT) "
+               f"لسنة {m[3]}، في العمود «{m[4]}» غير الموصوف: ولا شيء يثبت أنّ الأمر يتعلّق بالإنجاز النهائي."),
+    (r"^D\.31 peut comprendre des subventions sur les produits autres que la compensation \(transferts aux entreprises "
+     r"publiques\), et la compensation des transferts que les comptes rangent ailleurs \(D\.39, D\.9\) ; les comptes des "
+     r"caisses et des entreprises publiques trancheraient\.$",
+     lambda m: f"قد يشمل D.31 من {_op('subventions_produits')} ما هو خارج منظومة الدعم (تحويلات إلى المنشآت العمومية)، "
+               "وقد تشمل منظومة الدعم تحويلات تصنّفها الحسابات في موضع آخر (D.39، D.9)؛ ومن شأن حسابات الصناديق "
+               "والمنشآت العمومية أن تحسم المسألة."),
+    (r"^Les transferts en capital versés par S1311 \(D\.9\) valent " + _N + r" MD en (\d{4}) ; FBCF plus D\.9 couvrent "
+     + _N + r" % des dépenses d'équipement \(reste " + _N + r" MD\)\. Ce rapport va de " + _N + " à " + _N
+     + r" en (\d{4})-(\d{4}), puis de " + _N + " à " + _N + r" depuis (\d{4}) : compatible avec un équipement qui comprend "
+     r"des subventions d'investissement, rupture non expliquée depuis (\d{4})\.$",
+     lambda m: f"تبلغ {_op('transferts_capital')} التي تدفعها S1311 (D.9) {_nb(m[1])} م.د سنة {m[2]}؛ ويغطّي {_FB} "
+               f"مضافًا إليه D.9 نسبة {m[3]} % من نفقات التجهيز (يبقى {_nb(m[4])} م.د). وتتراوح هذه النسبة بين {m[5]} "
+               f"و{m[6]} خلال {m[7]}-{m[8]}، ثم بين {m[9]} و{m[10]} منذ {m[11]}: وهو ما يتلاءم مع نفقات تجهيز تشمل "
+               f"{_op('aides_investissement')}، مع قطيعة غير مفسَّرة منذ {m[12]}."),
+    (r"^Le rapport entre FBCF et équipement passe de " + _N + r" en (\d{4}) à " + _N + r" en (\d{4}) : il n'est pas stable, "
+     r"une différence de définition seule ne suffit pas\.$",
+     lambda m: f"تنتقل النسبة بين {_FB} ونفقات التجهيز من {m[1]} سنة {m[2]} إلى {m[3]} سنة {m[4]}: فهي غير مستقرّة، "
+               "ولا يكفي فارق في التعريف وحده لتفسيرها."),
+]
+def _expl(s):
+    for motif, f_ in _GAB:
+        m = re.match(motif, s.strip())
+        if m:
+            return f_(m)
+    print(f"explication de résidu non traduite : {s}", file=sys.stderr)
+    return "—"
+```
+
+يختبر الجدول، لكلّ عملية، واحدًا واحدًا، التفسيراتِ الممكنةَ للفارق بين حساب المعهد الوطني للإحصاء (S13 الموحَّد) وبنود المؤلَّف، دون تصحيح أيّ شيء. **`{python} L.etat("statut", "établi")`**: التفسير مقيس برقم موثَّق المصدر. **`{python} L.etat("statut", "plausible")`**: التفسير غير مقدَّر بالأرقام، أو أنّ الأرقام تتلاءم معه فحسب. **`{python} L.etat("statut", "écarté")`**: الأرقام تناقضه. وتتكرّر أربعة اختبارات لكلّ عملية:
+
+- **`{python} L.etat("hypothese", "périmètre")`**: حصة `{python} L.secteur("S1313")` والضمان الاجتماعي، ثم الفارق مقارنةً مع `{python} L.secteur("S1311")` (S1311)؛
+- **`{python} L.etat("hypothese", "moment d'enregistrement")`**: الفارق الذي يغيّر إشارته من سنة إلى أخرى خلال 2015-2023 يوحي بفارق زمني بين القبض والحقوق المعاينة؛ أمّا الإشارة الثابتة فتدلّ على مسألة نطاق أو تصنيف؛
+- **`{python} L.etat("hypothese", "source du budget")`**: إنجازات أو تقديرات؛
+- **`{python} L.etat("hypothese", "classement")`**: تصنيف العملية في الحسابات وفي الميزانية.
+
+وتُقرأ كلّ سنة في آخر طبعة من الحسابات الوطنية تنشرها.
+
+```{python}
+#| echo: false
+#| output: asis
+print("| العملية | المعهد الوطني للإحصاء | البنود | الفارق | الفرضية | التفسير | الصفة | المصدر |")
+print("|---|--:|--:|--:|---|---|---|---|")
+vu = set()
+for l in _x:
+    c = _cible.get(l["operation"])
+    tete = l["operation"] not in vu and c is not None
+    vu.add(l["operation"])
+    _lib = f"{l['libelle'].split()[0]} {_op(l['operation'])}"
+    print(f"| {_lib if tete else ''} | {n(c['cible_ins_md']) if tete else ''} | {n(c['somme_postes_md']) if tete else ''} | "
+          f"{n(c['residu_md']) if tete else ''} | {L.etat('hypothese', l['hypothese'])} | {_expl(l['explication'])} | "
+          f"{L.etat('statut', l['statut'])} | {cite(l['source'])} |")
+print(f"\n: بواقي حساب الإدارات العمومية، {AN}: التفسيرات المختبَرة ({L.colonne('md')}، بالأسعار الجارية) {{#tbl-capu-residus}}")
+```
+
+ويتّخذ فارقان طابعَ مسألة تعريف أكثر منه مسألة توقيت. إذ تتجاوز `{python} _op("impots_importations")` (D.212) المعاليم الديوانية المسجّلة في الميزانية بنسبة شبه ثابتة. أمّا نفقات التجهيز في الميزانية فتتجاوز `{python} _op("fbcf")` في حساب `{python} L.secteur("S1311")` بفارق يتّسع منذ 2021؛ وإلى غاية 2020، كان `{python} _op("fbcf")` و`{python} _op("transferts_capital")` المدفوعة (D.9) يغطّيان معظمها.
+
+```{python}
+#| echo: false
+#| output: asis
+for op in ("impots_importations", "fbcf"):
+    sec = "S13" if op == "impots_importations" else "S1311"
+    titre = (f"D.212 مقارنةً بالمعاليم الديوانية (S13)" if op == "impots_importations"
+             else f"P.51g مقارنةً بنفقات التجهيز (S1311)")
+    ls = [l for l in _s if l["operation"] == op and l["secteur"] == sec]
+    print("| السنة | المعهد الوطني للإحصاء | الميزانية | الفارق | النسبة |")
+    print("|---|--:|--:|--:|--:|")
+    for l in ls:
+        print(f"| {l['annee']} | {n(l['ins_md'])} | {n(l['postes_md'])} | {n(l['ecart_md'])} | {float(l['rapport']):.2f}".replace(".", ",") + " |")
+    print(f"\n: {titre}، 2015-{AN} ({L.colonne('md')}، بالأسعار الجارية) {{#tbl-capu-serie-{op.replace('_', '-')}}}\n")
+```
+
+::: {.callout-note collapse="true"}
+## فوارق جميع العمليات، سنةً بسنة
+
+```{python}
+#| echo: false
+#| output: asis
+print(f"| العملية | {L.colonne('secteur')} | السنة | المعهد الوطني للإحصاء | البنود | الفارق | النسبة |")
+print("|---|---|---|--:|--:|--:|--:|")
+for l in _s:
+    print(f"| {_op(l['operation'])} | {l['secteur']} | {l['annee']} | {n(l['ins_md'])} | {n(l['postes_md'])} | "
+          f"{n(l['ecart_md'])} | {float(l['rapport']):.3f}".replace(".", ",") + " |")
+print(f"\n: الفوارق بين الحسابات والبنود، 2015-{AN} ({L.colonne('md')}، بالأسعار الجارية) {{#tbl-capu-residus-series}}")
+```
+:::
+
+## المراجع {.unnumbered}
+
+::: {#refs}
+:::

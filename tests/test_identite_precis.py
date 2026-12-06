@@ -35,6 +35,13 @@ def _csl(chemin: Path) -> dict[str, dict]:
     return {it["id"]: it for it in items}
 
 
+# Notices créées dans les repères après l'archivage du précis (absentes du précis par construction).
+AJOUTS_APRES_PRECIS = {
+    "ar": {"sna2008-ar", "imfgfsm2014-ar",  # sources arabes des comptes (termes-comptes-ar.md)
+           "bct-ra-2024"},  # citée par la page arabe compte-apu (résidus)
+}
+
+
 def _references_produites() -> list[Path]:
     """`references.json` du multi-book : un par langue et un par volume (hors rendus)."""
     return [rj for lg in LANGUES for rj in sorted((SITE / lg).glob("**/references.json"))
@@ -54,7 +61,8 @@ def test_references_recopiees_verbatim():
             reference.update(_csl(PRECIS / rel))
         produit = _csl(rj)
         differentes = [k for k, v in produit.items() if k in reference and reference[k] != v]
-        absentes = [k for k in produit if k not in reference]
+        ajouts = AJOUTS_APRES_PRECIS.get(rel.parts[0], set()) if len(rel.parts) == 2 else set()
+        absentes = [k for k in produit if k not in reference and k not in ajouts]
         assert not absentes, f"{rel} : entrées absentes du précis : {absentes[:10]}"
         assert not differentes, f"{rel} : entrées différentes du précis : {differentes[:10]}"
 

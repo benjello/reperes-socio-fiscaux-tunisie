@@ -1,0 +1,28 @@
+# Métadonnées communes des pages générales arabes rendues à l'unité (hors `_quarto.yml` des
+# volumes, qui portent ces réglages par le socle). Appel : `metadata-files: [_metadonnees-pages.yml]`.
+# Libellés repris de `structure-ar.yml` (site.language, site.crossref) : les garder alignés.
+lang: ar
+dir: rtl
+csl: precis-ar.csl
+crossref:
+  fig-title: شكل
+  tbl-title: جدول
+  fig-prefix: الشكل
+  tbl-prefix: الجدول
+  sec-prefix: الفقرة
+  title-delim: " —"
+language:
+  section-title-footnotes: الهوامش
+  section-title-references: المراجع
+  toc-title-document: المحتويات
+  toc-title-website: في هذه الصفحة
+  callout-note-title: ملاحظة
+  callout-tip-title: نصيحة
+  callout-warning-title: تنبيه
+  callout-important-title: مهم
+  callout-caution-title: انتباه
+  back-to-top: العودة إلى الأعلى
+  copy-button-tooltip: نسخ إلى الحافظة
+  copy-button-tooltip-success: تم النسخ
+  crossref-sec-prefix: الفقرة
+  crossref-eq-prefix: المعادلة
