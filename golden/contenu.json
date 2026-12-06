@@ -1566,11 +1566,13 @@
    ]
   },
   "ar/prestations_sociales/_matrice.html": {
-   "empreinte": "de30f422d6a2219777a68104f596f36593e5362e",
+   "empreinte": "2407f8920d39a39ca703bce5bc4bf5bb03b01065",
    "figures": 0,
    "n_cellules": 80,
    "titres": [
-    "2 من يتلقى ماذا: مصفوفة الأنظمة × المنافع"
+    "المحتويات",
+    "2 من يتلقى ماذا: مصفوفة الأنظمة × المنافع",
+    "2.1 كيفية فتح منفعة مساهماتية"
    ]
   },
   "ar/prestations_sociales/_non_contributives.html": {

@@ -161,9 +161,21 @@ Git laissé prêt, non committé.
       `sauvegarde-commits-melanges` (à supprimer après accord).
   Idem pour les autres pages générales FR sans édition arabe (`annexe-*`, `comment-*`,
   `correspondance-instruments`, `index-institutions`, `parcours-atmp`, `principes-structure`).
-- **Crossref non résolu** (préexistant) : `ar/prestations_sociales/index` cite
-  `@sec-prest-contributives`, mais `_contributives.qmd` n'est pas dans les chapitres du volume (ni
-  en arabe ni en français).
+- [x] **Crossref non résolu** (fait 2026-12-06) : `ar/prestations_sociales/index` citait
+  `@sec-prest-contributives`, défini dans `_contributives.qmd` hors chapitres. Comme le FR (section
+  « Comment un droit s'ouvre » de `_matrice.qmd`), la traduction arabe existante est versée en
+  section `##` à la fin de `ar/.../_matrice.qmd` ; `_contributives.qmd` supprimé. Texte arabe plus
+  ancien que le FR (le FR a depuis ajouté l'article 34 de la loi 60-30, la loi 70-34, le renvoi à
+  l'assistance) : à retraduire avec le reste du volume (ci-dessous).
+- **Chapitres arabes traduits en retard sur le FR** (mesuré le 2026-12-06, hors 59 pages-relais) :
+  265 ancres `sec-` du FR absentes de l'arabe, dans 21 chapitres. À distinguer : sous-sections non
+  ancrées dans la traduction (ex. `fiscalite/_tva` : 35 ancres FR, 1 en arabe) et contenu FR
+  postérieur à la traduction, notamment les sections « Dans les comptes » / « passage »
+  (`*-comptes`, `*-passage` : cotisations_sociales, caisses, retraites, fiscalite, prestations
+  familiales), vers lesquelles les pages A1 arabes renvoient donc au FR. Gros blocs :
+  `prestations_sociales/_non_contributives` (40), `fiscalite/_tva` (34), `_impot_revenu` (31),
+  `remunerations_publiques/_regime_indiciaire` (29), `_regime_statutaire_autonome` (27),
+  `prestations_sociales/_autres_risques` (23). Chantier de retraduction (rédacteur), à cadrer.
 - **Scrub OpenFisca** : `scripts/bascule_ar.py` rejoue le scrub de la bascule FR (commentaires
   TODO en français recopiés tels quels dans les .qmd AR) : `openfisca-tunisia#NNN`→`réf. interne`,
   `openfisca-tunisia X.Y`→`paramétrage interne`, URLs d'issues idem ; `legendes.html` prise dans
