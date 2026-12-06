@@ -22,8 +22,6 @@ crossref:
   title-delim: " —"
 ---
 
-[← Retour à l'accueil](index.html)
-
 <!-- BROUILLON (chantier annexe-dette) — à relire. Matière : docs/notes/annexe-dette-publique.md.
      Squelette sourcé sur le droit et les périmètres ; les figures dépendent d'un module
      `precis/fr/figures/annexe_dette.py` encore à écrire et, pour la courbe maîtresse d'encours,

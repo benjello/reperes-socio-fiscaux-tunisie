@@ -6,8 +6,6 @@ format:
     include-in-header: ../accueil.html
 ---
 
-[← Retour à l'accueil](index.html)
-
 ::: {.lecture-precis}
 **Un travail en cours.** Cette page expose les principes et la structure du recueil. Ils sont encore à l'état d'ébauche, et nous cherchons des retours : ce qui vous paraît mal placé, ce qui manque, les références et les données que vous conseillez. Voir [Les retours que nous attendons](#sec-ps-retours).
 :::

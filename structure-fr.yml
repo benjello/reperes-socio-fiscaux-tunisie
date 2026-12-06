@@ -20,7 +20,6 @@ site:
   include_after_body:
   - _glossaire.infobulles.html
   - legendes.html
-  include_in_header: ../accueil.html
   pied_de_page: '[Accueil](../index.html) · [À propos](../a-propos.html) · [Le PIB](../annexe-pib.html)
     · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   bibliography:

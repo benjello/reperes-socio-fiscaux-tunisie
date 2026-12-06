@@ -6,8 +6,6 @@ format:
     include-in-header: ../accueil.html
 ---
 
-[← Retour à l'accueil](index.html)
-
 ## Un travail fait avec l'intelligence artificielle
 
 Le recueil est écrit avec un recours massif à l'intelligence artificielle : elle sert à retrouver les textes au *Journal officiel*, à rassembler les données, et à rédiger. L'auteur oriente ce travail, le relit et le valide ; il en répond. Chaque affirmation renvoie au texte qui la fonde, pour que le lecteur puisse la vérifier lui-même. C'est un texte en évolution, corrigé et complété en continu : il n'a pas l'autorité d'une publication officielle.

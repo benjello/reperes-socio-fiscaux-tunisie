@@ -3,7 +3,7 @@ title: Repères socio-fiscaux — Tunisie
 subtitle: Recueil historique, juridique et économique
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.lien-langue}
@@ -18,7 +18,7 @@ Ce recueil analyse les politiques publiques de la Tunisie, principalement depuis
 
 ::: {.sommaire-parties}
 
-### I. Le cadre
+### I. Le cadre {#partie-1}
 
 Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la nation, les finances publiques.
 
@@ -26,7 +26,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La population aux recensements depuis 1956, les bases successives des comptes nationaux, et les chapitres à venir sur la monnaie, le crédit et les régions. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
-### II. Les activités productives
+### II. Les activités productives {#partie-2}
 
 *Le compte de production.* La valeur ajoutée des branches d'activité, et ce que l'État y verse, y finance ou y tarifie.
 
@@ -54,7 +54,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La construction vue de l'action publique : sa valeur ajoutée, les entreprises publiques de l'habitat et de l'équipement, ce que l'État y dépense ; le logement social reste aux prestations sociales. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
-### III. Les revenus du travail et de l'activité
+### III. Les revenus du travail et de l'activité {#partie-3}
 
 *La formation des revenus : compte d'exploitation, puis revenus de la propriété.* Les salaires et les rémunérations publiques, le revenu des entreprises individuelles et de l'informel, et les subventions sur les produits (la compensation).
 
@@ -74,7 +74,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La Caisse générale de compensation et les subventions aux prix — produits de base, carburants, transport : les mécanismes d'avant 1970, la Caisse et son compte, les réformes, la dépense budgétaire sur la longue période, les carburants et leurs prix à la pompe, les tarifs de l'électricité et du gaz, les rapports extérieurs et la répartition entre les ménages.
 
-### IV. Impôts, cotisations et prestations
+### IV. Impôts, cotisations et prestations {#partie-4}
 
 *La distribution secondaire du revenu.* Ce que l'État, les collectivités et les caisses prélèvent sur les revenus, et ce qu'ils servent aux ménages en espèces : les impôts sur le revenu et le patrimoine, les impôts et les budgets locaux, les cotisations et les caisses de sécurité sociale qui les gèrent, les retraites et les prestations sociales.
 
@@ -102,7 +102,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   Les prestations autres que les pensions, en espèces et en nature : celles que servent les caisses de sécurité sociale, le droit aux soins et sa construction de 1951 à 2004 (assurance maladie, assistance médicale), et celles de l'assistance sociale, attribuées sous condition de ressources.
 
-### V. Santé et éducation
+### V. Santé et éducation {#partie-5}
 
 *La redistribution du revenu en nature.* Les transferts sociaux en nature : les soins et l'enseignement que l'État fournit ou rembourse.
 
@@ -114,7 +114,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   L'enseignement public comme dépense de l'État et comme droit : l'histoire des lois du système éducatif, les aides aux élèves et aux étudiants (bourses, prêts, restauration, hébergement) et la dépense publique d'éducation. Ce volume, un premier jet, n'existe pour l'instant qu'en français.
 
-### VI. Consommer et épargner
+### VI. Consommer et épargner {#partie-6}
 
 *L'utilisation du revenu.* Ce que les ménages consomment et épargnent.
 
@@ -122,7 +122,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La consommation finale par famille de produits depuis 2015 ; à venir, la dépense des ménages selon leur niveau de vie. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
-### VII. L'investissement et les entreprises publiques
+### VII. L'investissement et les entreprises publiques {#partie-7}
 
 *L'accumulation : compte de capital et compte financier.* L'investissement, et les entités publiques qui détiennent le capital.
 
@@ -134,7 +134,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La formation brute de capital fixe par secteur institutionnel, 2005-2025, en deux bases. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
-### VIII. Les échanges avec l'étranger
+### VIII. Les échanges avec l'étranger {#partie-8}
 
 *Le reste du monde.* Ce que le pays échange avec l'extérieur.
 
@@ -142,7 +142,7 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, périmètres déclarés. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
-### IX. La vue d'ensemble
+### IX. La vue d'ensemble {#partie-9}
 
 *La synthèse.* Où les instruments se rencontrent : la redistribution d'ensemble et l'état de l'art.
 

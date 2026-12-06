@@ -11,7 +11,7 @@ bibliography:
   - references.json
 ---
 
-[← Retour à l'accueil](index.html) · [Le compte reconstruit des administrations publiques](compte-apu.html) · [Les comptes des secteurs](compte-secteurs.html) · [Les comptes nationaux et les volumes](correspondance-comptes.html)
+[Le compte reconstruit des administrations publiques](compte-apu.html) · [Les comptes des secteurs](compte-secteurs.html) · [Les comptes nationaux et les volumes](correspondance-comptes.html)
 
 ```{python}
 #| echo: false

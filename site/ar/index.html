@@ -33,6 +33,172 @@ ul.task-list li input[type="checkbox"] {
 <script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="index_files/libs/bootstrap/bootstrap-3cf5eee5d6acef3b0e22bb8a373e8d5e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<!-- Style de la page d'accueil engendrée par socle-structurer (asset du socle, repris du précis
+     tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
+     `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
+     Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
+<style>
+  .lien-langue {
+    text-align: end;
+    font-size: 0.95rem;
+    margin-block: -0.5rem 1rem;
+  }
+  .lien-langue a {
+    text-decoration: none;
+    padding-block: 0.15rem;
+    padding-inline: 0.6rem;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 999px;
+  }
+  .lien-langue a:hover,
+  .lien-langue a:focus-visible {
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.08);
+  }
+
+  .objet-precis {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-block-end: 1.5rem;
+  }
+
+  /* Les parties : une liste par partie, sans numéro de ligne (sélecteur descendant : Pandoc
+     range chaque partie dans une <section>). */
+  .sommaire-parties ul {
+    list-style: none;
+    padding: 0;
+    margin-block: 0.25rem 1.5rem;
+  }
+  .sommaire-parties ul > li {
+    position: relative;
+    padding: 0.6rem 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties ul > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties ul > li > p {
+    margin: 0;
+  }
+  .sommaire-parties ul > li > a,
+  .sommaire-parties ul > li > p:first-of-type {
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+  .sommaire-parties ul > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-parties ul > li a {
+    text-decoration: none;
+  }
+  .sommaire-parties ul > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-parties ul > li:hover,
+  .sommaire-parties ul > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+  .sommaire-parties .a-venir {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sommaire numéroté des volumes */
+  .sommaire-volumes > ol {
+    list-style: none;
+    counter-reset: volume;
+    padding: 0;
+    margin-block: 0.5rem 1.5rem;
+  }
+  .sommaire-volumes > ol > li {
+    counter-increment: volume;
+    position: relative;
+    display: grid;
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+    padding-block: 0.75rem;
+    padding-inline: 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+    transition: background-color 0.15s ease-in-out;
+  }
+  .sommaire-volumes > ol > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-volumes > ol > li::before {
+    content: counter(volume, upper-roman);
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    text-align: end;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--bs-secondary-color, #6c757d);
+    font-variant-numeric: lining-nums;
+  }
+  .sommaire-volumes > ol > li > p {
+    grid-column: 2;
+    margin: 0;
+  }
+  .sommaire-volumes > ol > li > p:first-of-type {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .sommaire-volumes > ol > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-volumes > ol > li a {
+    text-decoration: none;
+  }
+  /* Toute la ligne du volume est cliquable. */
+  .sommaire-volumes > ol > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-volumes > ol > li:hover,
+  .sommaire-volumes > ol > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+
+  .lecture-precis ul {
+    padding-inline-start: 1.25rem;
+  }
+  .lecture-precis li {
+    margin-block-end: 0.35rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .sommaire-volumes > ol > li {
+      grid-template-columns: 2.4rem minmax(0, 1fr);
+      column-gap: 0.5rem;
+      padding-inline: 0.4rem;
+    }
+    .sommaire-volumes > ol > li::before {
+      font-size: 1.15rem;
+    }
+    .sommaire-volumes > ol > li > p:first-of-type {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+
+<!-- La page d'accueil est rendue seule, hors des `_quarto.yml` qui portent `dir: rtl` pour les
+     livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
+     L'orientation se déduit donc de l'URL. -->
+<script>
+  var rtl = location.pathname.match(/\/(ar|fa|he|ur)\//);
+  if (rtl) {
+    document.documentElement.setAttribute("lang", rtl[1]);
+    document.documentElement.setAttribute("dir", "rtl");
+  }
+</script>
 
 
 </head>
@@ -72,15 +238,15 @@ ul.task-list li input[type="checkbox"] {
 <section id="الأقسام" class="level2">
 <h2 class="anchored" data-anchor-id="الأقسام">الأقسام</h2>
 <div class="sommaire-parties">
-<section id="i.-الإطار" class="level3">
-<h3 class="anchored" data-anchor-id="i.-الإطار">I. الإطار</h3>
+<section id="partie-1" class="level3">
+<h3 class="anchored" data-anchor-id="partie-1">I. الإطار</h3>
 <p>المقادير التي تُقرأ على ضوئها كلّ الأجزاء: السكان، والحسابات الوطنية، والمالية العمومية.</p>
 <ul>
 <li><a href="../fr/cadre/" hreflang="fr">الإطار</a> (النسخة الفرنسية)</li>
 </ul>
 </section>
-<section id="ii.-الأنشطة-المنتجة" class="level3">
-<h3 class="anchored" data-anchor-id="ii.-الأنشطة-المنتجة">II. الأنشطة المنتجة</h3>
+<section id="partie-2" class="level3">
+<h3 class="anchored" data-anchor-id="partie-2">II. الأنشطة المنتجة</h3>
 <p><em>حساب الإنتاج.</em> القيمة المضافة لفروع النشاط، وما تدفعه الدولة فيها أو تموّله أو تضبط تعريفاته.</p>
 <ul>
 <li><p><a href="./agriculture/">الفلاحة</a></p></li>
@@ -91,8 +257,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="../fr/logement/" hreflang="fr">السكن والبناء</a> (النسخة الفرنسية)</p></li>
 </ul>
 </section>
-<section id="iii.-مداخيل-العمل-والنشاط" class="level3">
-<h3 class="anchored" data-anchor-id="iii.-مداخيل-العمل-والنشاط">III. مداخيل العمل والنشاط</h3>
+<section id="partie-3" class="level3">
+<h3 class="anchored" data-anchor-id="partie-3">III. مداخيل العمل والنشاط</h3>
 <p><em>تكوين المداخيل: حساب الاستغلال، ثم مداخيل الملكية.</em> الأجور والتأجير في القطاع العمومي، ودخل المؤسسات الفردية والقطاع غير المنظّم، والدعم على المنتجات (منظومة الدعم).</p>
 <ul>
 <li><p><a href="./marche_travail/">سوق الشغل</a></p></li>
@@ -102,8 +268,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="./compensation/">الدعم</a></p></li>
 </ul>
 </section>
-<section id="iv.-الأداءات-والمساهمات-والمنافع" class="level3">
-<h3 class="anchored" data-anchor-id="iv.-الأداءات-والمساهمات-والمنافع">IV. الأداءات والمساهمات والمنافع</h3>
+<section id="partie-4" class="level3">
+<h3 class="anchored" data-anchor-id="partie-4">IV. الأداءات والمساهمات والمنافع</h3>
 <p><em>التوزيع الثانوي للدخل.</em> ما تقتطعه الدولة والجماعات المحلية والصناديق من المداخيل، وما تسديه للأسر نقدًا: الأداءات على الدخل وعلى الممتلكات، والجباية المحلية والميزانيات المحلية، والمساهمات وصناديق الضمان الاجتماعي التي تتصرّف فيها، وجرايات التقاعد والمنافع الاجتماعية.</p>
 <ul>
 <li><p><a href="./fiscalite/">الجباية</a></p>
@@ -119,38 +285,38 @@ ul.task-list li input[type="checkbox"] {
 <p>المنافع غير الجرايات: تلك التي تقدمها صناديق الضمان الاجتماعي، وتلك المتعلقة بالمساعدة الاجتماعية، الممنوحة بشروط الموارد.</p></li>
 </ul>
 </section>
-<section id="v.-الصحة-والتربية" class="level3">
-<h3 class="anchored" data-anchor-id="v.-الصحة-والتربية">V. الصحة والتربية</h3>
+<section id="partie-5" class="level3">
+<h3 class="anchored" data-anchor-id="partie-5">V. الصحة والتربية</h3>
 <p><em>إعادة توزيع الدخل عينيًا.</em> التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة أو تتكفّل بمصاريفهما.</p>
 <ul>
 <li><p><a href="./sante/">الصحة</a></p></li>
 <li><p><a href="../fr/education/" hreflang="fr">التربية والتكوين</a> (النسخة الفرنسية)</p></li>
 </ul>
 </section>
-<section id="vi.-الاستهلاك-والادخار" class="level3">
-<h3 class="anchored" data-anchor-id="vi.-الاستهلاك-والادخار">VI. الاستهلاك والادّخار</h3>
+<section id="partie-6" class="level3">
+<h3 class="anchored" data-anchor-id="partie-6">VI. الاستهلاك والادّخار</h3>
 <p><em>استعمال الدخل.</em> ما تستهلكه الأسر وما تدّخره.</p>
 <ul>
 <li><a href="../fr/consommation/" hreflang="fr">الاستهلاك ومستوى العيش</a> (النسخة الفرنسية)</li>
 </ul>
 </section>
-<section id="vii.-الاستثمار-والمنشآت-العمومية" class="level3">
-<h3 class="anchored" data-anchor-id="vii.-الاستثمار-والمنشآت-العمومية">VII. الاستثمار والمنشآت العمومية</h3>
+<section id="partie-7" class="level3">
+<h3 class="anchored" data-anchor-id="partie-7">VII. الاستثمار والمنشآت العمومية</h3>
 <p><em>التراكم: حساب رأس المال والحساب المالي.</em> الاستثمار، والهياكل العمومية التي تمتلك رأس المال.</p>
 <ul>
 <li><p><a href="../fr/entreprises_publiques/" hreflang="fr">المنشآت العمومية</a> (النسخة الفرنسية)</p></li>
 <li><p><a href="../fr/investissement/" hreflang="fr">الاستثمار</a> (النسخة الفرنسية)</p></li>
 </ul>
 </section>
-<section id="viii.-المبادلات-مع-الخارج" class="level3">
-<h3 class="anchored" data-anchor-id="viii.-المبادلات-مع-الخارج">VIII. المبادلات مع الخارج</h3>
+<section id="partie-8" class="level3">
+<h3 class="anchored" data-anchor-id="partie-8">VIII. المبادلات مع الخارج</h3>
 <p><em>بقية العالم.</em> ما تتبادله البلاد مع الخارج.</p>
 <ul>
 <li><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a> (النسخة الفرنسية)</li>
 </ul>
 </section>
-<section id="ix.-النظرة-الشاملة" class="level3">
-<h3 class="anchored" data-anchor-id="ix.-النظرة-الشاملة">IX. النظرة الشاملة</h3>
+<section id="partie-9" class="level3">
+<h3 class="anchored" data-anchor-id="partie-9">IX. النظرة الشاملة</h3>
 <p><em>الحوصلة.</em> حيث تلتقي الأدوات: إعادة التوزيع في مجملها وحالة المعارف.</p>
 <ul>
 <li><a href="../fr/synthese/" hreflang="fr">الحوصلة</a> (النسخة الفرنسية)</li>

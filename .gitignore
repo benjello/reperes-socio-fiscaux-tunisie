@@ -24,3 +24,8 @@ site-ar/_fig/
 
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json
+
+# navigation engendrée par socle-structurer (régénérée à chaque passage)
+**/_socle_infobulles.html
+**/_socle_fil.html
+**/_socle_accueil.html
