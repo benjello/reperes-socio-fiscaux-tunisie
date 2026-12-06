@@ -3,7 +3,7 @@ title: "QA — écart entre bases de l'INS sur les années communes"
 subtitle: "Page de développement : aucun raccord appliqué, mesure seulement"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.callout-warning title="Page de contrôle interne"}

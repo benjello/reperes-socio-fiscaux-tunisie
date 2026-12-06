@@ -3,7 +3,7 @@ title: "La vue par opération des comptes"
 subtitle: "Chaque opération : l'attendu de l'INS, ce que le recueil reconstruit, la couverture"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.selecteur-plan}

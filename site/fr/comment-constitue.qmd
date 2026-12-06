@@ -3,7 +3,7 @@ title: "Comment ce recueil est constitué"
 subtitle: "Les sources, l'entrepôt de données, le recours à l'intelligence artificielle"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ## Un travail fait avec l'intelligence artificielle

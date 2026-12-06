@@ -3,7 +3,7 @@ title: "La dette publique et son périmètre"
 subtitle: "Annexe commune aux volumes : ce que recouvre « la dette publique », de quel périmètre on parle, et comment lire une grandeur de dette sur la longue période"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 3
     toc-title: "Sommaire"

@@ -1,9 +1,9 @@
 ---
-title: "Le recueil par les comptes"
-subtitle: "La séquence des comptes nationaux, structure du recueil"
+title: Le recueil par les comptes
+subtitle: La séquence des comptes nationaux, structure du recueil
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.selecteur-plan}

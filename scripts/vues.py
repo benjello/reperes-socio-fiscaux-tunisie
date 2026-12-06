@@ -15,7 +15,7 @@ Pour chaque opération des comptes nationaux, la page affiche trois chiffres :
                 secteur ou un sous-composant ; au-delà de 100 %, le reconstruit repose sur une base
                 différente de l'INS — l'écart est l'information utile).
 
-Le sous-jacent est partagé avec les plans A/B/mixte (même registre, même sélecteur). Cette vue
+Le sélecteur est celui des pages de plan, engendrées par socle-structurer (`plans:` du manifeste). Cette vue
 descend sous le volume : elle range par CASE DES COMPTES, ce qu'aucune table des matières ne fait.
 
 Sortie : site/fr/vue-comptes.qmd (page générale, rendue par build.sh).
@@ -31,13 +31,12 @@ from pathlib import Path
 
 import yaml
 
-from engendrer_plans import construire_selecteur, verifier
+from socle.structure import charger, selecteur_vues
 from qa_reconstruction_couverture import ALIAS_OPERATION, SOUS_LIGNES_OPERATION, charger_poste
 
 RACINE = Path(__file__).resolve().parent.parent
 FR = RACINE / "site" / "fr"
 CACHE = RACINE / "data" / "seriescache"
-PARTIES = FR / "parties.yml"
 MANIFESTE = RACINE / "structure-fr.yml"
 
 # Secteurs de premier rang : exhaustifs et disjoints (apu = centrale+locale+secu, etc.).
@@ -174,8 +173,8 @@ def main() -> int:
     for o in recon:
         par_compte[compte_de(o)].append(o)
 
-    vues = yaml.safe_load(PARTIES.read_text(encoding="utf-8"))["vues"]
-    selecteur = construire_selecteur(vues)("vue-comptes")
+    # sélecteur commun aux vues (manifeste, `site.vues`) : pages de plan engendrées par le socle
+    selecteur = selecteur_vues(charger(MANIFESTE), "vue-comptes")
 
     out = []
     out.append("---")
@@ -183,7 +182,7 @@ def main() -> int:
     out.append('subtitle: "Chaque opération : l\'attendu de l\'INS, ce que le recueil reconstruit, la couverture"')
     out.append("format:")
     out.append("  html:")
-    out.append("    include-in-header: ../accueil.html")
+    out.append("    include-in-header: _socle_accueil.html")
     out.append("---")
     out.append("")
     out.append(selecteur)
@@ -243,6 +242,21 @@ def main() -> int:
     (FR / "vue-comptes.qmd").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"→ site/fr/vue-comptes.qmd  ({len(recon)} opérations, {len(comptes_tries)} comptes)")
     return 0
+
+
+def verifier(cibles: list[Path], moteur) -> int:
+    """Régénère `cibles` par `moteur`, compare à l'état précédent, restaure ; 1 si une page est périmée."""
+    avant = {c: c.read_bytes() if c.exists() else None for c in cibles}
+    try:
+        moteur()
+        perimees = [c for c in cibles if c.read_bytes() != avant[c]]
+    finally:
+        for c, b in avant.items():
+            if b is not None:
+                c.write_bytes(b)
+    for c in perimees:
+        print(f"périmée : {c.relative_to(RACINE)} (relancer le script qui l'engendre)")
+    return 1 if perimees else 0
 
 
 if __name__ == "__main__":

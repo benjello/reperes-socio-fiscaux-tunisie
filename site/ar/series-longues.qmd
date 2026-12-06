@@ -4,7 +4,7 @@ subtitle: "تنفيذ ميزانية الدولة والمداخيل الاعت�
 metadata-files: [_metadonnees-pages.yml]
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 3
     tbl-cap-location: top

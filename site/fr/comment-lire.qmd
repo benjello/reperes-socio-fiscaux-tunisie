@@ -3,7 +3,7 @@ title: "Comment lire ce recueil"
 subtitle: "Le rangement des volumes et les règles de lecture"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ## Le rangement des volumes

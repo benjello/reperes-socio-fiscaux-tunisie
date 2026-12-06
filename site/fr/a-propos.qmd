@@ -3,7 +3,7 @@ title: "À propos du recueil"
 subtitle: "Ce qu'il est, à qui il s'adresse, comment y contribuer"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ## Ce qu'est le recueil

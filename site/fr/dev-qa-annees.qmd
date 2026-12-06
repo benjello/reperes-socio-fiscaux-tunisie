@@ -3,7 +3,7 @@ title: "QA — reconstruction année par année"
 subtitle: "Page de développement : couverture par opération et par année, lignes complètes seulement"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.callout-warning title="Page de contrôle interne"}

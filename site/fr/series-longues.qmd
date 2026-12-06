@@ -4,7 +4,7 @@ subtitle: "Exécution du budget de l'État, recettes ordinaires et balance des p
 lang: fr
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 3
     toc-title: "Sommaire"

@@ -3,7 +3,7 @@ title: "Les sources de données chiffrées"
 subtitle: "Annexe commune aux volumes : le registre des supports de données chiffrées que le recueil cite, classé par ministère ou institution de tutelle puis par producteur, avec une ancre stable par source"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 2
     toc-title: "Sommaire"

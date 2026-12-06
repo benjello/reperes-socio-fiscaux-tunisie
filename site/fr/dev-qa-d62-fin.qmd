@@ -3,7 +3,7 @@ title: "QA — D.62 à grain fin (2018-2020)"
 subtitle: "Page de développement : prestations par caisse contre la ligne « sécurité sociale » de l'INS"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.callout-warning title="Page de contrôle interne"}

@@ -1,9 +1,9 @@
 ---
-title: "Le recueil par thème"
-subtitle: "Les mêmes volumes, rangés selon les questions du lecteur"
+title: Le recueil par thème
+subtitle: Les mêmes volumes, rangés selon les questions du lecteur
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.selecteur-plan}

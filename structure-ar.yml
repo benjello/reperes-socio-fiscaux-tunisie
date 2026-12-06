@@ -79,14 +79,25 @@ site:
     العمومية. تتبع أجزاؤه تسلسل الحسابات الوطنية، ويمكن تصفّحه أيضًا [حسب المواضيع](plan-thematique.html)
     و[عمليةً بعملية من الحسابات](../fr/vue-comptes.html){hreflang="fr"} (النسخة الفرنسية).
   titre_parties: الأقسام
+  libelle_vues: عروض المؤلَّف
+  vues:
+  - id: plan-comptes
+    onglet: حسب الحسابات (هيكل المؤلَّف)
+  - id: plan-thematique
+    onglet: حسب المواضيع (مساعدة على القراءة)
+  - id: vue-comptes
+    onglet: عرض حسب العمليات · التغطية (النسخة الفرنسية)
+    href: ../fr/vue-comptes.html
+  # pages au menu de l'accueil, sans intertitre (titre_pages vide : pas de libellé arabe validé)
+  titre_pages: ''
   pages_generales:
   - index
-  - a-propos
+  - {id: a-propos, menu: true}
   - correspondance-comptes
   - compte-apu
   - compte-secteurs
   - sommaire-comptes
-  - series-longues
+  - {id: series-longues, menu: true}
   - plan-comptes
   - plan-thematique
   number_depth: 4
@@ -96,12 +107,19 @@ site:
 parties:
 - titre: I. الإطار
   resume: 'المقادير التي تُقرأ على ضوئها كلّ الأجزاء: السكان، والحسابات الوطنية، والمالية العمومية.'
+  a_venir:
+  - '[إطار الحسابات والمالية العمومية]{.a-venir}: تتمّة جزء الإطار؛ وسيتضمّن فصلًا عن تاريخ المحاسبة الوطنية،
+    وفصلًا عن النقد والقروض، وفصلًا عن الجهات، وسيستعيد الملاحق الخاصة بـ[الناتج المحلي الإجمالي](../fr/annexe-pib.html){hreflang="fr"}
+    و[الحسابات الوطنية](../fr/annexe-comptes-nation.html){hreflang="fr"} و[ميزانية الدولة](../fr/annexe-budget-etat.html){hreflang="fr"}
+    (النسخة الفرنسية).'
   volumes:
   - slug: cadre
     titre: الإطار
     edition: fr
 - titre: II. الأنشطة المنتجة
   resume: '*حساب الإنتاج.* القيمة المضافة لفروع النشاط، وما تدفعه الدولة فيها أو تموّله أو تضبط تعريفاته.'
+  a_venir:
+  - '[السياحة والخدمات]{.a-venir}: لاحقًا.'
   volumes:
   - slug: agriculture
     titre: الفلاحة
@@ -135,6 +153,10 @@ parties:
 - titre: III. مداخيل العمل والنشاط
   resume: '*تكوين المداخيل: حساب الاستغلال، ثم مداخيل الملكية.* الأجور والتأجير في القطاع العمومي، ودخل
     المؤسسات الفردية والقطاع غير المنظّم، والدعم على المنتجات (منظومة الدعم).'
+  voir_aussi: 'انظر أيضًا: الأداءات على المنتجات والتوريد، في الجباية ([الأداء على القيمة المضافة](fiscalite/_tva.html)،
+    [معاليم الاستهلاك](fiscalite/_droits_consommation.html)، [المعاليم الديوانية](fiscalite/_droits_douane.html)،
+    [معاليم الطابع الجبائي والتسجيل](fiscalite/_timbre_enregistrement.html))؛ و[الأرباح الموزّعة على الدولة](../fr/entreprises_publiques/_recettes.html){hreflang="fr"}،
+    في المنشآت العمومية (النسخة الفرنسية).'
   volumes:
   - slug: marche_travail
     titre: سوق الشغل
@@ -296,6 +318,7 @@ parties:
 - titre: V. الصحة والتربية
   resume: '*إعادة توزيع الدخل عينيًا.* التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة
     أو تتكفّل بمصاريفهما.'
+  voir_aussi: 'انظر أيضًا: [الحقّ في العلاج](prestations_sociales/_soins.html)، في المنافع الاجتماعية.'
   volumes:
   - slug: sante
     titre: الصحة
@@ -319,6 +342,8 @@ parties:
     edition: fr
 - titre: VII. الاستثمار والمنشآت العمومية
   resume: '*التراكم: حساب رأس المال والحساب المالي.* الاستثمار، والهياكل العمومية التي تمتلك رأس المال.'
+  voir_aussi: 'انظر أيضًا: [أنظمة الحوافز على الاستثمار](fiscalite/_regimes_incitation.html) و[الهبات والتركات](fiscalite/_patrimoine_immobilier.html)،
+    في الجباية؛ وملحق [الدين العمومي](../fr/annexe-dette-publique.html){hreflang="fr"} (النسخة الفرنسية).'
   volumes:
   - slug: entreprises_publiques
     titre: المنشآت العمومية
@@ -338,3 +363,88 @@ parties:
   - slug: synthese
     titre: الحوصلة
     edition: fr
+# Plans (pages de plan et sélecteur engendrés par socle-structurer). Le plan par les comptes
+# reprend les parties ci-dessus ; le plan thématique range les mêmes volumes autrement.
+plans:
+- id: plan-comptes
+  onglet: حسب الحسابات (أ)
+  titre: المؤلَّف حسب الحسابات
+  sous_titre: تسلسل الحسابات الوطنية، هيكل المؤلَّف
+  intro: 'تتبع الأجزاء تسلسل الحسابات الوطنية. ولو جُمعت فقرات حساب ما لأعطت مجموعه: فالخطة تخدم الاقتصادي
+    والمحاسب الوطني، وتُظهر الخانات الفارغة في الفهرس نفسه.'
+- id: plan-thematique
+  onglet: حسب المواضيع (مساعدة على القراءة)
+  titre: المؤلَّف حسب المواضيع
+  sous_titre: الأجزاء نفسها، مرتّبة حسب أسئلة القارئ
+  intro: 'تُرتَّب الأجزاء هنا حسب أسئلة القارئ: فيجد «التقاعد» و«الأداء على القيمة المضافة» و«المنح العائلية»
+    حيث يبحث عنها. هذه الصفحة مساعدة على القراءة، لا هيكل ثانٍ: يبقى هيكل المؤلَّف تسلسلَ الحسابات الوطنية
+    (الصفحة الرئيسية). وتبقى الحسابات طبقة قراءة: إطارات «في الحسابات»، والحسابات المعاد بناؤها، و[الفهرس
+    حسب الحسابات](../fr/vue-comptes.html){hreflang="fr"} (النسخة الفرنسية)، الذي يرتّب الفقرات حسب العملية
+    ويعرض لكلّ منها ما ينشره المعهد الوطني للإحصاء، وما يعيد المؤلَّف بناءه، ونسبة التغطية.'
+  parties:
+  - titre: 1. الإطار
+    chapo: 'المقادير المشتركة بين كلّ المواضيع: السكان، والحسابات الوطنية، والمالية العمومية.'
+    volumes:
+    - cadre
+    a_venir:
+    - '[الفاعلون (المؤسسات)]{.a-venir}: لاحقًا.'
+    - '[دليل استعمال الحسابات]{.a-venir}: لاحقًا.'
+  - titre: 2. الإنتاج
+    chapo: 'فروع النشاط من زاوية العمل العمومي: الفلاحة، والصناعة، والطاقة، والبناء، والنقل والخدمات.
+      وتَرِد فيه المنشآت العمومية بنشاطها؛ أمّا نظامها القانوني وعلاقتها المالية بالدولة فمكانهما القسم
+      7 (جزء سيُقسَّم لاحقًا).'
+    volumes:
+    - agriculture
+    - industrie
+    - energie
+    - logement
+    - transport
+    - entreprises_publiques
+    a_venir:
+    - '[الخدمات (التجارة، والسياحة، والاتصالات)]{.a-venir}: لاحقًا.'
+    - '[القطاع المالي]{.a-venir}: لاحقًا.'
+  - titre: 3. الشغل والمداخيل
+    chapo: 'العمل وما يدرّه: سوق الشغل، والأجور في القطاع العام، والقطاع غير المنظّم.'
+    volumes:
+    - marche_travail
+    - remunerations_publiques
+    - informel
+    a_venir:
+    - '[مداخيل العاملين لحسابهم الخاص]{.a-venir}: لاحقًا.'
+    - '[مداخيل رأس المال]{.a-venir}: لاحقًا (قواعدها جبائية).'
+  - titre: 4. الاقتطاعات
+    chapo: 'ما تقتطعه الدولة والضمان الاجتماعي من المداخيل: الأداءات والمساهمات.'
+    volumes:
+    - fiscalite
+    - cotisations_sociales
+  - titre: 5. الحماية الاجتماعية والخدمات العمومية
+    chapo: 'ما يُسدى للأسر نقدًا وعينًا، والخدمات العمومية بمقابل: المنافع، والجرايات، والصناديق التي
+      تتصرّف فيها، والصحة، والتربية، ودعم الأسعار، والبيئة.'
+    volumes:
+    - prestations_sociales
+    - retraites
+    - caisses
+    - sante
+    - education
+    - compensation
+    - environnement
+    a_venir:
+    - '[البطالة]{.a-venir}: بالإحالة إلى سوق الشغل.'
+    - '[الفقر ومستويات العيش]{.a-venir}: لاحقًا.'
+  - titre: 6. الاستهلاك والاستثمار والمبادلات
+    chapo: استعمال الدخل والعلاقات مع الخارج.
+    volumes:
+    - consommation
+    - investissement
+    - echanges
+  - titre: 7. المالية العمومية والنظرة الشاملة
+    chapo: الميزانية، والمالية المحلية، والدين، والحوصلة الشاملة.
+    volumes:
+    - finances_locales
+    - synthese
+    a_venir:
+    - '[ميزانية الدولة](../fr/annexe-budget-etat.html){hreflang="fr"}: ملحق موجود (النسخة الفرنسية).'
+    - '[الدين العمومي](../fr/annexe-dette-publique.html){hreflang="fr"}: ملحق موجود (النسخة الفرنسية).'
+    - '[الحسابات المعاد بناؤها](compte-secteurs.html): صفحات موجودة.'
+    - '[النقد والقروض]{.a-venir}: لاحقًا.'
+    - '[الثروة العمومية]{.a-venir}: لاحقًا.'

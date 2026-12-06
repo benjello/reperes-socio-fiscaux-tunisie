@@ -91,7 +91,7 @@ def main() -> int:
 
     L = ["---", 'title: "QA — reconstruction par secteur"',
          'subtitle: "Page de développement : chaque groupe de lignes comparé à l\'attendu de son secteur"',
-         "format:", "  html:", "    include-in-header: ../accueil.html", "---", "", AVERTISSEMENT, "",
+         "format:", "  html:", "    include-in-header: _socle_accueil.html", "---", "", AVERTISSEMENT, "",
          "Page **hors menu**, sonde du chantier 1 (décision de l'auteur du 29/11, QC28). Chaque groupe de lignes du "
          "registre (opération, côté, secteur payeur ou bénéficiaire) est comparé à l'attendu de l'INS pour le **même "
          "secteur** et le même côté, base 2015, dernière édition. Le classement ne porte que sur les années "

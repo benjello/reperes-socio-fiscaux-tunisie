@@ -3,7 +3,7 @@ title: "حول الملخّص"
 subtitle: "ما هو، ومن يستهدف، وكيف تساهم فيه"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ## ما هو الملخّص

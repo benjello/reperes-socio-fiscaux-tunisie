@@ -3,7 +3,7 @@ title: "Le PIB et ses changements de base"
 subtitle: "Annexe commune aux volumes : en quelle base est un PIB, s'il est recalculé pour le passé, et comment lire une part du PIB"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 3
     toc-title: "Sommaire"

@@ -113,7 +113,7 @@ def main() -> int:
     tout = []
     L = ["---", 'title: "QA — reconstruction année par année"',
          'subtitle: "Page de développement : couverture par opération et par année, lignes complètes seulement"',
-         "format:", "  html:", "    include-in-header: ../accueil.html", "---", "", AVERTISSEMENT, "",
+         "format:", "  html:", "    include-in-header: _socle_accueil.html", "---", "", AVERTISSEMENT, "",
          "Page **hors menu**, sonde du chantier 1. Pour chaque base de l'INS (2015, 1997, 1983), chaque "
          "opération et chaque année de l'attendu (dernière édition), le reconstruit est la somme des lignes "
          "du registre lues sur leur série. Une cellule n'est remplie que si **toutes** les lignes résolubles "

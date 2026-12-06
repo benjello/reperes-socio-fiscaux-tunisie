@@ -1,9 +1,9 @@
 ---
-title: "المؤلَّف حسب المواضيع"
-subtitle: "الأجزاء نفسها، مرتّبة حسب أسئلة القارئ"
+title: المؤلَّف حسب المواضيع
+subtitle: الأجزاء نفسها، مرتّبة حسب أسئلة القارئ
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.selecteur-plan}

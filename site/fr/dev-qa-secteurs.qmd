@@ -3,7 +3,7 @@ title: "QA — reconstruction par secteur"
 subtitle: "Page de développement : chaque groupe de lignes comparé à l'attendu de son secteur"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.callout-warning title="Page de contrôle interne"}

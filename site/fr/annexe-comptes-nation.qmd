@@ -3,7 +3,7 @@ title: "Les comptes de la nation"
 subtitle: "Annexe commune aux volumes : secteurs institutionnels, les trois approches du PIB, et les grandeurs auxquelles le recueil rapporte ses chiffres"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 3
     toc-title: "Sommaire"

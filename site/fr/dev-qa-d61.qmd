@@ -3,7 +3,7 @@ title: "QA — D.61 cotisations sociales (cas sale)"
 subtitle: "Page de développement : attendu INS, trois caisses, écart et nature"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.callout-warning title="Page de contrôle interne"}

@@ -6,7 +6,7 @@ format:
   html:
     toc: true
     page-layout: full
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 bibliography:
   - references.json
 ---

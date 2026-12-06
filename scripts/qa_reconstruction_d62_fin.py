@@ -60,7 +60,7 @@ def main() -> int:
                         round(r["recon_l"], 1), round(100 * r["recon_l"] / r["attendu"], 1)])
     L = ["---", 'title: "QA — D.62 à grain fin (2018-2020)"',
          'subtitle: "Page de développement : prestations par caisse contre la ligne « sécurité sociale » de l\'INS"',
-         "format:", "  html:", "    include-in-header: ../accueil.html", "---", "", AVERTISSEMENT, "",
+         "format:", "  html:", "    include-in-header: _socle_accueil.html", "---", "", AVERTISSEMENT, "",
          "Page **hors menu**, sonde du chantier 1. Le proxy hors personnel (essai E10) est remplacé par des "
          "séries de prestations (voir l'en-tête de `scripts/qa_reconstruction_d62_fin.py`). Montants en millions "
          "de dinars courants ; sources ligne à ligne dans `site/fr/_dev/qa-sources-collectees.csv`.", "",

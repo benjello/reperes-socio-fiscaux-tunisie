@@ -26,6 +26,8 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La population aux recensements depuis 1956, les bases successives des comptes nationaux, et les chapitres à venir sur la monnaie, le crédit et les régions. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
+- [Le cadre des comptes et des finances publiques]{.a-venir} : la suite du volume de cadre ; il comprendra un chapitre sur l'histoire de la comptabilité nationale, un sur la monnaie et le crédit et un sur les régions, et reprendra les annexes sur [le PIB](annexe-pib.html), [les comptes de la nation](annexe-comptes-nation.html) et [le budget de l'État](annexe-budget-etat.html).
+
 ### II. Les activités productives {#partie-2}
 
 *Le compte de production.* La valeur ajoutée des branches d'activité, et ce que l'État y verse, y finance ou y tarifie.
@@ -54,6 +56,8 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La construction vue de l'action publique : sa valeur ajoutée, les entreprises publiques de l'habitat et de l'équipement, ce que l'État y dépense ; le logement social reste aux prestations sociales. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
+- [Le tourisme et les services]{.a-venir} : à venir.
+
 ### III. Les revenus du travail et de l'activité {#partie-3}
 
 *La formation des revenus : compte d'exploitation, puis revenus de la propriété.* Les salaires et les rémunérations publiques, le revenu des entreprises individuelles et de l'informel, et les subventions sur les produits (la compensation).
@@ -73,6 +77,8 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 - [La compensation](./compensation/)
 
   La Caisse générale de compensation et les subventions aux prix — produits de base, carburants, transport : les mécanismes d'avant 1970, la Caisse et son compte, les réformes, la dépense budgétaire sur la longue période, les carburants et leurs prix à la pompe, les tarifs de l'électricité et du gaz, les rapports extérieurs et la répartition entre les ménages.
+
+Voir aussi : les impôts sur les produits et les importations, dans la fiscalité ([la TVA](fiscalite/_tva.html), [les droits de consommation](fiscalite/_droits_consommation.html), [les droits de douane](fiscalite/_droits_douane.html), [le timbre et l'enregistrement](fiscalite/_timbre_enregistrement.html)) ; [les dividendes versés à l'État](entreprises_publiques/_recettes.html), dans les entreprises publiques.
 
 ### IV. Impôts, cotisations et prestations {#partie-4}
 
@@ -114,6 +120,8 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   L'enseignement public comme dépense de l'État et comme droit : l'histoire des lois du système éducatif, les aides aux élèves et aux étudiants (bourses, prêts, restauration, hébergement) et la dépense publique d'éducation. Ce volume, un premier jet, n'existe pour l'instant qu'en français.
 
+Voir aussi : [le droit aux soins](prestations_sociales/_soins.html), dans les prestations sociales.
+
 ### VI. Consommer et épargner {#partie-6}
 
 *L'utilisation du revenu.* Ce que les ménages consomment et épargnent.
@@ -134,6 +142,8 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 
   La formation brute de capital fixe par secteur institutionnel, 2005-2025, en deux bases. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
 
+Voir aussi : [les régimes d'incitation à l'investissement](fiscalite/_regimes_incitation.html) et [les donations et les successions](fiscalite/_patrimoine_immobilier.html#sec-pi-donations-successions), dans la fiscalité ; l'annexe sur [la dette publique](annexe-dette-publique.html).
+
 ### VIII. Les échanges avec l'étranger {#partie-8}
 
 *Le reste du monde.* Ce que le pays échange avec l'extérieur.
@@ -149,5 +159,37 @@ Les grandeurs contre lesquelles se lisent tous les volumes : la population, les 
 - [La synthèse](./synthese/)
 
   Le compte des administrations publiques, les prélèvements obligatoires, la dépense, la redistribution mesurée par les études d'incidence, les soldes et la dette, les recoupements ; et l'index de l'état de l'art, qui vit dans chaque volume. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
+
+:::
+
+## Autres pages
+
+::: {.pages-generales}
+
+### Lire le recueil
+
+- [À propos du recueil](a-propos.html)
+- [Comment lire ce recueil](comment-lire.html)
+- [Principes et structure](principes-structure.html)
+- [Comment ce recueil est constitué](comment-constitue.html)
+- [Index par institution](index-institutions.html)
+- [Parcours de lecture : les accidents du travail et les maladies professionnelles](parcours-atmp.html)
+- [Instruments, institutions et textes](correspondance-instruments.html)
+
+### Annexes
+
+- [Le PIB et ses changements de base](annexe-pib.html)
+- [Les comptes de la nation](annexe-comptes-nation.html)
+- [Le budget de l'État et son évolution](annexe-budget-etat.html)
+- [La dette publique et son périmètre](annexe-dette-publique.html)
+- [Les sources de données chiffrées](annexe-sources.html)
+- [Séries longues des finances publiques et des paiements extérieurs](series-longues.html)
+
+### Les comptes nationaux
+
+- [Les comptes nationaux et les volumes](correspondance-comptes.html)
+- [Le compte reconstruit des administrations publiques](compte-apu.html)
+- [Les comptes des secteurs et leurs domiciles dans le recueil](compte-secteurs.html)
+- [Sommaire par les comptes](sommaire-comptes.html)
 
 :::

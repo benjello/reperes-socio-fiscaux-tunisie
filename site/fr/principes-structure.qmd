@@ -3,7 +3,7 @@ title: "Principes et structure"
 subtitle: "Les règles qui gouvernent le découpage du recueil et son écriture : un travail en cours, soumis à vos retours"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.lecture-precis}

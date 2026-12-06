@@ -3,7 +3,7 @@ title: "Parcours de lecture : les accidents du travail et les maladies professio
 subtitle: "Dans quel ordre lire les chapitres qui, dans quatre livres, décrivent ce régime"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: false
 ---
 

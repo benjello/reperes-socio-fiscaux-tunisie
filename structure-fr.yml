@@ -33,25 +33,32 @@ site:
     aux économistes et aux responsables de politiques publiques. Ses volumes suivent la séquence
     des comptes nationaux ; il se parcourt aussi [par thème](plan-thematique.html) et [opération par
     opération des comptes](vue-comptes.html).'
+  vues:
+  - id: plan-comptes
+    onglet: Par les comptes (structure du recueil)
+  - id: plan-thematique
+    onglet: Par thème (aide à la lecture)
+  - id: vue-comptes
+    onglet: Vue par opération · couverture
   pages_generales:
   - index
-  - a-propos
-  - comment-lire
-  - principes-structure
-  - annexe-pib
-  - annexe-comptes-nation
-  - annexe-budget-etat
-  - annexe-dette-publique
-  - annexe-sources
-  - comment-constitue
-  - index-institutions
-  - parcours-atmp
-  - correspondance-instruments
-  - correspondance-comptes
-  - compte-apu
-  - compte-secteurs
-  - sommaire-comptes
-  - series-longues
+  - {id: a-propos, groupe: Lire le recueil}
+  - {id: comment-lire, groupe: Lire le recueil}
+  - {id: principes-structure, groupe: Lire le recueil}
+  - {id: annexe-pib, groupe: Annexes}
+  - {id: annexe-comptes-nation, groupe: Annexes}
+  - {id: annexe-budget-etat, groupe: Annexes}
+  - {id: annexe-dette-publique, groupe: Annexes}
+  - {id: annexe-sources, groupe: Annexes}
+  - {id: comment-constitue, groupe: Lire le recueil}
+  - {id: index-institutions, groupe: Lire le recueil}
+  - {id: parcours-atmp, groupe: Lire le recueil}
+  - {id: correspondance-instruments, groupe: Lire le recueil}
+  - {id: correspondance-comptes, groupe: Les comptes nationaux}
+  - {id: compte-apu, groupe: Les comptes nationaux}
+  - {id: compte-secteurs, groupe: Les comptes nationaux}
+  - {id: sommaire-comptes, groupe: Les comptes nationaux}
+  - {id: series-longues, groupe: Annexes}
   - plan-comptes
   - plan-thematique
   - vue-comptes
@@ -68,11 +75,16 @@ site:
   toc_depth: 4
   freeze: true
 parties:
-# Parties : le plan par les comptes du précis (precis/fr/parties.yml, plan-comptes) ; le plan
-# thématique et les pages de plan sont engendrés par scripts/engendrer_plans.py (site/fr/parties.yml).
+# Parties : le plan par les comptes du précis (plan A). Le plan thématique et les pages de plan
+# (plan-comptes, plan-thematique) sont engendrés par socle-structurer depuis `plans:` (en fin de fichier).
 - titre: I. Le cadre
   resume: 'Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la
     nation, les finances publiques.'
+  a_venir:
+  - '[Le cadre des comptes et des finances publiques]{.a-venir} : la suite du volume de cadre ; il comprendra
+    un chapitre sur l''histoire de la comptabilité nationale, un sur la monnaie et le crédit et un sur les
+    régions, et reprendra les annexes sur [le PIB](annexe-pib.html), [les comptes de la nation](annexe-comptes-nation.html)
+    et [le budget de l''État](annexe-budget-etat.html).'
   volumes:
   - slug: cadre
     titre: Le cadre
@@ -91,6 +103,8 @@ parties:
 - titre: II. Les activités productives
   resume: '*Le compte de production.* La valeur ajoutée des branches d''activité, et ce que l''État y verse,
     y finance ou y tarifie.'
+  a_venir:
+  - '[Le tourisme et les services]{.a-venir} : à venir.'
   volumes:
   - slug: agriculture
     titre: L'agriculture
@@ -188,6 +202,10 @@ parties:
   resume: '*La formation des revenus : compte d''exploitation, puis revenus de la propriété.* Les salaires
     et les rémunérations publiques, le revenu des entreprises individuelles et de l''informel, et les subventions
     sur les produits (la compensation).'
+  voir_aussi: 'Voir aussi : les impôts sur les produits et les importations, dans la fiscalité ([la TVA](fiscalite/_tva.html),
+    [les droits de consommation](fiscalite/_droits_consommation.html), [les droits de douane](fiscalite/_droits_douane.html),
+    [le timbre et l''enregistrement](fiscalite/_timbre_enregistrement.html)) ; [les dividendes versés à
+    l''État](entreprises_publiques/_recettes.html), dans les entreprises publiques.'
   volumes:
   - slug: marche_travail
     titre: Le marché du travail
@@ -368,6 +386,8 @@ parties:
 - titre: V. Santé et éducation
   resume: '*La redistribution du revenu en nature.* Les transferts sociaux en nature : les soins et l''enseignement
     que l''État fournit ou rembourse.'
+  voir_aussi: 'Voir aussi : [le droit aux soins](prestations_sociales/_soins.html), dans les prestations
+    sociales.'
   volumes:
   - slug: sante
     titre: La santé
@@ -413,6 +433,9 @@ parties:
 - titre: VII. L'investissement et les entreprises publiques
   resume: '*L''accumulation : compte de capital et compte financier.* L''investissement, et les entités
     publiques qui détiennent le capital.'
+  voir_aussi: 'Voir aussi : [les régimes d''incitation à l''investissement](fiscalite/_regimes_incitation.html)
+    et [les donations et les successions](fiscalite/_patrimoine_immobilier.html#sec-pi-donations-successions),
+    dans la fiscalité ; l''annexe sur [la dette publique](annexe-dette-publique.html).'
   volumes:
   - slug: entreprises_publiques
     titre: Les entreprises publiques
@@ -503,3 +526,92 @@ parties:
     - _etat_art.qmd
     annexes:
     - _glossaire.qmd
+# Plans (pages de plan et sélecteur engendrés par socle-structurer). Le plan par les comptes
+# reprend les parties ci-dessus ; le plan thématique range les mêmes volumes autrement.
+plans:
+- id: plan-comptes
+  onglet: Par les comptes (A)
+  titre: Le recueil par les comptes
+  sous_titre: La séquence des comptes nationaux, structure du recueil
+  intro: 'Les volumes suivent la séquence des comptes nationaux. La somme des sections d''un compte en
+    donnerait l''agrégat : le plan sert l''économiste et le comptable national, et fait voir les cases
+    vides dans la table des matières elle-même.'
+- id: plan-thematique
+  onglet: Par thème (aide à la lecture)
+  titre: Le recueil par thème
+  sous_titre: Les mêmes volumes, rangés selon les questions du lecteur
+  intro: 'Les volumes sont rangés selon les questions du lecteur : il trouve « les retraites », « la TVA
+    », « les allocations familiales » là où il les cherche. Cette page est une aide à la lecture, non
+    une seconde architecture : la structure du recueil reste la séquence des comptes nationaux (page d''accueil).
+    Les comptes restent une couche de lecture : encadrés « Dans les comptes », comptes reconstruits, et
+    [le sommaire par les comptes](vue-comptes.html), qui range les sections par opération et affiche,
+    pour chacune, l''attendu de l''INS, ce que le recueil reconstruit et la couverture.'
+  parties:
+  - titre: 1. Le cadre
+    chapo: 'Les grandeurs communes à tous les thèmes : la population, les comptes de la nation, les finances
+      publiques.'
+    volumes:
+    - cadre
+    a_venir:
+    - '[Les acteurs (institutions)]{.a-venir} : à venir.'
+    - '[Mode d''emploi des comptes]{.a-venir} : à venir.'
+  - titre: 2. La production
+    chapo: 'Les branches d''activité vues de l''action publique : agriculture, industrie, énergie, construction,
+      transport et services. Les entreprises publiques y figurent pour leur activité ; leur statut et
+      leur relation financière avec l''État relèveraient de la partie 7 (volume à scinder, plus tard).'
+    volumes:
+    - agriculture
+    - industrie
+    - energie
+    - logement
+    - transport
+    - entreprises_publiques
+    a_venir:
+    - '[Les services (commerce, tourisme, télécommunications)]{.a-venir} : à venir.'
+    - '[Le secteur financier]{.a-venir} : à venir.'
+  - titre: 3. L'emploi et les revenus
+    chapo: 'Le travail et ce qu''il rapporte : le marché du travail, les rémunérations publiques, le secteur
+      informel.'
+    volumes:
+    - marche_travail
+    - remunerations_publiques
+    - informel
+    a_venir:
+    - '[Les revenus des indépendants]{.a-venir} : à venir.'
+    - '[Les revenus du capital]{.a-venir} : à venir (leurs règles sont fiscales).'
+  - titre: 4. Les prélèvements
+    chapo: 'Ce que l''État et la sécurité sociale prélèvent sur les revenus : les impôts et les cotisations.'
+    volumes:
+    - fiscalite
+    - cotisations_sociales
+  - titre: 5. La protection sociale et les services publics
+    chapo: 'Ce qui est servi aux ménages, en espèces et en nature, et les services publics tarifés : prestations,
+      retraites, caisses qui les gèrent, santé, éducation, compensation des prix, environnement.'
+    volumes:
+    - prestations_sociales
+    - retraites
+    - caisses
+    - sante
+    - education
+    - compensation
+    - environnement
+    a_venir:
+    - '[Le chômage]{.a-venir} : par renvoi au marché du travail.'
+    - '[La pauvreté et les niveaux de vie]{.a-venir} : à venir.'
+  - titre: 6. La consommation, l'investissement et les échanges
+    chapo: L'emploi du revenu et les relations avec l'extérieur.
+    volumes:
+    - consommation
+    - investissement
+    - echanges
+  - titre: 7. Les finances publiques et la vue d'ensemble
+    chapo: Le budget, les finances locales, la dette et la synthèse d'ensemble.
+    volumes:
+    - finances_locales
+    - synthese
+    a_venir:
+    - '[Le budget de l''État](annexe-budget-etat.html) : annexe existante.'
+    - '[La dette publique](annexe-dette-publique.html) : annexe existante.'
+    - '[Les comptes reconstruits](compte-secteurs.html) : pages existantes.'
+    - '[La monnaie et le crédit]{.a-venir} : à venir.'
+    - '[Le patrimoine public]{.a-venir} : à venir.'

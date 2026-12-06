@@ -80,7 +80,7 @@ def main() -> int:
 
     L = ["---", 'title: "QA — D.61 cotisations sociales (cas sale)"',
          'subtitle: "Page de développement : attendu INS, trois caisses, écart et nature"',
-         "format:", "  html:", "    include-in-header: ../accueil.html", "---", "", AVERTISSEMENT, "",
+         "format:", "  html:", "    include-in-header: _socle_accueil.html", "---", "", AVERTISSEMENT, "",
          "Page **hors menu**, sonde du chantier 1. Reconstruit = somme des *recettes techniques* de la "
          "CNSS, de la CNRPS et de la CNAM (rapport du ministère sur les entreprises publiques). "
          "C'est un **majorant** de la cotisation stricte : la CNRPS y inclut la péréquation.", "",

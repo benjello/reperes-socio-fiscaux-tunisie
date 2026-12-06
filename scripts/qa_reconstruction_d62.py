@@ -57,7 +57,7 @@ def main() -> int:
                         round(r["recon"], 1), round(r["couv"], 1), round(r["hors_cnam"], 1), round(r["couv_hc"], 1), r["statuts"]])
     L = ["---", 'title: "QA — D.62 prestations en espèces (proxy)"',
          'subtitle: "Page de développement : attendu INS contre charges d\'exploitation hors personnel"',
-         "format:", "  html:", "    include-in-header: ../accueil.html", "---", "", AVERTISSEMENT, "",
+         "format:", "  html:", "    include-in-header: _socle_accueil.html", "---", "", AVERTISSEMENT, "",
          "Page **hors menu**, sonde du chantier 1. Les prestations seules ne sont pas publiées par le "
          "rapport du ministère ; le proxy est le **total des charges d'exploitation moins les charges de "
          "personnel** de la CNSS, de la CNRPS et de la CNAM. C'est un **majorant** : il comprend les "

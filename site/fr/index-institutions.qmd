@@ -3,7 +3,7 @@ title: "Index par institution"
 subtitle: "Où chaque caisse, chaque fonds et chaque entreprise publique est traité, livre par livre"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 2
     toc-title: "Sommaire"

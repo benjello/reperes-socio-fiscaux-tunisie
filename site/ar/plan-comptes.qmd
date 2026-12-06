@@ -1,9 +1,9 @@
 ---
-title: "المؤلَّف حسب الحسابات"
-subtitle: "تسلسل الحسابات الوطنية، هيكل المؤلَّف"
+title: المؤلَّف حسب الحسابات
+subtitle: تسلسل الحسابات الوطنية، هيكل المؤلَّف
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.selecteur-plan}

@@ -61,7 +61,7 @@ def main() -> int:
 
     L = ["---", 'title: "QA — écart entre bases de l\'INS sur les années communes"',
          'subtitle: "Page de développement : aucun raccord appliqué, mesure seulement"',
-         "format:", "  html:", "    include-in-header: ../accueil.html", "---", "", AVERTISSEMENT, "",
+         "format:", "  html:", "    include-in-header: _socle_accueil.html", "---", "", AVERTISSEMENT, "",
          "Page **hors menu**, sonde du chantier 1 (décision de l'auteur du 29/11, QC6 : mesurer d'abord). "
          "Rapport entre l'attendu de la base récente et celui de la base ancienne, opération par opération, "
          "sur les années où les deux bases publient. Montants en millions de dinars courants.", ""]

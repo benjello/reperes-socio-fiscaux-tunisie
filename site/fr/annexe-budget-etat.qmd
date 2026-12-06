@@ -3,7 +3,7 @@ title: "Le budget de l'État et son évolution"
 subtitle: "Annexe commune aux volumes : ce que recouvre « le budget », voté ou réalisé, et comment lire une part du budget sur la longue période"
 format:
   html:
-    include-in-header: ../accueil.html
+    include-in-header: _socle_accueil.html
     toc: true
     toc-depth: 3
     toc-title: "Sommaire"
