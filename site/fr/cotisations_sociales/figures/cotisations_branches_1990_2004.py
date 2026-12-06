@@ -95,7 +95,7 @@ _L = {
     "vue_ressources": {"fr": "% des ressources de la CNSS",
                        "ar": "% من موارد الصندوق الوطني للضمان الاجتماعي"},
     "rupture": {"fr": "changement de base\ndes comptes nationaux",
-                "ar": "تغيير سنة أساس\nالحسابات القومية"},
+                "ar": "تغيير سنة أساس\nالحسابات الوطنية"},
     "x": {"fr": "Année", "ar": "السنة"},
     "pensions": {"fr": "Pensions, régimes légaux", "ar": "الجرايات، الأنظمة القانونية"},
     "rc": {"fr": "Régime complémentaire", "ar": "النظام التكميلي"},

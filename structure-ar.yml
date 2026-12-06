@@ -22,6 +22,50 @@ site:
   crossref:
     fig: شكل
     tbl: جدول
+  # Libellés Quarto que `lang: ar` ne traduit pas (Quarto n'a pas de fichier de langue arabe) ;
+  # recopiés dans `language:` de chaque `_quarto.yml` (socle, SiteMeta.language). À relire par un
+  # arabophone (choix : الفصل pour « chapitre », الفقرة pour « section », أقسام réservé aux parties).
+  language:
+    section-title-appendices: ملاحق
+    section-title-footnotes: الهوامش
+    section-title-references: المراجع
+    section-title-abstract: ملخّص
+    section-title-citation: الاستشهاد
+    section-title-reuse: إعادة الاستخدام
+    section-title-copyright: حقوق النشر
+    toc-title-document: المحتويات
+    toc-title-website: في هذه الصفحة
+    title-block-author-single: المؤلف
+    title-block-author-plural: المؤلفون
+    title-block-published: تاريخ النشر
+    title-block-modified: تاريخ التعديل
+    callout-note-title: ملاحظة
+    callout-tip-title: نصيحة
+    callout-warning-title: تنبيه
+    callout-important-title: مهم
+    callout-caution-title: انتباه
+    back-to-top: العودة إلى الأعلى
+    copy-button-tooltip: نسخ إلى الحافظة
+    copy-button-tooltip-success: تم النسخ
+    search-label: بحث
+    search-no-results-text: لا نتائج
+    search-matching-documents-text: وثائق مطابقة
+    search-copy-link-title: نسخ رابط البحث
+    search-hide-matches-text: إخفاء النتائج الإضافية
+    search-more-match-text: نتيجة أخرى في هذه الوثيقة
+    search-more-matches-text: نتائج أخرى في هذه الوثيقة
+    search-clear-button-title: مسح
+    search-detached-cancel-button-title: إلغاء
+    search-submit-button-title: بحث
+    toggle-section: إظهار القسم الفرعي أو إخفاؤه
+    toggle-sidebar: إظهار الشريط الجانبي أو إخفاؤه
+    toggle-navigation: إظهار التصفح أو إخفاؤه
+    toggle-dark-mode: تبديل الوضع الداكن
+    toggle-reader-mode: تبديل وضع القراءة
+    crossref-ch-prefix: الفصل
+    crossref-apx-prefix: الملحق
+    crossref-sec-prefix: الفقرة
+    crossref-eq-prefix: المعادلة
   include_after_body:
   - _glossaire.infobulles.html
   - legendes.html
@@ -32,10 +76,14 @@ site:
   - ../references.bib
   objet: يوثّق هذا الملخّص، نصًا بنص، تطور التشريعات الاجتماعية والجبائية في تونس، أساسًا منذ الاستقلال
     عام 1956، ويربط كل قاعدة بمصدرها في *الرائد الرسمي*. وهو موجه للحقوقيين والاقتصاديين ومسؤولي السياسات
-    العمومية.
+    العمومية. تتبع أجزاؤه تسلسل الحسابات الوطنية، ويمكن تصفّحه أيضًا [حسب المواضيع](plan-thematique.html)
+    و[عمليةً بعملية من الحسابات](../fr/vue-comptes.html){hreflang="fr"} (النسخة الفرنسية).
+  titre_parties: الأقسام
   pages_generales:
   - index
   - a-propos
+  - plan-comptes
+  - plan-thematique
   number_depth: 4
   toc_depth: 4
   freeze: true

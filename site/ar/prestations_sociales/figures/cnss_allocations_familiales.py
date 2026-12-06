@@ -110,7 +110,7 @@ _L = {
     "vue_ressources": {"fr": "% des ressources de la CNSS",
                        "ar": "% من موارد الصندوق الوطني للضمان الاجتماعي"},
     "rupture": {"fr": "changement de base\ndes comptes nationaux",
-                "ar": "تغيير سنة أساس\nالحسابات القومية"},
+                "ar": "تغيير سنة أساس\nالحسابات الوطنية"},
     "x": {"fr": "Année", "ar": "السنة"},
     "af_rsna": {"fr": "Allocations familiales, régime des salariés non agricoles",
                 "ar": "المنح العائلية، نظام الأجراء غير الفلاحيين"},

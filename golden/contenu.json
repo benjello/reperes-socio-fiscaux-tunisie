@@ -1,5 +1,5 @@
 {
- "n_pages": 339,
+ "n_pages": 341,
  "pages": {
   "ar/a-propos.html": {
    "empreinte": "f0ba9afa293ad45244837576637ca92eb10b65e2",
@@ -57,11 +57,11 @@
    ]
   },
   "ar/agriculture/_glossaire.html": {
-   "empreinte": "a6ddeb4c055c7113af029022c010ccc1237c4e24",
+   "empreinte": "eb1d4e5fa2118f456643aaeff76d551724e30af9",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأمونيتر",
     "الإحياء الفلاحي",
@@ -124,29 +124,29 @@
    ]
   },
   "ar/agriculture/index.html": {
-   "empreinte": "0d29bf553999e6625bb8561fe4ff3438264e7107",
+   "empreinte": "64577df53300342be69fd3bf98b8ba891e8efaa1",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "الفلاحة",
     "1 L’agriculture"
    ]
   },
   "ar/caisses/_chronologie.html": {
-   "empreinte": "991b1b12100301b8b76e8540fd1ced10b098cb93",
+   "empreinte": "e397f1288319db71616b2ed4417baff4833fa405",
    "figures": 0,
    "n_cellules": 126,
    "titres": [
-    "Appendix A — النصوص، حسب التسلسل الزمني"
+    "الملحق A — النصوص، حسب التسلسل الزمني"
    ]
   },
   "ar/caisses/_comptes_longue_periode.html": {
-   "empreinte": "db1ec81781124df0a551f6e548b8a741e6b731ae",
+   "empreinte": "a651d74dc57fab20813c1aca2aa045ec2a864785",
    "figures": 0,
    "n_cellules": 1968,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "6 الفترة الطويلة",
     "6.1 أنظمة الصندوق الوطني للضمان الاجتماعي، 1990-2004",
     "6.2 فرع التأمينات الاجتماعية للنظام العام",
@@ -155,11 +155,11 @@
    ]
   },
   "ar/caisses/_comptes_regimes.html": {
-   "empreinte": "b738a2437f402a9473b958d5c3e913d057469d04",
+   "empreinte": "5dbe2018d6a144a8033b873020d6e1975bcaa59e",
    "figures": 0,
    "n_cellules": 46,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "4 محاسبة حسب الأنظمة",
     "4.1 قاعدة 1960",
     "4.2 كل نظام جديد، إدارته المستقلة واحتياطيه",
@@ -171,11 +171,11 @@
    ]
   },
   "ar/caisses/_etat_caisses.html": {
-   "empreinte": "b406e2eb0fb710e787f459409315345145d6a516",
+   "empreinte": "74c4ebc331a2fab7686310f6a47bf645732fef52",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "5 الدولة والصناديق",
     "5.1 التوظيفات والقروض والضمان",
     "5.2 مساهمات الصناديق في ميزانية الدولة",
@@ -183,11 +183,11 @@
    ]
   },
   "ar/caisses/_glossaire.html": {
-   "empreinte": "9750af107f752da9987933b25db64655b067ff2d",
+   "empreinte": "fb284447f64bd0aba96298f9675c4794f92cb3de",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الاحتياطي الفنّي",
     "التصرّف المالي المستقلّ",
@@ -215,11 +215,11 @@
    ]
   },
   "ar/caisses/_histoire.html": {
-   "empreinte": "31dcceaab8f1e861022b84cce7ba26301b545cb0",
+   "empreinte": "a99d5be7dac48fd742ab887bf1d3ee4732a5942d",
    "figures": 0,
    "n_cellules": 12,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "2 من صناديق الحماية إلى الصناديق الوطنية",
     "2.1 قبل عام 1956: أنظمة متميزة، هيئات متميزة",
     "2.1.1 الأعوان العموميون: الجمعية الاحتياطية للموظفين",
@@ -236,11 +236,11 @@
    ]
   },
   "ar/caisses/_statut_cadre.html": {
-   "empreinte": "c6f4436a21b9bfd9219676a61597133eca1eb007",
+   "empreinte": "23875bf1d145f3a8b500b280f314eab21cbd27ea",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "3 ثلاثة صناديق، وضع قانوني واحد",
     "3.1 مؤسسات عمومية ملزمة بمسك محاسبة تجارية",
     "3.2 ميزانية تصرف، وليست سقفًا للمنافع",
@@ -248,11 +248,11 @@
    ]
   },
   "ar/caisses/index.html": {
-   "empreinte": "24b48118c674f7fb030c9f49664d237d038253bc",
+   "empreinte": "986021d3df908d02ca74a13ef9b950b57306774a",
    "figures": 0,
    "n_cellules": 25,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "صناديق الضمان الاجتماعي",
     "1 تقديم",
     "1.1 ما يتناوله هذا الكتاب وما لا يتناوله",
@@ -292,11 +292,11 @@
    ]
   },
   "ar/compensation/_glossaire.html": {
-   "empreinte": "a5117944b7e46d4c41abd2faeaeec92d450301ca",
+   "empreinte": "89941cdceb17070f16de3097b2e407399b948402",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "آلية التعديل الأوتوماتيكي لأسعار المحروقات",
     "أتاوة الدعم",
@@ -392,36 +392,34 @@
    ]
   },
   "ar/compensation/index.html": {
-   "empreinte": "eafeb7b112b7f3f8afcfbe01ba4ac416485d408e",
+   "empreinte": "397601c72f4ddb6520574694b7f1055488c85ae1",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "الدعم",
     "1 Présentation"
    ]
   },
   "ar/cotisations_sociales/_accidents_travail.html": {
-   "empreinte": "c589bbf09a085a5187497ef0b428ff4f90315d75",
+   "empreinte": "4e7e98904936c6f0379b6fde16986858baecbb02",
    "figures": 0,
    "n_cellules": 590,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "7 حوادث الشغل والأمراض المهنية",
     "7.1 قبل سنة 1994",
     "7.2 القانون عدد 94-28",
     "7.3 الأمر عدد 99-1010",
-    "7.4 الفترة الطويلة",
-    "7.5 🔗 المصادر",
-    "7.6 ⚖️ القاعدة التشريعية"
+    "7.4 الفترة الطويلة"
    ]
   },
   "ar/cotisations_sociales/_assiette.html": {
-   "empreinte": "bfe34aabddb2284c2e4272443418cfff4edd7d94",
+   "empreinte": "5790c1dc4fa0688d54be323b23db791b4109348e",
    "figures": 0,
    "n_cellules": 92,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "2 قاعدة احتساب المساهمات",
     "2.1 الأجر الفعلي وعناصره",
     "2.2 السقوف والحدود",
@@ -434,11 +432,11 @@
    ]
   },
   "ar/cotisations_sociales/_autres_branches.html": {
-   "empreinte": "7812df681b1183e12527d3c2158e2655b8807cf4",
+   "empreinte": "cc678be5c1710cdfc6b3fb672a35245a63a39ec8",
    "figures": 0,
    "n_cellules": 10,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "8 الفروع الأخرى",
     "8.1 المنح العائلية",
     "8.1.1 حصة النسبة الجملية لسنة 1960",
@@ -453,11 +451,11 @@
    ]
   },
   "ar/cotisations_sociales/_bilan.html": {
-   "empreinte": "aa1682279342b87b60b5fb8850b195f2894ae9bc",
+   "empreinte": "39d442e33cb086211078368ea2e39bbd4640e282",
    "figures": 6,
    "n_cellules": 678,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "10 الاستخلاص، المردودية، نظرة عامة",
     "10.1 الاستخلاص",
     "10.2 ما تدره المساهمات",
@@ -465,11 +463,11 @@
    ]
   },
   "ar/cotisations_sociales/_glossaire.html": {
-   "empreinte": "d43127b1ac34fcd12069698a9e91483ac55a9f86",
+   "empreinte": "93b2c9e05a480a09c0ccaade109a9c6a37d3a0b0",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأجر الأدنى الفلاحي المضمون (SMAG)",
     "الأجر الأدنى المضمون لمختلف المهن (SMIG)",
@@ -498,11 +496,11 @@
    ]
   },
   "ar/cotisations_sociales/_maladie.html": {
-   "empreinte": "d640c3b72746e11b42a63e55bee7a0be7070ce05",
+   "empreinte": "749060d9a8c93ea6dff901f0f9b9f4ae9e6cc45e",
    "figures": 0,
    "n_cellules": 127,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "6 التأمين على المرض",
     "6.1 المنشأ",
     "6.2 القطاع الخاص",
@@ -512,19 +510,19 @@
    ]
   },
   "ar/cotisations_sociales/_notations.html": {
-   "empreinte": "69106de87918b376564a2b29793d43d6d7417c56",
+   "empreinte": "5a8d5acb0e25d48ef1dca8d97f04f27264c04243",
    "figures": 0,
    "n_cellules": 24,
    "titres": [
-    "Appendix A — مصطلحات ومختصرات"
+    "الملحق A — مصطلحات ومختصرات"
    ]
   },
   "ar/cotisations_sociales/_pensions.html": {
-   "empreinte": "fdb49ba3250e69447a657ee6b4204829496a6820",
+   "empreinte": "2958046f9fde30b54fa363d6a6c29319b20c39a4",
    "figures": 0,
    "n_cellules": 193,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "5 الجرايات",
     "5.1 المنشأ",
     "5.2 القطاع الخاص",
@@ -541,11 +539,11 @@
    ]
   },
   "ar/cotisations_sociales/_regimes.html": {
-   "empreinte": "0b5e90b1c5ca22c5330399644baa4ba8bc7a813a",
+   "empreinte": "f6e7842b9f847cf0af96f724518a3b0e827d45d6",
    "figures": 0,
    "n_cellules": 215,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "9 ما يميّز الأنظمة",
     "9.1 القطاع الخاص (الصندوق الوطني للضمان الاجتماعي)",
     "9.1.1 الأجراء غير الفلاحيين، نظام مرجعي",
@@ -565,11 +563,11 @@
    ]
   },
   "ar/cotisations_sociales/_taux_global.html": {
-   "empreinte": "fc9f1023a424c9cfc554552c72bad94b387c9f2e",
+   "empreinte": "67b8c2c74a242929fbab2b235017dce0918a3902",
    "figures": 0,
    "n_cellules": 91,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "3 النسبة الجملية والعبء الاجتماعي",
     "3.1 النسبة الوحيدة لسنة 1960",
     "3.2 من النسبة الجملية إلى النسب حسب الفروع",
@@ -578,19 +576,19 @@
    ]
   },
   "ar/cotisations_sociales/_textes_modificatifs.html": {
-   "empreinte": "4f8058663ff3674712d33cfa09cc0b47a14ea169",
+   "empreinte": "b287ab408d7d11c55096be9e3b0a1c679bdcf499",
    "figures": 0,
    "n_cellules": 74,
    "titres": [
-    "Appendix B — النصوص المعدِّلة، حسب الفرع"
+    "الملحق B — النصوص المعدِّلة، حسب الفرع"
    ]
   },
   "ar/cotisations_sociales/index.html": {
-   "empreinte": "db720d0cfbc035ae63fc2e8aef0280839356c617",
+   "empreinte": "f980b0e640686828e2e0d443427e7527b7bd6bfa",
    "figures": 0,
    "n_cellules": 48,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المساهمات الاجتماعية",
     "1 Présentation",
     "1.1 المساهمة والضريبة",
@@ -618,11 +616,11 @@
    ]
   },
   "ar/finances_locales/_glossaire.html": {
-   "empreinte": "acc9aae92c973df5b54e0d4363201eebe9e2f7d5",
+   "empreinte": "5f031f4036bca2a05f4c8a04a45d9fb0a89a11d5",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "آمر قبض وصرف",
     "الأداء الحصري",
@@ -740,11 +738,11 @@
    ]
   },
   "ar/finances_locales/index.html": {
-   "empreinte": "35ec3fc0125bab2dd92421dfb72c81e6d92a9f76",
+   "empreinte": "c6cfeb71f2fc8e2ea3031722c6b6a18b141331fa",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المالية المحلية",
     "1 Présentation"
    ]
@@ -766,11 +764,11 @@
    ]
   },
   "ar/fiscalite/_droits_consommation.html": {
-   "empreinte": "769c292358f72a200a111f60beb4b146debb81a2",
+   "empreinte": "05a737c999e7a463b424c8b56e9925678667deaa",
    "figures": 0,
    "n_cellules": 1287,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "9 معاليم الاستهلاك",
     "9.1 قبل معلوم الاستهلاك",
     "9.2 الفصول الثمانية لقانون 1988",
@@ -816,11 +814,11 @@
    ]
   },
   "ar/fiscalite/_glossaire.html": {
-   "empreinte": "c9502287e8b64e8d88ac5a62b690973268eef88c",
+   "empreinte": "1690119aff3a6d59a67b593cfc32a592b945206d",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأتاوة على الخدمات الديوانية",
     "أثر التجميد",
@@ -1014,11 +1012,11 @@
    ]
   },
   "ar/fiscalite/_impot_revenu.html": {
-   "empreinte": "17bfd8892bcc64b30951c7d9d47e035bc2cd5e81",
+   "empreinte": "972da7cf54bed66f98f4d87e291d1593bc65ba79",
    "figures": 0,
    "n_cellules": 1508,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "2 الضريبة على دخل الأشخاص الطبيعيين (IRPP)",
     "2.1 قبل الضريبة على دخل الأشخاص الطبيعيين: الضرائب النوعية والمساهمة الشخصية للدولة (حتى مداخيل 1989)",
     "2.1.1 الإرث البايلي والاستعماري (قبل 1956)",
@@ -1054,11 +1052,11 @@
    ]
   },
   "ar/fiscalite/_impot_societes.html": {
-   "empreinte": "8c762496374a477f2b5e050f6970382c8917c359",
+   "empreinte": "2d79af4072e4fd1249e5dce09023af12b5717073",
    "figures": 0,
    "n_cellules": 733,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "3 الضريبة على الشركات",
     "3.1 قبل الضريبة على الشركات",
     "3.2 الضريبة المحدثة سنة 1990",
@@ -1118,11 +1116,11 @@
    ]
   },
   "ar/fiscalite/_tva.html": {
-   "empreinte": "71d177ddb29f4d6e6409d859a533b83b633663ef",
+   "empreinte": "720a8e6d0c0e14f876c0f1317843e190d9604a25",
    "figures": 0,
    "n_cellules": 663,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "8 الأداء على القيمة المضافة",
     "8.1 قبل الأداء على القيمة المضافة",
     "8.2 مجال التطبيق",
@@ -1138,19 +1136,19 @@
    ]
   },
   "ar/fiscalite/_tva_tableaux.html": {
-   "empreinte": "2c3a3c296a97a9e4f89519520f995f3783c4934d",
+   "empreinte": "5c5e32311c073a4430b51374fc1beff34a7d06bd",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Appendix A — Les tableaux annexés au code de la taxe sur la valeur ajoutée"
+    "الملحق A — Les tableaux annexés au code de la taxe sur la valeur ajoutée"
    ]
   },
   "ar/fiscalite/index.html": {
-   "empreinte": "8ddd849ba586581bb6782976e81dbaf6aa9f0d82",
+   "empreinte": "76a15eda18a2fc9e282f26a51e315ec17c287062",
    "figures": 1,
    "n_cellules": 306,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "الجباية",
     "1 تقديم",
     "1.1 خريطة الضرائب",
@@ -1159,12 +1157,12 @@
    ]
   },
   "ar/index.html": {
-   "empreinte": "474c01de2bf5901a81693714387d164131724c13",
+   "empreinte": "38c9d4bd00cf1d35268bb4a049d8d4a0d3fc44bd",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "الملخّص الاجتماعي والجبائي في تونس",
-    "Les parties",
+    "الأقسام",
     "I. الإطار",
     "II. الأنشطة المنتجة",
     "III. مداخيل العمل والنشاط",
@@ -1177,19 +1175,19 @@
    ]
   },
   "ar/marche_travail/_annexe_conventions.html": {
-   "empreinte": "359f6317dabe76d60133ee010d68bae8559e2ad1",
+   "empreinte": "72c68c60c5ba065263e308fd46ab6edcc6ff7bce",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Appendix A — Les conventions collectives, branche par branche"
+    "الملحق A — Les conventions collectives, branche par branche"
    ]
   },
   "ar/marche_travail/_annexe_repertoire.html": {
-   "empreinte": "dd30b168be47337f65c9457813e73dac4e824069",
+   "empreinte": "189a2c31e3c6f23b06d0715fa1d75196ad2603d6",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Appendix B — Le répertoire des entreprises de l’INS"
+    "الملحق B — Le répertoire des entreprises de l’INS"
    ]
   },
   "ar/marche_travail/_conventions.html": {
@@ -1209,11 +1207,11 @@
    ]
   },
   "ar/marche_travail/_glossaire.html": {
-   "empreinte": "5a4a44c26e3314e1658cb2200dbf48d17566b7d2",
+   "empreinte": "1f036893f2663ec0327de1c357c203b8fd2385f5",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأجر الأدنى الفلاحي المضمون (SMAG)",
     "الأجر الأدنى المرجعي المعتمد لدى الصندوق الوطني للضمان الاجتماعي",
@@ -1349,29 +1347,61 @@
    ]
   },
   "ar/marche_travail/index.html": {
-   "empreinte": "cf14bcf31a8d486cc82144e85954fb396d85eea7",
+   "empreinte": "df420f551d2cae4fd8f4b69e634dac613639cc9b",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "سوق الشغل",
     "1 Présentation"
    ]
   },
-  "ar/prestations_sociales/_annexe_circulaire_42.html": {
-   "empreinte": "348682aff399ff9091dcefe7fad01092010838c3",
+  "ar/plan-comptes.html": {
+   "empreinte": "039ebfd36ec4333b33308840dba60ba0f0949316",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Appendix A — La circulaire n° 42 du 25 octobre 1996 : cas d’octroi et modèle de déclaration"
+    "المؤلَّف حسب الحسابات",
+    "I. الإطار",
+    "II. الأنشطة المنتجة",
+    "III. مداخيل العمل والنشاط",
+    "IV. الأداءات والمساهمات والمنافع",
+    "V. الصحة والتربية",
+    "VI. الاستهلاك والادّخار",
+    "VII. الاستثمار والمنشآت العمومية",
+    "VIII. المبادلات مع الخارج",
+    "IX. النظرة الشاملة"
+   ]
+  },
+  "ar/plan-thematique.html": {
+   "empreinte": "54c32099baf8227d16674e26d3da9ee171a303b2",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "المؤلَّف حسب المواضيع",
+    "1. الإطار",
+    "2. الإنتاج",
+    "3. الشغل والمداخيل",
+    "4. الاقتطاعات",
+    "5. الحماية الاجتماعية والخدمات العمومية",
+    "6. الاستهلاك والاستثمار والمبادلات",
+    "7. المالية العمومية والنظرة الشاملة"
+   ]
+  },
+  "ar/prestations_sociales/_annexe_circulaire_42.html": {
+   "empreinte": "dde0d85ac4d5508868e828ab11ddbd4694e3cfdc",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "الملحق A — La circulaire n° 42 du 25 octobre 1996 : cas d’octroi et modèle de déclaration"
    ]
   },
   "ar/prestations_sociales/_autres_risques.html": {
-   "empreinte": "63ebac6b62e8f700551bc972830f455f3db9874e",
+   "empreinte": "c7c475d1141c7336024234119d08ab0cc40ce4e9",
    "figures": 0,
    "n_cellules": 129,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "4 المرض، الأمومة، الوفاة، حوادث الشغل، فقدان الشغل",
     "4.1 تعويضات المرض والأمومة",
     "4.1.1 الأساس: التأمينات الاجتماعية بمقتضى القانون عدد 60-30",
@@ -1388,11 +1418,11 @@
    ]
   },
   "ar/prestations_sociales/_glossaire.html": {
-   "empreinte": "f0204dd348b1444da5bbdf582caf52585d1893e1",
+   "empreinte": "1792f4d6049d2f8d914c5c1138de60f6ca884076",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأجر الأدنى المضمون لمختلف المهن (SMIG)",
     "الأجر اليومي المتوسّط",
@@ -1488,11 +1518,11 @@
    ]
   },
   "ar/prestations_sociales/_non_contributives.html": {
-   "empreinte": "b78d6ccfaa6bbb53504bd9f800ccf4b13538bd4a",
+   "empreinte": "0ca9384116f335297976b8a51cc524e15cefa3b9",
    "figures": 1,
    "n_cellules": 455,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "6 المنافع غير المساهماتية (المساعدة الاجتماعية)",
     "6.1 كيفية إسناد المساعدة",
     "6.2 البرنامج الوطني لمساعدة العائلات المعوزة، من 1986 إلى الأمان الاجتماعي",
@@ -1520,11 +1550,11 @@
    ]
   },
   "ar/prestations_sociales/_prestations_familiales.html": {
-   "empreinte": "076b5a0c51b4dab96add05f13ca38404da115e56",
+   "empreinte": "a8a241dab02f15fe535e2588a86489602d03faec",
    "figures": 4,
    "n_cellules": 488,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "3 المنح العائلية",
     "3.1 الأصول",
     "3.2 نظام القانون عدد 60-30",
@@ -1548,11 +1578,11 @@
    ]
   },
   "ar/prestations_sociales/index.html": {
-   "empreinte": "a360a99c46448509ef7142fb694c2a286ef5867e",
+   "empreinte": "0b1e13b827083dd8dc7e68349a001f5415fbd69e",
    "figures": 0,
    "n_cellules": 40,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المنافع الاجتماعية",
     "1 تقديم",
     "1.1 عرض عام",
@@ -1570,11 +1600,11 @@
    ]
   },
   "ar/remunerations_publiques/_glossaire.html": {
-   "empreinte": "89082c386ff7c0204724f6e5621e2b2a0e55ec2e",
+   "empreinte": "2ef7e45609a23dcb8701bbc5552f2043443e1141",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "أجر الكفاءة",
     "أجور العسكريين",
@@ -1660,11 +1690,11 @@
    ]
   },
   "ar/remunerations_publiques/_regime_conventionnel.html": {
-   "empreinte": "06708e59171966cc1cf20382a3f894c36d88d337",
+   "empreinte": "b9728ad35b1c1e067fdcfcb84c044577cfb244f6",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "5 النظام الاتفاقي العمومي",
     "5.1 مجال التطبيق",
     "5.2 بناء الأجر",
@@ -1674,11 +1704,11 @@
    ]
   },
   "ar/remunerations_publiques/_regime_indiciaire.html": {
-   "empreinte": "7a4dd77ec7e65da978159661a89cbe683743ed22",
+   "empreinte": "e982709f06125e7f22a77138e6ad16684abe7bd7",
    "figures": 8,
    "n_cellules": 1285,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "2 النظام الاستدلالي",
     "2.1 مجال التطبيق",
     "2.1.1 الدولة",
@@ -1699,11 +1729,11 @@
    ]
   },
   "ar/remunerations_publiques/_regime_marche_controle.html": {
-   "empreinte": "6cd63a56652ed5e21173486a99bed64e85289ab1",
+   "empreinte": "6951061f42c447edc6f45ca8b9aaeab2065869de",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "6 نظام السوق الموجّه",
     "6.1 مجال التطبيق",
     "6.2 بناء الأجر",
@@ -1711,11 +1741,11 @@
    ]
   },
   "ar/remunerations_publiques/_regime_statutaire_autonome.html": {
-   "empreinte": "ddb145ad9fc3e39d23d4be8dfadcf2413ed2ad06",
+   "empreinte": "0945b006dd855df07dcad6f51052522a6ff4c196",
    "figures": 0,
    "n_cellules": 12,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "3 النظام الأساسي الخاص",
     "3.1 مجال التطبيق",
     "3.1.1 قضاة السلك القضائي",
@@ -1732,11 +1762,11 @@
    ]
   },
   "ar/remunerations_publiques/index.html": {
-   "empreinte": "5bb76602a0fdd263446baa13ee257b1d38c4ef1e",
+   "empreinte": "d4106c410fbcc626fb696d3424b625f08129026a",
    "figures": 1,
    "n_cellules": 456,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "الأجور في القطاع العام",
     "1 مقدمة",
     "1.1 تقديم وشبكة تحليل",
@@ -1748,11 +1778,11 @@
    ]
   },
   "ar/retraites/_glossaire.html": {
-   "empreinte": "12e8e4f97c13abba3c66be04df4c01745a7ed0d3",
+   "empreinte": "bb2ea91e0794f2a9317b19fed3c3289426c0d149",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأجر الأدنى الفلاحي المضمون (SMAG)",
     "الأجر الأدنى المضمون لمختلف المهن (SMIG)",
@@ -1827,11 +1857,11 @@
    ]
   },
   "ar/retraites/_secteur_prive.html": {
-   "empreinte": "5dc56bc43e4dcc9b7fdf9e158dce124e2cc6a8cc",
+   "empreinte": "35ea6c5e0f6003238d43c031529aae8431e70fc6",
    "figures": 16,
    "n_cellules": 7477,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "3 القطاع الخاص: الصندوق الوطني للضمان الاجتماعي",
     "3.1 نظام الأجراء غير الفلاحيين",
     "3.1.1 نظام الأمر عدد 74-499",
@@ -1883,11 +1913,11 @@
    ]
   },
   "ar/retraites/_secteur_public.html": {
-   "empreinte": "90bbaf49dfce57a234b0a7bb2c9ae63675118232",
+   "empreinte": "6442ea191b8557af7855a65f68594963a427416d",
    "figures": 3,
    "n_cellules": 1700,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "2 القطاع العام: الصندوق الوطني للتقاعد والحيطة الاجتماعية",
     "2.1 قبل 1985: نظام القانون عدد 59-18",
     "2.2 نظام القانون عدد 85-12",
@@ -1936,11 +1966,11 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "f83c4468bcccf5537d3a85466b9f93db7912d958",
+   "empreinte": "71d98611804208ae7bd0df202cd7b08b2ffb3381",
    "figures": 5,
    "n_cellules": 385,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "التقاعد",
     "1 تقديم",
     "1.1 عرض عام",
@@ -1962,11 +1992,11 @@
    ]
   },
   "ar/sante/_glossaire.html": {
-   "empreinte": "4d77b267037aa493c1520d0da4e53c384736b78f",
+   "empreinte": "a8f41f37b4e001312596376f12a8d4db23d97ac1",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "المعجم",
     "الأتعاب التعاقدية",
     "الأعباء الفنية",
@@ -2026,11 +2056,11 @@
    ]
   },
   "ar/sante/index.html": {
-   "empreinte": "9e5821f637c049cbc295d541b54899e1064a803e",
+   "empreinte": "5b4001706124fe1600312c854d5e45a8ecd53aef",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
-    "Table of contents",
+    "المحتويات",
     "الصحة",
     "1 Présentation"
    ]
@@ -2529,7 +2559,7 @@
    ]
   },
   "fr/caisses/_comptes_longue_periode.html": {
-   "empreinte": "f453385b34200904494229243df024ac62b40e6e",
+   "empreinte": "56ede795456787dd19be8b36348e0ec0bdae705c",
    "figures": 0,
    "n_cellules": 2658,
    "titres": [
@@ -3123,7 +3153,7 @@
    ]
   },
   "fr/cotisations_sociales/_bilan.html": {
-   "empreinte": "138748dc64360e73ba066d6bb9b5670b905db7a3",
+   "empreinte": "51b9c4c15bd4fdd5ad7369326ddcd3890ed928a3",
    "figures": 6,
    "n_cellules": 678,
    "titres": [
@@ -4261,7 +4291,7 @@
    ]
   },
   "fr/finances_locales/_budgets.html": {
-   "empreinte": "7185ffa28e32f144994f56d5cbde3ba9d5de5e51",
+   "empreinte": "ffa9c31b0ad37a8275d2287cd9d6b39414d5bb9f",
    "figures": 0,
    "n_cellules": 2901,
    "titres": [
@@ -4424,7 +4454,7 @@
    ]
   },
   "fr/finances_locales/_impots_activite.html": {
-   "empreinte": "34e4a788011810cd0a3ce8272809d22ffd96fc0f",
+   "empreinte": "1f127b09f966f89d2c8dfa7aa1917039e9946878",
    "figures": 0,
    "n_cellules": 1408,
    "titres": [
@@ -4451,7 +4481,7 @@
    ]
   },
   "fr/finances_locales/_impots_immeubles.html": {
-   "empreinte": "81f29ddf2c598f514ba4e94beb5b540369ea4178",
+   "empreinte": "30d595ea3e20f65fe6ed83ea62e809e6f5c70bbe",
    "figures": 0,
    "n_cellules": 2403,
    "titres": [
@@ -4541,7 +4571,7 @@
    ]
   },
   "fr/finances_locales/_transferts.html": {
-   "empreinte": "1a27a9ff1c76c9f1e52eb1f5388d6a89b084b782",
+   "empreinte": "cee8a39aab51142f9cbeecbec10f3f196bcdd28b",
    "figures": 0,
    "n_cellules": 1393,
    "titres": [
@@ -4627,7 +4657,7 @@
    ]
   },
   "fr/fiscalite/_droits_consommation.html": {
-   "empreinte": "0442137e797486ea6b93b8ca6f5a233d2f9c1cc1",
+   "empreinte": "1e2e0792904da7586bc321a3f4e40c2f2da772aa",
    "figures": 0,
    "n_cellules": 1721,
    "titres": [
@@ -4996,7 +5026,7 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "ceefdefbf64ab20e3f97d355456a5910cfb8dcac",
+   "empreinte": "662ebe2a53a9344779a37e0160b50d12e652c72c",
    "figures": 0,
    "n_cellules": 733,
    "titres": [
@@ -6154,7 +6184,7 @@
    ]
   },
   "fr/prestations_sociales/_prestations_familiales.html": {
-   "empreinte": "64cb6b114fface70af32296b8a99f7a3c68a4187",
+   "empreinte": "7c53fa7356bbb6b3cc515ac936f2123953bb65ff",
    "figures": 9,
    "n_cellules": 2848,
    "titres": [
@@ -6563,7 +6593,7 @@
    ]
   },
   "fr/retraites/_secteur_prive.html": {
-   "empreinte": "2de3a0e185b9fbccc122ad16258bb14392c008ca",
+   "empreinte": "ce41bc16f7e3f4a6c347f82b56d1982d928e16cc",
    "figures": 16,
    "n_cellules": 7485,
    "titres": [

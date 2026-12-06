@@ -72,7 +72,7 @@ _L = {
     "col_pib": {"fr": "% du PIB (ministère des Finances)",
                 "ar": "% من الناتج المحلي الإجمالي (وزارة المالية)"},
     "col_pib_cnat": {"fr": "% du PIB (comptes nationaux)",
-                     "ar": "% من الناتج المحلي الإجمالي (الحسابات القومية)"},
+                     "ar": "% من الناتج المحلي الإجمالي (الحسابات الوطنية)"},
     "col_dep": {"fr": "% des dépenses de l'État", "ar": "% من نفقات الدولة"},
     "col_rec": {"fr": "% des recettes fiscales", "ar": "% من المداخيل الجبائية"},
     "col_mdt": {"fr": "Impôt sur les sociétés (MDT)", "ar": "الضريبة على الشركات (م.د)"},

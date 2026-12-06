@@ -89,7 +89,7 @@ _L = {
     "vue_ressources": {"fr": "% des ressources de la CNSS",
                        "ar": "% من موارد الصندوق الوطني للضمان الاجتماعي"},
     "rupture": {"fr": "changement de base\ndes comptes nationaux",
-                "ar": "تغيير سنة أساس\nالحسابات القومية"},
+                "ar": "تغيير سنة أساس\nالحسابات الوطنية"},
     "x": {"fr": "Année", "ar": "السنة"},
     "lg_ressources": {"fr": "Total des ressources", "ar": "مجموع الموارد"},
     "lg_cotisations": {"fr": "dont cotisations", "ar": "منها الاشتراكات"},

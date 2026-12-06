@@ -3,7 +3,7 @@
   "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
-  "site/ar/fiscalite/figures/droits_consommation.py": "2f3c4f60a91525c1bf110e0b4b343e97975880f0",
+  "site/ar/fiscalite/figures/droits_consommation.py": "0ae4f926a49b73011358c6101b2a69058e26edcc",
   "site/ar/fiscalite/tarifs/tarifs-releves-droits-consommation.csv": "c003623b3e853b856dbb83b5d6c5f9337505aa6b"
  },
  "_impot_revenu.qmd": {
@@ -18,7 +18,7 @@
   "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
-  "site/ar/fiscalite/figures/impot_societes.py": "f5cfbdf0a1d93d1ab547f46cb2595824cb97ad8f"
+  "site/ar/fiscalite/figures/impot_societes.py": "707aa92763524616995ae07cb1674000032dbe71"
  },
  "_tva.qmd": {
   "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",

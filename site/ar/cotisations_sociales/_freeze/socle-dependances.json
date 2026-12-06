@@ -1,19 +1,19 @@
 {
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
-  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "site/ar/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd"
  },
  "_assiette.qmd": {},
  "_autres_branches.qmd": {},
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "e7542730c3753b7cf9c2294b21f04f9508ef0f9c",
+  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
-  "site/ar/cotisations_sociales/figures/cotisations_branches_1990_2004.py": "2db44fb51fb0490cd82b4a7e6906c95a6743eb94",
+  "site/ar/cotisations_sociales/figures/cotisations_branches_1990_2004.py": "946865ffa81e1ceeec82c6186d1ebf7b0320fe43",
   "site/ar/cotisations_sociales/figures/cotisations_encaissees.py": "4c1f247cbe9852afbc9e7c8dc92aa9ec7d42a58d",
   "site/ar/cotisations_sociales/figures/effectifs_par_regime.py": "ad185e6101a8e63394d5f591546ca8040c8369b1",
   "site/ar/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a"

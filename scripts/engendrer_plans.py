@@ -10,11 +10,15 @@ supprimée le 29/11/2026 : ce lien est désormais une phrase de la page B.
 Les descriptions de volume ne sont pas recopiées : on réutilise les BLOCS de l'accueil,
 simplement réordonnés selon `site/fr/parties.yml`. Le reste du site est identique.
 
-Entrées :
-  site/fr/index.qmd    — source unique des blocs de volume (lien + description) ;
-  site/fr/parties.yml  — les deux plans : parties ordonnées, volumes, chapôs, à-venir.
-Sorties (pages générales, rendues par build.sh) :
-  site/fr/plan-comptes.qmd, plan-thematique.qmd.
+Entrées, pour chaque édition (`fr`, `ar`) qui a un `parties.yml` :
+  site/<lg>/index.qmd    — source unique des blocs de volume (lien + description) ;
+  site/<lg>/parties.yml  — les deux plans : parties ordonnées, volumes, chapôs, à-venir ;
+  structure-<lg>.yml     — manifeste, que le plan A doit suivre.
+Sorties (pages générales) :
+  site/<lg>/plan-comptes.qmd, plan-thematique.qmd.
+
+Une vue absente d'une édition (ex. `vue-comptes` en arabe) se déclare dans son `parties.yml` avec
+`href:` (lien vers l'autre édition). Le libellé du sélecteur est `libelle_vues:` (défaut français).
 """
 from __future__ import annotations
 
@@ -29,15 +33,21 @@ FR = RACINE / "site" / "fr"
 INDEX = FR / "index.qmd"
 PARTIES = FR / "parties.yml"
 MANIFESTE = RACINE / "structure-fr.yml"
+LANGUES = ("fr", "ar")
+LIBELLE_VUES = "Vues du recueil"
 
 
-def blocs_de_volume() -> dict[str, str]:
+def dossier(langue: str) -> Path:
+    return RACINE / "site" / langue
+
+
+def blocs_de_volume(index: Path = INDEX) -> dict[str, str]:
     """Découpe le `.sommaire-parties` de l'accueil en blocs, un par volume existant.
 
     La clé est le dossier du volume (`./cadre/` → `cadre`). Le bloc garde la puce,
     le lien et sa description indentée, tels quels.
     """
-    texte = INDEX.read_text(encoding="utf-8")
+    texte = index.read_text(encoding="utf-8")
     m = re.search(r"::: \{\.sommaire-parties\}\n(.*?)\n:::", texte, re.S)
     if not m:
         sys.exit("index.qmd : bloc .sommaire-parties introuvable.")
@@ -51,7 +61,8 @@ def blocs_de_volume() -> dict[str, str]:
         if cle is not None:
             blocs[cle] = "\n".join(tampon).rstrip()
 
-    debut = re.compile(r"^- \[[^\]]+\]\(\./([a-z_]+)/\)")
+    # volume de l'édition (`./cadre/`) ou volume d'une autre édition (`../fr/cadre/`)
+    debut = re.compile(r"^- \[[^\]]+\]\((?:\./|\.\./[a-z]{2}/)([a-z_]+)/\)")
     for ligne in lignes:
         d = debut.match(ligne)
         coupe = d or ligne.startswith("### ") or ligne.startswith("- [") or ligne.startswith("Voir aussi") or ligne.startswith("Pour ")
@@ -105,7 +116,7 @@ def rend_plan(plan: dict, blocs: dict[str, str], selecteur: str) -> str:
     return "\n".join(lignes)
 
 
-def construire_selecteur(vues: list):
+def construire_selecteur(vues: list, libelle: str = LIBELLE_VUES):
     """Rend une fonction `courant -> markdown du sélecteur`, partagée par engendrer_plans et vues."""
     def pour(courant: str) -> str:
         items = []
@@ -113,43 +124,61 @@ def construire_selecteur(vues: list):
             if v["id"] == courant:
                 items.append(f"**{v['onglet']}**")
             else:
-                items.append(f"[{v['onglet']}]({v['id']}.html)")
+                items.append(f"[{v['onglet']}]({v.get('href') or v['id'] + '.html'})")
         return (
             "::: {.selecteur-plan}\n"
-            "**Vues du recueil** : "
+            f"**{libelle}** : "
             + " · ".join(items)
             + "\n:::"
         )
     return pour
 
 
-def verifier_plan_comptes(plans: list) -> None:
+def verifier_plan_comptes(plans: list, manifeste: Path = MANIFESTE) -> None:
     """Le plan A est la structure du site : ses volumes, dans l'ordre, sont ceux du manifeste
-    (`structure-fr.yml`, qui engendre l'accueil). Un écart arrête le script."""
-    m = yaml.safe_load(MANIFESTE.read_text(encoding="utf-8"))
+    (`structure-<lg>.yml`, qui engendre l'accueil). Un écart arrête le script."""
+    m = yaml.safe_load(manifeste.read_text(encoding="utf-8"))
     attendu = [[v["slug"] for v in p["volumes"]] for p in m["parties"]]
     for plan in plans:
         if plan["id"] == "plan-comptes":
             lu = [p.get("volumes", []) for p in plan["parties"]]
             if lu != attendu:
-                sys.exit("parties.yml : le plan « plan-comptes » ne suit pas les parties de structure-fr.yml\n"
+                sys.exit(f"parties.yml : le plan « plan-comptes » ne suit pas les parties de {manifeste.name}\n"
                          f"  manifeste : {attendu}\n  plan      : {lu}")
 
 
-def main() -> int:
-    conf = yaml.safe_load(PARTIES.read_text(encoding="utf-8"))
+def engendrer(langue: str) -> None:
+    rep = dossier(langue)
+    conf = yaml.safe_load((rep / "parties.yml").read_text(encoding="utf-8"))
     plans = conf["plans"]
-    verifier_plan_comptes(plans)
-    blocs = blocs_de_volume()
+    verifier_plan_comptes(plans, RACINE / f"structure-{langue}.yml")
+    blocs = blocs_de_volume(rep / "index.qmd")
 
     # Sélecteur commun à toutes les vues (parties.yml « vues »), l'actuelle en gras.
     vues = conf.get("vues") or [{"id": p["id"], "onglet": p["onglet"]} for p in plans]
-    selecteur_pour = construire_selecteur(vues)
+    selecteur_pour = construire_selecteur(vues, conf.get("libelle_vues", LIBELLE_VUES))
 
     for p in plans:
-        sortie = FR / f"{p['id']}.qmd"
+        sortie = rep / f"{p['id']}.qmd"
         sortie.write_text(rend_plan(p, blocs, selecteur_pour(p["id"])), encoding="utf-8")
         print(f"→ {sortie.relative_to(RACINE)}  ({len(p['parties'])} parties)")
+
+
+def langues() -> list[str]:
+    return [lg for lg in LANGUES if (dossier(lg) / "parties.yml").exists()]
+
+
+def cibles_plans() -> list[Path]:
+    out = []
+    for lg in langues():
+        conf = yaml.safe_load((dossier(lg) / "parties.yml").read_text(encoding="utf-8"))
+        out += [dossier(lg) / f"{p['id']}.qmd" for p in conf["plans"]]
+    return out
+
+
+def main() -> int:
+    for lg in langues():
+        engendrer(lg)
     return 0
 
 
@@ -170,6 +199,5 @@ def verifier(cibles: list[Path], moteur) -> int:
 
 if __name__ == "__main__":
     if "--verifier" in sys.argv:
-        conf = yaml.safe_load(PARTIES.read_text(encoding="utf-8"))
-        raise SystemExit(verifier([FR / f"{p['id']}.qmd" for p in conf["plans"]], main))
+        raise SystemExit(verifier(cibles_plans(), main))
     raise SystemExit(main())

@@ -121,7 +121,7 @@ _L = {
     "vue_ressources": {"fr": "% des ressources de la CNSS",
                        "ar": "% من موارد الصندوق الوطني للضمان الاجتماعي"},
     "rupture": {"fr": "changement de base\ndes comptes nationaux",
-                "ar": "تغيير سنة أساس\nالحسابات القومية"},
+                "ar": "تغيير سنة أساس\nالحسابات الوطنية"},
     "x": {"fr": "Année", "ar": "السنة"},
     "realloc_1988": {"fr": "1er janv. 1988 : 5 → 8 %", "ar": "غرّة جانفي 1988: من 5 إلى 8 %"},
     "realloc_1994": {"fr": "1er janv. 1994 : 8 → 10 %\npuis part salariale, juil. 1994-1996",

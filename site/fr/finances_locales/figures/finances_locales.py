@@ -378,7 +378,7 @@ _L = {
                 "ar": "صندوق القروض ومساعدة الجماعات المحلية"},
     "t_ins": {"fr": "Épargne brute et investissement des collectivités locales "
                     "(comptes de la nation)",
-              "ar": "الادّخار الخام واستثمار الجماعات المحلية (الحسابات القومية)"},
+              "ar": "الادّخار الخام واستثمار الجماعات المحلية (الحسابات الوطنية)"},
     # colonnes des tables
     "col_annee": {"fr": "Année", "ar": "السنة"},
     "col_grandeur": {"fr": "Grandeur", "ar": "المقدار"},

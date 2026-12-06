@@ -305,8 +305,12 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [ ] Extraction éventuelle au socle du noyau générique des comptes (quand un deuxième pays en aura besoin).
 - [x] Vocabulaire : « recueil » (appliqué ; à refaire sur les fichiers portés ensuite).
 - [x] Commit de la branche EP, fusion, puis déplacement de `_energie`, `_industrie`, `_habitat` (option 1).
-- [ ] Édition arabe des pages A1 (`precis/ar/compte-apu.qmd`…) et des pages de plan : suite du lot D
-      (`docs/notes/backlog-edition-ar.md`).
+- [x] Pages de plan arabes (`plan-comptes`, `plan-thematique`) : faites le 2026-12-06 (voir
+      `docs/notes/backlog-edition-ar.md`) ; rendu fr+ar, recette OK (341 pages), golden recapturé
+      (341 : 2 pages nouvelles, libellés Quarto arabes, pages FR dont les figures ont été
+      réexécutées — itables en bloc brut pris dans le gel).
+- [ ] Édition arabe des pages A1 (`compte-apu`…) et de `vue-comptes` : chantier à part (ampleur et
+      prérequis dans `docs/notes/backlog-edition-ar.md`).
 
 ## Séparation des chantiers (2026-12-05)
 
