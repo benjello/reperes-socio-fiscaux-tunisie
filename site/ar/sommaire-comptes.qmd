@@ -53,8 +53,8 @@ def lien(s):
     page = f"{vol}.html" if not chap else f"{vol}/{chap}.html"
     qmd = Path(vol) / f"{chap}.qmd"
     if chap and vol in VOLUMES_AR and qmd.exists() and "{#" + ancre in qmd.read_text(encoding="utf-8"):
-        return f"[`{poste}`]({page}#{ancre})"
-    return f'[`{poste}`](../fr/{page}#{ancre}){{hreflang="fr"}}'
+        return f"[{L.poste(poste)}]({page}#{ancre})"
+    return f'[{L.poste(poste)}](../fr/{page}#{ancre}){{hreflang="fr"}}'
 
 
 S = {k: L.secteur(k) for k in ("snf", "sf", "apu", "menages", "rdm")}
@@ -64,9 +64,9 @@ S = {k: L.secteur(k) for k in ("snf", "sf", "apu", "menages", "rdm")}
 
 - **مبلغ العملية** هو مجموع القطاعات المقيمة (`{python} S["snf"]`، و`{python} S["sf"]`، و`{python} S["apu"]`، و`{python} S["menages"]`) في جانب `{python} L.cote("emplois")`، أو في جانب `{python} L.cote("ressources")` حين لا يقيّدها أيّ قطاع مقيم في `{python} L.cote("emplois")`. أمّا بالنسبة إلى `{python} L.operation("exportations")` و`{python} L.operation("importations")`، فهو مبلغ `{python} S["rdm"]`، من وجهة نظره.
 - **المبلغ المعاد بناؤه** هو مجموع البنود المرقّمة للعملية، يُحتسب كلّ منها مرّة واحدة. و**الحصّة المعاد بناؤها** هي نسبة هذا المبلغ إلى مبلغ العملية، و**الباقي** هو الفرق بينهما.
-- يُقارَن البند المرتبط بمجمّع، مثل البند `autres-impots-indirects` المرتبط بـ`{python} L.operation("impots_production_importations")` (D.2)، بالمجمّع كلّه: فحصّته لا تبيّن ما تغطّيه المكوّنات.
+- يُقارَن البند المرتبط بمجمّع، مثل البند «`{python} L.poste("autres-impots-indirects")`» المرتبط بـ`{python} L.operation("impots_production_importations")` (D.2)، بالمجمّع كلّه: فحصّته لا تبيّن ما تغطّيه المكوّنات.
 
-يُستخرج الفهرس من سجلّ البنود ومن حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء؛ والمبالغ بملايين الدنانير الجارية، حسب أحدث طبعة تكون فيها السنة نهائية. وتظهر البنود بمعرّفاتها في سجلّ البنود، وتحيل روابط الفقرات التي لا نسخة عربية لها إلى النسخة الفرنسية.
+يُستخرج الفهرس من سجلّ البنود ومن حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء؛ والمبالغ بملايين الدنانير الجارية، حسب أحدث طبعة تكون فيها السنة نهائية. وتظهر البنود بتسمياتها العربية بدل معرّفاتها في سجلّ البنود، وتحيل روابط الفقرات التي لا نسخة عربية لها إلى النسخة الفرنسية.
 
 ```{python}
 #| echo: false

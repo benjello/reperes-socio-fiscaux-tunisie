@@ -34,8 +34,8 @@ def pre(p, x):
         return "لل" + x[2:]
     return p + x
 def postes_md(s):
-    """Identifiants des postes du registre (codes internes), en police de code."""
-    return "، ".join(f"`{p}`" for p in s.split(";") if p) or "—"
+    """Postes du registre, par leur libellé traduit."""
+    return "، ".join(L.poste(p) for p in s.split(";") if p) or "—"
 ```
 
 تمدّ هذه الصفحة إلى بقية القطاعات [الحسابَ المعاد بناؤه للإدارات العمومية](compte-apu.html). فهي تسرد، لكلّ قطاع من قطاعات الحسابات التي ينشرها المعهد الوطني للإحصاء [@ins-cnat-2015]، عمليات سنة الأساس و**بنود** المؤلَّف المرتبطة بها. ويُربط البند بعملية ما متى كان القطاع في الجانب المعنيّ منها: ضمن الجهات التي تدفع إذا كانت العملية مقيّدة في الاستعمالات، وضمن الجهات التي تقبض إذا كانت مقيّدة في الموارد.
@@ -168,7 +168,7 @@ def postes(k, col):
     l = next((l for l in _t if int(l["annee"]) == ref and cle(l) == k and l["colonne"] == col), None)
     if l is None:
         return "—"
-    ps = [f"`{p}`" for p in l["postes_exacts"].split(";") if p] + [f"`{p}` (الرمز الأمّ)" for p in l["postes_par_code_parent"].split(";") if p]
+    ps = [L.poste(p) for p in l["postes_exacts"].split(";") if p] + [f"{L.poste(p)} (الرمز الأمّ)" for p in l["postes_par_code_parent"].split(";") if p]
     return "، ".join(ps) or "—"
 soldes_emplois = {info(k)["code_scn"] for k, _ in lignes_ref if k[0] == "emplois" and info(k)["nature"] == "solde"}
 for col, ancre in (("S11", "snf"), ("S12", "sf"), ("S13", "apu"), ("S14", "menages"), ("S2", "rdm")):

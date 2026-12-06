@@ -15,7 +15,7 @@ RACINE = Path(__file__).resolve().parents[1]
 TABLE = RACINE / "site" / "ar" / "libelles-comptes.csv"
 FR = RACINE / "site" / "fr"
 COLONNES = ["domaine", "cle", "code", "fr", "fr_variantes", "ar", "statut", "source", "decision", "variante"]
-DOMAINES = {"compte", "cote", "colonne", "secteur", "operation", "agregat", "etat"}
+DOMAINES = {"compte", "cote", "colonne", "secteur", "operation", "agregat", "etat", "poste"}
 STATUTS = {"vérifié", "probable", "à vérifier"}
 DECISIONS = {"A", "B", "C"}
 # Registres de comptes dont les valeurs doivent toutes avoir un libellé arabe.
@@ -71,6 +71,15 @@ def test_couverture_des_registres():
                 if rang.get(col) and f"{col}:{rang[col]}" not in par_domaine["etat"]:
                     manquants.add(("etat", f"{col}:{rang[col]}"))
     assert not manquants, sorted(manquants)[:20]
+
+
+def test_couverture_des_postes():
+    """Chaque poste du registre des postes a son libellé traduit (domaine `poste`)."""
+    postes = {l["cle"] for l in _table() if l["domaine"] == "poste"}
+    with open(FR / "postes-comptables.csv", encoding="utf-8") as f:
+        registre = {r["poste"] for r in csv.DictReader(f)}
+    assert not registre - postes, sorted(registre - postes)
+    assert not postes - registre, sorted(postes - registre)  # pas de libellé orphelin
 
 
 def test_lecteur_des_pages():

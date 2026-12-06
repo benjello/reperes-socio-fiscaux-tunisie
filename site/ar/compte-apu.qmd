@@ -423,9 +423,12 @@ _NAT_TETE = [("série statistique", "سلسلة إحصائية"), ("états finan
              ("guides statistiques", "أدلّة إحصائية")]
 def _nature(s):
     if s in _NAT:
-        return _NAT[s]
+        return _postes_nommes(_NAT[s])
     print(f"nature de source non traduite : {s}", file=sys.stderr)
-    return next((ar for f_, ar in _NAT_TETE if s.startswith(f_)), "—")
+    return _postes_nommes(next((ar for f_, ar in _NAT_TETE if s.startswith(f_)), "—"))
+def _postes_nommes(s):
+    """Identifiant de poste cité dans un texte traduit (`cotisations-cnrps`) → « libellé » de la table."""
+    return re.sub(r"`([a-z0-9-]+)`", lambda m: f"«{L.poste(m.group(1))}»", s)
 # Titres des volumes (repris de structure-ar.yml) et des annexes (repris de plan-comptes.qmd).
 _VOL = {"fiscalite": "الجباية", "finances_locales": "المالية المحلية", "cotisations_sociales": "المساهمات الاجتماعية",
         "caisses": "صناديق الضمان الاجتماعي", "retraites": "التقاعد", "prestations_sociales": "المنافع الاجتماعية",
@@ -446,7 +449,7 @@ for l in _f:
     _cp = L.etat("contrepartie_statut", l["contrepartie"]) if l.get("contrepartie") else ""
     if l.get("contrepartie_secteur"):
         _cp += f" ({L.secteur(l['contrepartie_secteur'])})"
-    print(f"| `{l['poste']}` | {l['code_scn']} | {L.secteurs(l['verse'], sep='، ')} | {L.secteurs(l['recoit'], sep='، ')} | "
+    print(f"| {L.poste(l['poste'])} | {l['code_scn']} | {L.secteurs(l['verse'], sep='، ')} | {L.secteurs(l['recoit'], sep='، ')} | "
           f"{n(l['montant_md'])} | {_nature(_nat.get(l['poste'], ''))} | {_cp} | {lien} |")
 print(f"\n: البنود وقطاعاتها وطرفها المقابل وفقرتها الأصلية، {AN} ({L.colonne('md')}، بالأسعار الجارية؛ المبلغ الفارغ: لا سلسلة "
       f"مُتحقَّق منها؛ الطرف المقابل «{L.etat('contrepartie_statut', 'établie')}» حين يعيّن المصدر القطاعَ الذي يدفع، "

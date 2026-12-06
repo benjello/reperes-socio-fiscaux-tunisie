@@ -73,6 +73,10 @@ class Libelles:
     def operation(self, cle: str) -> str:
         return self.ar("operation", cle)
 
+    def poste(self, cle: str) -> str:
+        """Libellé d'un poste du registre `postes-comptables.csv` (clé = identifiant du poste)."""
+        return self.ar("poste", cle)
+
     def compte(self, cle: str) -> str:
         return self.ar("compte", cle)
 

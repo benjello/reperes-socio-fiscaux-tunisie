@@ -104,13 +104,24 @@ Git laissé prêt, non committé.
     `AJOUTS_APRES_PRECIS`). `parties.yml` arabe : lien des comptes reconstruits vers l'arabe, plans
     réengendrés. Rendu `--volumes .`, recette OK, golden 346, pytest 89 OK.
   - **Reports des pages A1** :
-    - **Figures arabes cassées (socle, tous volumes)** : matplotlib 3.11.2 (verrou) fait déjà la
-      mise en forme et le sens RTL ; `socle.figtools_riche.fig_text` (arabic_reshaper + bidi) la
-      refait et inverse le texte (vérifié sur une image d'essai le 2026-12-06). Correction socle :
-      `fig_text` = identité quand matplotlib ≥ 3.11 (ou quand libraqm est actif), puis rerendre les
-      volumes arabes. Touche aussi les figures déjà publiées (ex. `cotisations_sociales`).
-    - **Libellés des postes** : les pages affichent l'identifiant (`tva`, `irpp`…) faute de colonne
-      arabe dans `postes-comptables.csv` (ajouter `libelle_ar`).
+    - [x] **Figures arabes cassées** (fait 2026-12-06) : socle 8dcf171, `fig_text` = identité quand
+      matplotlib met en forme le texte (détection `ft2font.__libraqm_version__`) ; test
+      `tests/test_fig_text.py` du socle ; verrou des repères à jour ; 11 volumes arabes rerendus
+      gel purgé (commit 0302250) ; contrôle visuel avant/après sur `fig_atmp_echelles`.
+    - [x] **Libellés des postes** (fait 2026-12-06) : domaine `poste` dans
+      `site/ar/libelles-comptes.csv` (43 lignes : 14 vérifié, 25 probable, 4 à vérifier), plutôt
+      qu'une colonne arabe dans le registre français ; `Libelles.poste()` ; test
+      `test_couverture_des_postes` (registre ↔ table, sans orphelin). Utilisés dans `compte-apu`
+      (tableau des postes ; identifiants cités dans les natures de source → « libellé »),
+      `compte-secteurs`, `sommaire-comptes` (plus aucun identifiant en `<code>` dans le rendu).
+      **Questions du terminologue pour la relecture arabophone** : libellé officiel des titres
+      budgétaires « moyens des services » (وسائل المصالح, non relu au JORT), « dépenses
+      d'équipement » (نفقات التجهيز), « rémunérations publiques » ; intérêts : فوائض (table) ou فوائد
+      (glossaire des finances locales) ; « منافع العلاج » pour les soins de l'assurance maladie ;
+      intitulés arabes de la balance des paiements BCT (rémunération des salariés, transferts
+      personnels). Termes attestés seulement par la rédaction des pages : نفقات التجهيز, إتاوة أنبوب
+      الغاز, التحويلات الشخصية. Glossaire : `droits-de-douane` présent dans
+      `site/ar/fiscalite/_glossaire.qmd` mais pas dans `glossaire.yml` (glossaire rendu périmé ?).
     - **Textes longs traduits dans `compte-apu.qmd`** (dictionnaires marqués « LIBELLÉ HORS TABLE ») :
       `nature_source` (24), `residu_nomme`, notes des contrôles, explications des résidus (gabarits ;
       un texte nouveau sans gabarit donne « — » et un avertissement). À verser dans un registre
@@ -118,7 +129,7 @@ Git laissé prêt, non committé.
     - **compte-secteurs** : 4 libellés INS du TEE tronqués à la lecture, cités en français
       (`lang="fr"`) : garder ou remplacer par une mention neutre. F.7 `produits_derives` hors table
       (absent des données).
-    - **Abscisses décimales** de `fig_bdp` (1977.5…), FR et AR.
+    - [x] **Abscisses décimales** de `fig_bdp` : années entières (`MaxNLocator`), FR et AR (0302250).
     - **Vocabulaire choisi par les rédacteurs, à joindre à la relecture arabophone** : recueil =
       المؤلَّف, poste = بند, résidu = الباقي, justesse = الدقّة, TEE = « الجدول الاقتصادي
       الإجمالي » (SCN arabe : « المتكامل » ?), gestion = تصرّف, exercice = دورة مالية, fonds de concours,
@@ -130,9 +141,24 @@ Git laissé prêt, non committé.
     - Recette : `ar/series-longues` « que rien ne relie » (comme le FR).
     - **Site assemblé antérieur au fil d'Ariane** (constaté le 2026-12-06) : `site/_site` date d'avant
       l'ajout de `_socle_fil.html` (aucun `socle-fil` dans les pages rendues) ; la recette signale
-      120 pages « sans lien vers l'accueil » (les liens « Retour à l'accueil » ont été retirés). Un
-      rerendu complet fr+ar est nécessaire ; à faire avec la correction `fig_text` (rerendu des
-      volumes arabes).
+      120 pages « sans lien vers l'accueil » (les liens « Retour à l'accueil » ont été retirés).
+      **Arabe fait** (volumes rerendus, réassemblé) : il reste 13 pages, internes FR (`dev-qa-*`).
+      **FR à rerendre** une fois le chantier « structure » de l'autre session commité (voir
+      ci-dessous).
+    - **Rendus HTML de 4 pages générales arabes non commités** (`compte-apu`, `compte-secteurs`,
+      `sommaire-comptes`, `series-longues` .html) : rerendus le 2026-12-06 avec les libellés des
+      postes, mais l'arbre contient l'en-tête `_socle_accueil.html` de l'autre session ; à commiter
+      avec son chantier ou au prochain rendu.
+    - **Chantier parallèle « structure » (autre session, non commité, 2026-12-06)** : socle
+      (`structure.py`, `ressources.py`, `assets/plans/`, `test_socle.py`) et repères
+      (`structure-*.yml` avec vues/menu/groupe, suppression de `site/*/parties.yml`,
+      `scripts/engendrer_plans.py`, `site/accueil.html` ; `vues.py`, `qa_*`, `plan-*.qmd`, `index.qmd`,
+      en-têtes `_socle_accueil.html`, `tests/test_plans_vues.py` en erreur de collecte).
+      `structure-ar.yml` de l'arbre exige ce socle : `socle-assembler` échoue avec le verrou actuel.
+      Rendu arabe fait avec la version commitée du manifeste (`git show HEAD:structure-ar.yml`).
+      Incident : deux premiers commits (`be61aae`, `5783fa3`) avaient emporté ces fichiers ; refaits
+      sans eux (`52ca585`, `515e855`), ancienne version gardée sur la branche
+      `sauvegarde-commits-melanges` (à supprimer après accord).
   Idem pour les autres pages générales FR sans édition arabe (`annexe-*`, `comment-*`,
   `correspondance-instruments`, `index-institutions`, `parcours-atmp`, `principes-structure`).
 - **Crossref non résolu** (préexistant) : `ar/prestations_sociales/index` cite
@@ -157,5 +183,5 @@ Git laissé prêt, non committé.
 
 ## Hors périmètre (confié à l'humain)
 - Workflow de déploiement combiné fr+ar (support socle multi-langue en cours).
-- Push des repères (337b969, be61aae fil d'Ariane, 5783fa3 pages arabes des comptes : trois
-  commits en avance sur origin/main au 2026-12-06).
+- Push des repères (337b969, 52ca585 fil d'Ariane, 515e855 pages arabes des comptes, 0302250
+  figures arabes, + libellés des postes : en avance sur origin/main au 2026-12-06).
