@@ -37,3 +37,11 @@
 
 6. **`irpp.qmd` (page socle manuelle) retirée** du `_quarto.yml`, remplacée par
    `_impot_revenu.qmd` du précis. Le fichier reste sur disque, non référencé.
+
+7. **Séries budgétaires coloniales (1891-1969)** — fichiers du papier « Fiscal Capacity and Dualism
+   in Colonial States » (Cogneau, Dupraz, Mesplé-Somps, JEH 2021), reçus des auteurs le 07/12/2026 et
+   rangés hors dépôt (dossier de données de la diffusion) tant que la licence n'est pas accordée.
+   `FrEmpirePubFin.xlsx` : Tunisie, 74 années de 1891 à 1969, dépenses par fonction, recettes par
+   type d'impôt, subventions, emprunt, population, déflateur, PIB par tête (F 1937 PPA, par tête) ;
+   `FrEmpirePersonnel.xlsx` : effectifs et salaires publics, 5 années. À intégrer au compte des APU
+   reconstruit une fois l'autorisation obtenue ; sources primaires en bonne partie sur Gallica.

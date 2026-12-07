@@ -194,7 +194,17 @@ Git laissé prêt, non committé.
     reports dans `socle/docs/notes/backlog-traduction.md`) ; repères : `[traduction]` de
     `socle.toml`, `docs/traduction-consignes-ar.md`. Tests traduction 145 OK. À blanc sur
     `cotisations_sociales/_bilan` : 4 changements alignés, 4 140 car., 1 appel.
-  - [ ] Pilotes réels (clé requise) : `_bilan` (M) puis `caisses/_comptes_longue_periode` (R) ;
+  - [x] Pilote M `cotisations_sociales/_bilan` (2026-12-06) : 1 appel (5 463 jetons), code restitué,
+    parité 0, relu (6 retouches : الحسابات الوطنية, المؤجرين, المساهمات, accord, « من مشمولات »),
+    volume rendu, recette OK ; registre `docs/notes/traduction-registre.csv` créé.
+  - [ ] **Encadrés « Dans les comptes » en arabe** : `reconstruire_comptes.py` n'engendre que
+    `site/fr/encadres-comptes/` (61) ; 26 chapitres FR les incluent. Dans `ar/_bilan`, l'inclusion
+    est en commentaire (section « في الحسابات » vide, signalée par la recette) : engendrer
+    `site/ar/encadres-comptes/` (libellés de `libelles-comptes.csv`) puis rétablir l'inclusion.
+  - [ ] `cotisations_sociales/_accidents_travail` (R, rapport 0,11, 14 ancres manquantes) : renvoi
+    `@sec-cot-at-travailleuses-agricoles` de `ar/_bilan` non résolu d'ici là. Aussi en M :
+    `_maladie`, `_pensions` (sections « comptes » / « passage »), `_assiette`, `_regimes`.
+  - [ ] Pilote réel suivant : `caisses/_comptes_longue_periode` (R) ;
     calibrer les prompts ; vérifier que les cellules de code envoyées sont bien masquées.
   - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `socle-traduire etat`) après accord.
   - [ ] Contrôle terminologique naïf (sans flexions, 698 écarts sur 41 chapitres) : à affiner.
@@ -204,6 +214,9 @@ Git laissé prêt, non committé.
     jamais eue en local : secret GitHub `benjello/precis-socio-fiscal-tunisie` (2026-04-19),
     illisible ; à recopier depuis Google AI Studio (aistudio.google.com/apikey) dans `.env`
     (ignoré par git) ou l'environnement.
+    → 2026-12-06 : clé posée dans `.env` ; premier appel refusé « 402 RESOURCE_EXHAUSTED,
+    prepayment credits are depleted » (projet AI Studio en prépaiement épuisé) : recharger ou
+    changer de projet. Lancer avec `--with google-genai` (l'extra `traduction` n'est pas dans le venv).
   - [ ] Suites laissées par la session socle (walky `wt_jqpwlz7w3fdb`, 2026-12-06, socle `69a7fee`) :
     `structure-ar.yml` « Annexes » → « ملاحق », « Les comptes nationaux » → « الحسابات الوطنية »
     (laisser vides « Lire le recueil » et `titre_pages`) ; annoter les notes citant
