@@ -31,7 +31,9 @@ si le matériau ne suffit pas à classer un texte, tu le dis (question au docume
   public, nouvel objectif, nouveau financeur — tu cites l'article qui la porte. **Étape** : déploie
   une rupture nommée. **Ajustement** : un paramètre change. Trois à six ruptures découpent le
   chapitre ; au-delà, certaines relèvent d'un dispositif secondaire (deux ou trois au plus par
-  section secondaire), ou le chapitre couvre plusieurs politiques à séparer d'abord.
+  section secondaire), ou le chapitre couvre plusieurs politiques à séparer d'abord. En deçà
+  (une seule loi, puis des textes d'application), ne promeus pas d'étape en rupture : le plan
+  annonce le tableau « loi fondatrice et principales étapes » (r. 15).
 - Classer est un **jugement assumé, mais documentaire** : ce que la loi cherche, sans commentaire
   sur son bien-fondé. Quand deux lectures se défendent, donne les deux ; la revue humaine tranche.
 - La **frontière cœur / secondaire** : le cœur est ce sans quoi le dispositif n'existe pas ; le
@@ -77,9 +79,12 @@ si le matériau ne suffit pas à classer un texte, tu le dis (question au docume
    --plan … --sortie /tmp/x.qmd` doit passer sans avertissement.
 2. Une fiche `docs/notes/<volume>-<chapitre>-plan.md`, courte, pour ce que le YAML ne porte pas :
 - la frontière retenue et pourquoi ;
-- les sections dans l'ordre du plan type (en bref ; mise en place avec l'antécédent ; comment se
-  calcule / à qui et combien ; grandes réformes datées ; état du droit à une date et population
-  couverte ; une section par dispositif secondaire ; rendement ou coût sur la longue période), avec
+- les sections dans l'ordre du plan type r. 16 (ouverture ; vue d'ensemble — type `en_bref`, titre
+  « Vue d'ensemble » dans la langue du volume, avec le tableau des ruptures à quatre colonnes ; mise
+  en place avec l'antécédent ; comment se calcule / à qui et combien ; grandes réformes datées ;
+  état du droit à une date et population couverte ; une section par dispositif secondaire ;
+  longue période, une sous-section par famille et par source ; économie si fiche ; comptes ;
+  annexes), les figures attendues et les réformes à y marquer (r. 27c), avec
   pour chacune ce qu'elle établit, ce qui est au premier plan et ce qui est replié (titre du bloc) ;
 - les grandes réformes : dates, textes et articles, ce que la loi cherche, contexte, avant → après,
   dispositifs qui y naissent ; puis les ruptures propres à chaque dispositif secondaire ;

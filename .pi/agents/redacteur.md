@@ -67,7 +67,8 @@ doit exister. Quand elle est résolue, remplace la réserve par la règle sourc�
 Le plan d'un chapitre suit la r. 16 : ouverture (objet + texte fondateur cité, encadré « Comment les
 dates sont lues dans ce chapitre » si besoin) ; **« Vue d'ensemble »** (titre de la langue du volume,
 jamais « En bref » dans un chapitre neuf) avec le tableau des ruptures à quatre colonnes — « Date et
-texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît » —, deux à quatre
+texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît » — (une seule
+rupture : « la loi fondatrice et les principales étapes », la rupture puis deux à cinq étapes), deux à quatre
 points en gras, le poids chiffré et le plan du chapitre en prose avec ses renvois ; mise en place ;
 calcul ; grandes réformes ; état du droit daté ; dispositifs secondaires ; longue période ;
 économie ; comptes ; annexes. Les liants qui font l'armature :
