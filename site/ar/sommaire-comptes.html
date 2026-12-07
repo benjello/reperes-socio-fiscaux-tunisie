@@ -52,8 +52,9 @@ div.csl-indent {
 <script src="sommaire-comptes_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="sommaire-comptes_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="sommaire-comptes_files/libs/bootstrap/bootstrap-3cf5eee5d6acef3b0e22bb8a373e8d5e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<!-- Style de la page d'accueil du précis, partagé par le français et l'arabe.
-     Inclus par `include-in-header: ../accueil.html` dans precis/<langue>/index.qmd.
+<!-- Style de la page d'accueil engendrée par socle-structurer (asset du socle, repris du précis
+     tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
+     `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
      Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
 <style>
   .lien-langue {
@@ -79,47 +80,85 @@ div.csl-indent {
     margin-block-end: 1.5rem;
   }
 
-  /* Les parties : une liste par partie, sans numéro de ligne. */
-  .sommaire-parties > ul {
+  /* Les parties : une liste par partie, sans numéro de ligne (sélecteur descendant : Pandoc
+     range chaque partie dans une <section>). */
+  .sommaire-parties ul {
     list-style: none;
     padding: 0;
     margin-block: 0.25rem 1.5rem;
   }
-  .sommaire-parties > ul > li {
+  .sommaire-parties ul > li {
     position: relative;
     padding: 0.6rem 0.75rem;
     margin: 0;
     border-block-end: 1px solid rgba(0, 0, 0, 0.12);
   }
-  .sommaire-parties > ul > li:first-child {
+  .sommaire-parties ul > li:first-child {
     border-block-start: 1px solid rgba(0, 0, 0, 0.12);
   }
-  .sommaire-parties > ul > li > p {
+  .sommaire-parties ul > li > p {
     margin: 0;
   }
-  .sommaire-parties > ul > li > p:first-of-type {
+  .sommaire-parties ul > li > a,
+  .sommaire-parties ul > li > p:first-of-type {
     font-size: 1.15rem;
     font-weight: 600;
   }
-  .sommaire-parties > ul > li > p + p {
+  .sommaire-parties ul > li > p + p {
     margin-block-start: 0.2rem;
     color: var(--bs-secondary-color, #555);
     line-height: 1.5;
   }
-  .sommaire-parties > ul > li a {
+  .sommaire-parties ul > li a {
     text-decoration: none;
   }
-  .sommaire-parties > ul > li a::after {
+  .sommaire-parties ul > li a::after {
     content: "";
     position: absolute;
     inset: 0;
   }
-  .sommaire-parties > ul > li:hover,
-  .sommaire-parties > ul > li:focus-within {
+  .sommaire-parties ul > li:hover,
+  .sommaire-parties ul > li:focus-within {
     background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
   }
   .sommaire-parties .a-venir {
     color: var(--bs-secondary-color, #6c757d);
+  }
+  /* Étiquette discrète du compte national d'une partie (`compte:`), sous son titre. */
+  .etiquette-compte {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding-block: 0.05rem;
+    padding-inline: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  .sommaire-parties .compte-vide {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sélecteur de vues (pages de plan) : la vue courante en gras. */
+  .selecteur-plan {
+    font-size: 0.95rem;
+    padding-block: 0.5rem;
+    padding-inline: 0.75rem;
+    margin-block-end: 1.25rem;
+    border-inline-start: 3px solid rgba(var(--bs-primary-rgb, 13, 110, 253), 0.5);
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.04);
+  }
+  .selecteur-plan p {
+    margin: 0;
+  }
+
+  /* Pages générales au menu, groupées. */
+  .pages-generales ul {
+    padding-inline-start: 1.25rem;
+    margin-block-end: 1rem;
+  }
+  .pages-generales li {
+    margin-block-end: 0.25rem;
   }
 
   /* Sommaire numéroté des volumes */
@@ -209,8 +248,9 @@ div.csl-indent {
      livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
      L'orientation se déduit donc de l'URL. -->
 <script>
-  if (/\/ar\//.test(location.pathname)) {
-    document.documentElement.setAttribute("lang", "ar");
+  var rtl = location.pathname.match(/\/(ar|fa|he|ur)\//);
+  if (rtl) {
+    document.documentElement.setAttribute("lang", rtl[1]);
     document.documentElement.setAttribute("dir", "rtl");
   }
 </script>
@@ -267,9 +307,9 @@ div.csl-indent {
 <ul>
 <li><strong>مبلغ العملية</strong> هو مجموع القطاعات المقيمة (الشركات غير المالية، والشركات المالية، والإدارات العمومية، والأسر) في جانب الاستعمالات، أو في جانب الموارد حين لا يقيّدها أيّ قطاع مقيم في الاستعمالات. أمّا بالنسبة إلى صادرات السلع والخدمات وواردات السلع والخدمات، فهو مبلغ بقية العالم، من وجهة نظره.</li>
 <li><strong>المبلغ المعاد بناؤه</strong> هو مجموع البنود المرقّمة للعملية، يُحتسب كلّ منها مرّة واحدة. و<strong>الحصّة المعاد بناؤها</strong> هي نسبة هذا المبلغ إلى مبلغ العملية، و<strong>الباقي</strong> هو الفرق بينهما.</li>
-<li>يُقارَن البند المرتبط بمجمّع، مثل البند <code>autres-impots-indirects</code> المرتبط بـالأداءات على الإنتاج والتوريد (D.2)، بالمجمّع كلّه: فحصّته لا تبيّن ما تغطّيه المكوّنات.</li>
+<li>يُقارَن البند المرتبط بمجمّع، مثل البند «الأداءات غير المباشرة الأخرى» المرتبط بـالأداءات على الإنتاج والتوريد (D.2)، بالمجمّع كلّه: فحصّته لا تبيّن ما تغطّيه المكوّنات.</li>
 </ul>
-<p>يُستخرج الفهرس من سجلّ البنود ومن حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء؛ والمبالغ بملايين الدنانير الجارية، حسب أحدث طبعة تكون فيها السنة نهائية. وتظهر البنود بمعرّفاتها في سجلّ البنود، وتحيل روابط الفقرات التي لا نسخة عربية لها إلى النسخة الفرنسية.</p>
+<p>يُستخرج الفهرس من سجلّ البنود ومن حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء؛ والمبالغ بملايين الدنانير الجارية، حسب أحدث طبعة تكون فيها السنة نهائية. وتظهر البنود بتسمياتها العربية بدل معرّفاتها في سجلّ البنود، وتحيل روابط الفقرات التي لا نسخة عربية لها إلى النسخة الفرنسية.</p>
 <section id="حساب-الإنتاج" class="level2">
 <h2 class="anchored" data-anchor-id="حساب-الإنتاج">حساب الإنتاج</h2>
 <table class="caption-top table">
@@ -346,7 +386,7 @@ div.csl-indent {
 <td style="text-align: right;">2 537,3</td>
 <td style="text-align: right;">2,9 %</td>
 <td style="text-align: right;">85 975,4</td>
-<td><a href="../fr/annexe-budget-etat.html#sec-bud-desagregation" hreflang="fr"><code>moyens-services-etat</code></a>، <a href="../fr/finances_locales/_budgets.html#sec-fl-budg-comptes-moyens" hreflang="fr"><code>moyens-services-collectivites</code></a></td>
+<td><a href="../fr/annexe-budget-etat.html#sec-bud-desagregation" hreflang="fr">وسائل مصالح الدولة</a>، <a href="../fr/finances_locales/_budgets.html#sec-fl-budg-comptes-moyens" hreflang="fr">وسائل مصالح الجماعات المحلية</a></td>
 </tr>
 </tbody>
 </table>
@@ -436,7 +476,7 @@ div.csl-indent {
 <td style="text-align: right;">23 182,7</td>
 <td style="text-align: right;">45,0 %</td>
 <td style="text-align: right;">28 375,9</td>
-<td><a href="../fr/remunerations_publiques/_regime_indiciaire.html#sec-ri-reperes-budgetaires" hreflang="fr"><code>remunerations-etat</code></a>، <a href="../fr/echanges/index.html#sec-echanges-d1-recue" hreflang="fr"><code>remunerations-recues-du-rdm</code></a>، <a href="../fr/echanges/index.html#sec-echanges-d1-versee" hreflang="fr"><code>remunerations-versees-au-rdm</code></a>، <a href="../fr/finances_locales/_budgets.html#sec-fl-budg-comptes-remunerations" hreflang="fr"><code>remunerations-collectivites</code></a>، <a href="../fr/entreprises_publiques/_emploi_comptes.html#sec-ep-comptes" hreflang="fr"><code>remunerations-entreprises-publiques</code></a></td>
+<td><a href="../fr/remunerations_publiques/_regime_indiciaire.html#sec-ri-reperes-budgetaires" hreflang="fr">تأجير أعوان الدولة</a>، <a href="../fr/echanges/index.html#sec-echanges-d1-recue" hreflang="fr">تأجير الأجراء المتأتي من بقية العالم</a>، <a href="../fr/echanges/index.html#sec-echanges-d1-versee" hreflang="fr">تأجير الأجراء المدفوع إلى بقية العالم</a>، <a href="../fr/finances_locales/_budgets.html#sec-fl-budg-comptes-remunerations" hreflang="fr">تأجير أعوان الجماعات المحلية</a>، <a href="../fr/entreprises_publiques/_emploi_comptes.html#sec-ep-comptes" hreflang="fr">تأجير أعوان المنشآت العمومية</a></td>
 </tr>
 <tr class="even">
 <td>D.11</td>
@@ -472,7 +512,7 @@ div.csl-indent {
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
-<td><a href="../fr/cotisations_sociales/_prelevements_salaires.html#sec-cot-tfp" hreflang="fr"><code>taxe-formation-professionnelle</code></a>، <a href="../fr/cotisations_sociales/_prelevements_salaires.html#sec-cot-foprolos" hreflang="fr"><code>foprolos</code></a></td>
+<td><a href="../fr/cotisations_sociales/_prelevements_salaires.html#sec-cot-tfp" hreflang="fr">الأداء على التكوين المهني</a>، <a href="../fr/cotisations_sociales/_prelevements_salaires.html#sec-cot-foprolos" hreflang="fr">المساهمة الراجعة لصندوق النهوض بالمسكن لفائدة الأجراء</a></td>
 </tr>
 </tbody>
 </table>
@@ -505,7 +545,7 @@ div.csl-indent {
 <td style="text-align: right;">3 760,3</td>
 <td style="text-align: right;">25,2 %</td>
 <td style="text-align: right;">11 178,6</td>
-<td><a href="../fr/fiscalite/_taxes_fonds_speciaux.html#sec-fst-serie" hreflang="fr"><code>autres-impots-indirects</code></a></td>
+<td><a href="../fr/fiscalite/_taxes_fonds_speciaux.html#sec-fst-serie" hreflang="fr">الأداءات غير المباشرة الأخرى</a></td>
 </tr>
 <tr class="even">
 <td>D.211</td>
@@ -517,7 +557,7 @@ div.csl-indent {
 <td style="text-align: right;">7 200,9</td>
 <td style="text-align: right;">100,4 %</td>
 <td style="text-align: right;">-26,5</td>
-<td><a href="fiscalite/_tva.html#sec-tva"><code>tva</code></a></td>
+<td><a href="fiscalite/_tva.html#sec-tva">الأداء على القيمة المضافة</a></td>
 </tr>
 <tr class="odd">
 <td>D.212</td>
@@ -529,7 +569,7 @@ div.csl-indent {
 <td style="text-align: right;">1 228,4</td>
 <td style="text-align: right;">81,6 %</td>
 <td style="text-align: right;">276,8</td>
-<td><a href="fiscalite/_droits_douane.html#sec-dd"><code>droits-douane</code></a></td>
+<td><a href="fiscalite/_droits_douane.html#sec-dd">المعاليم الديوانية</a></td>
 </tr>
 <tr class="even">
 <td>D.213</td>
@@ -553,7 +593,7 @@ div.csl-indent {
 <td style="text-align: right;">2 889,1</td>
 <td style="text-align: right;">65,3 %</td>
 <td style="text-align: right;">1 536,1</td>
-<td><a href="fiscalite/_droits_consommation.html#sec-droits-consommation"><code>droits-consommation</code></a></td>
+<td><a href="fiscalite/_droits_consommation.html#sec-droits-consommation">معاليم الاستهلاك</a></td>
 </tr>
 <tr class="even">
 <td>D.3</td>
@@ -577,7 +617,7 @@ div.csl-indent {
 <td style="text-align: right;">-4 486,0</td>
 <td style="text-align: right;">120,8 %</td>
 <td style="text-align: right;">771,2</td>
-<td><a href="compensation/_depense.html#sec-compensation-longue-periode"><code>compensation</code></a></td>
+<td><a href="compensation/_depense.html#sec-compensation-longue-periode">الدعم</a></td>
 </tr>
 <tr class="even">
 <td>D.39</td>
@@ -625,7 +665,7 @@ div.csl-indent {
 <td style="text-align: right;">3 757,4</td>
 <td style="text-align: right;">25,4 %</td>
 <td style="text-align: right;">11 025,6</td>
-<td><a href="../fr/annexe-dette-publique.html#sec-dette-service" hreflang="fr"><code>interets-dette-etat</code></a>، <a href="../fr/finances_locales/_budgets.html#sec-fl-budg-comptes-interets" hreflang="fr"><code>interets-dette-collectivites</code></a></td>
+<td><a href="../fr/annexe-dette-publique.html#sec-dette-service" hreflang="fr">فوائض دين الدولة</a>، <a href="../fr/finances_locales/_budgets.html#sec-fl-budg-comptes-interets" hreflang="fr">فوائض دين الجماعات المحلية</a></td>
 </tr>
 <tr class="even">
 <td>D.42</td>
@@ -661,7 +701,7 @@ div.csl-indent {
 <td style="text-align: right;">332,2</td>
 <td style="text-align: right;">64,2 %</td>
 <td style="text-align: right;">185,4</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-redevance-gaz" hreflang="fr"><code>redevance-gazoduc</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-redevance-gaz" hreflang="fr">إتاوة أنبوب الغاز</a></td>
 </tr>
 </tbody>
 </table>
@@ -694,7 +734,7 @@ div.csl-indent {
 <td style="text-align: right;">12 068,3</td>
 <td style="text-align: right;">106,7 %</td>
 <td style="text-align: right;">-754,8</td>
-<td><a href="fiscalite/_impot_revenu.html#sec-irpp"><code>irpp</code></a>، <a href="fiscalite/_impot_societes.html#sec-impot-societes"><code>impot-societes</code></a></td>
+<td><a href="fiscalite/_impot_revenu.html#sec-irpp">الضريبة على دخل الأشخاص الطبيعيين</a>، <a href="fiscalite/_impot_societes.html#sec-impot-societes">الضريبة على الشركات</a></td>
 </tr>
 <tr class="even">
 <td>D.61</td>
@@ -706,7 +746,7 @@ div.csl-indent {
 <td style="text-align: right;">12 200,7</td>
 <td style="text-align: right;">91,9 %</td>
 <td style="text-align: right;">1 071,5</td>
-<td><a href="cotisations_sociales/_bilan.html#sec-cot-rendement"><code>cotisations-sociales</code></a>، <a href="cotisations_sociales/_pensions.html#sec-cot-pensions-longue-periode"><code>cotisations-cnrps</code></a>، <a href="../fr/cotisations_sociales/_maladie.html#sec-cot-maladie-comptes" hreflang="fr"><code>cotisations-cnam</code></a>، <a href="../fr/caisses/_comptes_longue_periode.html#sec-caisses-cnss-post-2004" hreflang="fr"><code>cotisations-cnss-2021-2023</code></a>، <a href="../fr/cotisations_sociales/_pensions.html#sec-cot-pensions-passage" hreflang="fr"><code>cotisations-cnrps-2021-2023</code></a>، <a href="../fr/cotisations_sociales/_pensions.html#sec-cot-pensions-comptes" hreflang="fr"><code>cotisations-cnrps-2014-2018</code></a></td>
+<td><a href="cotisations_sociales/_bilan.html#sec-cot-rendement">المساهمات الاجتماعية لفائدة الصندوق الوطني للضمان الاجتماعي</a>، <a href="cotisations_sociales/_pensions.html#sec-cot-pensions-longue-periode">المساهمات الاجتماعية لفائدة الصندوق الوطني للتقاعد والحيطة الاجتماعية</a>، <a href="../fr/cotisations_sociales/_maladie.html#sec-cot-maladie-comptes" hreflang="fr">المساهمات الاجتماعية لفائدة الصندوق الوطني للتأمين على المرض</a>، <a href="../fr/caisses/_comptes_longue_periode.html#sec-caisses-cnss-post-2004" hreflang="fr">المساهمات الاجتماعية لفائدة الصندوق الوطني للضمان الاجتماعي، 2021-2023</a>، <a href="../fr/cotisations_sociales/_pensions.html#sec-cot-pensions-passage" hreflang="fr">المساهمات الاجتماعية لفائدة الصندوق الوطني للتقاعد والحيطة الاجتماعية، 2021-2023</a>، <a href="../fr/cotisations_sociales/_pensions.html#sec-cot-pensions-comptes" hreflang="fr">المساهمات الاجتماعية لفائدة الصندوق الوطني للتقاعد والحيطة الاجتماعية، 2014-2018</a></td>
 </tr>
 <tr class="odd">
 <td>D.62</td>
@@ -718,7 +758,7 @@ div.csl-indent {
 <td style="text-align: right;">9 862,9</td>
 <td style="text-align: right;">79,6 %</td>
 <td style="text-align: right;">2 530,3</td>
-<td><a href="retraites/_secteur_prive.html#sec-vue-ensemble"><code>pensions</code></a>، <a href="prestations_sociales/_prestations_familiales.html#sec-pf-longue-periode"><code>prestations-familiales</code></a>، <a href="../fr/prestations_sociales/_non_contributives.html#sec-nc-vue-ensemble" hreflang="fr"><code>assistance-sociale</code></a>، <a href="retraites/_secteur_public.html#sec-cnrps-equilibre"><code>pensions-cnrps</code></a>، <a href="../fr/retraites/_secteur_public.html#sec-cnrps-equilibre-comptes" hreflang="fr"><code>pensions-cnrps-2014-2018</code></a>، <a href="../fr/retraites/_secteur_public.html#sec-cnrps-equilibre-passage" hreflang="fr"><code>pensions-cnrps-tous-regimes-2000-2013</code></a></td>
+<td><a href="retraites/_secteur_prive.html#sec-vue-ensemble">جرايات الصندوق الوطني للضمان الاجتماعي</a>، <a href="prestations_sociales/_prestations_familiales.html#sec-pf-longue-periode">المنح العائلية</a>، <a href="../fr/prestations_sociales/_non_contributives.html#sec-nc-vue-ensemble" hreflang="fr">المساعدة الاجتماعية</a>، <a href="retraites/_secteur_public.html#sec-cnrps-equilibre">جرايات الصندوق الوطني للتقاعد والحيطة الاجتماعية</a>، <a href="../fr/retraites/_secteur_public.html#sec-cnrps-equilibre-comptes" hreflang="fr">جرايات الصندوق الوطني للتقاعد والحيطة الاجتماعية، 2014-2018</a>، <a href="../fr/retraites/_secteur_public.html#sec-cnrps-equilibre-passage" hreflang="fr">جرايات الصندوق الوطني للتقاعد والحيطة الاجتماعية، جميع الأنظمة، 2000-2013</a></td>
 </tr>
 <tr class="even">
 <td>D.7</td>
@@ -730,7 +770,7 @@ div.csl-indent {
 <td style="text-align: right;">489,3</td>
 <td style="text-align: right;">6,7 %</td>
 <td style="text-align: right;">6 834,4</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-d7-versee" hreflang="fr"><code>transferts-courants-verses-au-rdm</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-d7-versee" hreflang="fr">التحويلات الجارية المدفوعة إلى بقية العالم</a></td>
 </tr>
 <tr class="odd">
 <td>D.71</td>
@@ -766,7 +806,7 @@ div.csl-indent {
 <td style="text-align: right;">490,1</td>
 <td style="text-align: right;">22,0 %</td>
 <td style="text-align: right;">1 741,0</td>
-<td><a href="finances_locales/_transferts.html#sec-fl-transferts"><code>transferts-collectivites</code></a></td>
+<td><a href="finances_locales/_transferts.html#sec-fl-transferts">تحويلات الدولة إلى الجماعات المحلية</a></td>
 </tr>
 <tr class="even">
 <td>D.74</td>
@@ -790,7 +830,7 @@ div.csl-indent {
 <td style="text-align: right;">5 105,1</td>
 <td style="text-align: right;">154,8 %</td>
 <td style="text-align: right;">-1 806,9</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-d75-recue" hreflang="fr"><code>transferts-personnels-recus-du-rdm</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-d75-recue" hreflang="fr">التحويلات الشخصية المتأتية من بقية العالم</a></td>
 </tr>
 </tbody>
 </table>
@@ -823,7 +863,7 @@ div.csl-indent {
 <td style="text-align: right;">2 094,3</td>
 <td style="text-align: right;">1,8 %</td>
 <td style="text-align: right;">112 223,3</td>
-<td><a href="sante/_couverture.html#sec-sante-couverture"><code>consommation-sante</code></a>، <a href="../fr/education/_depense.html#sec-educ-depense" hreflang="fr"><code>consommation-education</code></a>، <a href="../fr/prestations_sociales/_soins.html#sec-soins-vue" hreflang="fr"><code>soins-assurance-maladie</code></a></td>
+<td><a href="sante/_couverture.html#sec-sante-couverture">الإنفاق الاستهلاكي النهائي على الصحة</a>، <a href="../fr/education/_depense.html#sec-educ-depense" hreflang="fr">الإنفاق الاستهلاكي النهائي على التربية</a>، <a href="../fr/prestations_sociales/_soins.html#sec-soins-vue" hreflang="fr">منافع العلاج للصندوق الوطني للتأمين على المرض</a></td>
 </tr>
 </tbody>
 </table>
@@ -856,7 +896,7 @@ div.csl-indent {
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
-<td><a href="../fr/investissement/index.html#sec-invest-transferts-capital" hreflang="fr"><code>transferts-capital-etat</code></a></td>
+<td><a href="../fr/investissement/index.html#sec-invest-transferts-capital" hreflang="fr">التحويلات الرأسمالية للدولة</a></td>
 </tr>
 <tr class="even">
 <td>D.91</td>
@@ -916,7 +956,7 @@ div.csl-indent {
 <td style="text-align: right;">7 207,3</td>
 <td style="text-align: right;">38,1 %</td>
 <td style="text-align: right;">11 728,5</td>
-<td><a href="../fr/investissement/index.html#sec-invest-etat" hreflang="fr"><code>equipement-etat</code></a></td>
+<td><a href="../fr/investissement/index.html#sec-invest-etat" hreflang="fr">نفقات التجهيز للدولة</a></td>
 </tr>
 <tr class="odd">
 <td>P.52</td>
@@ -973,7 +1013,7 @@ div.csl-indent {
 <td style="text-align: right;">38 705,9</td>
 <td style="text-align: right;">99,7 %</td>
 <td style="text-align: right;">125,0</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-p61" hreflang="fr"><code>exportations-biens</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p61" hreflang="fr">صادرات السلع</a></td>
 </tr>
 <tr class="odd">
 <td>P.62</td>
@@ -985,7 +1025,7 @@ div.csl-indent {
 <td style="text-align: right;">6 270,8</td>
 <td style="text-align: right;">95,4 %</td>
 <td style="text-align: right;">299,4</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-p62" hreflang="fr"><code>exportations-services</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p62" hreflang="fr">صادرات الخدمات</a></td>
 </tr>
 <tr class="even">
 <td>P.7</td>
@@ -1009,7 +1049,7 @@ div.csl-indent {
 <td style="text-align: right;">48 849,8</td>
 <td style="text-align: right;">97,6 %</td>
 <td style="text-align: right;">1 181,3</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-p71" hreflang="fr"><code>importations-biens</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p71" hreflang="fr">واردات السلع</a></td>
 </tr>
 <tr class="even">
 <td>P.72</td>
@@ -1021,7 +1061,7 @@ div.csl-indent {
 <td style="text-align: right;">5 949,3</td>
 <td style="text-align: right;">111,2 %</td>
 <td style="text-align: right;">-601,3</td>
-<td><a href="../fr/echanges/index.html#sec-echanges-p72" hreflang="fr"><code>importations-services</code></a></td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p72" hreflang="fr">واردات الخدمات</a></td>
 </tr>
 </tbody>
 </table>

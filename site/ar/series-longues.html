@@ -52,8 +52,9 @@ div.csl-indent {
 <script src="series-longues_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="series-longues_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="series-longues_files/libs/bootstrap/bootstrap-3cf5eee5d6acef3b0e22bb8a373e8d5e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<!-- Style de la page d'accueil du précis, partagé par le français et l'arabe.
-     Inclus par `include-in-header: ../accueil.html` dans precis/<langue>/index.qmd.
+<!-- Style de la page d'accueil engendrée par socle-structurer (asset du socle, repris du précis
+     tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
+     `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
      Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
 <style>
   .lien-langue {
@@ -79,47 +80,85 @@ div.csl-indent {
     margin-block-end: 1.5rem;
   }
 
-  /* Les parties : une liste par partie, sans numéro de ligne. */
-  .sommaire-parties > ul {
+  /* Les parties : une liste par partie, sans numéro de ligne (sélecteur descendant : Pandoc
+     range chaque partie dans une <section>). */
+  .sommaire-parties ul {
     list-style: none;
     padding: 0;
     margin-block: 0.25rem 1.5rem;
   }
-  .sommaire-parties > ul > li {
+  .sommaire-parties ul > li {
     position: relative;
     padding: 0.6rem 0.75rem;
     margin: 0;
     border-block-end: 1px solid rgba(0, 0, 0, 0.12);
   }
-  .sommaire-parties > ul > li:first-child {
+  .sommaire-parties ul > li:first-child {
     border-block-start: 1px solid rgba(0, 0, 0, 0.12);
   }
-  .sommaire-parties > ul > li > p {
+  .sommaire-parties ul > li > p {
     margin: 0;
   }
-  .sommaire-parties > ul > li > p:first-of-type {
+  .sommaire-parties ul > li > a,
+  .sommaire-parties ul > li > p:first-of-type {
     font-size: 1.15rem;
     font-weight: 600;
   }
-  .sommaire-parties > ul > li > p + p {
+  .sommaire-parties ul > li > p + p {
     margin-block-start: 0.2rem;
     color: var(--bs-secondary-color, #555);
     line-height: 1.5;
   }
-  .sommaire-parties > ul > li a {
+  .sommaire-parties ul > li a {
     text-decoration: none;
   }
-  .sommaire-parties > ul > li a::after {
+  .sommaire-parties ul > li a::after {
     content: "";
     position: absolute;
     inset: 0;
   }
-  .sommaire-parties > ul > li:hover,
-  .sommaire-parties > ul > li:focus-within {
+  .sommaire-parties ul > li:hover,
+  .sommaire-parties ul > li:focus-within {
     background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
   }
   .sommaire-parties .a-venir {
     color: var(--bs-secondary-color, #6c757d);
+  }
+  /* Étiquette discrète du compte national d'une partie (`compte:`), sous son titre. */
+  .etiquette-compte {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding-block: 0.05rem;
+    padding-inline: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  .sommaire-parties .compte-vide {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sélecteur de vues (pages de plan) : la vue courante en gras. */
+  .selecteur-plan {
+    font-size: 0.95rem;
+    padding-block: 0.5rem;
+    padding-inline: 0.75rem;
+    margin-block-end: 1.25rem;
+    border-inline-start: 3px solid rgba(var(--bs-primary-rgb, 13, 110, 253), 0.5);
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.04);
+  }
+  .selecteur-plan p {
+    margin: 0;
+  }
+
+  /* Pages générales au menu, groupées. */
+  .pages-generales ul {
+    padding-inline-start: 1.25rem;
+    margin-block-end: 1rem;
+  }
+  .pages-generales li {
+    margin-block-end: 0.25rem;
   }
 
   /* Sommaire numéroté des volumes */
@@ -209,8 +248,9 @@ div.csl-indent {
      livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
      L'orientation se déduit donc de l'URL. -->
 <script>
-  if (/\/ar\//.test(location.pathname)) {
-    document.documentElement.setAttribute("lang", "ar");
+  var rtl = location.pathname.match(/\/(ar|fa|he|ur)\//);
+  if (rtl) {
+    document.documentElement.setAttribute("lang", rtl[1]);
     document.documentElement.setAttribute("dir", "rtl");
   }
 </script>
@@ -311,7 +351,7 @@ div.csl-indent {
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_sl_reglement.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_ba36e371_fe12_4a84_b1a2_a2de5219bae2" hidden="hidden">
+<table id="itables_0d93699c_2539_4266_8a6e_973b94d7622b" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -377,7 +417,7 @@ div.csl-indent {
     </tr>
   </tbody>
 </table>
-<div id="itables_ba36e371_fe12_4a84_b1a2_a2de5219bae2_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_0d93699c_2539_4266_8a6e_973b94d7622b_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>التصرّف</th>
       <th style="border:1px solid #ddd;padding:8px">المدّة</th>
       <th style="border:1px solid #ddd;padding:8px">العرض</th>
@@ -426,12 +466,12 @@ div.csl-indent {
 <tr><td style="border:1px solid #ddd;padding:8px">1983</td><td style="border:1px solid #ddd;padding:8px">تصرّف</td><td style="border:1px solid #ddd;padding:8px">العنوانان الأول والثاني</td><td style="border:1px solid #ddd;padding:8px">88-29</td><td style="border:1px solid #ddd;padding:8px">الرائد الرسمي 1988 عدد 29، ص 635</td><td style="border:1px solid #ddd;padding:8px">العنوان الأول</td><td style="border:1px solid #ddd;padding:8px">1443.112460</td><td style="border:1px solid #ddd;padding:8px">1411.472999</td><td style="border:1px solid #ddd;padding:8px">1.443.112.459,988</td><td style="border:1px solid #ddd;padding:8px">1.411.472.999,484</td><td style="border:1px solid #ddd;padding:8px">785.773408</td><td style="border:1px solid #ddd;padding:8px">17.579434</td><td style="border:1px solid #ddd;padding:8px">785.773.407,677</td><td style="border:1px solid #ddd;padding:8px">17.579.434,021</td><td style="border:1px solid #ddd;padding:8px">803.352842</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">تصرّف</td><td style="border:1px solid #ddd;padding:8px">العنوانان الأول والثاني</td><td style="border:1px solid #ddd;padding:8px">88-138</td><td style="border:1px solid #ddd;padding:8px">الرائد الرسمي 1988 عدد 83، ص 1701</td><td style="border:1px solid #ddd;padding:8px">العنوان الأول</td><td style="border:1px solid #ddd;padding:8px">1715.515094</td><td style="border:1px solid #ddd;padding:8px">1625.723679</td><td style="border:1px solid #ddd;padding:8px">1.715.515.094,471</td><td style="border:1px solid #ddd;padding:8px">1.625.723.678,598</td><td style="border:1px solid #ddd;padding:8px">906.850268</td><td style="border:1px solid #ddd;padding:8px">23.754166</td><td style="border:1px solid #ddd;padding:8px">906.850.268,013</td><td style="border:1px solid #ddd;padding:8px">23.754.166,446</td><td style="border:1px solid #ddd;padding:8px">930.604434</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">1985</td><td style="border:1px solid #ddd;padding:8px">تصرّف</td><td style="border:1px solid #ddd;padding:8px">العنوانان الأول والثاني</td><td style="border:1px solid #ddd;padding:8px">90-27</td><td style="border:1px solid #ddd;padding:8px">الرائد الرسمي 1990 عدد 24، ص 472</td><td style="border:1px solid #ddd;padding:8px">العنوان الأول</td><td style="border:1px solid #ddd;padding:8px">1859.044585</td><td style="border:1px solid #ddd;padding:8px">1859.044585</td><td style="border:1px solid #ddd;padding:8px">1.859.044.584,895</td><td style="border:1px solid #ddd;padding:8px">1.859.044.584,895</td><td style="border:1px solid #ddd;padding:8px">1060.040472</td><td style="border:1px solid #ddd;padding:8px">30.032045</td><td style="border:1px solid #ddd;padding:8px">1.060.040.472,313</td><td style="border:1px solid #ddd;padding:8px">30.032.044,755</td><td style="border:1px solid #ddd;padding:8px">1090.072517</td></tr>
-</tbody></table></div><script>document.getElementById("itables_ba36e371_fe12_4a84_b1a2_a2de5219bae2")?.removeAttribute("hidden");document.getElementById("itables_ba36e371_fe12_4a84_b1a2_a2de5219bae2_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_0d93699c_2539_4266_8a6e_973b94d7622b")?.removeAttribute("hidden");document.getElementById("itables_0d93699c_2539_4266_8a6e_973b94d7622b_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_ba36e371_fe12_4a84_b1a2_a2de5219bae2:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_0d93699c_2539_4266_8a6e_973b94d7622b:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -872,7 +912,7 @@ div.csl-indent {
 <div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
 <p><a href="figdata/fig_sl_recettes.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_94e19f8a_3590_424b_a22f_1ba50ca524bb" hidden="hidden">
+<table id="itables_33a57d79_b0b4_425c_8882_252ec3d09ac4" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -938,7 +978,7 @@ div.csl-indent {
     </tr>
   </tbody>
 </table>
-<div id="itables_94e19f8a_3590_424b_a22f_1ba50ca524bb_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_33a57d79_b0b4_425c_8882_252ec3d09ac4_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">السنة المالية</th>
       <th style="border:1px solid #ddd;padding:8px">البند</th>
@@ -1171,12 +1211,12 @@ div.csl-indent {
 <tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">مجموع المداخيل الاعتيادية</td><td style="border:1px solid #ddd;padding:8px">Total général</td><td style="border:1px solid #ddd;padding:8px">1715.000</td><td style="border:1px solid #ddd;padding:8px">1715,0</td><td style="border:1px solid #ddd;padding:8px">بملايين الدنانير</td><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">132</td><td style="border:1px solid #ddd;padding:8px">الطبقة النصّية</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">المداخيل الجبائية</td><td style="border:1px solid #ddd;padding:8px">Total des recettes fiscales</td><td style="border:1px solid #ddd;padding:8px">1208.100</td><td style="border:1px solid #ddd;padding:8px">1208,1</td><td style="border:1px solid #ddd;padding:8px">بملايين الدنانير</td><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">132</td><td style="border:1px solid #ddd;padding:8px">الطبقة النصّية</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">المداخيل غير الجبائية</td><td style="border:1px solid #ddd;padding:8px">Total des recettes non fiscales</td><td style="border:1px solid #ddd;padding:8px">506.900</td><td style="border:1px solid #ddd;padding:8px">506,9</td><td style="border:1px solid #ddd;padding:8px">بملايين الدنانير</td><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">132</td><td style="border:1px solid #ddd;padding:8px">الطبقة النصّية</td></tr>
-</tbody></table></div><script>document.getElementById("itables_94e19f8a_3590_424b_a22f_1ba50ca524bb")?.removeAttribute("hidden");document.getElementById("itables_94e19f8a_3590_424b_a22f_1ba50ca524bb_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_33a57d79_b0b4_425c_8882_252ec3d09ac4")?.removeAttribute("hidden");document.getElementById("itables_33a57d79_b0b4_425c_8882_252ec3d09ac4_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_94e19f8a_3590_424b_a22f_1ba50ca524bb:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_33a57d79_b0b4_425c_8882_252ec3d09ac4:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1662,7 +1702,7 @@ div.csl-indent {
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_sl_bdp.csv" download="">⬇️ تنزيل البيانات (مع مصادرها)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_c10bcc2c_816d_4c50_8baf_28ca1b94be8d" hidden="hidden">
+<table id="itables_13e4411d_e587_4998_9701_f5f074dd9360" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1728,7 +1768,7 @@ div.csl-indent {
     </tr>
   </tbody>
 </table>
-<div id="itables_c10bcc2c_816d_4c50_8baf_28ca1b94be8d_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_13e4411d_e587_4998_9701_f5f074dd9360_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>السنة</th>
       <th style="border:1px solid #ddd;padding:8px">البند</th>
       <th style="border:1px solid #ddd;padding:8px">التسمية كما طُبعت في المصدر</th>
@@ -1920,12 +1960,12 @@ div.csl-indent {
 <tr><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">الخدمات</td><td style="border:1px solid #ddd;padding:8px">-Services</td><td style="border:1px solid #ddd;padding:8px">1336</td><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">142</td><td style="border:1px solid #ddd;padding:8px">132</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">الرصيد العام</td><td style="border:1px solid #ddd;padding:8px">Solde général</td><td style="border:1px solid #ddd;padding:8px">300</td><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">142</td><td style="border:1px solid #ddd;padding:8px">132</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">التحويلات</td><td style="border:1px solid #ddd;padding:8px">-Transferts unilatéraux</td><td style="border:1px solid #ddd;padding:8px">21</td><td style="border:1px solid #ddd;padding:8px">1996</td><td style="border:1px solid #ddd;padding:8px">142</td><td style="border:1px solid #ddd;padding:8px">132</td></tr>
-</tbody></table></div><script>document.getElementById("itables_c10bcc2c_816d_4c50_8baf_28ca1b94be8d")?.removeAttribute("hidden");document.getElementById("itables_c10bcc2c_816d_4c50_8baf_28ca1b94be8d_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_13e4411d_e587_4998_9701_f5f074dd9360")?.removeAttribute("hidden");document.getElementById("itables_13e4411d_e587_4998_9701_f5f074dd9360_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_c10bcc2c_816d_4c50_8baf_28ca1b94be8d:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_13e4411d_e587_4998_9701_f5f074dd9360:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

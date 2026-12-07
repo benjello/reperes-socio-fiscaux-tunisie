@@ -105,6 +105,42 @@ ul.task-list li input[type="checkbox"] {
   .sommaire-parties .a-venir {
     color: var(--bs-secondary-color, #6c757d);
   }
+  /* Étiquette discrète du compte national d'une partie (`compte:`), sous son titre. */
+  .etiquette-compte {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding-block: 0.05rem;
+    padding-inline: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  .sommaire-parties .compte-vide {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sélecteur de vues (pages de plan) : la vue courante en gras. */
+  .selecteur-plan {
+    font-size: 0.95rem;
+    padding-block: 0.5rem;
+    padding-inline: 0.75rem;
+    margin-block-end: 1.25rem;
+    border-inline-start: 3px solid rgba(var(--bs-primary-rgb, 13, 110, 253), 0.5);
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.04);
+  }
+  .selecteur-plan p {
+    margin: 0;
+  }
+
+  /* Pages générales au menu, groupées. */
+  .pages-generales ul {
+    padding-inline-start: 1.25rem;
+    margin-block-end: 1rem;
+  }
+  .pages-generales li {
+    margin-block-end: 0.25rem;
+  }
 
   /* Sommaire numéroté des volumes */
   .sommaire-volumes > ol {
@@ -242,7 +278,8 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="partie-1">I. الإطار</h3>
 <p>المقادير التي تُقرأ على ضوئها كلّ الأجزاء: السكان، والحسابات الوطنية، والمالية العمومية.</p>
 <ul>
-<li><a href="../fr/cadre/" hreflang="fr">الإطار</a> (النسخة الفرنسية)</li>
+<li><p><a href="../fr/cadre/" hreflang="fr">الإطار</a> (النسخة الفرنسية)</p></li>
+<li><p><span class="a-venir">إطار الحسابات والمالية العمومية</span>: تتمّة جزء الإطار؛ وسيتضمّن فصلًا عن تاريخ المحاسبة الوطنية، وفصلًا عن النقد والقروض، وفصلًا عن الجهات، وسيستعيد الملاحق الخاصة بـ<a href="../fr/annexe-pib.html" hreflang="fr">الناتج المحلي الإجمالي</a> و<a href="../fr/annexe-comptes-nation.html" hreflang="fr">الحسابات الوطنية</a> و<a href="../fr/annexe-budget-etat.html" hreflang="fr">ميزانية الدولة</a> (النسخة الفرنسية).</p></li>
 </ul>
 </section>
 <section id="partie-2" class="level3">
@@ -255,6 +292,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="../fr/industrie/" hreflang="fr">الصناعة والمناجم</a> (النسخة الفرنسية)</p></li>
 <li><p><a href="../fr/energie/" hreflang="fr">الطاقة</a> (النسخة الفرنسية)</p></li>
 <li><p><a href="../fr/logement/" hreflang="fr">السكن والبناء</a> (النسخة الفرنسية)</p></li>
+<li><p><span class="a-venir">السياحة والخدمات</span>: لاحقًا.</p></li>
 </ul>
 </section>
 <section id="partie-3" class="level3">
@@ -267,6 +305,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="../fr/informel/" hreflang="fr">الاقتصاد غير المنظّم: التعريفات والقياسات</a> (النسخة الفرنسية)</p></li>
 <li><p><a href="./compensation/">الدعم</a></p></li>
 </ul>
+<p>انظر أيضًا: الأداءات على المنتجات والتوريد، في الجباية (<a href="fiscalite/_tva.html">الأداء على القيمة المضافة</a>، <a href="fiscalite/_droits_consommation.html">معاليم الاستهلاك</a>، <a href="fiscalite/_droits_douane.html">المعاليم الديوانية</a>، <a href="fiscalite/_timbre_enregistrement.html">معاليم الطابع الجبائي والتسجيل</a>)؛ و<a href="../fr/entreprises_publiques/_recettes.html" hreflang="fr">الأرباح الموزّعة على الدولة</a>، في المنشآت العمومية (النسخة الفرنسية).</p>
 </section>
 <section id="partie-4" class="level3">
 <h3 class="anchored" data-anchor-id="partie-4">IV. الأداءات والمساهمات والمنافع</h3>
@@ -292,6 +331,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="./sante/">الصحة</a></p></li>
 <li><p><a href="../fr/education/" hreflang="fr">التربية والتكوين</a> (النسخة الفرنسية)</p></li>
 </ul>
+<p>انظر أيضًا: <a href="prestations_sociales/_soins.html">الحقّ في العلاج</a>، في المنافع الاجتماعية.</p>
 </section>
 <section id="partie-6" class="level3">
 <h3 class="anchored" data-anchor-id="partie-6">VI. الاستهلاك والادّخار</h3>
@@ -307,6 +347,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="../fr/entreprises_publiques/" hreflang="fr">المنشآت العمومية</a> (النسخة الفرنسية)</p></li>
 <li><p><a href="../fr/investissement/" hreflang="fr">الاستثمار</a> (النسخة الفرنسية)</p></li>
 </ul>
+<p>انظر أيضًا: <a href="fiscalite/_regimes_incitation.html">أنظمة الحوافز على الاستثمار</a> و<a href="fiscalite/_patrimoine_immobilier.html">الهبات والتركات</a>، في الجباية؛ وملحق <a href="../fr/annexe-dette-publique.html" hreflang="fr">الدين العمومي</a> (النسخة الفرنسية).</p>
 </section>
 <section id="partie-8" class="level3">
 <h3 class="anchored" data-anchor-id="partie-8">VIII. المبادلات مع الخارج</h3>
@@ -322,6 +363,12 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="../fr/synthese/" hreflang="fr">الحوصلة</a> (النسخة الفرنسية)</li>
 </ul>
 </section>
+</div>
+<div class="pages-generales">
+<ul>
+<li><a href="a-propos.html">حول الملخّص</a></li>
+<li><a href="series-longues.html">سلاسل طويلة للمالية العمومية وللمدفوعات الخارجية</a></li>
+</ul>
 </div>
 </section>
 

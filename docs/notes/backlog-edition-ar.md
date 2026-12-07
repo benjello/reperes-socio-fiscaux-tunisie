@@ -138,18 +138,24 @@ Git laissé prêt, non committé.
     - Renvois au FR faute d'édition arabe : annexes (comptes de la nation, budget, dette, PIB),
       `comment-constitue`, volumes sans édition arabe, chapitres arabes sans l'ancre visée
       (`sec-cot-pensions-comptes`, `sec-fst-serie`, `sec-ri-reperes-budgetaires`).
-    - Recette : `ar/series-longues` « que rien ne relie » (comme le FR).
-    - **Site assemblé antérieur au fil d'Ariane** (constaté le 2026-12-06) : `site/_site` date d'avant
+    - [x] Recette : `ar/series-longues` « que rien ne relie » : résolu (recette du 2026-12-06 : 0 page).
+    - [x] **Site assemblé antérieur au fil d'Ariane** : fait le 2026-12-06 après 078c111 : pages
+      générales arabes rerendues (`--volumes .`), FR rendu en entier (`--propre --optimiser`, 24
+      volumes, 228 pages avec `socle-fil`) ; recette OK (346 pages, 0 sans lien vers l'accueil, 0 page
+      que rien ne relie) ; golden recapturé (346 ; seul écart : `fr/index`, accueil enrichi par
+      078c111, titres identiques) ; pytest 89 OK. Historique : (constaté le 2026-12-06) : `site/_site` date d'avant
       l'ajout de `_socle_fil.html` (aucun `socle-fil` dans les pages rendues) ; la recette signale
       120 pages « sans lien vers l'accueil » (les liens « Retour à l'accueil » ont été retirés).
       **Arabe fait** (volumes rerendus, réassemblé) : il reste 13 pages, internes FR (`dev-qa-*`).
       **FR à rerendre** une fois le chantier « structure » de l'autre session commité (voir
       ci-dessous).
-    - **Rendus HTML de 4 pages générales arabes non commités** (`compte-apu`, `compte-secteurs`,
+    - [x] (rerendus avec le reste le 2026-12-06, à commiter avec ce rendu) **Rendus HTML de 4 pages générales arabes non commités** (`compte-apu`, `compte-secteurs`,
       `sommaire-comptes`, `series-longues` .html) : rerendus le 2026-12-06 avec les libellés des
       postes, mais l'arbre contient l'en-tête `_socle_accueil.html` de l'autre session ; à commiter
       avec son chantier ou au prochain rendu.
-    - **Chantier parallèle « structure » (autre session, non commité, 2026-12-06)** : socle
+    - [x] **Chantier parallèle « structure »** : commité par l'autre session (socle e746b71, repères
+      078c111, verrou sur e746b71) ; pytest 89 OK après `uv sync --all-extras`. Historique :
+      **(autre session, non commité, 2026-12-06)** : socle
       (`structure.py`, `ressources.py`, `assets/plans/`, `test_socle.py`) et repères
       (`structure-*.yml` avec vues/menu/groupe, suppression de `site/*/parties.yml`,
       `scripts/engendrer_plans.py`, `site/accueil.html` ; `vues.py`, `qa_*`, `plan-*.qmd`, `index.qmd`,
@@ -175,7 +181,38 @@ Git laissé prêt, non committé.
   familiales), vers lesquelles les pages A1 arabes renvoient donc au FR. Gros blocs :
   `prestations_sociales/_non_contributives` (40), `fiscalite/_tva` (34), `_impot_revenu` (31),
   `remunerations_publiques/_regime_indiciaire` (29), `_regime_statutaire_autonome` (27),
-  `prestations_sociales/_autres_risques` (23). Chantier de retraduction (rédacteur), à cadrer.
+  `prestations_sociales/_autres_risques` (23). **Cadré le 2026-12-06** :
+  `docs/notes/cadrage-retraduction-ar.md` (mesure `scripts/etat_traduction_ar.py`, détail
+  `docs/notes/etat-traduction-ar.csv`) : 16 chapitres à retraduire (≈ 1,3 M car. FR), 12 à mettre à
+  jour par différence (276 lignes FR), 13 à jour, 59 relais. Proposition : brancher au socle
+  l'outillage de traduction du précis (heritage `precis-traduction`), pilotes `cotisations_sociales/_bilan`
+  et `caisses/_comptes_longue_periode`, `fiscalite` après la réponse à la question C.
+  - [x] **Décisions humaines (2026-12-06)** : modèle Gemini ; outillage du précis branché au socle
+    avec mode différence.
+  - [x] **Outillage branché (2026-12-06, non commité)** : socle `socle-traduire`
+    (`etat`/`parite`/`chapitre`/`difference`, `src/socle/traduction/`, doc `docs/traduction.md`,
+    reports dans `socle/docs/notes/backlog-traduction.md`) ; repères : `[traduction]` de
+    `socle.toml`, `docs/traduction-consignes-ar.md`. Tests traduction 145 OK. À blanc sur
+    `cotisations_sociales/_bilan` : 4 changements alignés, 4 140 car., 1 appel.
+  - [ ] Pilotes réels (clé requise) : `_bilan` (M) puis `caisses/_comptes_longue_periode` (R) ;
+    calibrer les prompts ; vérifier que les cellules de code envoyées sont bien masquées.
+  - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `socle-traduire etat`) après accord.
+  - [ ] Contrôle terminologique naïf (sans flexions, 698 écarts sur 41 chapitres) : à affiner.
+  - [ ] CI de traduction ou local seulement : à décider.
+  - [ ] En suspens : budget ; sort des 59 pages-relais ; relecteur des chapitres retraduits.
+  - [ ] Clé `GEMINI_API_KEY` à définir localement (absente au 2026-12-06). Le précis ne l'a
+    jamais eue en local : secret GitHub `benjello/precis-socio-fiscal-tunisie` (2026-04-19),
+    illisible ; à recopier depuis Google AI Studio (aistudio.google.com/apikey) dans `.env`
+    (ignoré par git) ou l'environnement.
+  - [ ] Suites laissées par la session socle (walky `wt_jqpwlz7w3fdb`, 2026-12-06, socle `69a7fee`) :
+    `structure-ar.yml` « Annexes » → « ملاحق », « Les comptes nationaux » → « الحسابات الوطنية »
+    (laisser vides « Lire le recueil » et `titre_pages`) ; annoter les notes citant
+    `engendrer_plans.py` (portage-precis.md, backlog-edition-ar.md, lot-d-titres-parties-ar.md) ;
+    `comment-lire.qmd` → inclusion du gabarit (`socle-structurer --page comment-lire`,
+    `_socle_rangement.md` au `.gitignore`), au choix ; `postes-comptables.csv` →
+    `plan.Rattachement` puis `vues.py` / `sommaire_comptes.py` sur `vue_par_operation_md` ;
+    `structure-fr.yml` : résumé du volume agriculture dit « partie IV », rangé en partie II.
+  - [ ] `etat_traduction_ar.py` : candidat au socle avec l'outillage (commande de paire de langues).
 - **Scrub OpenFisca** : `scripts/bascule_ar.py` rejoue le scrub de la bascule FR (commentaires
   TODO en français recopiés tels quels dans les .qmd AR) : `openfisca-tunisia#NNN`→`réf. interne`,
   `openfisca-tunisia X.Y`→`paramétrage interne`, URLs d'issues idem ; `legendes.html` prise dans
@@ -195,5 +232,5 @@ Git laissé prêt, non committé.
 
 ## Hors périmètre (confié à l'humain)
 - Workflow de déploiement combiné fr+ar (support socle multi-langue en cours).
-- Push des repères (337b969, 52ca585 fil d'Ariane, 515e855 pages arabes des comptes, 0302250
-  figures arabes, + libellés des postes : en avance sur origin/main au 2026-12-06).
+- [x] Push des repères : origin/main = 078c111 (constaté le 2026-12-06 à 16 h 30).
+- Branche locale `sauvegarde-commits-melanges` : à supprimer après accord.

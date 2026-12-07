@@ -16,3 +16,18 @@ nb_fichiers = 5
 # contrôle de jargon (elles citent scripts et ancres) ; tous les autres contrôles s'y appliquent.
 [recette]
 pages_internes = ["dev-qa-*"]
+
+# Traduction FR → AR (lu par `socle-traduire` ; défauts et clés : socle.traduction.parametres).
+# Clé du modèle : GEMINI_API_KEY dans l'environnement, jamais ici.
+[traduction]
+source = "fr"
+cible = "ar"
+modele = "gemini-2.5-flash"
+terminologie = ["glossaire.yml", "site/ar/libelles-comptes.csv"]
+# du CSV, les termes des comptes seulement (pas les libellés de colonnes ni les états)
+terminologie_filtre = { domaine = ["compte", "operation", "agregat", "poste", "secteur"] }
+registre = "docs/notes/traduction-registre.csv"
+archive = "../precis-socio-fiscal-tunisie"   # historique arabe antérieur à la bascule
+archive_chemin = "precis/{langue}/{volume}/{fichier}"
+numeros_textes = true                        # numéros de textes tunisiens AA-NNN
+consignes = "docs/traduction-consignes-ar.md"   # ajoutées à celles du socle
