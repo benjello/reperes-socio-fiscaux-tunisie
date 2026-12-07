@@ -52,8 +52,9 @@ div.csl-indent {
 <script src="annexe-dette-publique_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="annexe-dette-publique_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="annexe-dette-publique_files/libs/bootstrap/bootstrap-3cf5eee5d6acef3b0e22bb8a373e8d5e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<!-- Style de la page d'accueil du précis, partagé par le français et l'arabe.
-     Inclus par `include-in-header: ../accueil.html` dans precis/<langue>/index.qmd.
+<!-- Style de la page d'accueil engendrée par socle-structurer (asset du socle, repris du précis
+     tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
+     `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
      Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
 <style>
   .lien-langue {
@@ -79,47 +80,85 @@ div.csl-indent {
     margin-block-end: 1.5rem;
   }
 
-  /* Les parties : une liste par partie, sans numéro de ligne. */
-  .sommaire-parties > ul {
+  /* Les parties : une liste par partie, sans numéro de ligne (sélecteur descendant : Pandoc
+     range chaque partie dans une <section>). */
+  .sommaire-parties ul {
     list-style: none;
     padding: 0;
     margin-block: 0.25rem 1.5rem;
   }
-  .sommaire-parties > ul > li {
+  .sommaire-parties ul > li {
     position: relative;
     padding: 0.6rem 0.75rem;
     margin: 0;
     border-block-end: 1px solid rgba(0, 0, 0, 0.12);
   }
-  .sommaire-parties > ul > li:first-child {
+  .sommaire-parties ul > li:first-child {
     border-block-start: 1px solid rgba(0, 0, 0, 0.12);
   }
-  .sommaire-parties > ul > li > p {
+  .sommaire-parties ul > li > p {
     margin: 0;
   }
-  .sommaire-parties > ul > li > p:first-of-type {
+  .sommaire-parties ul > li > a,
+  .sommaire-parties ul > li > p:first-of-type {
     font-size: 1.15rem;
     font-weight: 600;
   }
-  .sommaire-parties > ul > li > p + p {
+  .sommaire-parties ul > li > p + p {
     margin-block-start: 0.2rem;
     color: var(--bs-secondary-color, #555);
     line-height: 1.5;
   }
-  .sommaire-parties > ul > li a {
+  .sommaire-parties ul > li a {
     text-decoration: none;
   }
-  .sommaire-parties > ul > li a::after {
+  .sommaire-parties ul > li a::after {
     content: "";
     position: absolute;
     inset: 0;
   }
-  .sommaire-parties > ul > li:hover,
-  .sommaire-parties > ul > li:focus-within {
+  .sommaire-parties ul > li:hover,
+  .sommaire-parties ul > li:focus-within {
     background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
   }
   .sommaire-parties .a-venir {
     color: var(--bs-secondary-color, #6c757d);
+  }
+  /* Étiquette discrète du compte national d'une partie (`compte:`), sous son titre. */
+  .etiquette-compte {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding-block: 0.05rem;
+    padding-inline: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  .sommaire-parties .compte-vide {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sélecteur de vues (pages de plan) : la vue courante en gras. */
+  .selecteur-plan {
+    font-size: 0.95rem;
+    padding-block: 0.5rem;
+    padding-inline: 0.75rem;
+    margin-block-end: 1.25rem;
+    border-inline-start: 3px solid rgba(var(--bs-primary-rgb, 13, 110, 253), 0.5);
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.04);
+  }
+  .selecteur-plan p {
+    margin: 0;
+  }
+
+  /* Pages générales au menu, groupées. */
+  .pages-generales ul {
+    padding-inline-start: 1.25rem;
+    margin-block-end: 1rem;
+  }
+  .pages-generales li {
+    margin-block-end: 0.25rem;
   }
 
   /* Sommaire numéroté des volumes */
@@ -209,8 +248,9 @@ div.csl-indent {
      livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
      L'orientation se déduit donc de l'URL. -->
 <script>
-  if (/\/ar\//.test(location.pathname)) {
-    document.documentElement.setAttribute("lang", "ar");
+  var rtl = location.pathname.match(/\/(ar|fa|he|ur)\//);
+  if (rtl) {
+    document.documentElement.setAttribute("lang", rtl[1]);
     document.documentElement.setAttribute("dir", "rtl");
   }
 </script>
@@ -301,7 +341,6 @@ window.Quarto = {
 </header>
 
 
-<p><a href="index.html">← Retour à l’accueil</a></p>
 <!-- BROUILLON (chantier annexe-dette) — à relire. Matière : docs/notes/annexe-dette-publique.md.
      Squelette sourcé sur le droit et les périmètres ; les figures dépendent d'un module
      `precis/fr/figures/annexe_dette.py` encore à écrire et, pour la courbe maîtresse d'encours,
@@ -472,7 +511,7 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_dette_echeancier.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_20c23019_298a_4e6b_afb0_c7b86df7cf06" hidden="hidden">
+<table id="itables_42395b73_881b_4a0f_bd4f_950ee0179d74" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -538,7 +577,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_20c23019_298a_4e6b_afb0_c7b86df7cf06_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_42395b73_881b_4a0f_bd4f_950ee0179d74_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">encours_MUSD</th>
       <th style="border:1px solid #ddd;padding:8px">principal_MUSD</th>
@@ -610,12 +649,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2031</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">2022.5</td><td style="border:1px solid #ddd;padding:8px">297.7</td><td style="border:1px solid #ddd;padding:8px">2320.2</td><td style="border:1px solid #ddd;padding:8px">projeté</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2032</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">1344.1</td><td style="border:1px solid #ddd;padding:8px">264.6</td><td style="border:1px solid #ddd;padding:8px">1608.7</td><td style="border:1px solid #ddd;padding:8px">projeté</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2033</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">1530.2</td><td style="border:1px solid #ddd;padding:8px">230.8</td><td style="border:1px solid #ddd;padding:8px">1761.0</td><td style="border:1px solid #ddd;padding:8px">projeté</td></tr>
-</tbody></table></div><script>document.getElementById("itables_20c23019_298a_4e6b_afb0_c7b86df7cf06")?.removeAttribute("hidden");document.getElementById("itables_20c23019_298a_4e6b_afb0_c7b86df7cf06_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_42395b73_881b_4a0f_bd4f_950ee0179d74")?.removeAttribute("hidden");document.getElementById("itables_42395b73_881b_4a0f_bd4f_950ee0179d74_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_20c23019_298a_4e6b_afb0_c7b86df7cf06:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_42395b73_881b_4a0f_bd4f_950ee0179d74:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -687,7 +726,7 @@ Comment lire cette figure
 <div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
 <p><a href="figdata/fig_dette_echeancier_creanciers.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_29a9c5ef_0a2a_4c42_a085_469961b93a74" hidden="hidden">
+<table id="itables_615f2d2c_d833_4d76_bb94_5c3d3f9b8fce" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -753,7 +792,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_29a9c5ef_0a2a_4c42_a085_469961b93a74_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_615f2d2c_d833_4d76_bb94_5c3d3f9b8fce_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup></th>
       <th style="border:1px solid #ddd;padding:8px">annee</th>
       <th style="border:1px solid #ddd;padding:8px">creancier</th>
@@ -1330,12 +1369,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2133</td><td style="border:1px solid #ddd;padding:8px">2033</td><td style="border:1px solid #ddd;padding:8px">Saudi Arabia</td><td style="border:1px solid #ddd;padding:8px">41.5</td><td style="border:1px solid #ddd;padding:8px">5.0</td><td style="border:1px solid #ddd;padding:8px">46.5</td><td style="border:1px solid #ddd;padding:8px">projeté</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2129</td><td style="border:1px solid #ddd;padding:8px">2033</td><td style="border:1px solid #ddd;padding:8px">Spain</td><td style="border:1px solid #ddd;padding:8px">2.2</td><td style="border:1px solid #ddd;padding:8px">0.4</td><td style="border:1px solid #ddd;padding:8px">2.6</td><td style="border:1px solid #ddd;padding:8px">projeté</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2136</td><td style="border:1px solid #ddd;padding:8px">2033</td><td style="border:1px solid #ddd;padding:8px">World Bank-IBRD</td><td style="border:1px solid #ddd;padding:8px">364.3</td><td style="border:1px solid #ddd;padding:8px">96.2</td><td style="border:1px solid #ddd;padding:8px">460.5</td><td style="border:1px solid #ddd;padding:8px">projeté</td></tr>
-</tbody></table></div><script>document.getElementById("itables_29a9c5ef_0a2a_4c42_a085_469961b93a74")?.removeAttribute("hidden");document.getElementById("itables_29a9c5ef_0a2a_4c42_a085_469961b93a74_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_615f2d2c_d833_4d76_bb94_5c3d3f9b8fce")?.removeAttribute("hidden");document.getElementById("itables_615f2d2c_d833_4d76_bb94_5c3d3f9b8fce_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_29a9c5ef_0a2a_4c42_a085_469961b93a74:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_615f2d2c_d833_4d76_bb94_5c3d3f9b8fce:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1407,7 +1446,7 @@ Comment lire cette figure
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_dette_cout_exterieur.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_126914e9_35d0_492c_ae18_30e1b2c1137b" hidden="hidden">
+<table id="itables_c44f9e32_4ab0_4f6d_89fb_5a3f93a6ab27" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1473,7 +1512,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_126914e9_35d0_492c_ae18_30e1b2c1137b_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_c44f9e32_4ab0_4f6d_89fb_5a3f93a6ab27_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">interets_MUSD</th>
       <th style="border:1px solid #ddd;padding:8px">encours_MUSD</th>
@@ -1534,12 +1573,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">553.5</td><td style="border:1px solid #ddd;padding:8px">22091.4</td><td style="border:1px solid #ddd;padding:8px">2.56</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">649.2</td><td style="border:1px solid #ddd;padding:8px">20842.6</td><td style="border:1px solid #ddd;padding:8px">2.94</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">602.8</td><td style="border:1px solid #ddd;padding:8px">21007.3</td><td style="border:1px solid #ddd;padding:8px">2.89</td></tr>
-</tbody></table></div><script>document.getElementById("itables_126914e9_35d0_492c_ae18_30e1b2c1137b")?.removeAttribute("hidden");document.getElementById("itables_126914e9_35d0_492c_ae18_30e1b2c1137b_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_c44f9e32_4ab0_4f6d_89fb_5a3f93a6ab27")?.removeAttribute("hidden");document.getElementById("itables_c44f9e32_4ab0_4f6d_89fb_5a3f93a6ab27_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_126914e9_35d0_492c_ae18_30e1b2c1137b:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_c44f9e32_4ab0_4f6d_89fb_5a3f93a6ab27:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1611,7 +1650,7 @@ Comment lire cette figure
 <div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
 <p><a href="figdata/fig_dette_devises.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_e5cefff2_a817_4ece_a126_054833b25673" hidden="hidden">
+<table id="itables_46be64c0_f766_4089_8d27_d30f52bd5dbd" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1677,7 +1716,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_e5cefff2_a817_4ece_a126_054833b25673_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_46be64c0_f766_4089_8d27_d30f52bd5dbd_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">eur_pct</th>
       <th style="border:1px solid #ddd;padding:8px">usd_pct</th>
@@ -1701,12 +1740,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">57.9</td><td style="border:1px solid #ddd;padding:8px">18.8</td><td style="border:1px solid #ddd;padding:8px">7.2</td><td style="border:1px solid #ddd;padding:8px">3.9</td><td style="border:1px solid #ddd;padding:8px">12.2</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">58.2</td><td style="border:1px solid #ddd;padding:8px">20.6</td><td style="border:1px solid #ddd;padding:8px">6.8</td><td style="border:1px solid #ddd;padding:8px">4.0</td><td style="border:1px solid #ddd;padding:8px">10.4</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">56.5</td><td style="border:1px solid #ddd;padding:8px">24.4</td><td style="border:1px solid #ddd;padding:8px">5.9</td><td style="border:1px solid #ddd;padding:8px">4.5</td><td style="border:1px solid #ddd;padding:8px">8.7</td></tr>
-</tbody></table></div><script>document.getElementById("itables_e5cefff2_a817_4ece_a126_054833b25673")?.removeAttribute("hidden");document.getElementById("itables_e5cefff2_a817_4ece_a126_054833b25673_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_46be64c0_f766_4089_8d27_d30f52bd5dbd")?.removeAttribute("hidden");document.getElementById("itables_46be64c0_f766_4089_8d27_d30f52bd5dbd_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_e5cefff2_a817_4ece_a126_054833b25673:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_46be64c0_f766_4089_8d27_d30f52bd5dbd:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1777,7 +1816,7 @@ Comment lire cette figure
 <div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
 <p><a href="figdata/fig_dette_effet_change.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_727008f5_0b44_4fcd_ba1b_f17a5d4ea660" hidden="hidden">
+<table id="itables_33319cc7_62e0_4738_9bf9_24f92bdb38f2" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1843,7 +1882,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_727008f5_0b44_4fcd_ba1b_f17a5d4ea660_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_33319cc7_62e0_4738_9bf9_24f92bdb38f2_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">variation_MDT</th>
       <th style="border:1px solid #ddd;padding:8px">effet_change_MDT</th>
@@ -1869,12 +1908,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">2925.1</td><td style="border:1px solid #ddd;padding:8px">1340.1</td><td style="border:1px solid #ddd;padding:8px">1585.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">-983.0</td><td style="border:1px solid #ddd;padding:8px">1236.1</td><td style="border:1px solid #ddd;padding:8px">-2219.1</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">-5763.0</td><td style="border:1px solid #ddd;padding:8px">-303.8</td><td style="border:1px solid #ddd;padding:8px">-5459.2</td></tr>
-</tbody></table></div><script>document.getElementById("itables_727008f5_0b44_4fcd_ba1b_f17a5d4ea660")?.removeAttribute("hidden");document.getElementById("itables_727008f5_0b44_4fcd_ba1b_f17a5d4ea660_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_33319cc7_62e0_4738_9bf9_24f92bdb38f2")?.removeAttribute("hidden");document.getElementById("itables_33319cc7_62e0_4738_9bf9_24f92bdb38f2_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_727008f5_0b44_4fcd_ba1b_f17a5d4ea660:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_33319cc7_62e0_4738_9bf9_24f92bdb38f2:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1956,7 +1995,7 @@ Comment lire cette figure
 <div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
 <p><a href="figdata/fig_dette_liquidite.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_56eca300_f5e0_4f08_b9c9_ed92563de46c" hidden="hidden">
+<table id="itables_ea3c19c1_9113_40c9_96e8_4edcecb98421" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2022,7 +2061,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_56eca300_f5e0_4f08_b9c9_ed92563de46c_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_ea3c19c1_9113_40c9_96e8_4edcecb98421_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>code</th>
       <th style="border:1px solid #ddd;padding:8px">annee</th>
       <th style="border:1px solid #ddd;padding:8px">service_dette_pct_export</th>
@@ -2077,12 +2116,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">15.73</td><td style="border:1px solid #ddd;padding:8px">4.00</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">13.08</td><td style="border:1px solid #ddd;padding:8px">4.60</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">16.19</td><td style="border:1px solid #ddd;padding:8px">4.50</td></tr>
-</tbody></table></div><script>document.getElementById("itables_56eca300_f5e0_4f08_b9c9_ed92563de46c")?.removeAttribute("hidden");document.getElementById("itables_56eca300_f5e0_4f08_b9c9_ed92563de46c_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_ea3c19c1_9113_40c9_96e8_4edcecb98421")?.removeAttribute("hidden");document.getElementById("itables_ea3c19c1_9113_40c9_96e8_4edcecb98421_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_56eca300_f5e0_4f08_b9c9_ed92563de46c:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_ea3c19c1_9113_40c9_96e8_4edcecb98421:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2171,7 +2210,7 @@ Comment lire cette figure
 <div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
 <p><a href="figdata/fig_dette_interieure.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_9bb0c82e_490f_41bc_808a_a10f06cbf2ee" hidden="hidden">
+<table id="itables_ae3ed65d_8b09_49c8_a2da_b70fd7fa9b13" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2237,7 +2276,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_9bb0c82e_490f_41bc_808a_a10f06cbf2ee_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_ae3ed65d_8b09_49c8_a2da_b70fd7fa9b13_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">etat_interieur_MDT</th>
       <th style="border:1px solid #ddd;padding:8px">etat_exterieur_MDT</th>
@@ -2270,12 +2309,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">59797.0</td><td style="border:1px solid #ddd;padding:8px">66874.0</td><td style="border:1px solid #ddd;padding:8px">126672.0</td><td style="border:1px solid #ddd;padding:8px">47.2</td><td style="border:1px solid #ddd;padding:8px">52.8</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">73103.0</td><td style="border:1px solid #ddd;padding:8px">62539.0</td><td style="border:1px solid #ddd;padding:8px">135642.0</td><td style="border:1px solid #ddd;padding:8px">53.9</td><td style="border:1px solid #ddd;padding:8px">46.1</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">86178.0</td><td style="border:1px solid #ddd;padding:8px">55487.0</td><td style="border:1px solid #ddd;padding:8px">141665.0</td><td style="border:1px solid #ddd;padding:8px">60.8</td><td style="border:1px solid #ddd;padding:8px">39.2</td></tr>
-</tbody></table></div><script>document.getElementById("itables_9bb0c82e_490f_41bc_808a_a10f06cbf2ee")?.removeAttribute("hidden");document.getElementById("itables_9bb0c82e_490f_41bc_808a_a10f06cbf2ee_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_ae3ed65d_8b09_49c8_a2da_b70fd7fa9b13")?.removeAttribute("hidden");document.getElementById("itables_ae3ed65d_8b09_49c8_a2da_b70fd7fa9b13_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_9bb0c82e_490f_41bc_808a_a10f06cbf2ee:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_ae3ed65d_8b09_49c8_a2da_b70fd7fa9b13:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2362,7 +2401,7 @@ Comment lire cette figure
 <div id="tabset-11-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-11-2-tab">
 <p><a href="figdata/fig_dette_garanties_encours.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_7bab0a8c_ae47_4569_8903_62781a6c08f2" hidden="hidden">
+<table id="itables_21789b24_924c_4975_b0ae_e8ae6a16f8b7" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2428,7 +2467,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_7bab0a8c_ae47_4569_8903_62781a6c08f2_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_21789b24_924c_4975_b0ae_e8ae6a16f8b7_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>grandeur</th>
       <th style="border:1px solid #ddd;padding:8px">annee</th>
       <th style="border:1px solid #ddd;padding:8px">encours_exterieur</th>
@@ -2443,12 +2482,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">12209.3</td><td style="border:1px solid #ddd;padding:8px">6532.7</td><td style="border:1px solid #ddd;padding:8px">18742.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">11770.6</td><td style="border:1px solid #ddd;padding:8px">8592.5</td><td style="border:1px solid #ddd;padding:8px">20363.1</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">12539.8</td><td style="border:1px solid #ddd;padding:8px">8843.5</td><td style="border:1px solid #ddd;padding:8px">21383.3</td></tr>
-</tbody></table></div><script>document.getElementById("itables_7bab0a8c_ae47_4569_8903_62781a6c08f2")?.removeAttribute("hidden");document.getElementById("itables_7bab0a8c_ae47_4569_8903_62781a6c08f2_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_21789b24_924c_4975_b0ae_e8ae6a16f8b7")?.removeAttribute("hidden");document.getElementById("itables_21789b24_924c_4975_b0ae_e8ae6a16f8b7_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_7bab0a8c_ae47_4569_8903_62781a6c08f2:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_21789b24_924c_4975_b0ae_e8ae6a16f8b7:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2599,7 +2638,7 @@ Comment lire cette figure
 <div id="tabset-13-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-13-2-tab">
 <p><a href="figdata/fig_dette_dynamique.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_670c68f2_79c0_43f4_809f_d529f30bc8e1" hidden="hidden">
+<table id="itables_33d684d6_9d64_4005_a12f_facfd198b5ee" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2665,7 +2704,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_670c68f2_79c0_43f4_809f_d529f30bc8e1_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_33d684d6_9d64_4005_a12f_facfd198b5ee_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">dette_pct_pib</th>
       <th style="border:1px solid #ddd;padding:8px">variation</th>
@@ -2712,12 +2751,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">84.60</td><td style="border:1px solid #ddd;padding:8px">2.21</td><td style="border:1px solid #ddd;padding:8px">7.79</td><td style="border:1px solid #ddd;padding:8px">-5.66</td><td style="border:1px solid #ddd;padding:8px">0.08</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">84.90</td><td style="border:1px solid #ddd;padding:8px">0.30</td><td style="border:1px solid #ddd;padding:8px">6.75</td><td style="border:1px solid #ddd;padding:8px">-5.31</td><td style="border:1px solid #ddd;padding:8px">-1.14</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">82.07</td><td style="border:1px solid #ddd;padding:8px">-2.83</td><td style="border:1px solid #ddd;padding:8px">5.36</td><td style="border:1px solid #ddd;padding:8px">-6.32</td><td style="border:1px solid #ddd;padding:8px">-1.87</td></tr>
-</tbody></table></div><script>document.getElementById("itables_670c68f2_79c0_43f4_809f_d529f30bc8e1")?.removeAttribute("hidden");document.getElementById("itables_670c68f2_79c0_43f4_809f_d529f30bc8e1_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_33d684d6_9d64_4005_a12f_facfd198b5ee")?.removeAttribute("hidden");document.getElementById("itables_33d684d6_9d64_4005_a12f_facfd198b5ee_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_670c68f2_79c0_43f4_809f_d529f30bc8e1:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_33d684d6_9d64_4005_a12f_facfd198b5ee:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2797,7 +2836,7 @@ Comment lire cette figure
 <div id="tabset-14-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-14-2-tab">
 <p><a href="figdata/fig_dette_valeur_dinar.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_0e89d1e1_4b27_43e1_9fa7_efc4ae3fccb3" hidden="hidden">
+<table id="itables_ba38e959_1fd7_40e9_86e8_c79b9ad1ea26" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2863,7 +2902,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_0e89d1e1_4b27_43e1_9fa7_efc4ae3fccb3_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_ba38e959_1fd7_40e9_86e8_c79b9ad1ea26_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">indice_base1970</th>
       <th style="border:1px solid #ddd;padding:8px">dinar_par_usd</th>
@@ -2932,12 +2971,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">1855.70</td><td style="border:1px solid #ddd;padding:8px">3.11</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">1986.00</td><td style="border:1px solid #ddd;padding:8px">3.11</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2092.72</td><td style="border:1px solid #ddd;padding:8px">3.00</td></tr>
-</tbody></table></div><script>document.getElementById("itables_0e89d1e1_4b27_43e1_9fa7_efc4ae3fccb3")?.removeAttribute("hidden");document.getElementById("itables_0e89d1e1_4b27_43e1_9fa7_efc4ae3fccb3_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_ba38e959_1fd7_40e9_86e8_c79b9ad1ea26")?.removeAttribute("hidden");document.getElementById("itables_ba38e959_1fd7_40e9_86e8_c79b9ad1ea26_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_0e89d1e1_4b27_43e1_9fa7_efc4ae3fccb3:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_ba38e959_1fd7_40e9_86e8_c79b9ad1ea26:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -3009,7 +3048,7 @@ Comment lire cette figure
 <div id="tabset-15-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-15-2-tab">
 <p><a href="figdata/fig_dette_inflation_canaux.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_cc522cdc_548a_4344_8c89_d293b9b22df8" hidden="hidden">
+<table id="itables_fb344ec5_e1a8_43cb_a112_5c5cccff1365" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -3075,7 +3114,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_cc522cdc_548a_4344_8c89_d293b9b22df8_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_fb344ec5_e1a8_43cb_a112_5c5cccff1365_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">infl</th>
       <th style="border:1px solid #ddd;padding:8px">canal_dilution</th>
@@ -3106,12 +3145,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">9.33</td><td style="border:1px solid #ddd;padding:8px">-7.16</td><td style="border:1px solid #ddd;padding:8px">0.83</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">7.02</td><td style="border:1px solid #ddd;padding:8px">-5.57</td><td style="border:1px solid #ddd;padding:8px">-0.19</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">5.37</td><td style="border:1px solid #ddd;padding:8px">-4.22</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_cc522cdc_548a_4344_8c89_d293b9b22df8")?.removeAttribute("hidden");document.getElementById("itables_cc522cdc_548a_4344_8c89_d293b9b22df8_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_fb344ec5_e1a8_43cb_a112_5c5cccff1365")?.removeAttribute("hidden");document.getElementById("itables_fb344ec5_e1a8_43cb_a112_5c5cccff1365_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_cc522cdc_548a_4344_8c89_d293b9b22df8:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_fb344ec5_e1a8_43cb_a112_5c5cccff1365:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -3200,7 +3239,7 @@ Comment lire cette figure
 <div id="tabset-17-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-17-2-tab">
 <p><a href="figdata/fig_dette_cout.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_6b2842c1_894f_43b1_98ad_ddf1c5000a48" hidden="hidden">
+<table id="itables_8aac38d2_c3ad_4cce_b2bb_ee83308f0e70" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -3266,7 +3305,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_6b2842c1_894f_43b1_98ad_ddf1c5000a48_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_8aac38d2_c3ad_4cce_b2bb_ee83308f0e70_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>annee</th>
       <th style="border:1px solid #ddd;padding:8px">source</th>
       <th style="border:1px solid #ddd;padding:8px">r_pct</th>
@@ -3311,12 +3350,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">MdF-exécution</td><td style="border:1px solid #ddd;padding:8px">4.48</td><td style="border:1px solid #ddd;padding:8px">6.01</td><td style="border:1px solid #ddd;padding:8px">-1.53</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">MdF-exécution</td><td style="border:1px solid #ddd;padding:8px">5.07</td><td style="border:1px solid #ddd;padding:8px">7.42</td><td style="border:1px solid #ddd;padding:8px">-2.35</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">MdF-exécution</td><td style="border:1px solid #ddd;padding:8px">4.96</td><td style="border:1px solid #ddd;padding:8px">6.72</td><td style="border:1px solid #ddd;padding:8px">-1.76</td></tr>
-</tbody></table></div><script>document.getElementById("itables_6b2842c1_894f_43b1_98ad_ddf1c5000a48")?.removeAttribute("hidden");document.getElementById("itables_6b2842c1_894f_43b1_98ad_ddf1c5000a48_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_8aac38d2_c3ad_4cce_b2bb_ee83308f0e70")?.removeAttribute("hidden");document.getElementById("itables_8aac38d2_c3ad_4cce_b2bb_ee83308f0e70_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_6b2842c1_894f_43b1_98ad_ddf1c5000a48:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_8aac38d2_c3ad_4cce_b2bb_ee83308f0e70:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 

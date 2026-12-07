@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-04
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
 # séries (tunisia_data) : budget-missions-execute
 # sources (citation) : @gbo-rap-missions
 # fiches : 
 # méthode/hypothèses : 
-# note : Les crédits exécutés par mission, dépouillés des rapports annuels de performance, 2016-2023
+# note : Les crédits exécutés par mission, tirés des rapports annuels de performance, 2016-2023
 annee,mission,paye_MDT,engage_MDT,regime,taux_execution_imprime_pct,note
 2018,affaires-etrangeres,236.1,,paiements seuls,111.7,CP seulement (ancienne nomenclature) ; dépassement des crédits (prévu 211 324)
 2019,affaires-etrangeres,249.8,,paiements seuls,98.8,version FR ; CP seulement ; prévu LFC 252 798
@@ -35,7 +35,7 @@ annee,mission,paye_MDT,engage_MDT,regime,taux_execution_imprime_pct,note
 2021,commerce,2299.4,2299.0,LOB 2019 (hors ressources propres),"95,44","Taux engagé 95,45 % ; version AR (2022-08_RAP 2021 version finale COMMERCE.pdf, p. 7-8) identique ; retenue l'édition la plus récente (mars 2023)."
 2022,commerce,3915.4,3916.1,LOB 2019 (hors ressources propres),"98,5","Taux engagé 98,4 % (tableau 1) ; le tableau 2 (p. 6) imprime 89.4 pour l'engagé, coquille probable de 98,4."
 2023,commerce,3934.3,3939.7,LOB 2019 (hors ressources propres),99,"Taux engagé 99,2 %."
-2018,culture,273.2,,paiements seuls,103.28,"CP seulement ; texte PDF à chiffres brouillés, valeurs relevées par OCR de la p.7 et validées par arithmétique (prévu LFC 264 505, écart +8 679)"
+2018,culture,273.2,,paiements seuls,103.28,"CP seulement ; texte PDF à chiffres brouillés, valeurs reconstituées d'après la p. 7 et validées par arithmétique (prévu LFC 264 505, écart +8 679)"
 2019,culture,319.1,,paiements seuls,106,version FR ; CP seulement ; prévu 300 146 ; tableau détaillé p.15
 2020,culture,351.6,414.2,LOB 2019 (hors ressources propres),72/103,y compris subvention du fonds (7 000) ; prévu LFC 578 966 / 341 000 ; concordant version FR 2022-02 p.6
 2021,culture,354.1,376.2,LOB 2019 (hors ressources propres),43.25/98.6,"hors fonds (7 000) ; texte PDF corrompu, valeurs lues sur l'image de la p.8 (tableau 2) ; ligne engagements incohérente dans la source (montant -204 647 et taux 43,25 % ne collent pas avec 376 182/355 100) ; paiements cohérents (357 853 - 3 761)"

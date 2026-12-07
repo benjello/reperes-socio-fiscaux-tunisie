@@ -23,6 +23,7 @@ bct-ipc-base2015:
       - [" (ceux de 2021 et de 2025 coupent le libellé sur trois lignes ; ils sont lus depuis le 2026-10-08)", ""]
       - ["toutes les années communes concordent, et le script LÈVE en cas de divergence — un indice", "toutes les années communes concordent — un indice"]
       - ["La colonne `rapports_concordants` compte les rapports qui impriment la valeur : 2025 (186,3) n'en a qu'UN, le Rapport annuel 2025", "2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025"]
+      - ["EST POSÉE PAR DÉFINITION, non lue :", "EST POSÉE PAR DÉFINITION, et non imprimée :"]
 
 croissances-revenus-prix:
   caveats:
@@ -167,6 +168,9 @@ steg-prelevements-gaz:
   perimetre:
     remplacer:
       - ["une ligne par (année, source_gaz) : `redevance_consommee`, `achats_contractuels`, `achats_additionnels` (gaz algérien ; 2001-2006 : `gaz_algerien_non_ventile`), `miskar`, `autres_gaz_national` (somme des lignes imprimées du gaz national hors Miskar, énumérées dans `detail`), `total_preleve` ; et, 2019-2024, `total_des_achats_gaz` d'un autre tableau", "une ligne par année et par source de gaz : redevance consommée, achats contractuels, achats additionnels (gaz algérien ; 2001-2006 : gaz algérien non ventilé), Miskar, autre gaz national (somme des lignes imprimées du gaz national hors Miskar, chacune énumérée), total prélevé ; et, 2019-2024, le total des achats de gaz d'un autre tableau"]
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE : 2022-2024.", "SAISIS À LA MAIN : 2022-2024."]
 
 steg-facture-combustibles:
   perimetre:
@@ -245,6 +249,10 @@ lf-tableau-a-caisses:
   caveats:
     remplacer:
       - ["(réalisations absentes du JORT, report au backlog)", "(réalisations absentes du JORT)"]
+      - ["TABLEAUX A SCANNÉS SANS COUCHE TEXTE : lecture à l'image, non océrisés en masse.", "TABLEAUX A SCANNÉS, SANS TEXTE NUMÉRIQUE : saisie à la main."]
+  perimetre:
+    remplacer:
+      - ["Lu à l'image au tableau A scanné le 10 novembre 2026", "Saisi à la main au tableau A scanné"]
 
 # --- volume « Les entreprises publiques » (chapitres rétablis le 2026-12-04) ---
 
@@ -254,6 +262,10 @@ entreprises-publiques-ratios-bancaires:
       - ["Toutes les grandeurs brutes sont LUES À L'IMAGE des états financiers (pdftoppm puis lecture), après qu'une construction antérieure sur une couche générée se soit révélée fausse (résultat net mal lu, frais de personnel reclassés).", "Toutes les grandeurs brutes sont LUES SUR L'IMAGE des états financiers, une lecture antérieure du texte numérisé s'étant révélée fausse (résultat net mal lu, frais de personnel reclassés)."]
       - ["les retraitements entre éditions sont signalés dans les remarques des fichiers raw, non corrigés.", "les retraitements entre éditions sont signalés, non corrigés."]
       - ["avec le `bq_coefficient_exploitation` des fiches du ministère des Finances", "avec le coefficient d'exploitation des fiches du ministère des Finances"]
+      - ["capitaux propres) non lu toutes les années", "capitaux propres) non repris toutes les années"]
+  perimetre:
+    remplacer:
+      - ["bilans RE-LUS À L'IMAGE de leurs", "bilans (SAISIS À LA MAIN) de leurs"]
 
 entreprises-publiques-fiches-entreprises:
   caveats:
@@ -410,6 +422,8 @@ bct-ra-bdp-1978-1996:
     remplacer:
       - ["; `couche_texte` dit si le nombre s'y retrouve", "; une colonne dit si le nombre s'y retrouve"]
       - [" Voir sources/bct-balance-paiements.md.", ""]
+      - ["Valeurs relues à l'image : la couche texte perd les signes ;", "Valeurs vérifiées sur la page imprimée : le texte numérique perd les signes ;"]
+      - ["Ratios au PIB non transcrits.", "Ratios au PIB non repris."]
 
 bct-ra-bdp-1978-1996-raccord:
   perimetre:
@@ -421,6 +435,259 @@ bct-ra-recettes-ordinaires:
     remplacer:
       - ["(`lecture` = « illisible »)", "(marquées « illisible »)"]
       - [" Voir sources/bct-rapports-annuels-tableaux.md.", ""]
+      - ["Six cellules illisibles dans la couche texte (marquées « illisible ») et non relues à l'image ; totaux absents de la couche en", "Six cellules illisibles dans le texte numérique (marquées « illisible ») et non vérifiées sur la page imprimée ; totaux absents du texte numérique en"]
+      - ["Prévisions, variations et parts non transcrites.", "Prévisions, variations et parts non reprises."]
+      - ["non versées (couche texte chiffrée ou tableau non localisé).", "non versées (texte numérique inutilisable ou tableau non localisé)."]
   unite:
     remplacer:
       - ["millions de dinars courants (`valeur_mdt`) ;", "millions de dinars courants ;"]
+  perimetre:
+    remplacer:
+      - ["tels que la couche texte les donne ;", "tels que le texte numérique les donne ;"]
+
+# Jargon de relevé (« lu à l'image », « couche texte », « non lu », « OCR », « dépouillé »…),
+# révélé par socle-check-jargon sur le site assemblé (étape 7 du helper de section, 2026-12-07).
+
+masse-salariale-reconciliation:
+  caveats:
+    remplacer:
+      - ["sont transcrits sans page et n'ont pas été relus.", "sont transcrits sans page ni vérification dans leur document."]
+
+caisses-effectifs-minfin:
+  caveats:
+    remplacer:
+      - ["sont en arabe et n'ont pas été dépouillées.", "sont en arabe et ne sont pas reprises ici."]
+
+finances-locales-ins-comptes:
+  caveats:
+    remplacer:
+      - ["Huit milliers déplacés dans la couche texte remis en place", "Huit milliers déplacés dans le texte numérique du document remis en place"]
+
+finances-locales-bm-1985-2012:
+  caveats:
+    remplacer:
+      - ["lues à l'image pour 1992 (couche OCR fautive : 2 561 et non 2 661) et 1997", "vérifiées sur la page imprimée pour 1992 (2 561, et non 2 661 comme le donne le texte numérique) et 1997"]
+
+compensation-prevu-realise:
+  caveats:
+    remplacer:
+      - ["Lois de finances initiales de 2012, 2014 et 2015 non lues.", "Lois de finances initiales de 2012, 2014 et 2015 non reprises."]
+
+compensation-recettes-caisse:
+  caveats:
+    remplacer:
+      - ["libellé arabe non relu à l'image.", "libellé arabe non vérifié sur la page imprimée."]
+
+atmp-sinistres-declares-2012-2022-bruts:
+  caveats:
+    remplacer:
+      - ["puis retrouvées une à une dans la couche texte des pages.", "puis vérifiées une à une dans le texte du document."]
+
+bct-programmes-emploi-dotations:
+  caveats:
+    remplacer:
+      - ["toutes relues à l'image.", "toutes vérifiées sur la page imprimée."]
+
+tva-credit-restitutions-sources:
+  caveats:
+    remplacer:
+      - ["Les diapositives du groupe de travail sont lues à l'image, sans contrôle automatique.", "Les valeurs des diapositives du groupe de travail sont saisies à la main, sans contrôle automatique."]
+
+cnss-salaire-moyen-declare-smig:
+  caveats:
+    remplacer:
+      - ["Édition 2006 lue à l'image.", "Édition 2006 saisie à la main."]
+
+conventions-collectives-salaire-entree:
+  caveats:
+    remplacer:
+      - ["; non lus : avenants antérieurs", "; non repris : avenants antérieurs"]
+
+finances-locales-fccl-lois-de-finances:
+  caveats:
+    remplacer:
+      - ["(tiret lu à l'image en 1996 et 1997 ; ligne sans somme en 2014-2015, couche texte)", "(tiret imprimé en 1996 et 1997 ; ligne sans somme en 2014-2015)"]
+      - ["LU À L'IMAGE, l'océrisation n'ayant servi qu'à trouver la page ;", "SAISI À LA MAIN ;"]
+      - ["1998-2010 non lus.", "1998-2010 non repris."]
+
+pnafn-transfert-smig-banque-mondiale:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE (400 dpi), chaque étiquette au-dessus de sa barre ;", "VALEURS DES ÉTIQUETTES DU GRAPHIQUE, chacune au-dessus de sa barre ;"]
+      - ["n'a pas d'étiquettes : NON LUE ;", "n'a pas d'étiquettes : NON CHIFFRÉE ;"]
+      - ["est sans étiquettes : non lue.", "est sans étiquettes : non chiffrée."]
+
+transport-soutien-par-societe:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE (cinq tableaux).", "CINQ TABLEAUX SAISIS À LA MAIN."]
+
+transport-abonnements-scolaires:
+  caveats:
+    remplacer:
+      - ["(contrôlé). LU À L'IMAGE.", "(contrôlé). SAISI À LA MAIN."]
+
+jort-transport-tarifs-reperes:
+  caveats:
+    remplacer:
+      - ["Barèmes intermédiaires NON LUS :", "Barèmes intermédiaires NON REPRIS :"]
+      - ["LU À L'IMAGE (97 valeurs).", "97 VALEURS SAISIES À LA MAIN."]
+
+ins-bms-prix-transport:
+  caveats:
+    remplacer:
+      - ["; couche texte, RELUE À L'IMAGE sur 18 numéros", "; texte du document, VÉRIFIÉ SUR LA PAGE IMPRIMÉE pour 18 numéros"]
+      - ["Billet de train et abonnement : couche texte, relue à l'image sur cinq numéros seulement.", "Billet de train et abonnement : texte du document, vérifié sur la page imprimée pour cinq numéros seulement."]
+      - ["dinars jusqu'au numéro d'avril 2017", "dinars jusqu'à l'édition d'avril 2017"]
+
+bm-livre-blanc-2016-transport-trafic-comptes:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE. Montants courants.", "SAISI À LA MAIN. Montants courants."]
+
+minfin-entreprises-publiques-transport-trafic-comptes:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE. Montants courants.", "SAISI À LA MAIN. Montants courants."]
+
+jort-lf-caisse-transports-routiers:
+  caveats:
+    remplacer:
+      - ["lois de finances complémentaires non lues ;", "lois de finances complémentaires non reprises ;"]
+      - ["LU À L'IMAGE les 12 et 13 octobre 2026.", "SAISI À LA MAIN."]
+
+jort-lf-credits-programmes-incitations:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE le 13 octobre 2026 ;", "SAISI À LA MAIN ;"]
+
+bct-foprodi-fonapra:
+  caveats:
+    remplacer:
+      - ["RELU À L'IMAGE (neuf tableaux).", "NEUF TABLEAUX VÉRIFIÉS SUR LA PAGE IMPRIMÉE."]
+
+entreprises-publiques-versements-transferts:
+  caveats:
+    remplacer:
+      - ["déclarés. LU À L'IMAGE.", "déclarés. SAISI À LA MAIN."]
+
+entreprises-publiques-transferts-par-entreprise:
+  caveats:
+    remplacer:
+      - ["LIGNES NULLES NON TRANSCRITES", "LIGNES NULLES NON REPRISES"]
+      - ["(transtu, sncft). LU À L'IMAGE.", "(transtu, sncft). SAISI À LA MAIN."]
+
+entreprises-publiques-etudes-rapportees:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE (onze pages), chaque citation retrouvée dans la couche texte.", "ONZE PAGES SAISIES À LA MAIN, chaque citation vérifiée dans le texte du document."]
+
+cnam-comptes-2011-2021:
+  caveats:
+    remplacer:
+      - ["2011-2015 LUS À L'IMAGE (document scanné", "2011-2015 SAISIS À LA MAIN (document scanné"]
+      - ["L'océrisation publiée par la CNAM", "La version texte publiée par la CNAM"]
+
+cnam-beneficiaires-cres-2008-2013:
+  caveats:
+    remplacer:
+      - ["Lu à l'image (rendu à 150 ppp) et recoupé sur la couche texte.", "Saisi à la main et recoupé sur le texte du document."]
+
+ins-enquete-emploi-occupes-type-contrat:
+  caveats:
+    remplacer:
+      - ["Quarante cases relues à l'image,", "Quarante cases vérifiées sur la page imprimée,"]
+
+banque-mondiale-2004-licenciements-economiques:
+  caveats:
+    remplacer:
+      - ["valeurs lues à l'image, recoupées", "valeurs saisies à la main, recoupées"]
+
+ins-emploi-duree-travail-2019:
+  caveats:
+    remplacer:
+      - [" (la fiche de plan disait p. 4). 24 nombres relus à l'image.", ". 24 nombres vérifiés sur la page imprimée."]
+
+jort-lf-plafond-garanties:
+  caveats:
+    remplacer:
+      - ["Lecture à l'image ou par océrisation (fascicules scannés), couche texte déchiffrée pour 1999-2004.", "Fascicules scannés, saisis à la main ou par lecture automatique ; texte numérique utilisé pour 1999-2004."]
+
+jort-lf-budget-ordinaire:
+  caveats:
+    remplacer:
+      - ["d'une loi à l'autre (non lu).", "d'une loi à l'autre (non repris)."]
+      - ["Non lus : budget ordinaire de 1958-59", "Non repris : budget ordinaire de 1958-59"]
+      - ["Fascicules scannés : lecture à l'image ou océrisation concordante (colonne lecture).", "Fascicules scannés : saisie à la main ou lecture automatique concordante."]
+
+cdc-cloture-entreprises-publiques-2003-2009:
+  caveats:
+    remplacer:
+      - ["tirés de la couche texte (police arabe non incorporée), chiffres lus à l'image.", "tirés du texte du document (police arabe non incorporée), chiffres saisis à la main."]
+
+entreprises-publiques-transferts-par-etablissement:
+  caveats:
+    remplacer:
+      - ["(ancien périmètre, édition LF 2020) non transcrit.", "(ancien périmètre, édition LF 2020) non repris."]
+      - ["2024 : loi de finances. LU À L'IMAGE.", "2024 : loi de finances. SAISI À LA MAIN."]
+
+bct-ra-revenus-participations:
+  caveats:
+    remplacer:
+      - ["(couche texte chiffrée, tableau non localisé)", "(texte numérique inutilisable, tableau non localisé)"]
+
+cdf-activite:
+  caveats:
+    remplacer:
+      - ["LU À L'IMAGE (pages de chiffres).", "PAGES DE CHIFFRES SAISIES À LA MAIN."]
+
+ins-repertoire-entreprises-tranche:
+  caveats:
+    remplacer:
+      - ["Éditions antérieures à 2016 non lues ;", "Éditions antérieures à 2016 non reprises ;"]
+
+ins-repertoire-emploi-tranche:
+  caveats:
+    remplacer:
+      - ["Éditions antérieures à 2016 non lues.", "Éditions antérieures à 2016 non reprises."]
+
+entreprises-publiques-ecart-individuel-groupe:
+  perimetre:
+    remplacer:
+      - ["lus à l'image à la fois des", "saisis à la main à la fois des"]
+  caveats:
+    remplacer:
+      - ["quelques postes mère non lus ;", "quelques postes mère non repris ;"]
+
+budget-missions-execute:
+  titre:
+    remplacer:
+      - ["Crédits exécutés par mission, dépouillés des rapports", "Crédits exécutés par mission, tirés des rapports"]
+  source_ligne:
+    remplacer:
+      - ["(gbo.tn et ministères), dépouillement 2026.", "(gbo.tn et ministères)."]
+
+cnat-tre:
+  caveats:
+    remplacer:
+      - ["dont le chiffre des milliers n'a pas été retrouvé)", "dont le chiffre des milliers est illisible)"]
+
+cnrps-pensions:
+  caveats:
+    remplacer:
+      - ["la couche texte des guides n'est pas fiable", "le texte numérique des guides n'est pas fiable"]
+
+bct-ra-recettes-ordinaires-controles:
+  caveats:
+    remplacer:
+      - ["Les écarts n'ont pas été relus à l'image : ils peuvent venir de l'impression ou de l'OCR de la Banque.", "Les écarts ne sont pas vérifiés sur la page imprimée : ils peuvent venir de l'impression ou du texte numérique de la Banque."]
+
+jort-lois-reglement-1954-1985:
+  perimetre:
+    remplacer:
+      - ["le mode de lecture (ocr confirmé par les identités imprimées, ou image)", "le mode de saisie (lecture automatique confirmée par les identités imprimées, ou saisie à la main)"]
+  caveats:
+    remplacer:
+      - ["(loi de règlement de 1986 et suivantes non lues)", "(lois de règlement de 1986 et suivantes non reprises)"]
+      - ["Tableaux annexés non transcrits", "Tableaux annexés non repris"]
+      - ["Lecture : 825 montants à l'image, 923 par OCR confirmé par au moins une identité imprimée.", "Saisie : 825 montants à la main, 923 par lecture automatique confirmée par au moins une identité imprimée."]

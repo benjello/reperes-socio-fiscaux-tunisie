@@ -697,7 +697,11 @@ def table_missions_execute() -> pd.DataFrame:
     # Le chemin du PDF source (`fichier`) et sa page sont de la tuyauterie de dépôt : la source
     # publiée est citée par @gbo-rap-missions (contrôle « jargon » de la recette).
     d = figtools.series(SERIE_MISSIONS_EXE)
-    return d.drop(columns=[c for c in ("fichier", "page_pdf") if c in d.columns])
+    d = d.drop(columns=[c for c in ("fichier", "page_pdf") if c in d.columns])
+    if "note" in d.columns:  # journal de relevé d'une note (2018, culture) ; le fait reste
+        d["note"] = d["note"].str.replace("valeurs relevées par OCR de la p.7",
+                                          "valeurs reconstituées d'après la p. 7", regex=False)
+    return d
 
 
 # --- figure 11 : qui dépensait — les chapitres (BOOST, 2008-2014) -------------

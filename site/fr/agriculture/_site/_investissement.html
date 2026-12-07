@@ -217,6 +217,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-2" data-socle-href="../index.html#partie-2">II. Les activités productives</a></li><li><a href="index.html" data-socle-href="index.html">L'agriculture</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -314,7 +374,7 @@ Figure&nbsp;5.1&nbsp;— Primes d’investissement agricole de l’APIA&nbsp;: a
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:17:33.887106</dc:date>
+    <dc:date>2026-12-07T09:47:53.794307</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -348,18 +408,18 @@ z
    <g id="ib-0" class="infobulle"><title>2010 · PIB : base 1997 → base 2015, rétropolée par l'INS (niveau + 4,9 %)</title>
     <path d="M 90.342847 330.631872 
 L 90.342847 28.063555 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="ma26dce6892" d="M 0 0 
+       <path id="m71c567d440" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#ma26dce6892" x="73.727663" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="73.727663" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -452,7 +512,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#ma26dce6892" x="106.958031" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="106.958031" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -484,7 +544,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#ma26dce6892" x="140.188398" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="140.188398" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -500,7 +560,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#ma26dce6892" x="173.418765" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="173.418765" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -516,7 +576,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#ma26dce6892" x="206.649133" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="206.649133" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -566,7 +626,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#ma26dce6892" x="239.8795" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="239.8795" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -603,7 +663,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#ma26dce6892" x="273.109867" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="273.109867" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -646,7 +706,7 @@ z
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use href="#ma26dce6892" x="306.340234" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="306.340234" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -694,7 +754,7 @@ z
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use href="#ma26dce6892" x="372.800969" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="372.800969" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -751,7 +811,7 @@ z
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use href="#ma26dce6892" x="406.031336" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="406.031336" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -767,7 +827,7 @@ z
     <g id="xtick_11">
      <g id="line2d_11">
       <g>
-       <use href="#ma26dce6892" x="439.261704" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="439.261704" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -783,7 +843,7 @@ z
     <g id="xtick_12">
      <g id="line2d_12">
       <g>
-       <use href="#ma26dce6892" x="472.492071" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="472.492071" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -799,7 +859,7 @@ z
     <g id="xtick_13">
      <g id="line2d_13">
       <g>
-       <use href="#ma26dce6892" x="505.722438" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="505.722438" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -815,7 +875,7 @@ z
     <g id="xtick_14">
      <g id="line2d_14">
       <g>
-       <use href="#ma26dce6892" x="538.952805" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m71c567d440" x="538.952805" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -834,16 +894,16 @@ z
      <g id="line2d_15">
       <path d="M 50.466406 330.631872 
 L 562.214062 330.631872 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_16">
       <defs>
-       <path id="m3e4cb88e50" d="M 0 0 
+       <path id="mc31db4998e" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m3e4cb88e50" x="50.466406" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc31db4998e" x="50.466406" y="330.631872" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -869,11 +929,11 @@ z
      <g id="line2d_17">
       <path d="M 50.466406 279.515504 
 L 562.214062 279.515504 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_18">
       <g>
-       <use href="#m3e4cb88e50" x="50.466406" y="279.515504" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc31db4998e" x="50.466406" y="279.515504" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -890,11 +950,11 @@ L 562.214062 279.515504
      <g id="line2d_19">
       <path d="M 50.466406 228.399136 
 L 562.214062 228.399136 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_20">
       <g>
-       <use href="#m3e4cb88e50" x="50.466406" y="228.399136" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc31db4998e" x="50.466406" y="228.399136" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -911,11 +971,11 @@ L 562.214062 228.399136
      <g id="line2d_21">
       <path d="M 50.466406 177.282768 
 L 562.214062 177.282768 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_22">
       <g>
-       <use href="#m3e4cb88e50" x="50.466406" y="177.282768" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc31db4998e" x="50.466406" y="177.282768" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_18">
@@ -932,11 +992,11 @@ L 562.214062 177.282768
      <g id="line2d_23">
       <path d="M 50.466406 126.1664 
 L 562.214062 126.1664 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_24">
       <g>
-       <use href="#m3e4cb88e50" x="50.466406" y="126.1664" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc31db4998e" x="50.466406" y="126.1664" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_19">
@@ -953,11 +1013,11 @@ L 562.214062 126.1664
      <g id="line2d_25">
       <path d="M 50.466406 75.050032 
 L 562.214062 75.050032 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_26">
       <g>
-       <use href="#m3e4cb88e50" x="50.466406" y="75.050032" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc31db4998e" x="50.466406" y="75.050032" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_20">
@@ -1187,9 +1247,9 @@ L 206.649133 214.306439
 L 239.8795 192.87725 
 L 273.109867 205.405531 
 L 306.340234 161.651079 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #08519c; stroke-width: 2.2; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #08519c; stroke-width: 2.2; stroke-linecap: square"></path>
     <defs>
-     <path id="me27bc42dfa" d="M 0 2.5 
+     <path id="m966d17169a" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -1201,29 +1261,29 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #08519c"></path>
     </defs>
-    <g clip-path="url(#pd0d3135c20)">
-     <use href="#me27bc42dfa" x="106.958031" y="183.789508" style="fill: #08519c; stroke: #08519c"></use>
-     <use href="#me27bc42dfa" x="140.188398" y="179.728831" style="fill: #08519c; stroke: #08519c"></use>
-     <use href="#me27bc42dfa" x="173.418765" y="209.577457" style="fill: #08519c; stroke: #08519c"></use>
-     <use href="#me27bc42dfa" x="206.649133" y="214.306439" style="fill: #08519c; stroke: #08519c"></use>
-     <use href="#me27bc42dfa" x="239.8795" y="192.87725" style="fill: #08519c; stroke: #08519c"></use>
-     <use href="#me27bc42dfa" x="273.109867" y="205.405531" style="fill: #08519c; stroke: #08519c"></use>
-     <use href="#me27bc42dfa" x="306.340234" y="161.651079" style="fill: #08519c; stroke: #08519c"></use>
+    <g clip-path="url(#pfda7cb6f8e)">
+     <use href="#m966d17169a" x="106.958031" y="183.789508" style="fill: #08519c; stroke: #08519c"></use>
+     <use href="#m966d17169a" x="140.188398" y="179.728831" style="fill: #08519c; stroke: #08519c"></use>
+     <use href="#m966d17169a" x="173.418765" y="209.577457" style="fill: #08519c; stroke: #08519c"></use>
+     <use href="#m966d17169a" x="206.649133" y="214.306439" style="fill: #08519c; stroke: #08519c"></use>
+     <use href="#m966d17169a" x="239.8795" y="192.87725" style="fill: #08519c; stroke: #08519c"></use>
+     <use href="#m966d17169a" x="273.109867" y="205.405531" style="fill: #08519c; stroke: #08519c"></use>
+     <use href="#m966d17169a" x="306.340234" y="161.651079" style="fill: #08519c; stroke: #08519c"></use>
     </g>
    </g>
    <g id="line2d_28">
     <path d="M 73.727663 96.245902 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #bc4c00; stroke-width: 2.2; stroke-linecap: square"></path>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #bc4c00; stroke-width: 2.2; stroke-linecap: square"></path>
     <defs>
-     <path id="m12189e774b" d="M -2.5 2.5 
+     <path id="m8e24f7211b" d="M -2.5 2.5 
 L 2.5 2.5 
 L 2.5 -2.5 
 L -2.5 -2.5 
 z
 " style="stroke: #bc4c00; stroke-linejoin: miter"></path>
     </defs>
-    <g clip-path="url(#pd0d3135c20)">
-     <use href="#m12189e774b" x="73.727663" y="96.245902" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+    <g clip-path="url(#pfda7cb6f8e)">
+     <use href="#m8e24f7211b" x="73.727663" y="96.245902" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="line2d_29">
@@ -1233,14 +1293,14 @@ L 439.261704 198.031072
 L 472.492071 157.711176 
 L 505.722438 249.619589 
 L 538.952805 228.087647 
-" clip-path="url(#pd0d3135c20)" style="fill: none; stroke: #bc4c00; stroke-width: 2.2; stroke-linecap: square"></path>
-    <g clip-path="url(#pd0d3135c20)">
-     <use href="#m12189e774b" x="372.800969" y="211.194235" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
-     <use href="#m12189e774b" x="406.031336" y="96.809633" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
-     <use href="#m12189e774b" x="439.261704" y="198.031072" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
-     <use href="#m12189e774b" x="472.492071" y="157.711176" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
-     <use href="#m12189e774b" x="505.722438" y="249.619589" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
-     <use href="#m12189e774b" x="538.952805" y="228.087647" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+" clip-path="url(#pfda7cb6f8e)" style="fill: none; stroke: #bc4c00; stroke-width: 2.2; stroke-linecap: square"></path>
+    <g clip-path="url(#pfda7cb6f8e)">
+     <use href="#m8e24f7211b" x="372.800969" y="211.194235" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+     <use href="#m8e24f7211b" x="406.031336" y="96.809633" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+     <use href="#m8e24f7211b" x="439.261704" y="198.031072" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+     <use href="#m8e24f7211b" x="472.492071" y="157.711176" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+     <use href="#m8e24f7211b" x="505.722438" y="249.619589" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+     <use href="#m8e24f7211b" x="538.952805" y="228.087647" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="patch_3">
@@ -1605,7 +1665,7 @@ L 65.666406 38.862305
 L 73.666406 38.862305 
 " style="fill: none; stroke: #08519c; stroke-width: 2.2; stroke-linecap: square"></path>
      <g>
-      <use href="#me27bc42dfa" x="65.666406" y="38.862305" style="fill: #08519c; stroke: #08519c"></use>
+      <use href="#m966d17169a" x="65.666406" y="38.862305" style="fill: #08519c; stroke: #08519c"></use>
      </g>
     </g>
     <g id="text_25">
@@ -1824,7 +1884,7 @@ L 65.666406 51.18293
 L 73.666406 51.18293 
 " style="fill: none; stroke: #bc4c00; stroke-width: 2.2; stroke-linecap: square"></path>
      <g>
-      <use href="#m12189e774b" x="65.666406" y="51.18293" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
+      <use href="#m8e24f7211b" x="65.666406" y="51.18293" style="fill: #bc4c00; stroke: #bc4c00; stroke-linejoin: miter"></use>
      </g>
     </g>
     <g id="text_26">
@@ -1961,7 +2021,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="pd0d3135c20">
+  <clippath id="pfda7cb6f8e">
    <rect x="50.466406" y="28.063555" width="511.747656" height="302.568317"></rect>
   </clippath>
  </defs>
@@ -1991,532 +2051,104 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_agri_apia_primes.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_f64a3954_d41f_4b39_b0f1_1e54a2b2893e" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_48d65b8c_db64_4d8f_bbbb_c4b2f7ad589b" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_f64a3954_d41f_4b39_b0f1_1e54a2b2893e_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Approuvées (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Approuvées,&nbsp;% dépenses de l’État
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Approuvées,&nbsp;% PIB
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Décaissées (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Décaissées,&nbsp;% dépenses de l’État
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Décaissées,&nbsp;% PIB
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Dépenses de l’État hors dette (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-PIB (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Base du PIB
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-54.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.381
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.092
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-14174.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-58883.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-minfin 2005-2009 (base 1997)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-38.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.266
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.057
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-14267.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-66139.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.233
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.059
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17143.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-67747.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-35.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.183
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.047
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19141.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-73895.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-36.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.164
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.046
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22011.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-79096.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-46.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.205
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.054
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22452.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85345.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-44.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.198
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.049
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22248.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-89802.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-63.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.261
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.066
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24112.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-95286.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-52.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.177
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.047
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-29822.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-112985.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-112.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.344
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.091
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-32672.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-122969.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-62.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.164
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.052
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37702.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-119502.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-89.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.221
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.068
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40234.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-131544.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-44.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.096
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.032
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-46219.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-139444.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-60.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.124
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.040
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-48622.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-149793.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-pib-ins 2010-2024 (base 2015)
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_f64a3954_d41f_4b39_b0f1_1e54a2b2893e")?.removeAttribute("hidden");document.getElementById("itables_f64a3954_d41f_4b39_b0f1_1e54a2b2893e_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_48d65b8c_db64_4d8f_bbbb_c4b2f7ad589b_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
+      <th style="border:1px solid #ddd;padding:8px">Approuvées (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Approuvées, % dépenses de l'État</th>
+      <th style="border:1px solid #ddd;padding:8px">Approuvées, % PIB</th>
+      <th style="border:1px solid #ddd;padding:8px">Décaissées (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Décaissées, % dépenses de l'État</th>
+      <th style="border:1px solid #ddd;padding:8px">Décaissées, % PIB</th>
+      <th style="border:1px solid #ddd;padding:8px">Dépenses de l'État hors dette (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">PIB (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Base du PIB</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">54.0</td><td style="border:1px solid #ddd;padding:8px">0.381</td><td style="border:1px solid #ddd;padding:8px">0.092</td><td style="border:1px solid #ddd;padding:8px">14174.5</td><td style="border:1px solid #ddd;padding:8px">58883.3</td><td style="border:1px solid #ddd;padding:8px">pib-minfin 2005-2009 (base 1997)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">38.0</td><td style="border:1px solid #ddd;padding:8px">0.266</td><td style="border:1px solid #ddd;padding:8px">0.057</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">14267.4</td><td style="border:1px solid #ddd;padding:8px">66139.7</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">0.233</td><td style="border:1px solid #ddd;padding:8px">0.059</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">17143.3</td><td style="border:1px solid #ddd;padding:8px">67747.3</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">0.183</td><td style="border:1px solid #ddd;padding:8px">0.047</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">19141.9</td><td style="border:1px solid #ddd;padding:8px">73895.4</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">36.0</td><td style="border:1px solid #ddd;padding:8px">0.164</td><td style="border:1px solid #ddd;padding:8px">0.046</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">22011.6</td><td style="border:1px solid #ddd;padding:8px">79096.6</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">46.0</td><td style="border:1px solid #ddd;padding:8px">0.205</td><td style="border:1px solid #ddd;padding:8px">0.054</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">22452.7</td><td style="border:1px solid #ddd;padding:8px">85345.7</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">44.0</td><td style="border:1px solid #ddd;padding:8px">0.198</td><td style="border:1px solid #ddd;padding:8px">0.049</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">22248.5</td><td style="border:1px solid #ddd;padding:8px">89802.2</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">63.0</td><td style="border:1px solid #ddd;padding:8px">0.261</td><td style="border:1px solid #ddd;padding:8px">0.066</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">24112.7</td><td style="border:1px solid #ddd;padding:8px">95286.9</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">52.8</td><td style="border:1px solid #ddd;padding:8px">0.177</td><td style="border:1px solid #ddd;padding:8px">0.047</td><td style="border:1px solid #ddd;padding:8px">29822.5</td><td style="border:1px solid #ddd;padding:8px">112985.5</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">112.5</td><td style="border:1px solid #ddd;padding:8px">0.344</td><td style="border:1px solid #ddd;padding:8px">0.091</td><td style="border:1px solid #ddd;padding:8px">32672.9</td><td style="border:1px solid #ddd;padding:8px">122969.3</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">62.0</td><td style="border:1px solid #ddd;padding:8px">0.164</td><td style="border:1px solid #ddd;padding:8px">0.052</td><td style="border:1px solid #ddd;padding:8px">37702.9</td><td style="border:1px solid #ddd;padding:8px">119502.1</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">89.0</td><td style="border:1px solid #ddd;padding:8px">0.221</td><td style="border:1px solid #ddd;padding:8px">0.068</td><td style="border:1px solid #ddd;padding:8px">40234.1</td><td style="border:1px solid #ddd;padding:8px">131544.6</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">44.2</td><td style="border:1px solid #ddd;padding:8px">0.096</td><td style="border:1px solid #ddd;padding:8px">0.032</td><td style="border:1px solid #ddd;padding:8px">46219.2</td><td style="border:1px solid #ddd;padding:8px">139444.5</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">60.1</td><td style="border:1px solid #ddd;padding:8px">0.124</td><td style="border:1px solid #ddd;padding:8px">0.040</td><td style="border:1px solid #ddd;padding:8px">48622.6</td><td style="border:1px solid #ddd;padding:8px">149793.6</td><td style="border:1px solid #ddd;padding:8px">pib-ins 2010-2024 (base 2015)</td></tr>
+</tbody></table></div><script>document.getElementById("itables_48d65b8c_db64_4d8f_bbbb_c4b2f7ad589b")?.removeAttribute("hidden");document.getElementById("itables_48d65b8c_db64_4d8f_bbbb_c4b2f7ad589b_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_f64a3954_d41f_4b39_b0f1_1e54a2b2893e:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_48d65b8c_db64_4d8f_bbbb_c4b2f7ad589b:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2539,6 +2171,7 @@ pib-ins 2010-2024 (base 2015)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">

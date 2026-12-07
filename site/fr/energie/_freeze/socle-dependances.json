@@ -1,6 +1,6 @@
 {
  "_depense.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
   "data/seriescache/entreprises-publiques-transferts-par-etablissement.csv": "6bb8af6a1814f270f785394f3c4c72fa49b2d83a",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",
@@ -10,7 +10,7 @@
   "site/fr/energie/figures/ep.py": "572b8688dc0316c8ca19e48398bb97848802e8a0"
  },
  "index.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
   "data/seriescache/entreprises-publiques-transferts-par-etablissement.csv": "6bb8af6a1814f270f785394f3c4c72fa49b2d83a",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",

@@ -2,14 +2,14 @@
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
   "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "site/fr/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd",
   "site/fr/cotisations_sociales/figures/atmp_sinistres.py": "4cbe609a5f491c4a089b67b3a25ac1541d668ce0"
  },
  "_assiette.qmd": {},
  "_autres_branches.qmd": {},
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
@@ -25,7 +25,7 @@
   "site/fr/encadres-comptes/cotisations-cnam.md": "d8c8377a85fb6d94388be79dbe58dda54a84c0f3"
  },
  "_pensions.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnrps-regime-general-finances.csv": "48402192fb0e448a08d4be3112c4a02cbbb1d877",
   "data/seriescache/minfin-ep-caisses.csv": "ea907ff4ad2b49bcd47e76296b7b9255ab5d6d69",
   "site/fr/encadres-comptes/cotisations-cnrps-2014-2018.md": "cc235d1272d502e827ccc972fe55059c11bccd1a",

@@ -1,7 +1,7 @@
 ---
 name: modeliste
 description: "SPÉCIFIQUE TUNISIE. Prépare les corrections d'openfisca-tunisia (systèmes fiscal et pensions, arbre de paramètres commun) : méthode générique du socle plus les conventions et le dépouillement du JORT tenus dans le précis socio-fiscal tunisien.\n"
-model: claude-sonnet-4-5
+model: claude-sonnet-5-5
 tools: [read, write, edit, grep, find, bash]
 ---
 
@@ -57,7 +57,7 @@ Rends compte des reports et lacunes (textes non lus, valeurs à reconstituer via
   fichier du dépôt (`docs/notes/backlog-*.md`), jamais seulement dans la conversation ; réconcilier
   la liste de tâches à chaque pivot.
 
-## Contribution à un modèle openfisca (rappel impératif)
+## Contribution à un modèle openfisca (règles communes du socle)
 Dans une PR vers un dépôt de modèle : UNIQUEMENT paramètres YAML sourcés (`metadata.reference`),
 variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossier `contributions/`
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps

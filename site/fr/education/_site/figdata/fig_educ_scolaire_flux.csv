@@ -2,7 +2,7 @@
 # séries (tunisia_data) : aucune (série hors catalogue)
 # sources (citation) : @ins-annuaire-statistique
 # fiches : docs/notes/education-scolaire-2026-10-17.md
-# méthode/hypothèses : SÉRIE HORS CATALOGUE : valeurs copiées de la note documentaire (§ 7.2), non encore versées à tunisia-data ; lues à l'image. INS, Annuaire statistique de la Tunisie, tableau des flux d'élèves du premier cycle de l'enseignement de base public (source déclarée : ministère de l'Éducation) : élèves qui passent, redoublent ou abandonnent, par année scolaire ; recoupements identiques entre éditions sur les années communes. Premier cycle seulement : les éditions consultées ne donnent pas de tableau de flux pour le second cycle et le secondaire. Flux non publiés pour 2008-2009 et 2023-2024
+# méthode/hypothèses : Valeurs saisies à la main. INS, Annuaire statistique de la Tunisie, tableau des flux d'élèves du premier cycle de l'enseignement de base public (source déclarée : ministère de l'Éducation) : élèves qui passent, redoublent ou abandonnent, par année scolaire ; recoupements identiques entre éditions sur les années communes. Premier cycle seulement : les éditions consultées ne donnent pas de tableau de flux pour le second cycle et le secondaire. Flux non publiés pour 2008-2009 et 2023-2024
 # note : Premier cycle de l'enseignement de base public : élèves qui passent, redoublent et abandonnent, 1984-1985 à 2022-2023
 Année scolaire,Ensemble,Passent,Redoublent,Abandonnent,Édition,Tableau,Page,Remarque
 1984-1985,1238968,891584,281708,65676,1995-2001,tableau 3.2,54,

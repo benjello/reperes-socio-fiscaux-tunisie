@@ -197,6 +197,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-2" data-socle-href="../index.html#partie-2">II. Les activités productives</a></li><li><a href="index.html" data-socle-href="index.html">L'environnement</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -249,7 +309,7 @@ Figure&nbsp;6.1&nbsp;— Fonds de dépollution&nbsp;: prévision des lois de fin
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:16:50.681171</dc:date>
+    <dc:date>2026-12-07T09:47:50.636487</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -286,7 +346,7 @@ L 98.874522 275.780153
 L 98.874522 114.223928 
 L 63.160607 114.223928 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2012 · 44</title>
     <path d="M 115.68107 275.780153 
@@ -294,7 +354,7 @@ L 151.394985 275.780153
 L 151.394985 60.371853 
 L 115.68107 60.371853 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2013 · 44</title>
     <path d="M 168.201533 275.780153 
@@ -302,7 +362,7 @@ L 203.915448 275.780153
 L 203.915448 60.371853 
 L 168.201533 60.371853 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2014 · 40</title>
     <path d="M 220.721996 275.780153 
@@ -310,7 +370,7 @@ L 256.435911 275.780153
 L 256.435911 79.954426 
 L 220.721996 79.954426 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2015 · 40</title>
     <path d="M 273.242459 275.780153 
@@ -318,7 +378,7 @@ L 308.956374 275.780153
 L 308.956374 79.954426 
 L 273.242459 79.954426 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2016 · 18</title>
     <path d="M 325.762923 275.780153 
@@ -326,7 +386,7 @@ L 361.476837 275.780153
 L 361.476837 187.658576 
 L 325.762923 187.658576 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2017 · 18</title>
     <path d="M 378.283386 275.780153 
@@ -334,7 +394,7 @@ L 413.9973 275.780153
 L 413.9973 187.658576 
 L 378.283386 187.658576 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>2018 · 17</title>
     <path d="M 430.803849 275.780153 
@@ -342,7 +402,7 @@ L 466.517764 275.780153
 L 466.517764 192.554219 
 L 430.803849 192.554219 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>2019 · 17</title>
     <path d="M 483.324312 275.780153 
@@ -350,7 +410,7 @@ L 519.038227 275.780153
 L 519.038227 192.554219 
 L 483.324312 192.554219 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>2020 · 17</title>
     <path d="M 535.844775 275.780153 
@@ -358,18 +418,18 @@ L 571.55869 275.780153
 L 571.55869 192.554219 
 L 535.844775 192.554219 
 z
-" clip-path="url(#p921532c6d2)" style="fill: #0969da"></path>
+" clip-path="url(#pcb0830f5cc)" style="fill: #0969da"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="me287f6cbf7" d="M 0 0 
+       <path id="m90c7c95c9d" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#me287f6cbf7" x="81.017565" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="81.017565" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -446,7 +506,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#me287f6cbf7" x="133.538028" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="133.538028" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -462,7 +522,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#me287f6cbf7" x="186.058491" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="186.058491" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -512,7 +572,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#me287f6cbf7" x="238.578954" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="238.578954" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -549,7 +609,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#me287f6cbf7" x="291.099417" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="291.099417" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -592,7 +652,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#me287f6cbf7" x="343.61988" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="343.61988" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -640,7 +700,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#me287f6cbf7" x="396.140343" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="396.140343" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -668,7 +728,7 @@ z
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use href="#me287f6cbf7" x="448.660806" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="448.660806" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -725,7 +785,7 @@ z
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use href="#me287f6cbf7" x="501.181269" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="501.181269" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -773,7 +833,7 @@ z
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use href="#me287f6cbf7" x="553.701732" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m90c7c95c9d" x="553.701732" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -1119,12 +1179,12 @@ z
     <g id="ytick_1">
      <g id="line2d_11">
       <defs>
-       <path id="m189e06c2e9" d="M 0 0 
+       <path id="m6b1f7ede02" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m189e06c2e9" x="37.740703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6b1f7ede02" x="37.740703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -1137,7 +1197,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_12">
       <g>
-       <use href="#m189e06c2e9" x="37.740703" y="226.823722" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6b1f7ede02" x="37.740703" y="226.823722" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -1151,7 +1211,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_13">
       <g>
-       <use href="#m189e06c2e9" x="37.740703" y="177.86729" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6b1f7ede02" x="37.740703" y="177.86729" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -1165,7 +1225,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_14">
       <g>
-       <use href="#m189e06c2e9" x="37.740703" y="128.910858" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6b1f7ede02" x="37.740703" y="128.910858" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -1179,7 +1239,7 @@ L -3.5 0
     <g id="ytick_5">
      <g id="line2d_15">
       <g>
-       <use href="#m189e06c2e9" x="37.740703" y="79.954426" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6b1f7ede02" x="37.740703" y="79.954426" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -1193,7 +1253,7 @@ L -3.5 0
     <g id="ytick_6">
      <g id="line2d_16">
       <g>
-       <use href="#m189e06c2e9" x="37.740703" y="30.997994" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6b1f7ede02" x="37.740703" y="30.997994" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -1566,7 +1626,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="p921532c6d2">
+  <clippath id="pcb0830f5cc">
    <rect x="37.740703" y="21.598359" width="559.237891" height="254.181794"></rect>
   </clippath>
  </defs>
@@ -1585,7 +1645,7 @@ z
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:16:51.033646</dc:date>
+    <dc:date>2026-12-07T09:47:50.890845</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -1622,7 +1682,7 @@ L 106.661068 275.780153
 L 106.661068 95.389382 
 L 71.527521 95.389382 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2012 · 0,230</title>
     <path d="M 123.194501 275.780153 
@@ -1630,7 +1690,7 @@ L 158.328047 275.780153
 L 158.328047 60.371853 
 L 123.194501 60.371853 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2013 · 0,200</title>
     <path d="M 174.861481 275.780153 
@@ -1638,7 +1698,7 @@ L 209.995027 275.780153
 L 209.995027 88.4551 
 L 174.861481 88.4551 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2014 · 0,178</title>
     <path d="M 226.52846 275.780153 
@@ -1646,7 +1706,7 @@ L 261.662007 275.780153
 L 261.662007 108.830232 
 L 226.52846 108.830232 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2015 · 0,180</title>
     <path d="M 278.19544 275.780153 
@@ -1654,7 +1714,7 @@ L 313.328986 275.780153
 L 313.328986 107.297942 
 L 278.19544 107.297942 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2016 · 0,075</title>
     <path d="M 329.86242 275.780153 
@@ -1662,7 +1722,7 @@ L 364.995966 275.780153
 L 364.995966 205.824718 
 L 329.86242 205.824718 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2017 · 0,066</title>
     <path d="M 381.5294 275.780153 
@@ -1670,7 +1730,7 @@ L 416.662946 275.780153
 L 416.662946 213.961963 
 L 381.5294 213.961963 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>2018 · 0,057</title>
     <path d="M 433.196379 275.780153 
@@ -1678,7 +1738,7 @@ L 468.329926 275.780153
 L 468.329926 222.360671 
 L 433.196379 222.360671 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>2019 · 0,052</title>
     <path d="M 484.863359 275.780153 
@@ -1686,7 +1746,7 @@ L 519.996905 275.780153
 L 519.996905 227.021013 
 L 484.863359 227.021013 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>2020 · 0,045</title>
     <path d="M 536.530339 275.780153 
@@ -1694,18 +1754,18 @@ L 571.663885 275.780153
 L 571.663885 233.526043 
 L 536.530339 233.526043 
 z
-" clip-path="url(#p8e1cab539b)" style="fill: #0969da"></path>
+" clip-path="url(#p0fbfc45c18)" style="fill: #0969da"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m9e04702567" d="M 0 0 
+       <path id="m33f22e9538" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m9e04702567" x="89.094294" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="89.094294" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -1782,7 +1842,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#m9e04702567" x="140.761274" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="140.761274" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -1798,7 +1858,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#m9e04702567" x="192.428254" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="192.428254" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -1848,7 +1908,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#m9e04702567" x="244.095234" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="244.095234" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -1885,7 +1945,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#m9e04702567" x="295.762213" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="295.762213" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -1928,7 +1988,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#m9e04702567" x="347.429193" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="347.429193" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -1976,7 +2036,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#m9e04702567" x="399.096173" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="399.096173" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -2004,7 +2064,7 @@ z
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use href="#m9e04702567" x="450.763152" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="450.763152" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -2061,7 +2121,7 @@ z
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use href="#m9e04702567" x="502.430132" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="502.430132" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -2109,7 +2169,7 @@ z
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use href="#m9e04702567" x="554.097112" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m33f22e9538" x="554.097112" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -2455,12 +2515,12 @@ z
     <g id="ytick_1">
      <g id="line2d_11">
       <defs>
-       <path id="me7b189cd53" d="M 0 0 
+       <path id="m36db703942" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#me7b189cd53" x="46.520703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m36db703942" x="46.520703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -2485,7 +2545,7 @@ z
     <g id="ytick_2">
      <g id="line2d_12">
       <g>
-       <use href="#me7b189cd53" x="46.520703" y="228.924197" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m36db703942" x="46.520703" y="228.924197" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -2501,7 +2561,7 @@ z
     <g id="ytick_3">
      <g id="line2d_13">
       <g>
-       <use href="#me7b189cd53" x="46.520703" y="182.068241" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m36db703942" x="46.520703" y="182.068241" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -2517,7 +2577,7 @@ z
     <g id="ytick_4">
      <g id="line2d_14">
       <g>
-       <use href="#me7b189cd53" x="46.520703" y="135.212285" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m36db703942" x="46.520703" y="135.212285" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -2533,7 +2593,7 @@ z
     <g id="ytick_5">
      <g id="line2d_15">
       <g>
-       <use href="#me7b189cd53" x="46.520703" y="88.356329" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m36db703942" x="46.520703" y="88.356329" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -2549,7 +2609,7 @@ z
     <g id="ytick_6">
      <g id="line2d_16">
       <g>
-       <use href="#me7b189cd53" x="46.520703" y="41.500373" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m36db703942" x="46.520703" y="41.500373" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -3003,7 +3063,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="p8e1cab539b">
+  <clippath id="p0fbfc45c18">
    <rect x="46.520703" y="21.598359" width="550.15" height="254.181794"></rect>
   </clippath>
  </defs>
@@ -3033,173 +3093,95 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_env_fodep.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_f35db903_56da_4202_b524_350bcb77c066" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_92df6276_9ae5_4c8c_acd0_f6d05c213f86" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_f35db903_56da_4202_b524_350bcb77c066_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année (loi de finances)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Prévision (millions de dinars)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Part de la dépense de l’État (%)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-33.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.192
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-44.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.230
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-44.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.200
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.178
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.180
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.075
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.066
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.057
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.052
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.045
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_f35db903_56da_4202_b524_350bcb77c066")?.removeAttribute("hidden");document.getElementById("itables_f35db903_56da_4202_b524_350bcb77c066_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_92df6276_9ae5_4c8c_acd0_f6d05c213f86_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année (loi de finances)</th>
+      <th style="border:1px solid #ddd;padding:8px">Prévision
+(millions de dinars)</th>
+      <th style="border:1px solid #ddd;padding:8px">Part de la dépense
+de l'État (%)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">33.0</td><td style="border:1px solid #ddd;padding:8px">0.192</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">44.0</td><td style="border:1px solid #ddd;padding:8px">0.230</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">44.0</td><td style="border:1px solid #ddd;padding:8px">0.200</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">0.178</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">0.180</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">18.0</td><td style="border:1px solid #ddd;padding:8px">0.075</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">18.0</td><td style="border:1px solid #ddd;padding:8px">0.066</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">17.0</td><td style="border:1px solid #ddd;padding:8px">0.057</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">17.0</td><td style="border:1px solid #ddd;padding:8px">0.052</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">17.0</td><td style="border:1px solid #ddd;padding:8px">0.045</td></tr>
+</tbody></table></div><script>document.getElementById("itables_92df6276_9ae5_4c8c_acd0_f6d05c213f86")?.removeAttribute("hidden");document.getElementById("itables_92df6276_9ae5_4c8c_acd0_f6d05c213f86_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_f35db903_56da_4202_b524_350bcb77c066:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_92df6276_9ae5_4c8c_acd0_f6d05c213f86:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -3222,6 +3204,7 @@ Part de la dépense de l’État (%)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">
@@ -3335,7 +3318,7 @@ Figure&nbsp;6.2&nbsp;— Fonds de la protection et de l’esthétique de l’env
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:16:51.623412</dc:date>
+    <dc:date>2026-12-07T09:47:51.202079</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -3372,7 +3355,7 @@ L 110.548188 275.780153
 L 110.548188 168.076003 
 L 58.309244 168.076003 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2015 · 3</title>
     <path d="M 135.131221 275.780153 
@@ -3380,7 +3363,7 @@ L 187.370166 275.780153
 L 187.370166 168.076003 
 L 135.131221 168.076003 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2016 · 2</title>
     <path d="M 211.953199 275.780153 
@@ -3388,7 +3371,7 @@ L 264.192143 275.780153
 L 264.192143 203.977387 
 L 211.953199 203.977387 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2017 · 6</title>
     <path d="M 288.775176 275.780153 
@@ -3396,7 +3379,7 @@ L 341.014121 275.780153
 L 341.014121 60.371853 
 L 288.775176 60.371853 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2018 · 6</title>
     <path d="M 365.597154 275.780153 
@@ -3404,7 +3387,7 @@ L 417.836098 275.780153
 L 417.836098 60.371853 
 L 365.597154 60.371853 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2019 · 6</title>
     <path d="M 442.419131 275.780153 
@@ -3412,7 +3395,7 @@ L 494.658076 275.780153
 L 494.658076 60.371853 
 L 442.419131 60.371853 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2020 · 6</title>
     <path d="M 519.241109 275.780153 
@@ -3420,18 +3403,18 @@ L 571.480053 275.780153
 L 571.480053 60.371853 
 L 519.241109 60.371853 
 z
-" clip-path="url(#pc157dad3d1)" style="fill: #0969da"></path>
+" clip-path="url(#p0601eee156)" style="fill: #0969da"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m0d636b8884" d="M 0 0 
+       <path id="m10880e7d5c" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m0d636b8884" x="84.428716" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="84.428716" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -3527,7 +3510,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#m0d636b8884" x="161.250693" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="161.250693" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -3570,7 +3553,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#m0d636b8884" x="238.072671" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="238.072671" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -3618,7 +3601,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#m0d636b8884" x="314.894648" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="314.894648" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -3646,7 +3629,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#m0d636b8884" x="391.716626" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="391.716626" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -3703,7 +3686,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#m0d636b8884" x="468.538603" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="468.538603" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -3751,7 +3734,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#m0d636b8884" x="545.360581" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m10880e7d5c" x="545.360581" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -4097,12 +4080,12 @@ z
     <g id="ytick_1">
      <g id="line2d_8">
       <defs>
-       <path id="m68158bcc43" d="M 0 0 
+       <path id="m0fcb9ea4b0" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -4115,7 +4098,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_9">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="239.87877" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="239.87877" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -4128,7 +4111,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_10">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="203.977387" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="203.977387" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -4141,7 +4124,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_11">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="168.076003" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="168.076003" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -4188,7 +4171,7 @@ z
     <g id="ytick_5">
      <g id="line2d_12">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="132.17462" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="132.17462" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -4201,7 +4184,7 @@ z
     <g id="ytick_6">
      <g id="line2d_13">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="96.273237" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="96.273237" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -4214,7 +4197,7 @@ z
     <g id="ytick_7">
      <g id="line2d_14">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="60.371853" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="60.371853" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -4227,7 +4210,7 @@ z
     <g id="ytick_8">
      <g id="line2d_15">
       <g>
-       <use href="#m68158bcc43" x="32.650703" y="24.47047" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0fcb9ea4b0" x="32.650703" y="24.47047" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -4663,7 +4646,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="pc157dad3d1">
+  <clippath id="p0601eee156">
    <rect x="32.650703" y="21.598359" width="564.487891" height="254.181794"></rect>
   </clippath>
  </defs>
@@ -4682,7 +4665,7 @@ z
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:16:52.035624</dc:date>
+    <dc:date>2026-12-07T09:47:51.446501</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -4719,7 +4702,7 @@ L 126.805123 275.780153
 L 126.805123 144.887618 
 L 76.378885 144.887618 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2015 · 0,013</title>
     <path d="M 150.535118 275.780153 
@@ -4727,7 +4710,7 @@ L 200.961356 275.780153
 L 200.961356 143.686267 
 L 150.535118 143.686267 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2016 · 0,008</title>
     <path d="M 224.691351 275.780153 
@@ -4735,7 +4718,7 @@ L 275.117589 275.780153
 L 275.117589 194.525854 
 L 224.691351 194.525854 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2017 · 0,022</title>
     <path d="M 298.847584 275.780153 
@@ -4743,7 +4726,7 @@ L 349.273822 275.780153
 L 349.273822 60.371853 
 L 298.847584 60.371853 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2018 · 0,020</title>
     <path d="M 373.003817 275.780153 
@@ -4751,7 +4734,7 @@ L 423.430055 275.780153
 L 423.430055 78.687969 
 L 373.003817 78.687969 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2019 · 0,018</title>
     <path d="M 447.16005 275.780153 
@@ -4759,7 +4742,7 @@ L 497.586288 275.780153
 L 497.586288 95.882389 
 L 447.16005 95.882389 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2020 · 0,016</title>
     <path d="M 521.316283 275.780153 
@@ -4767,18 +4750,18 @@ L 571.742521 275.780153
 L 571.742521 119.882818 
 L 521.316283 119.882818 
 z
-" clip-path="url(#pe4816a028a)" style="fill: #0969da"></path>
+" clip-path="url(#p5482c868ef)" style="fill: #0969da"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="mf0ddfbbe4d" d="M 0 0 
+       <path id="ma6812089fe" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mf0ddfbbe4d" x="101.592004" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="101.592004" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -4874,7 +4857,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#mf0ddfbbe4d" x="175.748237" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="175.748237" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -4917,7 +4900,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#mf0ddfbbe4d" x="249.90447" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="249.90447" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -4965,7 +4948,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#mf0ddfbbe4d" x="324.060703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="324.060703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -4993,7 +4976,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#mf0ddfbbe4d" x="398.216936" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="398.216936" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -5050,7 +5033,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#mf0ddfbbe4d" x="472.373169" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="472.373169" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -5098,7 +5081,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#mf0ddfbbe4d" x="546.529402" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma6812089fe" x="546.529402" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -5444,12 +5427,12 @@ z
     <g id="ytick_1">
      <g id="line2d_8">
       <defs>
-       <path id="me91742a992" d="M 0 0 
+       <path id="m89e1baf64e" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#me91742a992" x="51.610703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m89e1baf64e" x="51.610703" y="275.780153" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -5475,7 +5458,7 @@ z
     <g id="ytick_2">
      <g id="line2d_9">
       <g>
-       <use href="#me91742a992" x="51.610703" y="226.79864" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m89e1baf64e" x="51.610703" y="226.79864" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -5492,7 +5475,7 @@ z
     <g id="ytick_3">
      <g id="line2d_10">
       <g>
-       <use href="#me91742a992" x="51.610703" y="177.817126" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m89e1baf64e" x="51.610703" y="177.817126" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -5509,7 +5492,7 @@ z
     <g id="ytick_4">
      <g id="line2d_11">
       <g>
-       <use href="#me91742a992" x="51.610703" y="128.835612" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m89e1baf64e" x="51.610703" y="128.835612" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -5526,7 +5509,7 @@ z
     <g id="ytick_5">
      <g id="line2d_12">
       <g>
-       <use href="#me91742a992" x="51.610703" y="79.854098" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m89e1baf64e" x="51.610703" y="79.854098" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -5543,7 +5526,7 @@ z
     <g id="ytick_6">
      <g id="line2d_13">
       <g>
-       <use href="#me91742a992" x="51.610703" y="30.872584" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m89e1baf64e" x="51.610703" y="30.872584" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -6115,7 +6098,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="pe4816a028a">
+  <clippath id="p5482c868ef">
    <rect x="51.610703" y="21.598359" width="544.9" height="254.181794"></rect>
   </clippath>
  </defs>
@@ -6145,140 +6128,92 @@ Comment lire cette figure
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_env_esthetique.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_40d6801b_7baf_40dd_afc5_21c53938eba6" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_67ead0d7_4c02_47ae_b118_e7addaf6e450" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_40d6801b_7baf_40dd_afc5_21c53938eba6_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année (loi de finances)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Prévision (millions de dinars)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Part de la dépense de l’État (%)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.013
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.013
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.008
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.022
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.020
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.018
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.016
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_40d6801b_7baf_40dd_afc5_21c53938eba6")?.removeAttribute("hidden");document.getElementById("itables_40d6801b_7baf_40dd_afc5_21c53938eba6_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_67ead0d7_4c02_47ae_b118_e7addaf6e450_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année (loi de finances)</th>
+      <th style="border:1px solid #ddd;padding:8px">Prévision
+(millions de dinars)</th>
+      <th style="border:1px solid #ddd;padding:8px">Part de la dépense
+de l'État (%)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">3.0</td><td style="border:1px solid #ddd;padding:8px">0.013</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">3.0</td><td style="border:1px solid #ddd;padding:8px">0.013</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">2.0</td><td style="border:1px solid #ddd;padding:8px">0.008</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">6.0</td><td style="border:1px solid #ddd;padding:8px">0.022</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">6.0</td><td style="border:1px solid #ddd;padding:8px">0.020</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">6.0</td><td style="border:1px solid #ddd;padding:8px">0.018</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">6.0</td><td style="border:1px solid #ddd;padding:8px">0.016</td></tr>
+</tbody></table></div><script>document.getElementById("itables_67ead0d7_4c02_47ae_b118_e7addaf6e450")?.removeAttribute("hidden");document.getElementById("itables_67ead0d7_4c02_47ae_b118_e7addaf6e450_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_40d6801b_7baf_40dd_afc5_21c53938eba6:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_67ead0d7_4c02_47ae_b118_e7addaf6e450:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -6301,6 +6236,7 @@ Part de la dépense de l’État (%)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
 <div class="figure-sources-detail">

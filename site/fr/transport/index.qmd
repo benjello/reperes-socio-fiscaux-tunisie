@@ -102,7 +102,7 @@ pd_fig.figure(
     note_lecture=(
         "Chaque barre empile les crédits de paiement payés de la mission Transport et de la "
         "mission Équipement et Habitat ; le nombre au-dessus est leur somme. Ce sont des "
-        "paiements exécutés, hors ressources propres des établissements publics, dépouillés "
+        "paiements exécutés, hors ressources propres des établissements publics, tirés "
         "des rapports annuels de performance. Rien avant 2018 ni après 2023 : c'est la "
         "période que couvrent ces rapports pour les deux missions. Le trait vertical entre "
         "2019 et 2020 marque un changement de nomenclature — paiements seuls jusqu'en 2019, "

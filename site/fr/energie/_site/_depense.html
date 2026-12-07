@@ -182,6 +182,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-2" data-socle-href="../index.html#partie-2">II. Les activités productives</a></li><li><a href="index.html" data-socle-href="index.html">L'énergie</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -236,7 +296,7 @@ Figure&nbsp;4.1&nbsp;— Transferts du budget à la STIR et à la STEG, 2017-202
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T13:55:35.579729</dc:date>
+    <dc:date>2026-12-07T09:48:37.288236</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -273,7 +333,7 @@ L 116.624762 287.548359
 L 116.624762 236.081021 
 L 77.456971 236.081021 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2018 · 2 700,0 (réalisations)</title>
     <path d="M 142.736623 287.548359 
@@ -281,7 +341,7 @@ L 181.904414 287.548359
 L 181.904414 197.895576 
 L 142.736623 197.895576 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2019 · 2 538,0 (réalisations)</title>
     <path d="M 208.016275 287.548359 
@@ -289,7 +349,7 @@ L 247.184066 287.548359
 L 247.184066 203.274743 
 L 208.016275 203.274743 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2020 · 1 470,0 (réalisations)</title>
     <path d="M 273.295927 287.548359 
@@ -297,7 +357,7 @@ L 312.463718 287.548359
 L 312.463718 238.7374 
 L 273.295927 238.7374 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2021 · 3 327,0 (réalisations)</title>
     <path d="M 338.575579 287.548359 
@@ -305,7 +365,7 @@ L 377.74337 287.548359
 L 377.74337 177.076208 
 L 338.575579 177.076208 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2022 · 7 628,0 (réalisations)</title>
     <path d="M 403.855231 287.548359 
@@ -313,7 +373,7 @@ L 443.023022 287.548359
 L 443.023022 34.262645 
 L 403.855231 34.262645 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2023 · 7 030,0 (réalisations)</title>
     <path d="M 469.134883 287.548359 
@@ -321,7 +381,7 @@ L 508.302674 287.548359
 L 508.302674 54.119076 
 L 469.134883 54.119076 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #0b4f6c"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>2024 · 7 086,0 (loi de finances)</title>
     <path d="M 534.414535 287.548359 
@@ -329,18 +389,18 @@ L 573.582326 287.548359
 L 573.582326 52.259611 
 L 534.414535 52.259611 
 z
-" clip-path="url(#p50d2b906d5)" style="fill: #8c959f"></path>
+" clip-path="url(#p60c6f83acb)" style="fill: #8c959f"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m074fad0434" d="M 0 0 
+       <path id="m672a02dc63" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m074fad0434" x="97.040866" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="97.040866" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -427,7 +487,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#m074fad0434" x="162.320518" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="162.320518" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -484,7 +544,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#m074fad0434" x="227.60017" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="227.60017" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -532,7 +592,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#m074fad0434" x="292.879822" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="292.879822" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -548,7 +608,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#m074fad0434" x="358.159474" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="358.159474" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -564,7 +624,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#m074fad0434" x="423.439126" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="423.439126" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -580,7 +640,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#m074fad0434" x="488.718778" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="488.718778" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -630,7 +690,7 @@ z
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use href="#m074fad0434" x="553.99843" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m672a02dc63" x="553.99843" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -669,12 +729,12 @@ z
     <g id="ytick_1">
      <g id="line2d_9">
       <defs>
-       <path id="m262dd43c3d" d="M 0 0 
+       <path id="m62d9899932" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="287.548359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -687,7 +747,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_10">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="254.343625" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="254.343625" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -703,7 +763,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_11">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="221.138891" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="221.138891" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -719,7 +779,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_12">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="187.934156" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="187.934156" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -735,7 +795,7 @@ L -3.5 0
     <g id="ytick_5">
      <g id="line2d_13">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="154.729422" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="154.729422" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -751,7 +811,7 @@ L -3.5 0
     <g id="ytick_6">
      <g id="line2d_14">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="121.524687" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="121.524687" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -794,7 +854,7 @@ z
     <g id="ytick_7">
      <g id="line2d_15">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="88.319953" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="88.319953" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -842,7 +902,7 @@ z
     <g id="ytick_8">
      <g id="line2d_16">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="55.115218" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="55.115218" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -858,7 +918,7 @@ z
     <g id="ytick_9">
      <g id="line2d_17">
       <g>
-       <use href="#m262dd43c3d" x="52.650703" y="21.910484" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m62d9899932" x="52.650703" y="21.910484" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -1601,7 +1661,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="p50d2b906d5">
+  <clippath id="p60c6f83acb">
    <rect x="52.650703" y="21.598359" width="545.737891" height="265.95"></rect>
   </clippath>
  </defs>
@@ -1628,151 +1688,91 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_energie_transferts.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_c847238c_eb20_47eb_96b0_7c9f9b88b3b4" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_e3a35d35_91ff_4448_8b85_981079b770e4" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_c847238c_eb20_47eb_96b0_7c9f9b88b3b4_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-STIR et STEG (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Nature
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1550.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2700.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2538.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1470.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3327.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7628.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7030.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-réalisations
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7086.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-loi de finances
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_c847238c_eb20_47eb_96b0_7c9f9b88b3b4")?.removeAttribute("hidden");document.getElementById("itables_c847238c_eb20_47eb_96b0_7c9f9b88b3b4_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_e3a35d35_91ff_4448_8b85_981079b770e4_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
+      <th style="border:1px solid #ddd;padding:8px">STIR et STEG (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Nature</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">1550.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">2700.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2538.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">1470.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">3327.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">7628.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">7030.0</td><td style="border:1px solid #ddd;padding:8px">réalisations</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">7086.0</td><td style="border:1px solid #ddd;padding:8px">loi de finances</td></tr>
+</tbody></table></div><script>document.getElementById("itables_e3a35d35_91ff_4448_8b85_981079b770e4")?.removeAttribute("hidden");document.getElementById("itables_e3a35d35_91ff_4448_8b85_981079b770e4_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_c847238c_eb20_47eb_96b0_7c9f9b88b3b4:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_e3a35d35_91ff_4448_8b85_981079b770e4:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1795,6 +1795,7 @@ loi de finances
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <div class="figure-sources-detail">
@@ -1802,7 +1803,7 @@ loi de finances
 <ul>
 <li><span class="citation" data-cites="minfin-transferts-garanties">(<a href="#ref-minfin-transferts-garanties" role="doc-biblioref">Ministère des Finances, rapport sur les transferts et les garanties, 2019-2024</a>)</span> — Rapport sur les transferts et les garanties au profit des entreprises publiques et des établissements publics non administratifs (annexe n°&nbsp;8 aux projets de loi de finances pour 2020 à 2025) · <a href="http://www.gbo.tn/sites/default/files/2025-03/%D9%85%D9%84%D8%AD%D9%82%208%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA%20%D9%88%D8%B6%D9%85%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9%20%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA.pdf">consulter la série en ligne ↗</a></li>
 <li><em>périmètre</em>&nbsp;: ministère des Finances, rapport sur les transferts et les garanties (annexe 8), tableau 3.1 «&nbsp;chiffres par établissement&nbsp;» (total transféré à chaque établissement, toutes natures), éditions LF 2021 (traduction française) et LF 2022 à LF 2025 (arabe)&nbsp;: blocs entiers des ministères des Affaires sociales et du Commerce, STIR et STEG et ligne du ministère de l’Industrie, lignes des secteurs social et économique quand elles sont sur les pages lues (sortie transferts_budget_par_etablissement_2017_2024.csv, une ligne par édition, année, entité)&nbsp;; décomposition, pour l’édition que le précis retient pour chaque année&nbsp;: total imprimé, caisses (CNRPS, CNSS, CNAM, contribution de l’État aux caisses sociales en 2024), STIR et STEG, Office des céréales et Office national de l’huile du ministère du Commerce, reste · <em>unité</em>&nbsp;: milliers de dinars courants&nbsp;; valeur_md en millions de dinars</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: LE RESTE N’EST PAS «&nbsp;HORS COMPENSATION&nbsp;»&nbsp;: il contient le transport public (dont la subvention de transport de la dépense de compensation), et l’Office des céréales et l’Office de l’huile reçoivent moins que le poste «&nbsp;produits de base&nbsp;» de la compensation (écart de 190 à 775 MD par an, 2018-2024)&nbsp;; l’Office de l’huile reçoit aussi autre chose que la subvention. STIR + STEG égale exactement le poste «&nbsp;carburants&nbsp;» de la dépense de compensation, 2017-2024 (recoupement entre familles, constaté par un test). AUCUN CHAÎNAGE&nbsp;: chaque soustraction vient du tableau de l’édition dont vient le total de l’année. 2017 SANS BLOC DU COMMERCE (traduction LF 2021 lacunaire)&nbsp;: pas de reste en 2017. 2016 (ancien périmètre, édition LF 2020) non transcrit. Écarts imprimés déclarés&nbsp;: ligne du ministère des Affaires sociales 2017 supérieure de 9&nbsp;000 milliers à la somme de ses entités (LF 2021)&nbsp;; secteur social 2017 du tableau 3.1 supérieur de 400 milliers à celui du résumé (LF 2021). Divergences entre éditions gardées&nbsp;: secteur social 2019 (2 049&nbsp;770 ou 2&nbsp;049&nbsp;896) et 2020 (2 932&nbsp;391 ou 2&nbsp;930&nbsp;991). 2024&nbsp;: loi de finances. LU À L’IMAGE.</li>
+<li>⚠️ <em>Réserves</em>&nbsp;: LE RESTE N’EST PAS «&nbsp;HORS COMPENSATION&nbsp;»&nbsp;: il contient le transport public (dont la subvention de transport de la dépense de compensation), et l’Office des céréales et l’Office de l’huile reçoivent moins que le poste «&nbsp;produits de base&nbsp;» de la compensation (écart de 190 à 775 MD par an, 2018-2024)&nbsp;; l’Office de l’huile reçoit aussi autre chose que la subvention. STIR + STEG égale exactement le poste «&nbsp;carburants&nbsp;» de la dépense de compensation, 2017-2024 (recoupement entre familles, constaté par un test). AUCUN CHAÎNAGE&nbsp;: chaque soustraction vient du tableau de l’édition dont vient le total de l’année. 2017 SANS BLOC DU COMMERCE (traduction LF 2021 lacunaire)&nbsp;: pas de reste en 2017. 2016 (ancien périmètre, édition LF 2020) non repris. Écarts imprimés déclarés&nbsp;: ligne du ministère des Affaires sociales 2017 supérieure de 9&nbsp;000 milliers à la somme de ses entités (LF 2021)&nbsp;; secteur social 2017 du tableau 3.1 supérieur de 400 milliers à celui du résumé (LF 2021). Divergences entre éditions gardées&nbsp;: secteur social 2019 (2 049&nbsp;770 ou 2&nbsp;049&nbsp;896) et 2020 (2 932&nbsp;391 ou 2&nbsp;930&nbsp;991). 2024&nbsp;: loi de finances. SAISI À LA MAIN.</li>
 </ul>
 </div>
 </div>

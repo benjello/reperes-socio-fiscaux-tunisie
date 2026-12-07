@@ -236,6 +236,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. Impôts, cotisations et prestations</a></li><li><a href="index.html" data-socle-href="index.html">Les finances locales</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -1512,579 +1572,115 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_fl_hist_population.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_1c923faf_c8ca_478f_a49f_928b7284bc27" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_f969a94d_95ee_41ae_96aa_0841555ea19f" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_1c923faf_c8ca_478f_a49f_928b7284bc27_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Date
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Grandeur
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Valeur
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Unité
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Publication lue
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1819700
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu non communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2713600
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population totale
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4533300
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (part imprimée)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1975
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2655800
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1975
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu non communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2932400
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1975
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population totale
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5588200
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1975
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-47.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (part imprimée)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1984
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3680800
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1984
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu non communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3285400
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1984
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population totale
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6966200
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1984
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-52.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (part imprimée)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1994
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5361800
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1994
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu non communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3423600
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1994
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population totale
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8785400
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1994
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-61.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (part imprimée)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6429500
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu non communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3481400
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population totale
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9910900
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (milliers à une décimale)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-64.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2004, volume 1, tableau 3 (part imprimée)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7437037
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2014, volume 1, p.&nbsp;11 (effectifs)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population du milieu non communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3545717
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2014, volume 1, p.&nbsp;11 (effectifs)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population totale
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-10982754
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2014, volume 1, p.&nbsp;11 (effectifs)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part du milieu communal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-67.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-rapport des deux effectifs du volume 1 du recensement de 2014&nbsp;; le volume 3 imprime la même part
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population urbaine (classification de 2024)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8615826
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2024, Flash Démographie, p.&nbsp;3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-population rurale (classification de 2024)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3356339
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-habitants
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2024, Flash Démographie, p.&nbsp;3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-part de la population urbaine (classification de 2024)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-72.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-recensement de 2024, Flash Démographie, p.&nbsp;3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-15 mars 1957
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-nombre de communes
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-94
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-communes
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-tableau annexé à la loi municipale du 14 mars 1957
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-nombre de communes
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-264
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-communes
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Dafflon et Gilbert (2018), p.&nbsp;34-37
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-fin 2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-nombre de communes
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-350
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-communes
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Dafflon et Gilbert (2018), p.&nbsp;34-37
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_1c923faf_c8ca_478f_a49f_928b7284bc27")?.removeAttribute("hidden");document.getElementById("itables_1c923faf_c8ca_478f_a49f_928b7284bc27_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_f969a94d_95ee_41ae_96aa_0841555ea19f_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Date</th>
+      <th style="border:1px solid #ddd;padding:8px">Grandeur</th>
+      <th style="border:1px solid #ddd;padding:8px">Valeur</th>
+      <th style="border:1px solid #ddd;padding:8px">Unité</th>
+      <th style="border:1px solid #ddd;padding:8px">Publication lue</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">1966</td><td style="border:1px solid #ddd;padding:8px">population du milieu communal</td><td style="border:1px solid #ddd;padding:8px">1819700</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1966</td><td style="border:1px solid #ddd;padding:8px">population du milieu non communal</td><td style="border:1px solid #ddd;padding:8px">2713600</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1966</td><td style="border:1px solid #ddd;padding:8px">population totale</td><td style="border:1px solid #ddd;padding:8px">4533300</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1966</td><td style="border:1px solid #ddd;padding:8px">part du milieu communal</td><td style="border:1px solid #ddd;padding:8px"> 40.1</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (part imprimée)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1975</td><td style="border:1px solid #ddd;padding:8px">population du milieu communal</td><td style="border:1px solid #ddd;padding:8px">2655800</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1975</td><td style="border:1px solid #ddd;padding:8px">population du milieu non communal</td><td style="border:1px solid #ddd;padding:8px">2932400</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1975</td><td style="border:1px solid #ddd;padding:8px">population totale</td><td style="border:1px solid #ddd;padding:8px">5588200</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1975</td><td style="border:1px solid #ddd;padding:8px">part du milieu communal</td><td style="border:1px solid #ddd;padding:8px"> 47.5</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (part imprimée)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">population du milieu communal</td><td style="border:1px solid #ddd;padding:8px">3680800</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">population du milieu non communal</td><td style="border:1px solid #ddd;padding:8px">3285400</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">population totale</td><td style="border:1px solid #ddd;padding:8px">6966200</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1984</td><td style="border:1px solid #ddd;padding:8px">part du milieu communal</td><td style="border:1px solid #ddd;padding:8px"> 52.8</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (part imprimée)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1994</td><td style="border:1px solid #ddd;padding:8px">population du milieu communal</td><td style="border:1px solid #ddd;padding:8px">5361800</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1994</td><td style="border:1px solid #ddd;padding:8px">population du milieu non communal</td><td style="border:1px solid #ddd;padding:8px">3423600</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1994</td><td style="border:1px solid #ddd;padding:8px">population totale</td><td style="border:1px solid #ddd;padding:8px">8785400</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1994</td><td style="border:1px solid #ddd;padding:8px">part du milieu communal</td><td style="border:1px solid #ddd;padding:8px"> 61.0</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (part imprimée)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">population du milieu communal</td><td style="border:1px solid #ddd;padding:8px">6429500</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">population du milieu non communal</td><td style="border:1px solid #ddd;padding:8px">3481400</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">population totale</td><td style="border:1px solid #ddd;padding:8px">9910900</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (milliers à une décimale)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">part du milieu communal</td><td style="border:1px solid #ddd;padding:8px"> 64.9</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">recensement de 2004, volume 1, tableau 3 (part imprimée)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">population du milieu communal</td><td style="border:1px solid #ddd;padding:8px">7437037</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2014, volume 1, p. 11 (effectifs)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">population du milieu non communal</td><td style="border:1px solid #ddd;padding:8px">3545717</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2014, volume 1, p. 11 (effectifs)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">population totale</td><td style="border:1px solid #ddd;padding:8px">10982754</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2014, volume 1, p. 11 (effectifs)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">part du milieu communal</td><td style="border:1px solid #ddd;padding:8px"> 67.7</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">rapport des deux effectifs du volume 1 du recensement de 2014 ; le volume 3 imprime la même part</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">population urbaine (classification de 2024)</td><td style="border:1px solid #ddd;padding:8px">8615826</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2024, Flash Démographie, p. 3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">population rurale (classification de 2024)</td><td style="border:1px solid #ddd;padding:8px">3356339</td><td style="border:1px solid #ddd;padding:8px">habitants</td><td style="border:1px solid #ddd;padding:8px">recensement de 2024, Flash Démographie, p. 3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">part de la population urbaine (classification de 2024)</td><td style="border:1px solid #ddd;padding:8px"> 72.0</td><td style="border:1px solid #ddd;padding:8px">%</td><td style="border:1px solid #ddd;padding:8px">recensement de 2024, Flash Démographie, p. 3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">15 mars 1957</td><td style="border:1px solid #ddd;padding:8px">nombre de communes</td><td style="border:1px solid #ddd;padding:8px">94</td><td style="border:1px solid #ddd;padding:8px">communes</td><td style="border:1px solid #ddd;padding:8px">tableau annexé à la loi municipale du 14 mars 1957</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">nombre de communes</td><td style="border:1px solid #ddd;padding:8px">264</td><td style="border:1px solid #ddd;padding:8px">communes</td><td style="border:1px solid #ddd;padding:8px">Dafflon et Gilbert (2018), p. 34-37</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">fin 2017</td><td style="border:1px solid #ddd;padding:8px">nombre de communes</td><td style="border:1px solid #ddd;padding:8px">350</td><td style="border:1px solid #ddd;padding:8px">communes</td><td style="border:1px solid #ddd;padding:8px">Dafflon et Gilbert (2018), p. 34-37</td></tr>
+</tbody></table></div><script>document.getElementById("itables_f969a94d_95ee_41ae_96aa_0841555ea19f")?.removeAttribute("hidden");document.getElementById("itables_f969a94d_95ee_41ae_96aa_0841555ea19f_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_1c923faf_c8ca_478f_a49f_928b7284bc27:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_f969a94d_95ee_41ae_96aa_0841555ea19f:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2105,6 +1701,7 @@ Dafflon et Gilbert (2018), p.&nbsp;34-37
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">

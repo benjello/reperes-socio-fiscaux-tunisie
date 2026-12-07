@@ -170,6 +170,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-6" data-socle-href="../index.html#partie-6">VI. Consommer et épargner</a></li><li><a href="index.html" data-socle-href="index.html">La consommation et les niveaux de vie</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -235,7 +295,7 @@ Figure&nbsp;1.1&nbsp;— Consommation finale des ménages et des administrations
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:18:58.496366</dc:date>
+    <dc:date>2026-12-07T09:52:51.293831</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -272,7 +332,7 @@ L 121.875627 301.948359
 L 121.875627 202.815795 
 L 90.618335 202.815795 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2016 · ménages · 66 654,6</title>
     <path d="M 137.977868 301.948359 
@@ -280,7 +340,7 @@ L 169.23516 301.948359
 L 169.23516 195.916824 
 L 137.977868 195.916824 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2017 · ménages · 72 052,0</title>
     <path d="M 185.337402 301.948359 
@@ -288,7 +348,7 @@ L 216.594694 301.948359
 L 216.594694 187.330851 
 L 185.337402 187.330851 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2018 · ménages · 79 505,0</title>
     <path d="M 232.696935 301.948359 
@@ -296,7 +356,7 @@ L 263.954227 301.948359
 L 263.954227 175.47491 
 L 232.696935 175.47491 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2019 · ménages · 86 906,2</title>
     <path d="M 280.056469 301.948359 
@@ -304,7 +364,7 @@ L 311.313761 301.948359
 L 311.313761 163.70137 
 L 280.056469 163.70137 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2020 · ménages · 86 936,9</title>
     <path d="M 327.416002 301.948359 
@@ -312,7 +372,7 @@ L 358.673295 301.948359
 L 358.673295 163.652533 
 L 327.416002 163.652533 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2021 · ménages · 94 880,0</title>
     <path d="M 374.775536 301.948359 
@@ -320,7 +380,7 @@ L 406.032828 301.948359
 L 406.032828 151.01696 
 L 374.775536 151.01696 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>2022 · ménages · 104 823,6</title>
     <path d="M 422.135069 301.948359 
@@ -328,7 +388,7 @@ L 453.392362 301.948359
 L 453.392362 135.199069 
 L 422.135069 135.199069 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>2023 · ménages · 115 669,2</title>
     <path d="M 469.494603 301.948359 
@@ -336,7 +396,7 @@ L 500.751895 301.948359
 L 500.751895 117.946312 
 L 469.494603 117.946312 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>2024 · ménages · 125 362,2</title>
     <path d="M 516.854137 301.948359 
@@ -344,7 +404,7 @@ L 548.111429 301.948359
 L 548.111429 102.527066 
 L 516.854137 102.527066 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-10" class="infobulle"><title>2025 · ménages · 134 669,3</title>
     <path d="M 564.21367 301.948359 
@@ -352,7 +412,7 @@ L 595.470962 301.948359
 L 595.470962 87.721695 
 L 564.21367 87.721695 
 z
-" clip-path="url(#pba2a990637)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-11" class="infobulle"><title>2015 · administrations · 17 345,7</title>
     <path d="M 90.618335 202.815795 
@@ -360,7 +420,7 @@ L 121.875627 202.815795
 L 121.875627 175.222933 
 L 90.618335 175.222933 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-12" class="infobulle"><title>2016 · administrations · 19 129,4</title>
     <path d="M 137.977868 195.916824 
@@ -368,7 +428,7 @@ L 169.23516 195.916824
 L 169.23516 165.486522 
 L 137.977868 165.486522 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-13" class="infobulle"><title>2017 · administrations · 20 853,0</title>
     <path d="M 185.337402 187.330851 
@@ -376,7 +436,7 @@ L 216.594694 187.330851
 L 216.594694 154.158713 
 L 185.337402 154.158713 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-14" class="infobulle"><title>2018 · administrations · 22 110,5</title>
     <path d="M 232.696935 175.47491 
@@ -384,7 +444,7 @@ L 263.954227 175.47491
 L 263.954227 140.302389 
 L 232.696935 140.302389 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-15" class="infobulle"><title>2019 · administrations · 24 539,0</title>
     <path d="M 280.056469 163.70137 
@@ -392,7 +452,7 @@ L 311.313761 163.70137
 L 311.313761 124.665687 
 L 280.056469 124.665687 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-16" class="infobulle"><title>2020 · administrations · 27 380,7</title>
     <path d="M 327.416002 163.652533 
@@ -400,7 +460,7 @@ L 358.673295 163.652533
 L 358.673295 120.096385 
 L 327.416002 120.096385 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-17" class="infobulle"><title>2021 · administrations · 29 070,6</title>
     <path d="M 374.775536 151.01696 
@@ -408,7 +468,7 @@ L 406.032828 151.01696
 L 406.032828 104.772584 
 L 374.775536 104.772584 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-18" class="infobulle"><title>2022 · administrations · 30 116,9</title>
     <path d="M 422.135069 135.199069 
@@ -416,7 +476,7 @@ L 453.392362 135.199069
 L 453.392362 87.290281 
 L 422.135069 87.290281 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-19" class="infobulle"><title>2023 · administrations · 30 841,0</title>
     <path d="M 469.494603 117.946312 
@@ -424,7 +484,7 @@ L 500.751895 117.946312
 L 500.751895 68.885654 
 L 469.494603 68.885654 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-20" class="infobulle"><title>2024 · administrations · 32 051,9</title>
     <path d="M 516.854137 102.527066 
@@ -432,7 +492,7 @@ L 548.111429 102.527066
 L 548.111429 51.540155 
 L 516.854137 51.540155 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-21" class="infobulle"><title>2025 · administrations · 33 174,9</title>
     <path d="M 564.21367 87.721695 
@@ -440,18 +500,18 @@ L 595.470962 87.721695
 L 595.470962 34.948359 
 L 564.21367 34.948359 
 z
-" clip-path="url(#pba2a990637)" style="fill: #bf3989"></path>
+" clip-path="url(#pf19da999d9)" style="fill: #bf3989"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="mc63be6e06b" d="M 0 0 
+       <path id="m35cd0fd355" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mc63be6e06b" x="106.246981" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="106.246981" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -553,7 +613,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#mc63be6e06b" x="153.606514" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="153.606514" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -601,7 +661,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#mc63be6e06b" x="200.966048" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="200.966048" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -629,7 +689,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#mc63be6e06b" x="248.325581" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="248.325581" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -686,7 +746,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#mc63be6e06b" x="295.685115" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="295.685115" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -734,7 +794,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#mc63be6e06b" x="343.044648" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="343.044648" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -750,7 +810,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#mc63be6e06b" x="390.404182" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="390.404182" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -766,7 +826,7 @@ z
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use href="#mc63be6e06b" x="437.763716" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="437.763716" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -782,7 +842,7 @@ z
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use href="#mc63be6e06b" x="485.123249" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="485.123249" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -832,7 +892,7 @@ z
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use href="#mc63be6e06b" x="532.482783" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="532.482783" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -869,7 +929,7 @@ z
     <g id="xtick_11">
      <g id="line2d_11">
       <g>
-       <use href="#mc63be6e06b" x="579.842316" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m35cd0fd355" x="579.842316" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -887,12 +947,12 @@ z
     <g id="ytick_1">
      <g id="line2d_12">
       <defs>
-       <path id="me3fcae74ad" d="M 0 0 
+       <path id="m119388e06f" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="301.948359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -905,7 +965,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_13">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="270.13314" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="270.13314" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -922,7 +982,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_14">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="238.317921" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="238.317921" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -939,7 +999,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_15">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="206.502702" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="206.502702" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -956,7 +1016,7 @@ L -3.5 0
     <g id="ytick_5">
      <g id="line2d_16">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="174.687483" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="174.687483" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -973,7 +1033,7 @@ L -3.5 0
     <g id="ytick_6">
      <g id="line2d_17">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="142.872264" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="142.872264" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -991,7 +1051,7 @@ L -3.5 0
     <g id="ytick_7">
      <g id="line2d_18">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="111.057045" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="111.057045" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_18">
@@ -1009,7 +1069,7 @@ L -3.5 0
     <g id="ytick_8">
      <g id="line2d_19">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="79.241826" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="79.241826" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_19">
@@ -1027,7 +1087,7 @@ L -3.5 0
     <g id="ytick_9">
      <g id="line2d_20">
       <g>
-       <use href="#me3fcae74ad" x="65.375703" y="47.426606" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m119388e06f" x="65.375703" y="47.426606" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_20">
@@ -1366,7 +1426,7 @@ z
    </g>
    <g id="line2d_21">
     <defs>
-     <path id="m93c448434b" d="M 0 2 
+     <path id="m5cbce0f8f2" d="M 0 2 
 C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
 C 1.789267 1.03916 2 0.530406 2 0 
 C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
@@ -1378,18 +1438,18 @@ C -1.03916 1.789267 -0.530406 2 0 2
 z
 " style="stroke: #57606a"></path>
     </defs>
-    <g clip-path="url(#pba2a990637)">
-     <use href="#m93c448434b" x="106.246981" y="175.222933" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="153.606514" y="165.486522" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="200.966048" y="154.158713" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="248.325581" y="140.302389" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="295.685115" y="124.665687" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="343.044648" y="120.096385" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="390.404182" y="104.772584" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="437.763716" y="87.290281" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="485.123249" y="68.885813" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="532.482783" y="51.540314" style="fill: #57606a; stroke: #57606a"></use>
-     <use href="#m93c448434b" x="579.842316" y="34.948359" style="fill: #57606a; stroke: #57606a"></use>
+    <g clip-path="url(#pf19da999d9)">
+     <use href="#m5cbce0f8f2" x="106.246981" y="175.222933" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="153.606514" y="165.486522" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="200.966048" y="154.158713" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="248.325581" y="140.302389" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="295.685115" y="124.665687" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="343.044648" y="120.096385" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="390.404182" y="104.772584" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="437.763716" y="87.290281" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="485.123249" y="68.885813" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="532.482783" y="51.540314" style="fill: #57606a; stroke: #57606a"></use>
+     <use href="#m5cbce0f8f2" x="579.842316" y="34.948359" style="fill: #57606a; stroke: #57606a"></use>
     </g>
    </g>
    <g id="patch_3">
@@ -1593,7 +1653,7 @@ z
     </g>
     <g id="line2d_22">
      <g>
-      <use href="#m93c448434b" x="79.625703" y="31.422187" style="fill: #57606a; stroke: #57606a"></use>
+      <use href="#m5cbce0f8f2" x="79.625703" y="31.422187" style="fill: #57606a; stroke: #57606a"></use>
      </g>
     </g>
     <g id="text_23">
@@ -1818,7 +1878,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="pba2a990637">
+  <clippath id="pf19da999d9">
    <rect x="65.375703" y="21.598359" width="555.337891" height="280.35"></rect>
   </clippath>
  </defs>
@@ -1845,256 +1905,96 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_conso_menages.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_21f55349_b39e_407f_bfab_36889d2a516e" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_bf04ea89_e853_4569_91b7_b7b1d9384d90" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_21f55349_b39e_407f_bfab_36889d2a516e_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Ménages (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Administrations publiques (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Somme
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total du tableau par produit (MD)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-62317.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17345.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-79663.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-79663.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-66654.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19129.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85784.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85784.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-72052.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20853.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-92905.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-92905.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-79505.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22110.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-101615.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-101615.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-86906.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24539.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-111445.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-111445.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-86936.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-27380.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-114317.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-114317.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-94880.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-29070.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-123950.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-123950.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-104823.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30116.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-134940.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-134940.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-115669.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30841.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-146510.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-146510.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-125362.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-32051.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-157414.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-157414.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-134669.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-33174.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-167844.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-167844.2
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_21f55349_b39e_407f_bfab_36889d2a516e")?.removeAttribute("hidden");document.getElementById("itables_21f55349_b39e_407f_bfab_36889d2a516e_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_bf04ea89_e853_4569_91b7_b7b1d9384d90_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
+      <th style="border:1px solid #ddd;padding:8px">Ménages (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Administrations publiques (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Somme</th>
+      <th style="border:1px solid #ddd;padding:8px">Total du tableau par produit (MD)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">62317.7</td><td style="border:1px solid #ddd;padding:8px">17345.7</td><td style="border:1px solid #ddd;padding:8px">79663.4</td><td style="border:1px solid #ddd;padding:8px">79663.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">66654.6</td><td style="border:1px solid #ddd;padding:8px">19129.4</td><td style="border:1px solid #ddd;padding:8px">85784.0</td><td style="border:1px solid #ddd;padding:8px">85784.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">72052.0</td><td style="border:1px solid #ddd;padding:8px">20853.0</td><td style="border:1px solid #ddd;padding:8px">92905.0</td><td style="border:1px solid #ddd;padding:8px">92905.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">79505.0</td><td style="border:1px solid #ddd;padding:8px">22110.5</td><td style="border:1px solid #ddd;padding:8px">101615.5</td><td style="border:1px solid #ddd;padding:8px">101615.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">86906.2</td><td style="border:1px solid #ddd;padding:8px">24539.0</td><td style="border:1px solid #ddd;padding:8px">111445.2</td><td style="border:1px solid #ddd;padding:8px">111445.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">86936.9</td><td style="border:1px solid #ddd;padding:8px">27380.7</td><td style="border:1px solid #ddd;padding:8px">114317.6</td><td style="border:1px solid #ddd;padding:8px">114317.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">94880.0</td><td style="border:1px solid #ddd;padding:8px">29070.6</td><td style="border:1px solid #ddd;padding:8px">123950.6</td><td style="border:1px solid #ddd;padding:8px">123950.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">104823.6</td><td style="border:1px solid #ddd;padding:8px">30116.9</td><td style="border:1px solid #ddd;padding:8px">134940.5</td><td style="border:1px solid #ddd;padding:8px">134940.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">115669.2</td><td style="border:1px solid #ddd;padding:8px">30841.0</td><td style="border:1px solid #ddd;padding:8px">146510.2</td><td style="border:1px solid #ddd;padding:8px">146510.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">125362.2</td><td style="border:1px solid #ddd;padding:8px">32051.9</td><td style="border:1px solid #ddd;padding:8px">157414.1</td><td style="border:1px solid #ddd;padding:8px">157414.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">134669.3</td><td style="border:1px solid #ddd;padding:8px">33174.9</td><td style="border:1px solid #ddd;padding:8px">167844.2</td><td style="border:1px solid #ddd;padding:8px">167844.2</td></tr>
+</tbody></table></div><script>document.getElementById("itables_bf04ea89_e853_4569_91b7_b7b1d9384d90")?.removeAttribute("hidden");document.getElementById("itables_bf04ea89_e853_4569_91b7_b7b1d9384d90_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_21f55349_b39e_407f_bfab_36889d2a516e:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_bf04ea89_e853_4569_91b7_b7b1d9384d90:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2117,6 +2017,7 @@ Total du tableau par produit (MD)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <div class="figure-sources-detail">
@@ -2162,7 +2063,7 @@ Figure&nbsp;1.2&nbsp;— Consommation finale par famille de produits, 2015-2025 
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:18:59.108729</dc:date>
+    <dc:date>2026-12-07T09:52:51.697340</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -2199,7 +2100,7 @@ L 121.875627 301.528359
 L 121.875627 274.696689 
 L 90.618335 274.696689 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>2016 · Produits agricoles et agro-alimentaires · 18 524,7</title>
     <path d="M 137.977868 301.528359 
@@ -2207,7 +2108,7 @@ L 169.23516 301.528359
 L 169.23516 273.215534 
 L 137.977868 273.215534 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>2017 · Produits agricoles et agro-alimentaires · 20 005,3</title>
     <path d="M 185.337402 301.528359 
@@ -2215,7 +2116,7 @@ L 216.594694 301.528359
 L 216.594694 270.952611 
 L 185.337402 270.952611 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>2018 · Produits agricoles et agro-alimentaires · 22 669,9</title>
     <path d="M 232.696935 301.528359 
@@ -2223,7 +2124,7 @@ L 263.954227 301.528359
 L 263.954227 266.880083 
 L 232.696935 266.880083 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>2019 · Produits agricoles et agro-alimentaires · 24 780,9</title>
     <path d="M 280.056469 301.528359 
@@ -2231,7 +2132,7 @@ L 311.313761 301.528359
 L 311.313761 263.653668 
 L 280.056469 263.653668 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>2020 · Produits agricoles et agro-alimentaires · 26 659,0</title>
     <path d="M 327.416002 301.528359 
@@ -2239,7 +2140,7 @@ L 358.673295 301.528359
 L 358.673295 260.783213 
 L 327.416002 260.783213 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>2021 · Produits agricoles et agro-alimentaires · 28 896,1</title>
     <path d="M 374.775536 301.528359 
@@ -2247,7 +2148,7 @@ L 406.032828 301.528359
 L 406.032828 257.364069 
 L 374.775536 257.364069 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>2022 · Produits agricoles et agro-alimentaires · 31 667,2</title>
     <path d="M 422.135069 301.528359 
@@ -2255,7 +2156,7 @@ L 453.392362 301.528359
 L 453.392362 253.128768 
 L 422.135069 253.128768 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>2023 · Produits agricoles et agro-alimentaires · 35 077,2</title>
     <path d="M 469.494603 301.528359 
@@ -2263,7 +2164,7 @@ L 500.751895 301.528359
 L 500.751895 247.916984 
 L 469.494603 247.916984 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>2024 · Produits agricoles et agro-alimentaires · 37 017,6</title>
     <path d="M 516.854137 301.528359 
@@ -2271,7 +2172,7 @@ L 548.111429 301.528359
 L 548.111429 244.951311 
 L 516.854137 244.951311 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-10" class="infobulle"><title>2025 · Produits agricoles et agro-alimentaires · 39 128,9</title>
     <path d="M 564.21367 301.528359 
@@ -2279,7 +2180,7 @@ L 595.470962 301.528359
 L 595.470962 241.724437 
 L 564.21367 241.724437 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #2d8c6f"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #2d8c6f"></path>
    </g>
    <g id="ib-11" class="infobulle"><title>2015 · Énergie et eau · 4 287,9</title>
     <path d="M 90.618335 274.696689 
@@ -2287,7 +2188,7 @@ L 121.875627 274.696689
 L 121.875627 268.143138 
 L 90.618335 268.143138 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-12" class="infobulle"><title>2016 · Énergie et eau · 4 355,9</title>
     <path d="M 137.977868 273.215534 
@@ -2295,7 +2196,7 @@ L 169.23516 273.215534
 L 169.23516 266.558053 
 L 137.977868 266.558053 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-13" class="infobulle"><title>2017 · Énergie et eau · 4 616,4</title>
     <path d="M 185.337402 270.952611 
@@ -2303,7 +2204,7 @@ L 216.594694 270.952611
 L 216.594694 263.896986 
 L 185.337402 263.896986 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-14" class="infobulle"><title>2018 · Énergie et eau · 4 679,2</title>
     <path d="M 232.696935 266.880083 
@@ -2311,7 +2212,7 @@ L 263.954227 266.880083
 L 263.954227 259.728476 
 L 232.696935 259.728476 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-15" class="infobulle"><title>2019 · Énergie et eau · 5 122,4</title>
     <path d="M 280.056469 263.653668 
@@ -2319,7 +2220,7 @@ L 311.313761 263.653668
 L 311.313761 255.824682 
 L 280.056469 255.824682 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-16" class="infobulle"><title>2020 · Énergie et eau · 5 272,6</title>
     <path d="M 327.416002 260.783213 
@@ -2327,7 +2228,7 @@ L 358.673295 260.783213
 L 358.673295 252.724664 
 L 327.416002 252.724664 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-17" class="infobulle"><title>2021 · Énergie et eau · 5 793,6</title>
     <path d="M 374.775536 257.364069 
@@ -2335,7 +2236,7 @@ L 406.032828 257.364069
 L 406.032828 248.509232 
 L 374.775536 248.509232 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-18" class="infobulle"><title>2022 · Énergie et eau · 6 919,8</title>
     <path d="M 422.135069 253.128768 
@@ -2343,7 +2244,7 @@ L 453.392362 253.128768
 L 453.392362 242.552668 
 L 422.135069 242.552668 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-19" class="infobulle"><title>2023 · Énergie et eau · 7 413,6</title>
     <path d="M 469.494603 247.916984 
@@ -2351,7 +2252,7 @@ L 500.751895 247.916984
 L 500.751895 236.586168 
 L 469.494603 236.586168 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-20" class="infobulle"><title>2024 · Énergie et eau · 8 000,5</title>
     <path d="M 516.854137 244.951311 
@@ -2359,7 +2260,7 @@ L 548.111429 244.951311
 L 548.111429 232.723487 
 L 516.854137 232.723487 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-21" class="infobulle"><title>2025 · Énergie et eau · 8 320,4</title>
     <path d="M 564.21367 241.724437 
@@ -2367,7 +2268,7 @@ L 595.470962 241.724437
 L 595.470962 229.007684 
 L 564.21367 229.007684 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #c0862b"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #c0862b"></path>
    </g>
    <g id="ib-22" class="infobulle"><title>2015 · Autres produits industriels · 17 976,7</title>
     <path d="M 90.618335 268.143138 
@@ -2375,7 +2276,7 @@ L 121.875627 268.143138
 L 121.875627 240.667866 
 L 90.618335 240.667866 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-23" class="infobulle"><title>2016 · Autres produits industriels · 19 573,1</title>
     <path d="M 137.977868 266.558053 
@@ -2383,7 +2284,7 @@ L 169.23516 266.558053
 L 169.23516 236.642871 
 L 137.977868 236.642871 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-24" class="infobulle"><title>2017 · Autres produits industriels · 21 147,9</title>
     <path d="M 185.337402 263.896986 
@@ -2391,7 +2292,7 @@ L 216.594694 263.896986
 L 216.594694 231.574908 
 L 185.337402 231.574908 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-25" class="infobulle"><title>2018 · Autres produits industriels · 23 269,2</title>
     <path d="M 232.696935 259.728476 
@@ -2399,7 +2300,7 @@ L 263.954227 259.728476
 L 263.954227 224.16424 
 L 232.696935 224.16424 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-26" class="infobulle"><title>2019 · Autres produits industriels · 26 281,8</title>
     <path d="M 280.056469 255.824682 
@@ -2407,7 +2308,7 @@ L 311.313761 255.824682
 L 311.313761 215.656041 
 L 280.056469 215.656041 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-27" class="infobulle"><title>2020 · Autres produits industriels · 27 896,6</title>
     <path d="M 327.416002 252.724664 
@@ -2415,7 +2316,7 @@ L 358.673295 252.724664
 L 358.673295 210.087991 
 L 327.416002 210.087991 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-28" class="infobulle"><title>2021 · Autres produits industriels · 29 395,6</title>
     <path d="M 374.775536 248.509232 
@@ -2423,7 +2324,7 @@ L 406.032828 248.509232
 L 406.032828 203.581514 
 L 374.775536 203.581514 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-29" class="infobulle"><title>2022 · Autres produits industriels · 33 283,7</title>
     <path d="M 422.135069 242.552668 
@@ -2431,7 +2332,7 @@ L 453.392362 242.552668
 L 453.392362 191.682446 
 L 422.135069 191.682446 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-30" class="infobulle"><title>2023 · Autres produits industriels · 35 247,1</title>
     <path d="M 469.494603 236.586168 
@@ -2439,7 +2340,7 @@ L 500.751895 236.586168
 L 500.751895 182.715121 
 L 469.494603 182.715121 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-31" class="infobulle"><title>2024 · Autres produits industriels · 37 968,5</title>
     <path d="M 516.854137 232.723487 
@@ -2447,7 +2348,7 @@ L 548.111429 232.723487
 L 548.111429 174.6931 
 L 516.854137 174.6931 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-32" class="infobulle"><title>2025 · Autres produits industriels · 40 411,1</title>
     <path d="M 564.21367 229.007684 
@@ -2455,7 +2356,7 @@ L 595.470962 229.007684
 L 595.470962 167.24407 
 L 564.21367 167.24407 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #0b4f6c"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #0b4f6c"></path>
    </g>
    <g id="ib-33" class="infobulle"><title>2015 · Services marchands · 23 735,7</title>
     <path d="M 90.618335 240.667866 
@@ -2463,7 +2364,7 @@ L 121.875627 240.667866
 L 121.875627 204.39064 
 L 90.618335 204.39064 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-34" class="infobulle"><title>2016 · Services marchands · 24 946,7</title>
     <path d="M 137.977868 236.642871 
@@ -2471,7 +2372,7 @@ L 169.23516 236.642871
 L 169.23516 198.514774 
 L 137.977868 198.514774 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-35" class="infobulle"><title>2017 · Services marchands · 27 164,3</title>
     <path d="M 185.337402 231.574908 
@@ -2479,7 +2380,7 @@ L 216.594694 231.574908
 L 216.594694 190.05747 
 L 185.337402 190.05747 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-36" class="infobulle"><title>2018 · Services marchands · 30 557,8</title>
     <path d="M 232.696935 224.16424 
@@ -2487,7 +2388,7 @@ L 263.954227 224.16424
 L 263.954227 177.460236 
 L 232.696935 177.460236 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-37" class="infobulle"><title>2019 · Services marchands · 33 575,5</title>
     <path d="M 280.056469 215.656041 
@@ -2495,7 +2396,7 @@ L 311.313761 215.656041
 L 311.313761 164.339838 
 L 280.056469 164.339838 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-38" class="infobulle"><title>2020 · Services marchands · 27 248,9</title>
     <path d="M 327.416002 210.087991 
@@ -2503,7 +2404,7 @@ L 358.673295 210.087991
 L 358.673295 168.441252 
 L 327.416002 168.441252 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-39" class="infobulle"><title>2021 · Services marchands · 30 278,8</title>
     <path d="M 374.775536 203.581514 
@@ -2511,7 +2412,7 @@ L 406.032828 203.581514
 L 406.032828 157.303929 
 L 374.775536 157.303929 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-40" class="infobulle"><title>2022 · Services marchands · 34 300,5</title>
     <path d="M 422.135069 191.682446 
@@ -2519,7 +2420,7 @@ L 453.392362 191.682446
 L 453.392362 139.258165 
 L 422.135069 139.258165 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-41" class="infobulle"><title>2023 · Services marchands · 39 643,7</title>
     <path d="M 469.494603 182.715121 
@@ -2527,7 +2428,7 @@ L 500.751895 182.715121
 L 500.751895 122.124387 
 L 469.494603 122.124387 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-42" class="infobulle"><title>2024 · Services marchands · 44 071,7</title>
     <path d="M 516.854137 174.6931 
@@ -2535,7 +2436,7 @@ L 548.111429 174.6931
 L 548.111429 107.334689 
 L 516.854137 107.334689 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-43" class="infobulle"><title>2025 · Services marchands · 48 647,2</title>
     <path d="M 564.21367 167.24407 
@@ -2543,7 +2444,7 @@ L 595.470962 167.24407
 L 595.470962 92.892545 
 L 564.21367 92.892545 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #8250df"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #8250df"></path>
    </g>
    <g id="ib-44" class="infobulle"><title>2015 · Administration, enseignement, santé · 17 683,9</title>
     <path d="M 90.618335 204.39064 
@@ -2551,7 +2452,7 @@ L 121.875627 204.39064
 L 121.875627 177.362878 
 L 90.618335 177.362878 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-45" class="infobulle"><title>2016 · Administration, enseignement, santé · 19 697,0</title>
     <path d="M 137.977868 198.514774 
@@ -2559,7 +2460,7 @@ L 169.23516 198.514774
 L 169.23516 168.410226 
 L 137.977868 168.410226 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-46" class="infobulle"><title>2017 · Administration, enseignement, santé · 21 547,1</title>
     <path d="M 185.337402 190.05747 
@@ -2567,7 +2468,7 @@ L 216.594694 190.05747
 L 216.594694 157.125261 
 L 185.337402 157.125261 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-47" class="infobulle"><title>2018 · Administration, enseignement, santé · 23 129,6</title>
     <path d="M 232.696935 177.460236 
@@ -2575,7 +2476,7 @@ L 263.954227 177.460236
 L 263.954227 142.109363 
 L 232.696935 142.109363 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-48" class="infobulle"><title>2019 · Administration, enseignement, santé · 25 889,6</title>
     <path d="M 280.056469 164.339838 
@@ -2583,7 +2484,7 @@ L 311.313761 164.339838
 L 311.313761 124.770629 
 L 280.056469 124.770629 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-49" class="infobulle"><title>2020 · Administration, enseignement, santé · 28 908,5</title>
     <path d="M 327.416002 168.441252 
@@ -2591,7 +2492,7 @@ L 358.673295 168.441252
 L 358.673295 124.258009 
 L 327.416002 124.258009 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-50" class="infobulle"><title>2021 · Administration, enseignement, santé · 31 528,0</title>
     <path d="M 374.775536 157.303929 
@@ -2599,7 +2500,7 @@ L 406.032828 157.303929
 L 406.032828 109.117089 
 L 374.775536 109.117089 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-51" class="infobulle"><title>2022 · Administration, enseignement, santé · 33 052,0</title>
     <path d="M 422.135069 139.258165 
@@ -2607,7 +2508,7 @@ L 453.392362 139.258165
 L 453.392362 88.74207 
 L 422.135069 88.74207 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-52" class="infobulle"><title>2023 · Administration, enseignement, santé · 34 772,8</title>
     <path d="M 469.494603 122.124387 
@@ -2615,7 +2516,7 @@ L 500.751895 122.124387
 L 500.751895 68.978252 
 L 469.494603 68.978252 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-53" class="infobulle"><title>2024 · Administration, enseignement, santé · 36 806,7</title>
     <path d="M 516.854137 107.334689 
@@ -2623,7 +2524,7 @@ L 548.111429 107.334689
 L 548.111429 51.079977 
 L 516.854137 51.079977 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="ib-54" class="infobulle"><title>2025 · Administration, enseignement, santé · 38 186,9</title>
     <path d="M 564.21367 92.892545 
@@ -2631,18 +2532,18 @@ L 595.470962 92.892545
 L 595.470962 34.528359 
 L 564.21367 34.528359 
 z
-" clip-path="url(#p273a516fdb)" style="fill: #bf3989"></path>
+" clip-path="url(#pfb7b2c6b23)" style="fill: #bf3989"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="mc8626357bb" d="M 0 0 
+       <path id="m8e371ccd62" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mc8626357bb" x="106.246981" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="106.246981" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -2744,7 +2645,7 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use href="#mc8626357bb" x="153.606514" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="153.606514" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -2792,7 +2693,7 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use href="#mc8626357bb" x="200.966048" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="200.966048" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -2820,7 +2721,7 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use href="#mc8626357bb" x="248.325581" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="248.325581" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -2877,7 +2778,7 @@ z
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use href="#mc8626357bb" x="295.685115" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="295.685115" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -2925,7 +2826,7 @@ z
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use href="#mc8626357bb" x="343.044648" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="343.044648" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -2941,7 +2842,7 @@ z
     <g id="xtick_7">
      <g id="line2d_7">
       <g>
-       <use href="#mc8626357bb" x="390.404182" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="390.404182" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -2957,7 +2858,7 @@ z
     <g id="xtick_8">
      <g id="line2d_8">
       <g>
-       <use href="#mc8626357bb" x="437.763716" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="437.763716" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -2973,7 +2874,7 @@ z
     <g id="xtick_9">
      <g id="line2d_9">
       <g>
-       <use href="#mc8626357bb" x="485.123249" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="485.123249" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -3023,7 +2924,7 @@ z
     <g id="xtick_10">
      <g id="line2d_10">
       <g>
-       <use href="#mc8626357bb" x="532.482783" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="532.482783" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -3060,7 +2961,7 @@ z
     <g id="xtick_11">
      <g id="line2d_11">
       <g>
-       <use href="#mc8626357bb" x="579.842316" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m8e371ccd62" x="579.842316" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -3078,12 +2979,12 @@ z
     <g id="ytick_1">
      <g id="line2d_12">
       <defs>
-       <path id="mfe3786f645" d="M 0 0 
+       <path id="m7734b671f3" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="301.528359" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -3096,7 +2997,7 @@ L -3.5 0
     <g id="ytick_2">
      <g id="line2d_13">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="263.318799" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="263.318799" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -3113,7 +3014,7 @@ L -3.5 0
     <g id="ytick_3">
      <g id="line2d_14">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="225.109239" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="225.109239" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -3130,7 +3031,7 @@ L -3.5 0
     <g id="ytick_4">
      <g id="line2d_15">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="186.899679" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="186.899679" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -3147,7 +3048,7 @@ L -3.5 0
     <g id="ytick_5">
      <g id="line2d_16">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="148.690119" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="148.690119" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -3165,7 +3066,7 @@ L -3.5 0
     <g id="ytick_6">
      <g id="line2d_17">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="110.480559" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="110.480559" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -3183,7 +3084,7 @@ L -3.5 0
     <g id="ytick_7">
      <g id="line2d_18">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="72.270999" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="72.270999" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_18">
@@ -3201,7 +3102,7 @@ L -3.5 0
     <g id="ytick_8">
      <g id="line2d_19">
       <g>
-       <use href="#mfe3786f645" x="65.375703" y="34.061439" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m7734b671f3" x="65.375703" y="34.061439" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_19">
@@ -4119,7 +4020,7 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="p273a516fdb">
+  <clippath id="pfb7b2c6b23">
    <rect x="65.375703" y="21.178359" width="555.337891" height="280.35"></rect>
   </clippath>
  </defs>
@@ -4146,364 +4047,99 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_conso_familles.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_b8f659d6_bf6b_41a1_af5e_3011e22febac" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_3c10b00f_ffa4_4c47_99f8_724fb7b7faa7" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_b8f659d6_bf6b_41a1_af5e_3011e22febac_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Produits agricoles et agro-alimentaires
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Énergie et eau
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Autres produits industriels
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Services marchands
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Administration, enseignement, santé
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Correction territoriale
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Ensemble (imprimé)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17555.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4287.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17976.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23735.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17683.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--1576.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-79663.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18524.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4355.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19573.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24946.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19697.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--1313.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85784.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20005.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4616.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21147.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-27164.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21547.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--1575.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-92905.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22669.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4679.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23269.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30557.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23129.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--2690.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-101615.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24780.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5122.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-26281.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-33575.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-25889.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--4205.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-111445.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-26659.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5272.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-27896.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-27248.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-28908.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--1668.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-114317.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-28896.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5793.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-29395.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30278.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-31528.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--1941.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-123950.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-31667.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6919.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-33283.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-34300.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-33052.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--4282.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-134940.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-35077.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7413.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-35247.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-39643.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-34772.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--5644.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-146510.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37017.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8000.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37968.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-44071.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-36806.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--6450.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-157414.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-39128.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8320.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40411.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-48647.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-38186.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
--6850.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-167844.2
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_b8f659d6_bf6b_41a1_af5e_3011e22febac")?.removeAttribute("hidden");document.getElementById("itables_b8f659d6_bf6b_41a1_af5e_3011e22febac_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_3c10b00f_ffa4_4c47_99f8_724fb7b7faa7_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
+      <th style="border:1px solid #ddd;padding:8px">Produits agricoles et agro-alimentaires</th>
+      <th style="border:1px solid #ddd;padding:8px">Énergie et eau</th>
+      <th style="border:1px solid #ddd;padding:8px">Autres produits industriels</th>
+      <th style="border:1px solid #ddd;padding:8px">Services marchands</th>
+      <th style="border:1px solid #ddd;padding:8px">Administration, enseignement, santé</th>
+      <th style="border:1px solid #ddd;padding:8px">Correction territoriale</th>
+      <th style="border:1px solid #ddd;padding:8px">Ensemble (imprimé)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">17555.6</td><td style="border:1px solid #ddd;padding:8px">4287.9</td><td style="border:1px solid #ddd;padding:8px">17976.7</td><td style="border:1px solid #ddd;padding:8px">23735.7</td><td style="border:1px solid #ddd;padding:8px">17683.9</td><td style="border:1px solid #ddd;padding:8px">-1576.4</td><td style="border:1px solid #ddd;padding:8px">79663.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">18524.7</td><td style="border:1px solid #ddd;padding:8px">4355.9</td><td style="border:1px solid #ddd;padding:8px">19573.1</td><td style="border:1px solid #ddd;padding:8px">24946.7</td><td style="border:1px solid #ddd;padding:8px">19697.0</td><td style="border:1px solid #ddd;padding:8px">-1313.3</td><td style="border:1px solid #ddd;padding:8px">85784.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">20005.3</td><td style="border:1px solid #ddd;padding:8px">4616.4</td><td style="border:1px solid #ddd;padding:8px">21147.9</td><td style="border:1px solid #ddd;padding:8px">27164.3</td><td style="border:1px solid #ddd;padding:8px">21547.1</td><td style="border:1px solid #ddd;padding:8px">-1575.8</td><td style="border:1px solid #ddd;padding:8px">92905.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">22669.9</td><td style="border:1px solid #ddd;padding:8px">4679.2</td><td style="border:1px solid #ddd;padding:8px">23269.2</td><td style="border:1px solid #ddd;padding:8px">30557.8</td><td style="border:1px solid #ddd;padding:8px">23129.6</td><td style="border:1px solid #ddd;padding:8px">-2690.1</td><td style="border:1px solid #ddd;padding:8px">101615.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">24780.9</td><td style="border:1px solid #ddd;padding:8px">5122.4</td><td style="border:1px solid #ddd;padding:8px">26281.8</td><td style="border:1px solid #ddd;padding:8px">33575.5</td><td style="border:1px solid #ddd;padding:8px">25889.6</td><td style="border:1px solid #ddd;padding:8px">-4205.0</td><td style="border:1px solid #ddd;padding:8px">111445.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">26659.0</td><td style="border:1px solid #ddd;padding:8px">5272.6</td><td style="border:1px solid #ddd;padding:8px">27896.6</td><td style="border:1px solid #ddd;padding:8px">27248.9</td><td style="border:1px solid #ddd;padding:8px">28908.5</td><td style="border:1px solid #ddd;padding:8px">-1668.0</td><td style="border:1px solid #ddd;padding:8px">114317.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">28896.1</td><td style="border:1px solid #ddd;padding:8px">5793.6</td><td style="border:1px solid #ddd;padding:8px">29395.6</td><td style="border:1px solid #ddd;padding:8px">30278.8</td><td style="border:1px solid #ddd;padding:8px">31528.0</td><td style="border:1px solid #ddd;padding:8px">-1941.3</td><td style="border:1px solid #ddd;padding:8px">123950.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">31667.2</td><td style="border:1px solid #ddd;padding:8px">6919.8</td><td style="border:1px solid #ddd;padding:8px">33283.7</td><td style="border:1px solid #ddd;padding:8px">34300.5</td><td style="border:1px solid #ddd;padding:8px">33052.0</td><td style="border:1px solid #ddd;padding:8px">-4282.6</td><td style="border:1px solid #ddd;padding:8px">134940.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">35077.2</td><td style="border:1px solid #ddd;padding:8px">7413.6</td><td style="border:1px solid #ddd;padding:8px">35247.1</td><td style="border:1px solid #ddd;padding:8px">39643.7</td><td style="border:1px solid #ddd;padding:8px">34772.8</td><td style="border:1px solid #ddd;padding:8px">-5644.2</td><td style="border:1px solid #ddd;padding:8px">146510.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">37017.6</td><td style="border:1px solid #ddd;padding:8px">8000.5</td><td style="border:1px solid #ddd;padding:8px">37968.5</td><td style="border:1px solid #ddd;padding:8px">44071.7</td><td style="border:1px solid #ddd;padding:8px">36806.7</td><td style="border:1px solid #ddd;padding:8px">-6450.8</td><td style="border:1px solid #ddd;padding:8px">157414.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">39128.9</td><td style="border:1px solid #ddd;padding:8px">8320.4</td><td style="border:1px solid #ddd;padding:8px">40411.1</td><td style="border:1px solid #ddd;padding:8px">48647.2</td><td style="border:1px solid #ddd;padding:8px">38186.9</td><td style="border:1px solid #ddd;padding:8px">-6850.3</td><td style="border:1px solid #ddd;padding:8px">167844.2</td></tr>
+</tbody></table></div><script>document.getElementById("itables_3c10b00f_ffa4_4c47_99f8_724fb7b7faa7")?.removeAttribute("hidden");document.getElementById("itables_3c10b00f_ffa4_4c47_99f8_724fb7b7faa7_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_b8f659d6_bf6b_41a1_af5e_3011e22febac:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_3c10b00f_ffa4_4c47_99f8_724fb7b7faa7:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -4526,6 +4162,7 @@ Ensemble (imprimé)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">

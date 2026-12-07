@@ -145,7 +145,7 @@ Quatre ruptures de présentation se lisent dans les éditions successives :
 #| output: asis
 figtools.figure_tabs(
     sl.vues_recettes(), sl.table_recettes(), sl.S_REC, sl.S_REC_CTL,
-    slug="fig_sl_recettes",
+    slug="fig_sl_recettes", colonnes_table=sl.COLONNES_RECETTES,
     caption=(f"Recettes ordinaires de l'État par catégorie, exercices {R['premier_exercice']} à "
              f"{R['dernier_exercice']}, d'après les rapports annuels de la Banque centrale, en "
              "millions de dinars courants"),

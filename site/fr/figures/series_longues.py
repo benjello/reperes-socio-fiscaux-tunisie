@@ -369,6 +369,12 @@ def vues_recettes():
              _vue(VUE_AUTRES, "Recettes non fiscales et budgets annexes"))]
 
 
+# Colonnes de l'onglet « Données » : la page et le mode de lecture du fichier restent dans le
+# figdata téléchargeable, pas dans la page.
+COLONNES_RECETTES = ["annee", "exercice", "poste", "libelle_imprime", "valeur_mdt",
+                     "valeur_imprimee", "unite_imprimee", "edition"]
+
+
 def table_recettes() -> pd.DataFrame:
     r = recettes_retenues()
     t = r[["annee", "exercice", "poste", "libelle_imprime", "valeur_mdt", "valeur_imprimee",

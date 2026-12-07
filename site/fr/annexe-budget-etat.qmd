@@ -375,7 +375,7 @@ figtools.figure_tabs(
     annexe_budget.vues_missions_execute(), annexe_budget.table_missions_execute(),
     "budget-missions-execute",
     slug="fig_bud_missions_execute",
-    caption=("Les crédits exécutés par mission, dépouillés des rapports annuels de performance, "
+    caption=("Les crédits exécutés par mission, tirés des rapports annuels de performance, "
              "2016-2023"),
     note_lecture=(
         "Première vue : les crédits payés de six grandes missions, en millions de dinars — "

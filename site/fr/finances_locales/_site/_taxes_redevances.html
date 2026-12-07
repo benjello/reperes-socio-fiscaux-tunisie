@@ -241,6 +241,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. Impôts, cotisations et prestations</a></li><li><a href="index.html" data-socle-href="index.html">Les finances locales</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -1324,7 +1384,7 @@ Figure&nbsp;8.1&nbsp;— Contribution à la réalisation de parkings collectifs 
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:13:48.654027</dc:date>
+    <dc:date>2026-12-07T09:50:42.037800</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -1358,23 +1418,23 @@ z
    <g id="line2d_1">
     <path d="M 73.56742 316.765047 
 L 73.56742 8.14747 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke-dasharray: 0.6,1.8; stroke-dashoffset: 0; stroke: #8b949e; stroke-width: 0.6"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke-dasharray: 0.6,1.8; stroke-dashoffset: 0; stroke: #8b949e; stroke-width: 0.6"></path>
    </g>
    <g id="line2d_2">
     <path d="M 182.203634 316.765047 
 L 182.203634 8.14747 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke-dasharray: 0.6,1.8; stroke-dashoffset: 0; stroke: #8b949e; stroke-width: 0.6"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke-dasharray: 0.6,1.8; stroke-dashoffset: 0; stroke: #8b949e; stroke-width: 0.6"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_3">
       <defs>
-       <path id="m393a53120f" d="M 0 0 
+       <path id="m47b19974d3" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m393a53120f" x="73.56742" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m47b19974d3" x="73.56742" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -1446,7 +1506,7 @@ z
     <g id="xtick_2">
      <g id="line2d_4">
       <g>
-       <use href="#m393a53120f" x="182.203634" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m47b19974d3" x="182.203634" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -1541,7 +1601,7 @@ z
     <g id="xtick_3">
      <g id="line2d_5">
       <g>
-       <use href="#m393a53120f" x="598.642452" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m47b19974d3" x="598.642452" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -1777,16 +1837,16 @@ z
      <g id="line2d_6">
       <path d="M 53.650781 316.765047 
 L 627.612109 316.765047 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_7">
       <defs>
-       <path id="m47eb87eb94" d="M 0 0 
+       <path id="mc9e3d55974" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m47eb87eb94" x="53.650781" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc9e3d55974" x="53.650781" y="316.765047" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -1800,11 +1860,11 @@ L -3.5 0
      <g id="line2d_8">
       <path d="M 53.650781 250.750592 
 L 627.612109 250.750592 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_9">
       <g>
-       <use href="#m47eb87eb94" x="53.650781" y="250.750592" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc9e3d55974" x="53.650781" y="250.750592" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -1847,11 +1907,11 @@ z
      <g id="line2d_10">
       <path d="M 53.650781 184.736137 
 L 627.612109 184.736137 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_11">
       <g>
-       <use href="#m47eb87eb94" x="53.650781" y="184.736137" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc9e3d55974" x="53.650781" y="184.736137" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -1868,11 +1928,11 @@ L 627.612109 184.736137
      <g id="line2d_12">
       <path d="M 53.650781 118.721682 
 L 627.612109 118.721682 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_13">
       <g>
-       <use href="#m47eb87eb94" x="53.650781" y="118.721682" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc9e3d55974" x="53.650781" y="118.721682" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -1889,11 +1949,11 @@ L 627.612109 118.721682
      <g id="line2d_14">
       <path d="M 53.650781 52.707227 
 L 627.612109 52.707227 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_15">
       <g>
-       <use href="#m47eb87eb94" x="53.650781" y="52.707227" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#mc9e3d55974" x="53.650781" y="52.707227" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -2245,22 +2305,22 @@ z
    <g id="line2d_16">
     <path d="M 73.56742 250.750592 
 L 182.203634 250.750592 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #57606a; stroke-width: 2.2"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #57606a; stroke-width: 2.2"></path>
    </g>
    <g id="line2d_17">
     <path d="M 182.203634 184.736137 
 L 616.748488 184.736137 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #08519c; stroke-width: 2.2"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #08519c; stroke-width: 2.2"></path>
    </g>
    <g id="line2d_18">
     <path d="M 182.203634 118.721682 
 L 616.748488 118.721682 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2"></path>
    </g>
    <g id="line2d_19">
     <path d="M 182.203634 19.7 
 L 616.748488 19.7 
-" clip-path="url(#p56177f0839)" style="fill: none; stroke: #bc4c00; stroke-width: 2.2"></path>
+" clip-path="url(#p833ec12d35)" style="fill: none; stroke: #bc4c00; stroke-width: 2.2"></path>
    </g>
    <g id="patch_3">
     <path d="M 53.650781 316.765047 
@@ -2284,7 +2344,7 @@ L 627.612109 8.14747
    </g>
    <g id="ib-0" class="infobulle"><title>1997-01-01 · Barème de 1997 : 500 · Code de la fiscalité locale, article 90 ; loi n° 97-11 du 3 février 1997, portant promulgation du code de la fiscalité locale, article 3</title>
     <defs>
-     <path id="m1ac0f0d1a2" d="M 0 2.5 
+     <path id="ma6bae55c65" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -2296,13 +2356,13 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #57606a"></path>
     </defs>
-    <g clip-path="url(#p56177f0839)">
-     <use href="#m1ac0f0d1a2" x="73.56742" y="250.750592" style="fill: #57606a; stroke: #57606a"></use>
+    <g clip-path="url(#p833ec12d35)">
+     <use href="#ma6bae55c65" x="73.56742" y="250.750592" style="fill: #57606a; stroke: #57606a"></use>
     </g>
    </g>
    <g id="ib-1" class="infobulle"><title>2003-01-01 · Barème de 1997 : remplacé · Loi n° 2002-101 du 17 décembre 2002, portant loi de finances pour l'année 2003, articles 79 et 87</title>
     <defs>
-     <path id="md39eadbe25" d="M 0 3.5 
+     <path id="m1414407e63" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -2314,13 +2374,13 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #57606a; stroke-width: 1.8"></path>
     </defs>
-    <g clip-path="url(#p56177f0839)">
-     <use href="#md39eadbe25" x="182.203634" y="250.750592" style="fill: #ffffff; stroke: #57606a; stroke-width: 1.8"></use>
+    <g clip-path="url(#p833ec12d35)">
+     <use href="#m1414407e63" x="182.203634" y="250.750592" style="fill: #ffffff; stroke: #57606a; stroke-width: 1.8"></use>
     </g>
    </g>
    <g id="ib-2" class="infobulle"><title>2003-01-01 · Barème de 2003 : manque d'au plus 25 % des places requises : 1 000 · Loi n° 2002-101 du 17 décembre 2002, portant loi de finances pour l'année 2003, articles 79 et 87</title>
     <defs>
-     <path id="m85ee1b1276" d="M 0 2.5 
+     <path id="m5f62920e83" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -2332,13 +2392,13 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #08519c"></path>
     </defs>
-    <g clip-path="url(#p56177f0839)">
-     <use href="#m85ee1b1276" x="182.203634" y="184.736137" style="fill: #08519c; stroke: #08519c"></use>
+    <g clip-path="url(#p833ec12d35)">
+     <use href="#m5f62920e83" x="182.203634" y="184.736137" style="fill: #08519c; stroke: #08519c"></use>
     </g>
    </g>
    <g id="ib-3" class="infobulle"><title>2003-01-01 · Barème de 2003 : manque de plus de 25 % et d'au plus 75 % : 1 500 · Loi n° 2002-101 du 17 décembre 2002, portant loi de finances pour l'année 2003, articles 79 et 87</title>
     <defs>
-     <path id="mb3bf466d7d" d="M 0 2.5 
+     <path id="mf5f3232914" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -2350,13 +2410,13 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #1a7f37"></path>
     </defs>
-    <g clip-path="url(#p56177f0839)">
-     <use href="#mb3bf466d7d" x="182.203634" y="118.721682" style="fill: #1a7f37; stroke: #1a7f37"></use>
+    <g clip-path="url(#p833ec12d35)">
+     <use href="#mf5f3232914" x="182.203634" y="118.721682" style="fill: #1a7f37; stroke: #1a7f37"></use>
     </g>
    </g>
    <g id="ib-4" class="infobulle"><title>2003-01-01 · Barème de 2003 : manque de plus de 75 % et de moins de 100 % : 2 250 · Loi n° 2002-101 du 17 décembre 2002, portant loi de finances pour l'année 2003, articles 79 et 87</title>
     <defs>
-     <path id="m0f31836473" d="M 0 2.5 
+     <path id="mb1d1796491" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -2368,8 +2428,8 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #bc4c00"></path>
     </defs>
-    <g clip-path="url(#p56177f0839)">
-     <use href="#m0f31836473" x="182.203634" y="19.7" style="fill: #bc4c00; stroke: #bc4c00"></use>
+    <g clip-path="url(#p833ec12d35)">
+     <use href="#mb1d1796491" x="182.203634" y="19.7" style="fill: #bc4c00; stroke: #bc4c00"></use>
     </g>
    </g>
    <g id="text_11">
@@ -2506,7 +2566,7 @@ L 60.896445 367.684082
 L 68.896445 367.684082 
 " style="fill: none; stroke: #57606a; stroke-width: 2.2; stroke-linecap: square"></path>
      <g>
-      <use href="#m1ac0f0d1a2" x="60.896445" y="367.684082" style="fill: #57606a; stroke: #57606a"></use>
+      <use href="#ma6bae55c65" x="60.896445" y="367.684082" style="fill: #57606a; stroke: #57606a"></use>
      </g>
     </g>
     <g id="text_15">
@@ -2599,7 +2659,7 @@ L 60.896445 380.004707
 L 68.896445 380.004707 
 " style="fill: none; stroke: #08519c; stroke-width: 2.2; stroke-linecap: square"></path>
      <g>
-      <use href="#m85ee1b1276" x="60.896445" y="380.004707" style="fill: #08519c; stroke: #08519c"></use>
+      <use href="#m5f62920e83" x="60.896445" y="380.004707" style="fill: #08519c; stroke: #08519c"></use>
      </g>
     </g>
     <g id="text_16">
@@ -2759,7 +2819,7 @@ L 349.392695 367.684082
 L 357.392695 367.684082 
 " style="fill: none; stroke: #1a7f37; stroke-width: 2.2; stroke-linecap: square"></path>
      <g>
-      <use href="#mb3bf466d7d" x="349.392695" y="367.684082" style="fill: #1a7f37; stroke: #1a7f37"></use>
+      <use href="#mf5f3232914" x="349.392695" y="367.684082" style="fill: #1a7f37; stroke: #1a7f37"></use>
      </g>
     </g>
     <g id="text_17">
@@ -2830,7 +2890,7 @@ L 349.392695 380.004707
 L 357.392695 380.004707 
 " style="fill: none; stroke: #bc4c00; stroke-width: 2.2; stroke-linecap: square"></path>
      <g>
-      <use href="#m0f31836473" x="349.392695" y="380.004707" style="fill: #bc4c00; stroke: #bc4c00"></use>
+      <use href="#mb1d1796491" x="349.392695" y="380.004707" style="fill: #bc4c00; stroke: #bc4c00"></use>
      </g>
     </g>
     <g id="text_18">
@@ -2902,7 +2962,7 @@ L 357.392695 380.004707
   </g>
  </g>
  <defs>
-  <clippath id="p56177f0839">
+  <clippath id="p833ec12d35">
    <rect x="53.650781" y="8.14747" width="573.961328" height="308.617577"></rect>
   </clippath>
  </defs>
@@ -2935,1344 +2995,160 @@ Comment lire cette figure
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_fl_parkings.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_b53c1d9a_17ca_49c7_a7c8_a0a1d2c51695" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_f0809fea_a532_4b42_a043_0d84a288c547" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_b53c1d9a_17ca_49c7_a7c8_a0a1d2c51695_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Grandeur
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Contribution par place, commune de plus de 100&nbsp;000 habitants, moyenne de l’année (dinars courants par place)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Indice des prix à la consommation (base 100 en 1970)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Contribution par place, commune de plus de 100&nbsp;000 habitants (dinars de 2025 par place)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-576.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1815.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1998
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-594.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1760.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1999
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-610.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1714.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2000
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-628.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1665.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2001
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-640.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1634.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2002
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-658.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1589.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2003
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-676.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3093.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-701.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2985.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-715.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2926.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-745.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2809.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-770.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2716.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-808.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2589.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-837.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2500.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-873.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2395.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-904.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2313.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-955.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2191.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1013.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2065.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1069.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1958.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1119.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1869.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1161.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1802.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1223.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1711.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1314.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1592.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1403.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1491.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1482.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1412.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1567.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1335.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1697.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1233.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1855.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1128.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1986.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1054.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque d’au plus 25&nbsp;% des places requises
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2092.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1000.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2003
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-676.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4640.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-701.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4478.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-715.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4388.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-745.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4214.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-770.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4074.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-808.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3883.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-837.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3750.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-873.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3592.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-904.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3469.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-955.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3287.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1013.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3097.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1069.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2936.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1119.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2804.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1161.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2703.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1223.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2567.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1314.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2389.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1403.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2237.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1482.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2117.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1567.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2003.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1697.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1849.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1855.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1692.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1986.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1581.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 25&nbsp;% et d’au plus 75&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2092.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1500.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2003
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-676.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6960.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-701.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6717.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-715.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6583.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-745.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6320.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-770.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6110.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-808.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5825.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-837.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5626.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-873.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5388.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-904.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5204.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-955.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4930.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1013.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4646.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1069.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4405.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1119.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4206.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1161.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4055.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1223.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3850.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1314.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3583.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1403.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3355.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1482.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3176.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1567.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3004.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1697.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2774.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1855.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2537.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1986.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2371.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2092.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2250.0
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_b53c1d9a_17ca_49c7_a7c8_a0a1d2c51695")?.removeAttribute("hidden");document.getElementById("itables_b53c1d9a_17ca_49c7_a7c8_a0a1d2c51695_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_f0809fea_a532_4b42_a043_0d84a288c547_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Grandeur</th>
+      <th style="border:1px solid #ddd;padding:8px">Année</th>
+      <th style="border:1px solid #ddd;padding:8px">Contribution par place, commune de plus de 100 000 habitants, moyenne de l'année (dinars courants par place)</th>
+      <th style="border:1px solid #ddd;padding:8px">Indice des prix à la consommation (base 100 en 1970)</th>
+      <th style="border:1px solid #ddd;padding:8px">Contribution par place, commune de plus de 100 000 habitants (dinars de 2025 par place)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 1997</td><td style="border:1px solid #ddd;padding:8px">1997</td><td style="border:1px solid #ddd;padding:8px">500.0</td><td style="border:1px solid #ddd;padding:8px">576.5</td><td style="border:1px solid #ddd;padding:8px">1815.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 1997</td><td style="border:1px solid #ddd;padding:8px">1998</td><td style="border:1px solid #ddd;padding:8px">500.0</td><td style="border:1px solid #ddd;padding:8px">594.5</td><td style="border:1px solid #ddd;padding:8px">1760.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 1997</td><td style="border:1px solid #ddd;padding:8px">1999</td><td style="border:1px solid #ddd;padding:8px">500.0</td><td style="border:1px solid #ddd;padding:8px">610.5</td><td style="border:1px solid #ddd;padding:8px">1714.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 1997</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">500.0</td><td style="border:1px solid #ddd;padding:8px">628.3</td><td style="border:1px solid #ddd;padding:8px">1665.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 1997</td><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">500.0</td><td style="border:1px solid #ddd;padding:8px">640.5</td><td style="border:1px solid #ddd;padding:8px">1634.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 1997</td><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">500.0</td><td style="border:1px solid #ddd;padding:8px">658.6</td><td style="border:1px solid #ddd;padding:8px">1589.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">676.5</td><td style="border:1px solid #ddd;padding:8px">3093.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">701.0</td><td style="border:1px solid #ddd;padding:8px">2985.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">715.3</td><td style="border:1px solid #ddd;padding:8px">2926.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">745.0</td><td style="border:1px solid #ddd;padding:8px">2809.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">770.6</td><td style="border:1px solid #ddd;padding:8px">2716.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">808.4</td><td style="border:1px solid #ddd;padding:8px">2589.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">837.0</td><td style="border:1px solid #ddd;padding:8px">2500.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">873.9</td><td style="border:1px solid #ddd;padding:8px">2395.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">904.8</td><td style="border:1px solid #ddd;padding:8px">2313.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">955.1</td><td style="border:1px solid #ddd;padding:8px">2191.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1013.5</td><td style="border:1px solid #ddd;padding:8px">2065.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1069.0</td><td style="border:1px solid #ddd;padding:8px">1958.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1119.5</td><td style="border:1px solid #ddd;padding:8px">1869.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1161.2</td><td style="border:1px solid #ddd;padding:8px">1802.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1223.0</td><td style="border:1px solid #ddd;padding:8px">1711.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1314.2</td><td style="border:1px solid #ddd;padding:8px">1592.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1403.5</td><td style="border:1px solid #ddd;padding:8px">1491.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1482.6</td><td style="border:1px solid #ddd;padding:8px">1412.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1567.2</td><td style="border:1px solid #ddd;padding:8px">1335.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1697.4</td><td style="border:1px solid #ddd;padding:8px">1233.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1855.7</td><td style="border:1px solid #ddd;padding:8px">1128.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">1986.0</td><td style="border:1px solid #ddd;padding:8px">1054.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque d'au plus 25 % des places requises</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">1000.0</td><td style="border:1px solid #ddd;padding:8px">2092.7</td><td style="border:1px solid #ddd;padding:8px">1000.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">676.5</td><td style="border:1px solid #ddd;padding:8px">4640.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">701.0</td><td style="border:1px solid #ddd;padding:8px">4478.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">715.3</td><td style="border:1px solid #ddd;padding:8px">4388.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">745.0</td><td style="border:1px solid #ddd;padding:8px">4214.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">770.6</td><td style="border:1px solid #ddd;padding:8px">4074.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">808.4</td><td style="border:1px solid #ddd;padding:8px">3883.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">837.0</td><td style="border:1px solid #ddd;padding:8px">3750.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">873.9</td><td style="border:1px solid #ddd;padding:8px">3592.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">904.8</td><td style="border:1px solid #ddd;padding:8px">3469.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">955.1</td><td style="border:1px solid #ddd;padding:8px">3287.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1013.5</td><td style="border:1px solid #ddd;padding:8px">3097.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1069.0</td><td style="border:1px solid #ddd;padding:8px">2936.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1119.5</td><td style="border:1px solid #ddd;padding:8px">2804.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1161.2</td><td style="border:1px solid #ddd;padding:8px">2703.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1223.0</td><td style="border:1px solid #ddd;padding:8px">2567.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1314.2</td><td style="border:1px solid #ddd;padding:8px">2389.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1403.5</td><td style="border:1px solid #ddd;padding:8px">2237.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1482.6</td><td style="border:1px solid #ddd;padding:8px">2117.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1567.2</td><td style="border:1px solid #ddd;padding:8px">2003.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1697.4</td><td style="border:1px solid #ddd;padding:8px">1849.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1855.7</td><td style="border:1px solid #ddd;padding:8px">1692.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">1986.0</td><td style="border:1px solid #ddd;padding:8px">1581.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 25 % et d'au plus 75 %</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">1500.0</td><td style="border:1px solid #ddd;padding:8px">2092.7</td><td style="border:1px solid #ddd;padding:8px">1500.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">676.5</td><td style="border:1px solid #ddd;padding:8px">6960.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">701.0</td><td style="border:1px solid #ddd;padding:8px">6717.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">715.3</td><td style="border:1px solid #ddd;padding:8px">6583.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">745.0</td><td style="border:1px solid #ddd;padding:8px">6320.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">770.6</td><td style="border:1px solid #ddd;padding:8px">6110.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">808.4</td><td style="border:1px solid #ddd;padding:8px">5825.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">837.0</td><td style="border:1px solid #ddd;padding:8px">5626.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">873.9</td><td style="border:1px solid #ddd;padding:8px">5388.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">904.8</td><td style="border:1px solid #ddd;padding:8px">5204.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">955.1</td><td style="border:1px solid #ddd;padding:8px">4930.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1013.5</td><td style="border:1px solid #ddd;padding:8px">4646.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1069.0</td><td style="border:1px solid #ddd;padding:8px">4405.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1119.5</td><td style="border:1px solid #ddd;padding:8px">4206.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1161.2</td><td style="border:1px solid #ddd;padding:8px">4055.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1223.0</td><td style="border:1px solid #ddd;padding:8px">3850.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1314.2</td><td style="border:1px solid #ddd;padding:8px">3583.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1403.5</td><td style="border:1px solid #ddd;padding:8px">3355.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1482.6</td><td style="border:1px solid #ddd;padding:8px">3176.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1567.2</td><td style="border:1px solid #ddd;padding:8px">3004.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1697.4</td><td style="border:1px solid #ddd;padding:8px">2774.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1855.7</td><td style="border:1px solid #ddd;padding:8px">2537.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">1986.0</td><td style="border:1px solid #ddd;padding:8px">2371.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Barème de 2003 : manque de plus de 75 % et de moins de 100 %</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2250.0</td><td style="border:1px solid #ddd;padding:8px">2092.7</td><td style="border:1px solid #ddd;padding:8px">2250.0</td></tr>
+</tbody></table></div><script>document.getElementById("itables_f0809fea_a532_4b42_a043_0d84a288c547")?.removeAttribute("hidden");document.getElementById("itables_f0809fea_a532_4b42_a043_0d84a288c547_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_b53c1d9a_17ca_49c7_a7c8_a0a1d2c51695:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_f0809fea_a532_4b42_a043_0d84a288c547:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -4295,6 +3171,7 @@ Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
 <div class="figure-sources-detail">
@@ -4316,7 +3193,7 @@ Barème de 2003&nbsp;: manque de plus de 75&nbsp;% et de moins de 100&nbsp;%
 <ul>
 <li><span class="citation" data-cites="bct-ra">(<a href="#ref-bct-ra" role="doc-biblioref">Banque centrale de Tunisie 2025</a>)</span> — Rapport annuel · <a href="https://www.bct.gov.tn/bct/siteprod/page.jsp?id=77">consulter la série en ligne ↗</a></li>
 <li><em>périmètre</em>&nbsp;: prix à la consommation familiale, ensemble des ménages tunisiens · <em>unité</em>&nbsp;: indice base 100 = 2015</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN&nbsp;: l’intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L’ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, non lue&nbsp;: aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n’en publiant que trois millésimes&nbsp;; toutes les années communes concordent — un indice de prix ne se révise pas d’une publication à l’autre, contrairement aux effectifs. 2025 (186,3) n’est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p.&nbsp;57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025&nbsp;: 186,3 ÷ 176,8 donne +5,37&nbsp;%, soit 5,4 au dixième, quand le même rapport imprime 5,3&nbsp;% d’inflation moyenne&nbsp;; l’arrondi des deux indices permet 5,32 à 5,43&nbsp;%, et un taux imprimé 5,3 recouvre 5,25 à 5,35&nbsp;%&nbsp;: les deux ne se rejoignent qu’à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen&nbsp;; écart signalé, non expliqué, rien n’est corrigé. S’ARRÊTE EN 2025&nbsp;: aucune déflation n’est possible au-delà, ce qui laisse sans équivalent réel les tranches d’augmentation programmées jusqu’en 2028. Déflater une date en cours d’année par l’indice ANNUEL MOYEN est une approximation.</li>
+<li>⚠️ <em>Réserves</em>&nbsp;: EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN&nbsp;: l’intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L’ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée&nbsp;: aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n’en publiant que trois millésimes&nbsp;; toutes les années communes concordent — un indice de prix ne se révise pas d’une publication à l’autre, contrairement aux effectifs. 2025 (186,3) n’est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p.&nbsp;57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025&nbsp;: 186,3 ÷ 176,8 donne +5,37&nbsp;%, soit 5,4 au dixième, quand le même rapport imprime 5,3&nbsp;% d’inflation moyenne&nbsp;; l’arrondi des deux indices permet 5,32 à 5,43&nbsp;%, et un taux imprimé 5,3 recouvre 5,25 à 5,35&nbsp;%&nbsp;: les deux ne se rejoignent qu’à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen&nbsp;; écart signalé, non expliqué, rien n’est corrigé. S’ARRÊTE EN 2025&nbsp;: aucune déflation n’est possible au-delà, ce qui laisse sans équivalent réel les tranches d’augmentation programmées jusqu’en 2028. Déflater une date en cours d’année par l’indice ANNUEL MOYEN est une approximation.</li>
 </ul>
 </div>
 </div>

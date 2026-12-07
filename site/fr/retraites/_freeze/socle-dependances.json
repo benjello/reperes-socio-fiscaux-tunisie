@@ -1,6 +1,6 @@
 {
  "_secteur_prive.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/cnss-regimes-taux-equilibre.csv": "075d863e83a45615a5ae7531874c79d0f92366bb",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
@@ -18,18 +18,18 @@
   "site/fr/retraites/figures/taux_equilibre_rsna.py": "d9a337762ad9516fb83dcac7292e32766dbca6a1"
  },
  "_secteur_public.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/retraites-deputes-retenue.csv": "cab8ed64cb41683979d6dbaf3bba38a2a62a49ed",
   "site/fr/encadres-comptes/pensions-cnrps-2014-2018.md": "7aaf5706039e95bf7d0ea8e291d1ed8946281d4f",
   "site/fr/encadres-comptes/pensions-cnrps-tous-regimes-2000-2013.md": "1193d81bccf869f0e6c7cbdea851462fbd806469",
   "site/fr/encadres-comptes/pensions-cnrps.md": "3f3fe710ad402121a27d6ecdf9f53af02608e920",
   "site/fr/retraites/figures/regimes_speciaux.py": "4e4eaae07959ae3a6864058b85328988b5b804d3",
-  "site/fr/retraites/figures/taux_equilibre.py": "0ca6217da6d04335f2420d05c2ffce417b3736b4"
+  "site/fr/retraites/figures/taux_equilibre.py": "b1d165d310c30cbd1fa82a1bc03e4b6bc21a1c4b"
  },
  "index.qmd": {
   "data/seriescache/caisses-effectifs-minfin.csv": "6a024370ea12690e14c67fa487197fa5eec962af",
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-effectifs.csv": "1ff914e17b4ade2634e69c81171f52c20f3d218d",
   "data/seriescache/cnss-pensionnes-par-nature.csv": "2224f7ea0af667c19cd6e7e30a2b5bf7b1485a67",

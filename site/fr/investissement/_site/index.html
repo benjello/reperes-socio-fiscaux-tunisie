@@ -181,6 +181,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-7" data-socle-href="../index.html#partie-7">VII. L'investissement et les entreprises publiques</a></li><li><a href="index.html" data-socle-href="index.html">L'investissement</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -257,1746 +317,204 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_invest_secteurs.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_7d05622a_c72b_4b56_990f_9ada06048f04" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_ec199be1_7a7f_4e9a_a5b3_e5b4c2137584" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_7d05622a_c72b_4b56_990f_9ada06048f04_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Base
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Secteur
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-FBCF (MD courants)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4566.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5374.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5886.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6468.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7131.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7670.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6280.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6689.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6983.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7067.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7330.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7496.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7957.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1056.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1383.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1803.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2654.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2319.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2124.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1538.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2687.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2922.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2657.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2292.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2101.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1982.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1706.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1801.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1949.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2254.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2754.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3002.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3197.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3558.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3438.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3505.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3981.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4361.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4529.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1529.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1633.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1686.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1513.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1892.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2477.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2892.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2742.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2936.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2997.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2988.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3183.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3345.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-123.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-139.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-164.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-169.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-179.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-227.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-187.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-146.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-184.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-207.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-215.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-223.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 1997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-324.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8016.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8042.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8190.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-10088.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-10536.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7079.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7140.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9459.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9929.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9828.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Sociétés non financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-11338.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2631.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2731.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3029.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2635.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3798.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3346.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4982.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4405.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3892.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3849.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Entreprises individuelles
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4450.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4622.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5009.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5302.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5198.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4981.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5479.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5052.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4653.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5346.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6190.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Administrations publiques
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5769.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3341.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3500.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3565.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3964.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4266.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2700.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3272.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3715.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3838.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3865.0
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Ménages (logement)
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4306.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-230.2
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-247.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-361.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-258.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-315.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-330.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-408.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-516.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-531.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-614.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Institutions financières
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-592.5
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_7d05622a_c72b_4b56_990f_9ada06048f04")?.removeAttribute("hidden");document.getElementById("itables_7d05622a_c72b_4b56_990f_9ada06048f04_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_ec199be1_7a7f_4e9a_a5b3_e5b4c2137584_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Base</th>
+      <th style="border:1px solid #ddd;padding:8px">Secteur</th>
+      <th style="border:1px solid #ddd;padding:8px">Année</th>
+      <th style="border:1px solid #ddd;padding:8px">FBCF (MD courants)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">4566.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">5374.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">5886.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">6468.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">7131.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">7670.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">6280.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">6689.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">6983.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">7067.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">7330.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">7496.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">7957.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">1056.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">1383.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">1803.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">2654.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">2319.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">2124.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">1538.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">2687.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">2922.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">2657.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">2292.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">2101.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">1982.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">1706.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">1801.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">1949.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">2254.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">2754.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">3002.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">3197.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">3558.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">3438.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">3505.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">3981.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">4361.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">4529.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">1529.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">1633.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">1686.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">1513.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">1892.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">2477.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">2892.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">2742.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">2936.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">2997.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">2988.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">3183.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">3345.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">123.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">139.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">164.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">169.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">179.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">227.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">187.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">146.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">184.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">207.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">215.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">223.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 1997</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">324.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">8016.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">8042.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">8190.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">10088.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">10536.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">7079.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">7140.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">9459.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">9929.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">9828.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Sociétés non financières</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">11338.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">2631.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">2731.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">3029.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">2635.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">3798.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">3346.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">4982.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">4405.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">3892.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">3849.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Entreprises individuelles</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">4450.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">4622.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">5009.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">5302.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">5198.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">4981.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">5479.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">5052.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">4653.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">5346.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">6190.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Administrations publiques</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">5769.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">3341.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">3500.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">3565.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">3964.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">4266.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">2700.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">3272.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">3715.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">3838.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">3865.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Ménages (logement)</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">4306.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">230.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">247.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">361.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">258.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">315.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">330.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">408.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">516.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">531.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">614.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">base 2015</td><td style="border:1px solid #ddd;padding:8px">Institutions financières</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">592.5</td></tr>
+</tbody></table></div><script>document.getElementById("itables_ec199be1_7a7f_4e9a_a5b3_e5b4c2137584")?.removeAttribute("hidden");document.getElementById("itables_ec199be1_7a7f_4e9a_a5b3_e5b4c2137584_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_7d05622a_c72b_4b56_990f_9ada06048f04:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_ec199be1_7a7f_4e9a_a5b3_e5b4c2137584:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2019,6 +537,7 @@ Institutions financières
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <div class="figure-sources-detail">

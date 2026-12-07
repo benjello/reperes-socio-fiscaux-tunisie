@@ -279,6 +279,66 @@ window.Quarto = {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. Impôts, cotisations et prestations</a></li><li><a href="index.html" data-socle-href="index.html">Retraites</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -391,7 +451,7 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/fig_limite_calcul.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_3aea6ce9_2338_492b_8681_accf38ec6662" hidden="hidden">
+<table id="itables_53d3f7e4_f2b2_44f7_9464_99462e6f6030" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -457,7 +517,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_3aea6ce9_2338_492b_8681_accf38ec6662_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_53d3f7e4_f2b2_44f7_9464_99462e6f6030_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Limite de calcul, moyenne de l'année (D/mois)</th>
       <th style="border:1px solid #ddd;padding:8px">Salaire moyen déclaré (D/mois)</th>
@@ -491,12 +551,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2773.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">3048.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2026</td><td style="border:1px solid #ddd;padding:8px">3200.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_3aea6ce9_2338_492b_8681_accf38ec6662")?.removeAttribute("hidden");document.getElementById("itables_3aea6ce9_2338_492b_8681_accf38ec6662_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_53d3f7e4_f2b2_44f7_9464_99462e6f6030")?.removeAttribute("hidden");document.getElementById("itables_53d3f7e4_f2b2_44f7_9464_99462e6f6030_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_3aea6ce9_2338_492b_8681_accf38ec6662:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_53d3f7e4_f2b2_44f7_9464_99462e6f6030:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -671,8 +731,8 @@ datés et sourcés de 1974 à 2007. -->
 u = 3, \qquad \alpha = 0{,}5\,\%
 \]</span></p>
 <p>Le rythme annuel de la majoration, <span class="math inline">\(12\,\alpha / u\)</span>, reste de 2&nbsp;%&nbsp;; ce qui change, c’est que chaque trimestre complet compte, et non plus seulement chaque année complète.</p>
-<section id="sec-rsna-anticipes" class="level5">
-<h5 class="anchored" data-anchor-id="sec-rsna-anticipes">Les départs anticipés</h5>
+<section id="sec-rsna-anticipes" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="sec-rsna-anticipes">Les départs anticipés</h5>
 <p>En dehors de l’âge abaissé des travaux pénibles, le décret de 1974 ne comportait pas de départ anticipé. Le décret n°&nbsp;82-1030 insère un article 15 bis qui ouvre le droit à la retraite «&nbsp;sans conditions d’âge », mais avec une <a href="_glossaire.html#g-jouissance-differee">jouissance différée</a> «&nbsp;jusqu’à ce que l’intéressé ait atteint l’âge de cinquante ans », dans quatre cas <span class="citation" data-cites="decret82-1030">(<a href="#ref-decret82-1030" role="doc-biblioref">Décret n°&nbsp;82-1030 du 15 juillet 1982</a>, art.&nbsp;1)</span>. Le décret n°&nbsp;2007-2148 remplace l’un d’eux par un article 15 ter (<a href="#sec-rsna-reforme-2007" class="quarto-xref"><span>Section 3.1.2.6</span></a>).</p>
 <div id="tbl-rsna-anticipes" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -739,8 +799,8 @@ P = (1 - \delta\,q)\cdot\min(\tau(n),\ \bar\tau)\cdot R
 15 bis) et la pension minimale applicable aux départs pour convenance personnelle (art. 45 dans
 la rédaction du décret n° 82-1030). -->
 </section>
-<section id="la-pension-proportionnelle-et-les-deux-minimums" class="level5">
-<h5 class="anchored" data-anchor-id="la-pension-proportionnelle-et-les-deux-minimums">La pension proportionnelle et les deux minimums</h5>
+<section id="la-pension-proportionnelle-et-les-deux-minimums" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="la-pension-proportionnelle-et-les-deux-minimums">La pension proportionnelle et les deux minimums</h5>
 <p>Le décret n°&nbsp;82-1030 remplace la section de l’allocation de vieillesse en capital (<a href="#sec-rsna-derives-1974" class="quarto-xref"><span>Section 3.1.1.5</span></a>) par une section «&nbsp;de la pension proportionnelle ». L’assuré qui atteint l’âge sans remplir la condition de stage, mais compte au moins 60 mois de cotisations, reçoit désormais une <a href="_glossaire.html#g-pension-proportionnelle">pension proportionnelle</a>, calculée sur la base de celle à laquelle il aurait eu droit s’il avait accompli le stage, au prorata des mois cotisés, et réversible <span class="citation" data-cites="decret82-1030">(<a href="#ref-decret82-1030" role="doc-biblioref">Décret n°&nbsp;82-1030 du 15 juillet 1982</a>, art.&nbsp;3)</span>&nbsp;:</p>
 <p><span class="math display">\[
 P = \frac{n}{n_0}\,\tau_0\,R, \qquad n_1 \le n &lt; n_0
@@ -910,7 +970,7 @@ Comment lire cette figure
 <div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
 <p><a href="figdata/fig_bareme_taux.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_aea49a5a_4e85_42be_86e8_571a3fd32f2f" hidden="hidden">
+<table id="itables_be02a403_df79_465c_a435_374bf93166f0" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -976,7 +1036,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_aea49a5a_4e85_42be_86e8_571a3fd32f2f_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_be02a403_df79_465c_a435_374bf93166f0_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année de salaire</th>
       <th style="border:1px solid #ddd;padding:8px">Coefficient du barème de 2024</th>
       <th style="border:1px solid #ddd;padding:8px">Taux implicite du barème (%)</th>
@@ -1052,12 +1112,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">1.18406</td><td style="border:1px solid #ddd;padding:8px">5.71</td><td style="border:1px solid #ddd;padding:8px">5.71</td><td style="border:1px solid #ddd;padding:8px">10.08</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">3.88</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">1.09323</td><td style="border:1px solid #ddd;padding:8px">8.31</td><td style="border:1px solid #ddd;padding:8px">8.31</td><td style="border:1px solid #ddd;padding:8px">6.01</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">5.61</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">1.00000</td><td style="border:1px solid #ddd;padding:8px">9.32</td><td style="border:1px solid #ddd;padding:8px">9.33</td><td style="border:1px solid #ddd;padding:8px">7.42</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">6.34</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_aea49a5a_4e85_42be_86e8_571a3fd32f2f")?.removeAttribute("hidden");document.getElementById("itables_aea49a5a_4e85_42be_86e8_571a3fd32f2f_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_be02a403_df79_465c_a435_374bf93166f0")?.removeAttribute("hidden");document.getElementById("itables_be02a403_df79_465c_a435_374bf93166f0_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_aea49a5a_4e85_42be_86e8_571a3fd32f2f:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_be02a403_df79_465c_a435_374bf93166f0:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1156,7 +1216,7 @@ Comment lire cette figure
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_bareme_recent.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_32622a4b_72fc_4337_b3ce_1f28b84aece8" hidden="hidden">
+<table id="itables_2680501c_8f6e_4ab8_811f_4197950bb89c" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1222,7 +1282,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_32622a4b_72fc_4337_b3ce_1f28b84aece8_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_2680501c_8f6e_4ab8_811f_4197950bb89c_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année de salaire</th>
       <th style="border:1px solid #ddd;padding:8px">Coefficient du barème de 2024</th>
       <th style="border:1px solid #ddd;padding:8px">Taux implicite du barème (%)</th>
@@ -1262,12 +1322,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">1.18406</td><td style="border:1px solid #ddd;padding:8px">5.71</td><td style="border:1px solid #ddd;padding:8px">5.71</td><td style="border:1px solid #ddd;padding:8px">10.08</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">3.88</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">1.09323</td><td style="border:1px solid #ddd;padding:8px">8.31</td><td style="border:1px solid #ddd;padding:8px">8.31</td><td style="border:1px solid #ddd;padding:8px">6.01</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">5.61</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">1.00000</td><td style="border:1px solid #ddd;padding:8px">9.32</td><td style="border:1px solid #ddd;padding:8px">9.33</td><td style="border:1px solid #ddd;padding:8px">7.42</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">6.34</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_32622a4b_72fc_4337_b3ce_1f28b84aece8")?.removeAttribute("hidden");document.getElementById("itables_32622a4b_72fc_4337_b3ce_1f28b84aece8_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_2680501c_8f6e_4ab8_811f_4197950bb89c")?.removeAttribute("hidden");document.getElementById("itables_2680501c_8f6e_4ab8_811f_4197950bb89c_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_32622a4b_72fc_4337_b3ce_1f28b84aece8:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_2680501c_8f6e_4ab8_811f_4197950bb89c:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1512,7 +1572,7 @@ Comment lire cette figure
 <div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
 <p><a href="figdata/fig_pension_minimale.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_fc9c4dd0_8d3f_461a_b009_7cb72e6a069c" hidden="hidden">
+<table id="itables_f04f198e_a91a_4255_aaa9_07a766941af9" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -1578,7 +1638,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_fc9c4dd0_8d3f_461a_b009_7cb72e6a069c_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_f04f198e_a91a_4255_aaa9_07a766941af9_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Date d'effet</th>
       <th style="border:1px solid #ddd;padding:8px">Grandeur</th>
       <th style="border:1px solid #ddd;padding:8px">Dinars par mois</th>
@@ -1825,12 +1885,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Pension moyenne, régime non agricole (D/mois)</td><td style="border:1px solid #ddd;padding:8px">355.390</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Pension moyenne, régime non agricole (D/mois)</td><td style="border:1px solid #ddd;padding:8px">365.900</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Pension moyenne, régime non agricole (D/mois)</td><td style="border:1px solid #ddd;padding:8px">389.290</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_fc9c4dd0_8d3f_461a_b009_7cb72e6a069c")?.removeAttribute("hidden");document.getElementById("itables_fc9c4dd0_8d3f_461a_b009_7cb72e6a069c_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_f04f198e_a91a_4255_aaa9_07a766941af9")?.removeAttribute("hidden");document.getElementById("itables_f04f198e_a91a_4255_aaa9_07a766941af9_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_fc9c4dd0_8d3f_461a_b009_7cb72e6a069c:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_f04f198e_a91a_4255_aaa9_07a766941af9:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2507,7 +2567,7 @@ Comment lire cette figure
 <div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
 <p><a href="figdata/fig_rsna_taux_equilibre.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_d3f8b598_c56a_4f05_9b55_754afc60fdb3" hidden="hidden">
+<table id="itables_a3134229_76bf_4122_b308_489b325401d0" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2573,7 +2633,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_d3f8b598_c56a_4f05_9b55_754afc60fdb3_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_a3134229_76bf_4122_b308_489b325401d0_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Champ et dénominateur</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre (%)</th>
@@ -2621,12 +2681,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Salariés non agricoles ; masse salariale déclarée (annuaires de la caisse)</td><td style="border:1px solid #ddd;padding:8px">18.10</td><td style="border:1px solid #ddd;padding:8px">18.99</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">12.5</td><td style="border:1px solid #ddd;padding:8px">11.775</td><td style="border:1px solid #ddd;padding:8px">5.60</td><td style="border:1px solid #ddd;padding:8px">6.33</td><td style="border:1px solid #ddd;padding:8px">41.2</td><td style="border:1px solid #ddd;padding:8px">43.9</td><td style="border:1px solid #ddd;padding:8px">355.39</td><td style="border:1px solid #ddd;padding:8px">861.83</td><td style="border:1px solid #ddd;padding:8px">2213.3</td><td style="border:1px solid #ddd;padding:8px">12227.3</td><td style="border:1px solid #ddd;padding:8px">518996</td><td style="border:1px solid #ddd;padding:8px">1182289</td><td style="border:1px solid #ddd;padding:8px">CNSS, annuaire statistique 2017 (arabe), série cnss-rsna-annuaires, tableau 30 (p. 52)</td><td style="border:1px solid #ddd;padding:8px">CNSS, annuaire statistique 2017 (arabe), série cnss-rsna-annuaires, tableau 1 (p. 23)</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Salariés non agricoles ; masse salariale déclarée (annuaires de la caisse)</td><td style="border:1px solid #ddd;padding:8px">17.99</td><td style="border:1px solid #ddd;padding:8px">18.88</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">12.5</td><td style="border:1px solid #ddd;padding:8px">11.775</td><td style="border:1px solid #ddd;padding:8px">5.49</td><td style="border:1px solid #ddd;padding:8px">6.21</td><td style="border:1px solid #ddd;padding:8px">39.7</td><td style="border:1px solid #ddd;padding:8px">45.3</td><td style="border:1px solid #ddd;padding:8px">365.90</td><td style="border:1px solid #ddd;padding:8px">921.11</td><td style="border:1px solid #ddd;padding:8px">2445.1</td><td style="border:1px solid #ddd;padding:8px">13594.5</td><td style="border:1px solid #ddd;padding:8px">556882</td><td style="border:1px solid #ddd;padding:8px">1229903</td><td style="border:1px solid #ddd;padding:8px">CNSS, annuaire statistique 2017 (arabe), série cnss-rsna-annuaires, tableau 30 (p. 52)</td><td style="border:1px solid #ddd;padding:8px">CNSS, annuaire statistique 2017 (arabe), série cnss-rsna-annuaires, tableau 1 (p. 23)</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Salariés non agricoles ; masse salariale déclarée (annuaires de la caisse)</td><td style="border:1px solid #ddd;padding:8px">18.14</td><td style="border:1px solid #ddd;padding:8px">19.06</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">12.5</td><td style="border:1px solid #ddd;padding:8px">11.775</td><td style="border:1px solid #ddd;padding:8px">5.64</td><td style="border:1px solid #ddd;padding:8px">6.37</td><td style="border:1px solid #ddd;padding:8px">40.4</td><td style="border:1px solid #ddd;padding:8px">44.9</td><td style="border:1px solid #ddd;padding:8px">389.29</td><td style="border:1px solid #ddd;padding:8px">963.95</td><td style="border:1px solid #ddd;padding:8px">2707.0</td><td style="border:1px solid #ddd;padding:8px">14921.3</td><td style="border:1px solid #ddd;padding:8px">579475</td><td style="border:1px solid #ddd;padding:8px">1289940</td><td style="border:1px solid #ddd;padding:8px">CNSS, annuaire statistique 2018 (français), série cnss-annuaire-2018-brut, PDF p. 44</td><td style="border:1px solid #ddd;padding:8px">CNSS, annuaire statistique 2018 (français), série cnss-annuaire-2018-brut, PDF p. 16</td></tr>
-</tbody></table></div><script>document.getElementById("itables_d3f8b598_c56a_4f05_9b55_754afc60fdb3")?.removeAttribute("hidden");document.getElementById("itables_d3f8b598_c56a_4f05_9b55_754afc60fdb3_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_a3134229_76bf_4122_b308_489b325401d0")?.removeAttribute("hidden");document.getElementById("itables_a3134229_76bf_4122_b308_489b325401d0_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_d3f8b598_c56a_4f05_9b55_754afc60fdb3:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_a3134229_76bf_4122_b308_489b325401d0:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2700,7 +2760,7 @@ Comment lire cette figure
 <div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
 <p><a href="figdata/fig_rsna_taux_equilibre_decomposition.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_492c34d9_3fd0_43bb_833a_a6622fbf8bc6" hidden="hidden">
+<table id="itables_57dd60fb_1173_41a3_9425_88440f627a3e" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2766,7 +2826,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_492c34d9_3fd0_43bb_833a_a6622fbf8bc6_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_57dd60fb_1173_41a3_9425_88440f627a3e_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Champ et dénominateur</th>
       <th style="border:1px solid #ddd;padding:8px">Année de base (= 100)</th>
@@ -2801,12 +2861,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Salariés non agricoles ; masse salariale déclarée (annuaires de la caisse)</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">128.8</td><td style="border:1px solid #ddd;padding:8px">82.3</td><td style="border:1px solid #ddd;padding:8px">156.6</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Salariés non agricoles ; masse salariale déclarée (annuaires de la caisse)</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">128.0</td><td style="border:1px solid #ddd;padding:8px">79.2</td><td style="border:1px solid #ddd;padding:8px">161.5</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Salariés non agricoles ; masse salariale déclarée (annuaires de la caisse)</td><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">129.1</td><td style="border:1px solid #ddd;padding:8px">80.6</td><td style="border:1px solid #ddd;padding:8px">160.3</td></tr>
-</tbody></table></div><script>document.getElementById("itables_492c34d9_3fd0_43bb_833a_a6622fbf8bc6")?.removeAttribute("hidden");document.getElementById("itables_492c34d9_3fd0_43bb_833a_a6622fbf8bc6_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_57dd60fb_1173_41a3_9425_88440f627a3e")?.removeAttribute("hidden");document.getElementById("itables_57dd60fb_1173_41a3_9425_88440f627a3e_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_492c34d9_3fd0_43bb_833a_a6622fbf8bc6:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_57dd60fb_1173_41a3_9425_88440f627a3e:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2907,7 +2967,7 @@ Comment lire cette figure
 <div id="tabset-12-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-12-2-tab">
 <p><a href="figdata/fig_rsna_resultat_1990_2004.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_1bd7251a_4207_45e6_8610_cc26950ef7a8" hidden="hidden">
+<table id="itables_0f571675_377a_49ac_bbef_a4853c0e2865" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -2973,7 +3033,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_1bd7251a_4207_45e6_8610_cc26950ef7a8_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_0f571675_377a_49ac_bbef_a4853c0e2865_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Cotisations (MD)</th>
       <th style="border:1px solid #ddd;padding:8px">Pensions servies (MD)</th>
@@ -3013,12 +3073,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">459.8</td><td style="border:1px solid #ddd;padding:8px">470.1</td><td style="border:1px solid #ddd;padding:8px">94.0</td><td style="border:1px solid #ddd;padding:8px">558.4</td><td style="border:1px solid #ddd;padding:8px">560.9</td><td style="border:1px solid #ddd;padding:8px">-2.5</td><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">32112.0</td><td style="border:1px solid #ddd;padding:8px">1281.6</td><td style="border:1px solid #ddd;padding:8px">1.432</td><td style="border:1px solid #ddd;padding:8px">1.464</td><td style="border:1px solid #ddd;padding:8px">0.293</td><td style="border:1px solid #ddd;padding:8px">1.739</td><td style="border:1px solid #ddd;padding:8px">1.747</td><td style="border:1px solid #ddd;padding:8px">-0.008</td><td style="border:1px solid #ddd;padding:8px">35.874</td><td style="border:1px solid #ddd;padding:8px">36.677</td><td style="border:1px solid #ddd;padding:8px">7.335</td><td style="border:1px solid #ddd;padding:8px">43.572</td><td style="border:1px solid #ddd;padding:8px">43.763</td><td style="border:1px solid #ddd;padding:8px">-0.192</td><td style="border:1px solid #ddd;padding:8px"></td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">518.5</td><td style="border:1px solid #ddd;padding:8px">528.7</td><td style="border:1px solid #ddd;padding:8px">78.5</td><td style="border:1px solid #ddd;padding:8px">601.0</td><td style="border:1px solid #ddd;padding:8px">632.2</td><td style="border:1px solid #ddd;padding:8px">-31.3</td><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">34630.0</td><td style="border:1px solid #ddd;padding:8px">1323.5</td><td style="border:1px solid #ddd;padding:8px">1.497</td><td style="border:1px solid #ddd;padding:8px">1.527</td><td style="border:1px solid #ddd;padding:8px">0.227</td><td style="border:1px solid #ddd;padding:8px">1.735</td><td style="border:1px solid #ddd;padding:8px">1.826</td><td style="border:1px solid #ddd;padding:8px">-0.090</td><td style="border:1px solid #ddd;padding:8px">39.175</td><td style="border:1px solid #ddd;padding:8px">39.952</td><td style="border:1px solid #ddd;padding:8px">5.929</td><td style="border:1px solid #ddd;padding:8px">45.410</td><td style="border:1px solid #ddd;padding:8px">47.772</td><td style="border:1px solid #ddd;padding:8px">-2.363</td><td style="border:1px solid #ddd;padding:8px"></td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">551.0</td><td style="border:1px solid #ddd;padding:8px">600.5</td><td style="border:1px solid #ddd;padding:8px">71.7</td><td style="border:1px solid #ddd;padding:8px">626.8</td><td style="border:1px solid #ddd;padding:8px">730.9</td><td style="border:1px solid #ddd;padding:8px">-104.1</td><td style="border:1px solid #ddd;padding:8px"></td><td style="border:1px solid #ddd;padding:8px">37601.2</td><td style="border:1px solid #ddd;padding:8px">1399.6</td><td style="border:1px solid #ddd;padding:8px">1.465</td><td style="border:1px solid #ddd;padding:8px">1.597</td><td style="border:1px solid #ddd;padding:8px">0.191</td><td style="border:1px solid #ddd;padding:8px">1.667</td><td style="border:1px solid #ddd;padding:8px">1.944</td><td style="border:1px solid #ddd;padding:8px">-0.277</td><td style="border:1px solid #ddd;padding:8px">39.370</td><td style="border:1px solid #ddd;padding:8px">42.905</td><td style="border:1px solid #ddd;padding:8px">5.125</td><td style="border:1px solid #ddd;padding:8px">44.784</td><td style="border:1px solid #ddd;padding:8px">52.218</td><td style="border:1px solid #ddd;padding:8px">-7.434</td><td style="border:1px solid #ddd;padding:8px"></td></tr>
-</tbody></table></div><script>document.getElementById("itables_1bd7251a_4207_45e6_8610_cc26950ef7a8")?.removeAttribute("hidden");document.getElementById("itables_1bd7251a_4207_45e6_8610_cc26950ef7a8_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_0f571675_377a_49ac_bbef_a4853c0e2865")?.removeAttribute("hidden");document.getElementById("itables_0f571675_377a_49ac_bbef_a4853c0e2865_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_1bd7251a_4207_45e6_8610_cc26950ef7a8:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_0f571675_377a_49ac_bbef_a4853c0e2865:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -3241,7 +3301,7 @@ Comment lire cette figure
 <div id="tabset-14-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-14-2-tab">
 <p><a href="figdata/fig_rsa_taux_equilibre.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_aac0ac48_d13c_4560_b653_67fb95191756" hidden="hidden">
+<table id="itables_5a0672c0_34aa_4475_9964_809d245ac2ea" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -3307,7 +3367,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_aac0ac48_d13c_4560_b653_67fb95191756_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_5a0672c0_34aa_4475_9964_809d245ac2ea_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Borne inférieure du taux d'équilibre (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux légal de la branche pensions (%)</th>
@@ -3336,12 +3396,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">76.2</td><td style="border:1px solid #ddd;padding:8px">5.25</td><td style="border:1px solid #ddd;padding:8px">188.6</td><td style="border:1px solid #ddd;padding:8px">19.862</td><td style="border:1px solid #ddd;padding:8px">26.059</td><td style="border:1px solid #ddd;padding:8px">18326</td><td style="border:1px solid #ddd;padding:8px">9718</td><td style="border:1px solid #ddd;padding:8px">assiette maximale : Σ salariés × coefficient × SMAG moyen de l'année × 180 j (quatre trimestres de 45 jours)</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">83.0</td><td style="border:1px solid #ddd;padding:8px">5.25</td><td style="border:1px solid #ddd;padding:8px">207.7</td><td style="border:1px solid #ddd;padding:8px">21.608</td><td style="border:1px solid #ddd;padding:8px">26.032</td><td style="border:1px solid #ddd;padding:8px">19351</td><td style="border:1px solid #ddd;padding:8px">9316</td><td style="border:1px solid #ddd;padding:8px">assiette maximale : Σ salariés × coefficient × SMAG moyen de l'année × 180 j (quatre trimestres de 45 jours)</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">87.9</td><td style="border:1px solid #ddd;padding:8px">5.25</td><td style="border:1px solid #ddd;padding:8px">223.9</td><td style="border:1px solid #ddd;padding:8px">22.909</td><td style="border:1px solid #ddd;padding:8px">26.065</td><td style="border:1px solid #ddd;padding:8px">20192</td><td style="border:1px solid #ddd;padding:8px">9019</td><td style="border:1px solid #ddd;padding:8px">assiette maximale : Σ salariés × coefficient × SMAG moyen de l'année × 180 j (quatre trimestres de 45 jours)</td></tr>
-</tbody></table></div><script>document.getElementById("itables_aac0ac48_d13c_4560_b653_67fb95191756")?.removeAttribute("hidden");document.getElementById("itables_aac0ac48_d13c_4560_b653_67fb95191756_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_5a0672c0_34aa_4475_9964_809d245ac2ea")?.removeAttribute("hidden");document.getElementById("itables_5a0672c0_34aa_4475_9964_809d245ac2ea_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_aac0ac48_d13c_4560_b653_67fb95191756:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_5a0672c0_34aa_4475_9964_809d245ac2ea:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -3564,7 +3624,7 @@ Comment lire cette figure
 <div id="tabset-16-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-16-2-tab">
 <p><a href="figdata/fig_rsaa_taux_equilibre.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_52094661_2cba_4845_9a98_a42911fdcdb3" hidden="hidden">
+<table id="itables_a1d3c0c6_c54b_49a4_a22a_c317583ed513" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -3630,7 +3690,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_52094661_2cba_4845_9a98_a42911fdcdb3_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_a1d3c0c6_c54b_49a4_a22a_c317583ed513_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux légal de la branche pensions (%)</th>
@@ -3663,12 +3723,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">8.87</td><td style="border:1px solid #ddd;padding:8px">7.5</td><td style="border:1px solid #ddd;padding:8px">1.37</td><td style="border:1px solid #ddd;padding:8px">108.0</td><td style="border:1px solid #ddd;padding:8px">8.2</td><td style="border:1px solid #ddd;padding:8px">86.43</td><td style="border:1px solid #ddd;padding:8px">80.05</td><td style="border:1px solid #ddd;padding:8px">14.132</td><td style="border:1px solid #ddd;padding:8px">159.382</td><td style="border:1px solid #ddd;padding:8px">13625</td><td style="border:1px solid #ddd;padding:8px">165923</td><td style="border:1px solid #ddd;padding:8px">masse salariale déclarée</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">10.09</td><td style="border:1px solid #ddd;padding:8px">7.5</td><td style="border:1px solid #ddd;padding:8px">2.59</td><td style="border:1px solid #ddd;padding:8px">112.8</td><td style="border:1px solid #ddd;padding:8px">8.9</td><td style="border:1px solid #ddd;padding:8px">90.11</td><td style="border:1px solid #ddd;padding:8px">79.87</td><td style="border:1px solid #ddd;padding:8px">16.460</td><td style="border:1px solid #ddd;padding:8px">163.130</td><td style="border:1px solid #ddd;padding:8px">15222</td><td style="border:1px solid #ddd;padding:8px">170199</td><td style="border:1px solid #ddd;padding:8px">masse salariale déclarée</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">10.57</td><td style="border:1px solid #ddd;padding:8px">7.5</td><td style="border:1px solid #ddd;padding:8px">3.07</td><td style="border:1px solid #ddd;padding:8px">109.5</td><td style="border:1px solid #ddd;padding:8px">9.7</td><td style="border:1px solid #ddd;padding:8px">92.54</td><td style="border:1px solid #ddd;padding:8px">84.49</td><td style="border:1px solid #ddd;padding:8px">18.771</td><td style="border:1px solid #ddd;padding:8px">177.504</td><td style="border:1px solid #ddd;padding:8px">16903</td><td style="border:1px solid #ddd;padding:8px">175078</td><td style="border:1px solid #ddd;padding:8px">masse salariale déclarée</td></tr>
-</tbody></table></div><script>document.getElementById("itables_52094661_2cba_4845_9a98_a42911fdcdb3")?.removeAttribute("hidden");document.getElementById("itables_52094661_2cba_4845_9a98_a42911fdcdb3_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_a1d3c0c6_c54b_49a4_a22a_c317583ed513")?.removeAttribute("hidden");document.getElementById("itables_a1d3c0c6_c54b_49a4_a22a_c317583ed513_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_52094661_2cba_4845_9a98_a42911fdcdb3:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_a1d3c0c6_c54b_49a4_a22a_c317583ed513:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -3871,7 +3931,7 @@ n_0 = 120, \qquad \tau_0 = 30\,\%, \qquad \alpha = 0{,}5\,\%, \qquad u = 3, \qqu
 <p><span class="math display">\[
 P = (1 - \delta\,q)\cdot\min(\tau(n),\ \bar\tau)\cdot R
 \]</span></p>
-<p>où <span class="math inline">\(q\)</span> et <span class="math inline">\(\delta\)</span> sont ceux du régime non agricole (<a href="#sec-rsna-anticipes" class="quarto-xref"><span>Section 3.1.2.2.1</span></a>), l’âge normal étant ici de 65 ans, et <span class="math inline">\(\delta = 0{,}5\,\%\)</span>. Comme pour le régime non agricole, l’articulation de la réduction avec la pension minimale n’est pas établie ici. Par le calcul, le taux atteint son plafond au terme de 100 trimestres au-delà du stage, soit 420 mois de cotisation.</p>
+<p>où <span class="math inline">\(q\)</span> et <span class="math inline">\(\delta\)</span> sont ceux du régime non agricole (<span class="quarto-unresolved-ref">?sec-rsna-anticipes</span>), l’âge normal étant ici de 65 ans, et <span class="math inline">\(\delta = 0{,}5\,\%\)</span>. Comme pour le régime non agricole, l’articulation de la réduction avec la pension minimale n’est pas établie ici. Par le calcul, le taux atteint son plafond au terme de 100 trimestres au-delà du stage, soit 420 mois de cotisation.</p>
 </div>
 </div>
 <p>La pension d’invalidité est de 30&nbsp;% du revenu de référence après 60 mois de cotisations, avec la même majoration au-delà de 120 mois et le même plafond <span class="citation" data-cites="decret82-1359">(<a href="#ref-decret82-1359" role="doc-biblioref">Décret n° 82-1359 du 21 octobre 1982</a>, art.&nbsp;21)</span>. Le montant des pensions «&nbsp;sera révisé en cas de hausse sensible du niveau de vie », par décret <span class="citation" data-cites="decret82-1359">(<a href="#ref-decret82-1359" role="doc-biblioref">Décret n° 82-1359 du 21 octobre 1982</a>, art.&nbsp;23)</span>. À titre transitoire, un trimestre par année écoulée entre 45 ans et l’âge de la retraite est validé forfaitairement, dans la limite de 18 trimestres&nbsp;; lorsque le total ne dépasse pas 40 trimestres, la pension est servie au prorata, sans pension minimale <span class="citation" data-cites="decret82-1359">(<a href="#ref-decret82-1359" role="doc-biblioref">Décret n° 82-1359 du 21 octobre 1982</a>, art.&nbsp;24)</span>. Les régimes conventionnels des non-salariés sont transférés à la CAVIS <span class="citation" data-cites="decret82-1359">(<a href="#ref-decret82-1359" role="doc-biblioref">Décret n° 82-1359 du 21 octobre 1982</a>, art.&nbsp;25)</span>.</p>
@@ -4223,8 +4283,8 @@ Tableau&nbsp;3.17&nbsp;— Classes de revenus des travailleurs non salariés
 </div>
 </div>
 <p>Sources&nbsp;: <span class="citation" data-cites="decret82-1359">(<a href="#ref-decret82-1359" role="doc-biblioref">Décret n° 82-1359 du 21 octobre 1982</a>)</span>, art.&nbsp;7 et 26&nbsp;; <span class="citation" data-cites="decret89-1611">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>)</span>, art.&nbsp;1&nbsp;; <span class="citation" data-cites="decret95-1166">(<a href="#ref-decret95-1166" role="doc-biblioref">Décret n°&nbsp;95-1166 du 3 juillet 1995</a>)</span>, art.&nbsp;7. Jusqu’en 1995, ces classes sont celles du seul secteur non agricole&nbsp;; le secteur agricole cotise alors sur le SMAG de 45 jours par trimestre, affecté d’un coefficient de 1, 1,5 ou 2 <span class="citation" data-cites="decret82-1360">(<a href="#ref-decret82-1360" role="doc-biblioref">Décret n° 82-1360 du 21 octobre 1982</a>, art.&nbsp;5)</span>. Le SMIG des multiples de 1989 est celui du régime de 48 heures, rapporté à 2&nbsp;400 heures par an. Une case vide signale une classe qui n’existe pas encore.</p>
-<section id="sec-rtns-reforme-1989" class="level5">
-<h5 class="anchored" data-anchor-id="sec-rtns-reforme-1989">1989&nbsp;: les classes en multiples du SMIG</h5>
+<section id="sec-rtns-reforme-1989" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="sec-rtns-reforme-1989">1989&nbsp;: les classes en multiples du SMIG</h5>
 <p>Le <strong>décret n°&nbsp;89-1611 du 10 octobre 1989</strong>, publié au <em>Journal officiel</em> du 20 octobre 1989, réécrit les articles 1<sup>er</sup>, 4, 7, 17, 19, 23 et 24 du décret n°&nbsp;82-1359 <span class="citation" data-cites="decret89-1611">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>)</span>. Il n’énonce pas de date d’effet&nbsp;: il devient obligatoire le 22 octobre 1989, un jour franc après sa publication&nbsp;; le décret n°&nbsp;93-357, qui proroge d’un an «&nbsp;à compter du 22 octobre 1992&nbsp;» le délai de validation de trois ans ouvert par l’article 24, retient le même point de départ <span class="citation" data-cites="decret93-357">(<a href="#ref-decret93-357" role="doc-biblioref">Décret n° 93-357 du 8 février 1993</a>, art.&nbsp;1)</span>. Il ne touche que le secteur non agricole, sur trois points.</p>
 <p><strong>Les classes.</strong> Le champ s’étend aux membres des professions libérales et à toute autre catégorie de travailleurs indépendants non affiliés. Les six classes en dinars font place à neuf classes exprimées en multiples du SMIG du régime de 48 heures rapporté à 2&nbsp;400 heures par an&nbsp;: 2/3, 1, 1,5, 2, 4, 6, 9, 12 et 15 <span class="citation" data-cites="decret89-1611">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>)</span>. Les cotisations versées de 1982 à 1988 sont converties en coefficients du SMIG — 0,672 pour la première classe de 1982.</p>
 <p><strong>Le revenu de référence.</strong> Il devient la moyenne pondérée des coefficients des classes de l’assuré, «&nbsp;rapportée à la valeur du SMIG […] en vigueur au moment de la liquidation&nbsp;» <span class="citation" data-cites="decret89-1611">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>)</span>&nbsp;:</p>
@@ -4235,8 +4295,8 @@ R = \bar c\,S
 <p><strong>La revalorisation.</strong> Le montant des pensions en cours est «&nbsp;révisé en cas de majoration du SMIG », la date et les modalités de la révision étant «&nbsp;fixées par arrêté du ministre des affaires sociales&nbsp;» <span class="citation" data-cites="decret89-1611">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>)</span>.</p>
 <p>Le décret ouvre enfin la validation des services antérieurs, dans les trois ans, contre une cotisation de 13&nbsp;% à 20&nbsp;% selon l’âge <span class="citation" data-cites="decret89-1611">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>)</span>.</p>
 </section>
-<section id="sec-rtns-reforme-1995" class="level5">
-<h5 class="anchored" data-anchor-id="sec-rtns-reforme-1995">1995&nbsp;: la fusion des deux régimes</h5>
+<section id="sec-rtns-reforme-1995" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="sec-rtns-reforme-1995">1995&nbsp;: la fusion des deux régimes</h5>
 <p>Le <strong>décret n°&nbsp;95-1166 du 3 juillet 1995</strong> <span class="citation" data-cites="decret95-1166">(<a href="#ref-decret95-1166" role="doc-biblioref">Décret n°&nbsp;95-1166 du 3 juillet 1995</a>)</span>, publié au <em>Journal officiel</em> du 11 juillet 1995, n’énonce pas de date d’effet&nbsp;; le fascicule ayant été déposé au siège du gouvernorat de Tunis le 14 juillet, il devient exécutoire le 19 juillet 1995. Il procède, comme les décrets de 1982, par extension&nbsp;: son article premier rend applicables aux non-salariés, outre des articles de la loi n°&nbsp;60-30, les <strong>articles 20 à 38, 46 à 52, 54 et 57 du décret n°&nbsp;74-499</strong> <span class="citation" data-cites="decret95-1166">(<a href="#ref-decret95-1166" role="doc-biblioref">Décret n°&nbsp;95-1166 du 3 juillet 1995</a>, art.&nbsp;1)</span>. Les règles de l’invalidité (art. 20 à 28), des survivants (art. 29 à 38) et de la liquidation (art. 46 à 52) sont donc celles du régime non agricole. Le renvoi ne vise pas, en revanche, les articles 14 à 19 (conditions et taux de la pension de vieillesse), 39 à 45 (pension proportionnelle et pension minimale) ni 53 (revalorisation)&nbsp;: le décret fixe lui-même ces règles, les mêmes pour les deux secteurs.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="La formule de la pension des non-salariés depuis 1995">
 <div class="callout-header d-flex align-content-center">
@@ -4268,8 +4328,8 @@ n_0 = 120, \qquad \tau_0 = 30\,\%, \qquad \alpha = 0{,}5\,\%, \qquad u = 3, \qqu
 <p>Les dispositions finales organisent la transition. Les affiliés des régimes de 1982 conservent leur affiliation, les réserves des deux régimes sont transférées et leurs droits transitoires préservés&nbsp;; les cotisations non agricoles antérieures à 1990 sont converties en coefficients du SMIG selon un tableau, et les trois catégories agricoles en coefficients de 1,333, 2 et 2,666 pour les dix premières années, de 1, 1,5 et 2 au-delà <span class="citation" data-cites="decret95-1166">(<a href="#ref-decret95-1166" role="doc-biblioref">Décret n°&nbsp;95-1166 du 3 juillet 1995</a>, art.&nbsp;34 à 38)</span>. Par le calcul, les coefficients des dix premières années valent les quatre tiers de ceux de 1982, et quatre tiers est le rapport de l’ancien taux de 40&nbsp;% au nouveau de 30&nbsp;%&nbsp;; le décret n’énonce pas de lien entre les deux. L’article 39 abroge les décrets n°&nbsp;82-1359 et 82-1360 <span class="citation" data-cites="decret95-1166">(<a href="#ref-decret95-1166" role="doc-biblioref">Décret n°&nbsp;95-1166 du 3 juillet 1995</a>, art.&nbsp;39)</span>.</p>
 <p><strong>La pension minimale et l’indexation.</strong> Exprimé en pourcentage du salaire minimum, le plancher de l’article 29 monte avec lui et relève les pensions qui s’y trouvent posées. Il n’est pas la seule voie d’indexation&nbsp;: le revenu de référence est un multiple du salaire minimum depuis 1982 dans le secteur agricole, et depuis 1989 dans le secteur non agricole, où il suit le SMIG jusqu’à la liquidation&nbsp;; et, depuis 1989 dans le secteur non agricole, la pension en cours est révisable par arrêté à chaque majoration du SMIG <span class="citation" data-cites="decret89-1611 decret95-1166">(<a href="#ref-decret89-1611" role="doc-biblioref">Décret n° 89-1611 du 10 octobre 1989</a>&nbsp;; <a href="#ref-decret95-1166" role="doc-biblioref">Décret n°&nbsp;95-1166 du 3 juillet 1995</a>, art.&nbsp;30)</span>.</p>
 </section>
-<section id="sec-rtns-reforme-2002" class="level5">
-<h5 class="anchored" data-anchor-id="sec-rtns-reforme-2002">2002&nbsp;: la revalorisation automatique</h5>
+<section id="sec-rtns-reforme-2002" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="sec-rtns-reforme-2002">2002&nbsp;: la revalorisation automatique</h5>
 <p>Dans la rédaction de 1995, l’article 30 disposait que le montant des pensions en cours «&nbsp;<em>sera révisé</em>&nbsp;» en cas de majoration du SMIG ou du SMAG, mais renvoyait la date et les modalités de cette révision à un arrêté du ministre des affaires sociales&nbsp;: la revalorisation était donc suspendue à un texte d’application. L’article premier du <strong>décret n°&nbsp;2002-3018</strong>, publié le 29 novembre 2002, abroge cette rédaction et la remplace. La pension est désormais <strong>revalorisée automatiquement</strong> à chaque augmentation du salaire minimum, proportionnellement au taux de variation du SMIG rapporté à 200 heures par mois ou du SMAG rapporté à 25 jours par mois, la majoration s’appliquant au montant de la pension antérieur à l’augmentation&nbsp;; elle est elle-même soumise à cotisation, aux taux de l’article 9 <span class="citation" data-cites="decret-2002-3018">(<a href="#ref-decret-2002-3018" role="doc-biblioref">Décret n° 2002-3018 du 19 novembre 2002</a>, art.&nbsp;1)</span>. Avec les notations du régime non agricole (<a href="#sec-rsna-reforme-2001" class="quarto-xref"><span>Section 3.1.2.5</span></a>)&nbsp;:</p>
 <p><span class="math display">\[
 \Delta P = \frac{\Delta S_s}{S_s}\,P
@@ -4319,7 +4379,7 @@ Comment lire cette figure
 <div id="tabset-21-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-21-2-tab">
 <p><a href="figdata/fig_rtns_taux_equilibre.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_cbe61481_c67f_4647_b042_cf4745f8d527" hidden="hidden">
+<table id="itables_630471f3_2bfa_4b4b_a278_05cdf6f3521a" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -4385,7 +4445,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_cbe61481_c67f_4647_b042_cf4745f8d527_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_630471f3_2bfa_4b4b_a278_05cdf6f3521a_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Régime ou champ</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre (%)</th>
@@ -4449,12 +4509,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">Non-salariés, ensemble des deux secteurs</td><td style="border:1px solid #ddd;padding:8px">7.79</td><td style="border:1px solid #ddd;padding:8px">7.50</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">0.79</td><td style="border:1px solid #ddd;padding:8px">32.4</td><td style="border:1px solid #ddd;padding:8px">24.0</td><td style="border:1px solid #ddd;padding:8px">128.05</td><td style="border:1px solid #ddd;padding:8px">395.22</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">214.935</td><td style="border:1px solid #ddd;padding:8px">2760.407</td><td style="border:1px solid #ddd;padding:8px">139881.0</td><td style="border:1px solid #ddd;padding:8px">582038.0</td><td style="border:1px solid #ddd;padding:8px">Σ secteurs : classes non agricoles × coefficient × SMIG 48 h × 2 400 h + agricoles × coefficient × SMAG × 300 j</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Non-salariés, ensemble des deux secteurs</td><td style="border:1px solid #ddd;padding:8px">8.25</td><td style="border:1px solid #ddd;padding:8px">8.06</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">1.25</td><td style="border:1px solid #ddd;padding:8px">32.1</td><td style="border:1px solid #ddd;padding:8px">25.7</td><td style="border:1px solid #ddd;padding:8px">134.25</td><td style="border:1px solid #ddd;padding:8px">418.34</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">247.803</td><td style="border:1px solid #ddd;padding:8px">3002.475</td><td style="border:1px solid #ddd;padding:8px">153822.0</td><td style="border:1px solid #ddd;padding:8px">598099.0</td><td style="border:1px solid #ddd;padding:8px">Σ secteurs : classes non agricoles × coefficient × SMIG 48 h × 2 400 h + agricoles × coefficient × SMAG × 300 j</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Non-salariés, ensemble des deux secteurs</td><td style="border:1px solid #ddd;padding:8px">8.63</td><td style="border:1px solid #ddd;padding:8px">8.63</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">1.63</td><td style="border:1px solid #ddd;padding:8px">30.9</td><td style="border:1px solid #ddd;padding:8px">27.9</td><td style="border:1px solid #ddd;padding:8px">139.84</td><td style="border:1px solid #ddd;padding:8px">452.39</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">282.275</td><td style="border:1px solid #ddd;padding:8px">3271.612</td><td style="border:1px solid #ddd;padding:8px">168208.0</td><td style="border:1px solid #ddd;padding:8px">602658.0</td><td style="border:1px solid #ddd;padding:8px">Σ secteurs : classes non agricoles × coefficient × SMIG 48 h × 2 400 h + agricoles × coefficient × SMAG × 300 j</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_cbe61481_c67f_4647_b042_cf4745f8d527")?.removeAttribute("hidden");document.getElementById("itables_cbe61481_c67f_4647_b042_cf4745f8d527_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_630471f3_2bfa_4b4b_a278_05cdf6f3521a")?.removeAttribute("hidden");document.getElementById("itables_630471f3_2bfa_4b4b_a278_05cdf6f3521a_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_cbe61481_c67f_4647_b042_cf4745f8d527:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_630471f3_2bfa_4b4b_a278_05cdf6f3521a:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -4526,7 +4586,7 @@ Comment lire cette figure
 <div id="tabset-22-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-22-2-tab">
 <p><a href="figdata/fig_rtns_taux_equilibre_decomposition.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_4187d441_7ec5_4959_bab6_d079b2292a78" hidden="hidden">
+<table id="itables_7ce8d501_f284_4cd1_ac89_8230cbfc9681" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -4592,7 +4652,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_4187d441_7ec5_4959_bab6_d079b2292a78_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_7ce8d501_f284_4cd1_ac89_8230cbfc9681_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Régime ou champ</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre (%)</th>
@@ -4656,12 +4716,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">Non-salariés, ensemble des deux secteurs</td><td style="border:1px solid #ddd;padding:8px">7.79</td><td style="border:1px solid #ddd;padding:8px">7.50</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">0.79</td><td style="border:1px solid #ddd;padding:8px">32.4</td><td style="border:1px solid #ddd;padding:8px">24.0</td><td style="border:1px solid #ddd;padding:8px">128.05</td><td style="border:1px solid #ddd;padding:8px">395.22</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">214.935</td><td style="border:1px solid #ddd;padding:8px">2760.407</td><td style="border:1px solid #ddd;padding:8px">139881.0</td><td style="border:1px solid #ddd;padding:8px">582038.0</td><td style="border:1px solid #ddd;padding:8px">Σ secteurs : classes non agricoles × coefficient × SMIG 48 h × 2 400 h + agricoles × coefficient × SMAG × 300 j</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Non-salariés, ensemble des deux secteurs</td><td style="border:1px solid #ddd;padding:8px">8.25</td><td style="border:1px solid #ddd;padding:8px">8.06</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">1.25</td><td style="border:1px solid #ddd;padding:8px">32.1</td><td style="border:1px solid #ddd;padding:8px">25.7</td><td style="border:1px solid #ddd;padding:8px">134.25</td><td style="border:1px solid #ddd;padding:8px">418.34</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">247.803</td><td style="border:1px solid #ddd;padding:8px">3002.475</td><td style="border:1px solid #ddd;padding:8px">153822.0</td><td style="border:1px solid #ddd;padding:8px">598099.0</td><td style="border:1px solid #ddd;padding:8px">Σ secteurs : classes non agricoles × coefficient × SMIG 48 h × 2 400 h + agricoles × coefficient × SMAG × 300 j</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Non-salariés, ensemble des deux secteurs</td><td style="border:1px solid #ddd;padding:8px">8.63</td><td style="border:1px solid #ddd;padding:8px">8.63</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">1.63</td><td style="border:1px solid #ddd;padding:8px">30.9</td><td style="border:1px solid #ddd;padding:8px">27.9</td><td style="border:1px solid #ddd;padding:8px">139.84</td><td style="border:1px solid #ddd;padding:8px">452.39</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">282.275</td><td style="border:1px solid #ddd;padding:8px">3271.612</td><td style="border:1px solid #ddd;padding:8px">168208.0</td><td style="border:1px solid #ddd;padding:8px">602658.0</td><td style="border:1px solid #ddd;padding:8px">Σ secteurs : classes non agricoles × coefficient × SMIG 48 h × 2 400 h + agricoles × coefficient × SMAG × 300 j</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-</tbody></table></div><script>document.getElementById("itables_4187d441_7ec5_4959_bab6_d079b2292a78")?.removeAttribute("hidden");document.getElementById("itables_4187d441_7ec5_4959_bab6_d079b2292a78_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_7ce8d501_f284_4cd1_ac89_8230cbfc9681")?.removeAttribute("hidden");document.getElementById("itables_7ce8d501_f284_4cd1_ac89_8230cbfc9681_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_4187d441_7ec5_4959_bab6_d079b2292a78:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_7ce8d501_f284_4cd1_ac89_8230cbfc9681:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -4713,7 +4773,7 @@ Comment lire cette figure
 <section id="sec-rtte" class="level3" data-number="3.4.3">
 <h3 data-number="3.4.3" class="anchored" data-anchor-id="sec-rtte"><span class="header-section-number">3.4.3</span> Les Tunisiens à l’étranger</h3>
 <p><strong>Les origines.</strong> Le <a href="_glossaire.html#g-rtte">régime des travailleurs tunisiens à l’étranger</a>, institué par le <strong>décret n°&nbsp;89-107 du 10 janvier 1989</strong> <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>)</span>, suit la technique des régimes des non-salariés&nbsp;: il étend aux travailleurs tunisiens à l’étranger, salariés ou non, qui ne sont pas couverts par une convention bilatérale, les mêmes articles 20 à 38, 46 à 52, 54 et 57 du décret n°&nbsp;74-499 <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;1)</span>. L’adhésion est volontaire, mais elle couvre obligatoirement les pensions en même temps que les assurances sociales <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;3)</span>, et la gestion du régime de pensions est déléguée à la CAVIS <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;2)</span>. Le décret ne porte pas de clause d’entrée en vigueur&nbsp;: publié le 17 janvier 1989, il devient obligatoire le 19, un jour franc après sa publication.</p>
-<p><strong>La pension de vieillesse a ses règles propres, que le renvoi ne couvre pas</strong>, et ce sont celles du décret n°&nbsp;82-1359 des non-salariés non agricoles (<a href="#sec-rtns-1982" class="quarto-xref"><span>Section 3.4.2.1</span></a>). L’âge est fixé à <strong>65 ans</strong>, avec une faculté de départ dès <strong>60 ans</strong>, la pension étant alors réduite de 0,5&nbsp;% par trimestre restant à courir jusqu’à 65 ans <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;18)</span>. Le taux est de <strong>30&nbsp;%</strong> du revenu de référence après <strong>120 mois</strong> de cotisations, majoré de 0,5&nbsp;% par trimestre supplémentaire, dans la limite de <strong>80&nbsp;%</strong> <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;20)</span>. La pension d’invalidité est de 30&nbsp;% du même revenu, après 60 mois de cotisations, avec la même majoration et le même plafond <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;21)</span>. Le plancher et la révision sont aussi ceux de 1982. Seule l’assiette est nouvelle&nbsp;: les classes exprimées en multiples du SMIG et appliquées au SMIG de l’ouverture du droit précèdent de neuf mois la réforme que le décret n°&nbsp;89-1611 donne aux non-salariés non agricoles (<a href="#sec-rtns-reforme-1989" class="quarto-xref"><span>Section 3.4.2.2.1</span></a>).</p>
+<p><strong>La pension de vieillesse a ses règles propres, que le renvoi ne couvre pas</strong>, et ce sont celles du décret n°&nbsp;82-1359 des non-salariés non agricoles (<a href="#sec-rtns-1982" class="quarto-xref"><span>Section 3.4.2.1</span></a>). L’âge est fixé à <strong>65 ans</strong>, avec une faculté de départ dès <strong>60 ans</strong>, la pension étant alors réduite de 0,5&nbsp;% par trimestre restant à courir jusqu’à 65 ans <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;18)</span>. Le taux est de <strong>30&nbsp;%</strong> du revenu de référence après <strong>120 mois</strong> de cotisations, majoré de 0,5&nbsp;% par trimestre supplémentaire, dans la limite de <strong>80&nbsp;%</strong> <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;20)</span>. La pension d’invalidité est de 30&nbsp;% du même revenu, après 60 mois de cotisations, avec la même majoration et le même plafond <span class="citation" data-cites="decret89-107">(<a href="#ref-decret89-107" role="doc-biblioref">Décret n°&nbsp;89-107 du 10 janvier 1989</a>, art.&nbsp;21)</span>. Le plancher et la révision sont aussi ceux de 1982. Seule l’assiette est nouvelle&nbsp;: les classes exprimées en multiples du SMIG et appliquées au SMIG de l’ouverture du droit précèdent de neuf mois la réforme que le décret n°&nbsp;89-1611 donne aux non-salariés non agricoles (<span class="quarto-unresolved-ref">?sec-rtns-reforme-1989</span>).</p>
 <div class="callout callout-style-default callout-note callout-titled" title="La formule de la pension des Tunisiens à l'étranger">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -4883,7 +4943,7 @@ Comment lire cette figure
 <div id="tabset-24-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-24-2-tab">
 <p><a href="figdata/fig_rtte_taux_equilibre.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_b1b0688b_d559_42e0_886c_5c6f5781b61d" hidden="hidden">
+<table id="itables_eea78f1f_84f0_4cc8_aeea_5fc234efb7ef" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -4949,7 +5009,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_b1b0688b_d559_42e0_886c_5c6f5781b61d_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_eea78f1f_84f0_4cc8_aeea_5fc234efb7ef_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre, salaire minimum moyen de l'année (%)</th>
@@ -4984,12 +5044,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">5.36</td><td style="border:1px solid #ddd;padding:8px">5.17</td><td style="border:1px solid #ddd;padding:8px">5.25</td><td style="border:1px solid #ddd;padding:8px">0.11</td><td style="border:1px solid #ddd;padding:8px">27.0</td><td style="border:1px solid #ddd;padding:8px">19.9</td><td style="border:1px solid #ddd;padding:8px">289.44</td><td style="border:1px solid #ddd;padding:8px">1073.08</td><td style="border:1px solid #ddd;padding:8px">3.489</td><td style="border:1px solid #ddd;padding:8px">1.299</td><td style="border:1px solid #ddd;padding:8px">24.222</td><td style="border:1px solid #ddd;padding:8px">374</td><td style="border:1px solid #ddd;padding:8px">1881</td><td style="border:1px solid #ddd;padding:8px">Σ classes × coefficient × SMIG 48 h × 2 400 h</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">6.44</td><td style="border:1px solid #ddd;padding:8px">6.29</td><td style="border:1px solid #ddd;padding:8px">5.25</td><td style="border:1px solid #ddd;padding:8px">1.19</td><td style="border:1px solid #ddd;padding:8px">25.5</td><td style="border:1px solid #ddd;padding:8px">25.2</td><td style="border:1px solid #ddd;padding:8px">288.79</td><td style="border:1px solid #ddd;padding:8px">1131.32</td><td style="border:1px solid #ddd;padding:8px">3.481</td><td style="border:1px solid #ddd;padding:8px">1.608</td><td style="border:1px solid #ddd;padding:8px">24.980</td><td style="border:1px solid #ddd;padding:8px">464</td><td style="border:1px solid #ddd;padding:8px">1840</td><td style="border:1px solid #ddd;padding:8px">Σ classes × coefficient × SMIG 48 h × 2 400 h</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">7.90</td><td style="border:1px solid #ddd;padding:8px">7.90</td><td style="border:1px solid #ddd;padding:8px">5.25</td><td style="border:1px solid #ddd;padding:8px">2.65</td><td style="border:1px solid #ddd;padding:8px">22.9</td><td style="border:1px solid #ddd;padding:8px">34.4</td><td style="border:1px solid #ddd;padding:8px">271.81</td><td style="border:1px solid #ddd;padding:8px">1185.34</td><td style="border:1px solid #ddd;padding:8px">3.452</td><td style="border:1px solid #ddd;padding:8px">1.957</td><td style="border:1px solid #ddd;padding:8px">24.778</td><td style="border:1px solid #ddd;padding:8px">600</td><td style="border:1px solid #ddd;padding:8px">1742</td><td style="border:1px solid #ddd;padding:8px">Σ classes × coefficient × SMIG 48 h × 2 400 h</td></tr>
-</tbody></table></div><script>document.getElementById("itables_b1b0688b_d559_42e0_886c_5c6f5781b61d")?.removeAttribute("hidden");document.getElementById("itables_b1b0688b_d559_42e0_886c_5c6f5781b61d_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_eea78f1f_84f0_4cc8_aeea_5fc234efb7ef")?.removeAttribute("hidden");document.getElementById("itables_eea78f1f_84f0_4cc8_aeea_5fc234efb7ef_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_b1b0688b_d559_42e0_886c_5c6f5781b61d:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_eea78f1f_84f0_4cc8_aeea_5fc234efb7ef:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -5417,7 +5477,7 @@ Comment lire cette figure
 <div id="tabset-27-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-27-2-tab">
 <p><a href="figdata/fig_raci_taux_equilibre.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_aadd4375_c471_491c_bc3e_cf3abae2b52a" hidden="hidden">
+<table id="itables_306e5445_8f10_4576_aad1_61d47fb93394" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -5483,7 +5543,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_aadd4375_c471_491c_bc3e_cf3abae2b52a_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_306e5445_8f10_4576_aad1_61d47fb93394_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux d'équilibre, salaire minimum moyen de l'année (%)</th>
@@ -5514,12 +5574,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">24.92</td><td style="border:1px solid #ddd;padding:8px">24.01</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">17.92</td><td style="border:1px solid #ddd;padding:8px">35.7</td><td style="border:1px solid #ddd;padding:8px">69.7</td><td style="border:1px solid #ddd;padding:8px">236.72</td><td style="border:1px solid #ddd;padding:8px">662.34</td><td style="border:1px solid #ddd;padding:8px">2.153</td><td style="border:1px solid #ddd;padding:8px">0.517</td><td style="border:1px solid #ddd;padding:8px">2.074</td><td style="border:1px solid #ddd;padding:8px">182</td><td style="border:1px solid #ddd;padding:8px">261</td><td style="border:1px solid #ddd;padding:8px">Σ classes × coefficient × SMIG 48 h × 2 400 h</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">22.39</td><td style="border:1px solid #ddd;padding:8px">21.88</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">15.39</td><td style="border:1px solid #ddd;padding:8px">33.8</td><td style="border:1px solid #ddd;padding:8px">66.3</td><td style="border:1px solid #ddd;padding:8px">237.78</td><td style="border:1px solid #ddd;padding:8px">704.17</td><td style="border:1px solid #ddd;padding:8px">2.167</td><td style="border:1px solid #ddd;padding:8px">0.545</td><td style="border:1px solid #ddd;padding:8px">2.434</td><td style="border:1px solid #ddd;padding:8px">191</td><td style="border:1px solid #ddd;padding:8px">288</td><td style="border:1px solid #ddd;padding:8px">Σ classes × coefficient × SMIG 48 h × 2 400 h</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">21.44</td><td style="border:1px solid #ddd;padding:8px">21.44</td><td style="border:1px solid #ddd;padding:8px">7.0</td><td style="border:1px solid #ddd;padding:8px">14.44</td><td style="border:1px solid #ddd;padding:8px">34.3</td><td style="border:1px solid #ddd;padding:8px">62.5</td><td style="border:1px solid #ddd;padding:8px">253.89</td><td style="border:1px solid #ddd;padding:8px">739.59</td><td style="border:1px solid #ddd;padding:8px">2.154</td><td style="border:1px solid #ddd;padding:8px">0.588</td><td style="border:1px solid #ddd;padding:8px">2.742</td><td style="border:1px solid #ddd;padding:8px">193</td><td style="border:1px solid #ddd;padding:8px">309</td><td style="border:1px solid #ddd;padding:8px">Σ classes × coefficient × SMIG 48 h × 2 400 h</td></tr>
-</tbody></table></div><script>document.getElementById("itables_aadd4375_c471_491c_bc3e_cf3abae2b52a")?.removeAttribute("hidden");document.getElementById("itables_aadd4375_c471_491c_bc3e_cf3abae2b52a_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_306e5445_8f10_4576_aad1_61d47fb93394")?.removeAttribute("hidden");document.getElementById("itables_306e5445_8f10_4576_aad1_61d47fb93394_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_aadd4375_c471_491c_bc3e_cf3abae2b52a:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_306e5445_8f10_4576_aad1_61d47fb93394:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -5724,7 +5784,7 @@ Comment lire cette figure
 <div id="tabset-28-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-28-2-tab">
 <p><a href="figdata/fig_taux_liquidation.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_63e9d340_483f_461f_aca1_7c71195b1226" hidden="hidden">
+<table id="itables_dcf3097e_9f64_4dfe_bb72_5ccadf9f52b9" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
@@ -5790,7 +5850,7 @@ Comment lire cette figure
     </tr>
   </tbody>
 </table>
-<div id="itables_63e9d340_483f_461f_aca1_7c71195b1226_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_dcf3097e_9f64_4dfe_bb72_5ccadf9f52b9_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Durée (années)</th>
       <th style="border:1px solid #ddd;padding:8px">CNRPS, barème de 1959 (%)</th>
       <th style="border:1px solid #ddd;padding:8px">CNRPS, barème de 1985 (%)</th>
@@ -5843,12 +5903,12 @@ Comment lire cette figure
 <tr><td style="border:1px solid #ddd;padding:8px">43</td><td style="border:1px solid #ddd;padding:8px">60.0</td><td style="border:1px solid #ddd;padding:8px">90.0</td><td style="border:1px solid #ddd;padding:8px">80.0</td><td style="border:1px solid #ddd;padding:8px">80.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">44</td><td style="border:1px solid #ddd;padding:8px">60.0</td><td style="border:1px solid #ddd;padding:8px">90.0</td><td style="border:1px solid #ddd;padding:8px">80.0</td><td style="border:1px solid #ddd;padding:8px">80.0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">45</td><td style="border:1px solid #ddd;padding:8px">60.0</td><td style="border:1px solid #ddd;padding:8px">90.0</td><td style="border:1px solid #ddd;padding:8px">80.0</td><td style="border:1px solid #ddd;padding:8px">80.0</td></tr>
-</tbody></table></div><script>document.getElementById("itables_63e9d340_483f_461f_aca1_7c71195b1226")?.removeAttribute("hidden");document.getElementById("itables_63e9d340_483f_461f_aca1_7c71195b1226_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_dcf3097e_9f64_4dfe_bb72_5ccadf9f52b9")?.removeAttribute("hidden");document.getElementById("itables_dcf3097e_9f64_4dfe_bb72_5ccadf9f52b9_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_63e9d340_483f_461f_aca1_7c71195b1226:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_dcf3097e_9f64_4dfe_bb72_5ccadf9f52b9:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -6183,12 +6243,12 @@ Tableau&nbsp;3.23&nbsp;— Notations du chapitre, dans l’ordre de leur introdu
 <tr class="even">
 <td><span class="math inline">\(S_s\)</span></td>
 <td>salaire minimum annuel du secteur de l’assuré&nbsp;: <span class="math inline">\(S\)</span> ou <span class="math inline">\(S_A\)</span></td>
-<td><a href="#sec-rtns-reforme-1995" class="quarto-xref"><span>Section 3.4.2.2.2</span></a></td>
+<td><span class="quarto-unresolved-ref">?sec-rtns-reforme-1995</span></td>
 </tr>
 <tr class="odd">
 <td><span class="math inline">\(\Delta S_s\)</span></td>
 <td>hausse de <span class="math inline">\(S_s\)</span></td>
-<td><a href="#sec-rtns-reforme-2002" class="quarto-xref"><span>Section 3.4.2.2.3</span></a></td>
+<td><span class="quarto-unresolved-ref">?sec-rtns-reforme-2002</span></td>
 </tr>
 <tr class="even">
 <td><span class="math inline">\(\beta\)</span></td>

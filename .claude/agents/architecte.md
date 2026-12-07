@@ -68,9 +68,10 @@ si le matériau ne suffit pas à classer un texte, tu le dis (question au docume
 1. Le **plan structuré** `docs/notes/<volume>-<chapitre>-plan.yml`, au schéma `socle.squelette.Plan`
    (voir sa docstring) : `chapitre` (titre, ancre, préfixe), `dispositif`, `qmd`, `date_etat`, puis
    les `sections` dans l'ordre du plan type (`type` : en_bref, mise_en_place, calcul, reformes,
-   etat_du_droit, secondaire, rendement), chacune avec `etablit`, ses consignes de `prose`, ses
-   `blocs` engendrés (`registre` avec un titre qui dit seul son contenu, `reformes`,
-   `etat_du_droit`, `serie`), ses `todo` et `sous_sections`. Classe aussi chaque étape du
+   etat_du_droit, secondaire, rendement, puis `comptes` facultatif — « Dans les comptes »), chacune
+   avec `etablit`, ses consignes de `prose`, ses `blocs` engendrés (`registre` avec un titre qui
+   dit seul son contenu, `reformes`, `etat_du_droit`, `serie`) ou inclus (`inclusion` : fichier du
+   pays, tel l'encadré des comptes), ses `todo` et `sous_sections`. Classe aussi chaque étape du
    dispositif (`portee`, `rupture_de`, `ce_que_cherche`, `avant`/`apres`) si le matériau le permet
    — c'est le dispositif, pas la prose, qui porte ce classement. Contrôle : `uv run socle-squelette
    --plan … --sortie /tmp/x.qmd` doit passer sans avertissement.

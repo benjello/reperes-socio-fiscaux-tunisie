@@ -37,3 +37,9 @@ identifiants de la chaîne : slugs de séries (`` `xx-slug` ``), identifiants `s
 19 chapitres (24 `.qmd`, ~280 000 mots, brouillon du précis, 148 TODO) rétablis dans `structure-fr.yml`.
 Plan de relecture (contrôles par script, échantillon de sources, dossiers par chapitre) :
 `socle-socio-fiscal/docs/notes/en-attente-2026-12-04.md`, § 4 bis.
+
+## Jargon du texte engendré (socle, 2026-12-06)
+
+`socle-check-jargon` lit désormais le site assemblé : 399 tournures dans les pages rendues (227 dans
+`series-longues` : « couche texte », « non lue », « NON TRANSCRIT », « lus à l'image »), invisibles dans les
+`.qmd` (texte engendré par les blocs Python). Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « Étape 5 ».

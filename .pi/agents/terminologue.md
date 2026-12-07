@@ -1,7 +1,7 @@
 ---
 name: terminologue
 description: "SPÉCIFIQUE TUNISIE. Terminologue du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle plus le glossaire bilingue français-arabe et la règle des termes du JORT arabe.\n"
-model: claude-sonnet-4-5
+model: claude-sonnet-5-5
 tools: [read, edit, write, grep, find, bash]
 ---
 

@@ -191,7 +191,7 @@ $$
 
 Le rythme annuel de la majoration, $12\,\alpha / u$, reste de 2 % ; ce qui change, c'est que chaque trimestre complet compte, et non plus seulement chaque année complète.
 
-##### Les départs anticipés {#sec-rsna-anticipes}
+##### Les départs anticipés {#sec-rsna-anticipes .unnumbered}
 
 En dehors de l'âge abaissé des travaux pénibles, le décret de 1974 ne comportait pas de départ anticipé. Le décret n° 82-1030 insère un article 15 bis qui ouvre le droit à la retraite « sans conditions d'âge », mais avec une [jouissance différée](#g-jouissance-differee) « jusqu'à ce que l'intéressé ait atteint l'âge de cinquante ans », dans quatre cas [@decret82-1030, art. 1]. Le décret n° 2007-2148 remplace l'un d'eux par un article 15 ter (@sec-rsna-reforme-2007).
 
@@ -224,7 +224,7 @@ où $q$ est le nombre de trimestres qui séparent l'âge de départ de l'âge no
 15 bis) et la pension minimale applicable aux départs pour convenance personnelle (art. 45 dans
 la rédaction du décret n° 82-1030). -->
 
-##### La pension proportionnelle et les deux minimums
+##### La pension proportionnelle et les deux minimums {.unnumbered}
 
 Le décret n° 82-1030 remplace la section de l'allocation de vieillesse en capital (@sec-rsna-derives-1974) par une section « de la pension proportionnelle ». L'assuré qui atteint l'âge sans remplir la condition de stage, mais compte au moins 60 mois de cotisations, reçoit désormais une [pension proportionnelle](#g-pension-proportionnelle), calculée sur la base de celle à laquelle il aurait eu droit s'il avait accompli le stage, au prorata des mois cotisés, et réversible [@decret82-1030, art. 3] :
 
@@ -1212,7 +1212,7 @@ table("rtns_classes",
 
 Sources : @decret82-1359, art. 7 et 26 ; @decret89-1611, art. 1 ; @decret95-1166, art. 7. Jusqu'en 1995, ces classes sont celles du seul secteur non agricole ; le secteur agricole cotise alors sur le SMAG de 45 jours par trimestre, affecté d'un coefficient de 1, 1,5 ou 2 [@decret82-1360, art. 5]. Le SMIG des multiples de 1989 est celui du régime de 48 heures, rapporté à 2 400 heures par an. Une case vide signale une classe qui n'existe pas encore.
 
-##### 1989 : les classes en multiples du SMIG {#sec-rtns-reforme-1989}
+##### 1989 : les classes en multiples du SMIG {#sec-rtns-reforme-1989 .unnumbered}
 
 Le **décret n° 89-1611 du 10 octobre 1989**, publié au *Journal officiel* du 20 octobre 1989, réécrit les articles 1^er^, 4, 7, 17, 19, 23 et 24 du décret n° 82-1359 [@decret89-1611]. Il n'énonce pas de date d'effet : il devient obligatoire le 22 octobre 1989, un jour franc après sa publication ; le décret n° 93-357, qui proroge d'un an « à compter du 22 octobre 1992 » le délai de validation de trois ans ouvert par l'article 24, retient le même point de départ [@decret93-357, art. 1]. Il ne touche que le secteur non agricole, sur trois points.
 
@@ -1230,7 +1230,7 @@ où $\bar c$ est ici la moyenne pondérée des coefficients des classes de la ca
 
 Le décret ouvre enfin la validation des services antérieurs, dans les trois ans, contre une cotisation de 13 % à 20 % selon l'âge [@decret89-1611].
 
-##### 1995 : la fusion des deux régimes {#sec-rtns-reforme-1995}
+##### 1995 : la fusion des deux régimes {#sec-rtns-reforme-1995 .unnumbered}
 
 Le **décret n° 95-1166 du 3 juillet 1995** [@decret95-1166], publié au *Journal officiel* du 11 juillet 1995, n'énonce pas de date d'effet ; le fascicule ayant été déposé au siège du gouvernorat de Tunis le 14 juillet, il devient exécutoire le 19 juillet 1995. Il procède, comme les décrets de 1982, par extension : son article premier rend applicables aux non-salariés, outre des articles de la loi n° 60-30, les **articles 20 à 38, 46 à 52, 54 et 57 du décret n° 74-499** [@decret95-1166, art. 1]. Les règles de l'invalidité (art. 20 à 28), des survivants (art. 29 à 38) et de la liquidation (art. 46 à 52) sont donc celles du régime non agricole. Le renvoi ne vise pas, en revanche, les articles 14 à 19 (conditions et taux de la pension de vieillesse), 39 à 45 (pension proportionnelle et pension minimale) ni 53 (revalorisation) : le décret fixe lui-même ces règles, les mêmes pour les deux secteurs.
 
@@ -1261,7 +1261,7 @@ Les dispositions finales organisent la transition. Les affiliés des régimes de
 
 **La pension minimale et l'indexation.** Exprimé en pourcentage du salaire minimum, le plancher de l'article 29 monte avec lui et relève les pensions qui s'y trouvent posées. Il n'est pas la seule voie d'indexation : le revenu de référence est un multiple du salaire minimum depuis 1982 dans le secteur agricole, et depuis 1989 dans le secteur non agricole, où il suit le SMIG jusqu'à la liquidation ; et, depuis 1989 dans le secteur non agricole, la pension en cours est révisable par arrêté à chaque majoration du SMIG [@decret89-1611 ; @decret95-1166, art. 30].
 
-##### 2002 : la revalorisation automatique {#sec-rtns-reforme-2002}
+##### 2002 : la revalorisation automatique {#sec-rtns-reforme-2002 .unnumbered}
 
 Dans la rédaction de 1995, l'article 30 disposait que le montant des pensions en cours « *sera révisé* » en cas de majoration du SMIG ou du SMAG, mais renvoyait la date et les modalités de cette révision à un arrêté du ministre des affaires sociales : la revalorisation était donc suspendue à un texte d'application. L'article premier du **décret n° 2002-3018**, publié le 29 novembre 2002, abroge cette rédaction et la remplace. La pension est désormais **revalorisée automatiquement** à chaque augmentation du salaire minimum, proportionnellement au taux de variation du SMIG rapporté à 200 heures par mois ou du SMAG rapporté à 25 jours par mois, la majoration s'appliquant au montant de la pension antérieur à l'augmentation ; elle est elle-même soumise à cotisation, aux taux de l'article 9 [@decret-2002-3018, art. 1]. Avec les notations du régime non agricole (@sec-rsna-reforme-2001) :
 

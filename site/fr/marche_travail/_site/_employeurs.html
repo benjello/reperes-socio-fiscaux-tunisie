@@ -244,6 +244,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-3" data-socle-href="../index.html#partie-3">III. Les revenus du travail et de l'activité</a></li><li><a href="index.html" data-socle-href="index.html">Le marché du travail</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -333,1077 +393,117 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_mt_emp_entreprises.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_cbf2689e_7b92_4475_b124_7fc7fa9c2402" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_c9758c71_cb0f_4d8d_a004_ae715e458841" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_cbf2689e_7b92_4475_b124_7fc7fa9c2402_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Aucun salarié
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-1 à 9 salariés
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-10 à 49 salariés
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-50 à 199 salariés
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-200 salariés et plus
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Personne physique
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-SARL
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-SUARL
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Société anonyme
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Autres formes
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-édition de l’INS
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2001
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-319874
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-64661
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2318
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-695
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-394558
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-350233
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-36692
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-542
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4330
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2761
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2002
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-336569
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-68060
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7435
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2336
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-712
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-415112
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-367360
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-39141
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1060
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4459
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3092
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2003
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-373515
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-54991
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7150
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2282
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-714
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-438652
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-387913
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-41533
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1750
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4538
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2918
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-391469
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-56599
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7291
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2320
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-723
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-458402
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-404144
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-44281
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2316
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4664
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-410645
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-57167
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7288
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2282
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-707
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-478089
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-419520
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-47564
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3105
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4771
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3129
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-434848
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-58952
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7387
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2347
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-750
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-504284
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-439990
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-51848
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4207
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3232
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-447619
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-61809
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7702
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2416
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-779
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-520325
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-449653
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-56508
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5754
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5152
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3258
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-466997
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-63962
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8144
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2494
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-808
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-542405
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-464670
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-61612
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7342
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5373
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3408
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-490728
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-66302
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8351
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2502
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-812
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-568695
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-483363
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-67136
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9041
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5581
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3574
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-516794
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-68764
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8594
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2619
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-826
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-597597
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-501735
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-74919
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-11297
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5865
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3781
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-523071
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-67144
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8531
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2667
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-809
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-602222
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-504311
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-75118
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-13443
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5660
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3690
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-546539
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-67799
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8424
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2562
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-778
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-626102
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-517292
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-82862
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16299
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5842
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3807
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-572681
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-70030
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8435
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2573
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-805
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-654524
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-534871
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-90421
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19138
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5964
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4130
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-596316
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-71913
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8595
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2610
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-807
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-680241
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-550988
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-97464
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21612
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6077
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4100
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-624027
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-75276
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8781
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2554
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-804
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-711442
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-572273
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-104579
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24178
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6180
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4232
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-650526
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-77357
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8871
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2485
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-815
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-740054
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-591796
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-110850
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-26724
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6210
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4474
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-676140
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-81977
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9467
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2596
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-852
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-771032
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-613297
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-117455
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-29280
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6275
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4725
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-635571
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85981
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9956
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2629
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-906
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-735043
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-578505
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-115392
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30528
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6119
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4499
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-679770
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-88804
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9951
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2634
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-956
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-782115
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-612235
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-124418
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-34393
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6248
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4821
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-704137
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-84320
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9612
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2578
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-806
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-801453
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-622578
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-130527
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37047
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6309
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4992
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-730291
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85513
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9651
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2555
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-811
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-828821
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-639560
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-137486
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40091
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6397
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5287
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-726920
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-85571
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9726
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2585
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-885
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-825687
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-625380
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-144362
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-43917
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6438
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5590
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-721075
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-89958
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-10030
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2633
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-897
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-824593
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-619973
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-146524
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-45571
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6420
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6105
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-729240
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-94172
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9929
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2558
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-909
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-836808
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-628323
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-149072
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-46891
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6417
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6105
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_cbf2689e_7b92_4475_b124_7fc7fa9c2402")?.removeAttribute("hidden");document.getElementById("itables_cbf2689e_7b92_4475_b124_7fc7fa9c2402_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_c9758c71_cb0f_4d8d_a004_ae715e458841_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>année</th>
+      <th style="border:1px solid #ddd;padding:8px">Aucun salarié</th>
+      <th style="border:1px solid #ddd;padding:8px">1 à 9 salariés</th>
+      <th style="border:1px solid #ddd;padding:8px">10 à 49 salariés</th>
+      <th style="border:1px solid #ddd;padding:8px">50 à 199 salariés</th>
+      <th style="border:1px solid #ddd;padding:8px">200 salariés et plus</th>
+      <th style="border:1px solid #ddd;padding:8px">Total</th>
+      <th style="border:1px solid #ddd;padding:8px">Personne physique</th>
+      <th style="border:1px solid #ddd;padding:8px">SARL</th>
+      <th style="border:1px solid #ddd;padding:8px">SUARL</th>
+      <th style="border:1px solid #ddd;padding:8px">Société anonyme</th>
+      <th style="border:1px solid #ddd;padding:8px">Autres formes</th>
+      <th style="border:1px solid #ddd;padding:8px">édition de l'INS</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">319874</td><td style="border:1px solid #ddd;padding:8px">64661</td><td style="border:1px solid #ddd;padding:8px">7010</td><td style="border:1px solid #ddd;padding:8px">2318</td><td style="border:1px solid #ddd;padding:8px">695</td><td style="border:1px solid #ddd;padding:8px">394558</td><td style="border:1px solid #ddd;padding:8px">350233</td><td style="border:1px solid #ddd;padding:8px">36692</td><td style="border:1px solid #ddd;padding:8px">542</td><td style="border:1px solid #ddd;padding:8px">4330</td><td style="border:1px solid #ddd;padding:8px">2761</td><td style="border:1px solid #ddd;padding:8px">2017</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">336569</td><td style="border:1px solid #ddd;padding:8px">68060</td><td style="border:1px solid #ddd;padding:8px">7435</td><td style="border:1px solid #ddd;padding:8px">2336</td><td style="border:1px solid #ddd;padding:8px">712</td><td style="border:1px solid #ddd;padding:8px">415112</td><td style="border:1px solid #ddd;padding:8px">367360</td><td style="border:1px solid #ddd;padding:8px">39141</td><td style="border:1px solid #ddd;padding:8px">1060</td><td style="border:1px solid #ddd;padding:8px">4459</td><td style="border:1px solid #ddd;padding:8px">3092</td><td style="border:1px solid #ddd;padding:8px">2018</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">373515</td><td style="border:1px solid #ddd;padding:8px">54991</td><td style="border:1px solid #ddd;padding:8px">7150</td><td style="border:1px solid #ddd;padding:8px">2282</td><td style="border:1px solid #ddd;padding:8px">714</td><td style="border:1px solid #ddd;padding:8px">438652</td><td style="border:1px solid #ddd;padding:8px">387913</td><td style="border:1px solid #ddd;padding:8px">41533</td><td style="border:1px solid #ddd;padding:8px">1750</td><td style="border:1px solid #ddd;padding:8px">4538</td><td style="border:1px solid #ddd;padding:8px">2918</td><td style="border:1px solid #ddd;padding:8px">2018</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">391469</td><td style="border:1px solid #ddd;padding:8px">56599</td><td style="border:1px solid #ddd;padding:8px">7291</td><td style="border:1px solid #ddd;padding:8px">2320</td><td style="border:1px solid #ddd;padding:8px">723</td><td style="border:1px solid #ddd;padding:8px">458402</td><td style="border:1px solid #ddd;padding:8px">404144</td><td style="border:1px solid #ddd;padding:8px">44281</td><td style="border:1px solid #ddd;padding:8px">2316</td><td style="border:1px solid #ddd;padding:8px">4664</td><td style="border:1px solid #ddd;padding:8px">2997</td><td style="border:1px solid #ddd;padding:8px">2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">410645</td><td style="border:1px solid #ddd;padding:8px">57167</td><td style="border:1px solid #ddd;padding:8px">7288</td><td style="border:1px solid #ddd;padding:8px">2282</td><td style="border:1px solid #ddd;padding:8px">707</td><td style="border:1px solid #ddd;padding:8px">478089</td><td style="border:1px solid #ddd;padding:8px">419520</td><td style="border:1px solid #ddd;padding:8px">47564</td><td style="border:1px solid #ddd;padding:8px">3105</td><td style="border:1px solid #ddd;padding:8px">4771</td><td style="border:1px solid #ddd;padding:8px">3129</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">434848</td><td style="border:1px solid #ddd;padding:8px">58952</td><td style="border:1px solid #ddd;padding:8px">7387</td><td style="border:1px solid #ddd;padding:8px">2347</td><td style="border:1px solid #ddd;padding:8px">750</td><td style="border:1px solid #ddd;padding:8px">504284</td><td style="border:1px solid #ddd;padding:8px">439990</td><td style="border:1px solid #ddd;padding:8px">51848</td><td style="border:1px solid #ddd;padding:8px">4207</td><td style="border:1px solid #ddd;padding:8px">5007</td><td style="border:1px solid #ddd;padding:8px">3232</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">447619</td><td style="border:1px solid #ddd;padding:8px">61809</td><td style="border:1px solid #ddd;padding:8px">7702</td><td style="border:1px solid #ddd;padding:8px">2416</td><td style="border:1px solid #ddd;padding:8px">779</td><td style="border:1px solid #ddd;padding:8px">520325</td><td style="border:1px solid #ddd;padding:8px">449653</td><td style="border:1px solid #ddd;padding:8px">56508</td><td style="border:1px solid #ddd;padding:8px">5754</td><td style="border:1px solid #ddd;padding:8px">5152</td><td style="border:1px solid #ddd;padding:8px">3258</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">466997</td><td style="border:1px solid #ddd;padding:8px">63962</td><td style="border:1px solid #ddd;padding:8px">8144</td><td style="border:1px solid #ddd;padding:8px">2494</td><td style="border:1px solid #ddd;padding:8px">808</td><td style="border:1px solid #ddd;padding:8px">542405</td><td style="border:1px solid #ddd;padding:8px">464670</td><td style="border:1px solid #ddd;padding:8px">61612</td><td style="border:1px solid #ddd;padding:8px">7342</td><td style="border:1px solid #ddd;padding:8px">5373</td><td style="border:1px solid #ddd;padding:8px">3408</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">490728</td><td style="border:1px solid #ddd;padding:8px">66302</td><td style="border:1px solid #ddd;padding:8px">8351</td><td style="border:1px solid #ddd;padding:8px">2502</td><td style="border:1px solid #ddd;padding:8px">812</td><td style="border:1px solid #ddd;padding:8px">568695</td><td style="border:1px solid #ddd;padding:8px">483363</td><td style="border:1px solid #ddd;padding:8px">67136</td><td style="border:1px solid #ddd;padding:8px">9041</td><td style="border:1px solid #ddd;padding:8px">5581</td><td style="border:1px solid #ddd;padding:8px">3574</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">516794</td><td style="border:1px solid #ddd;padding:8px">68764</td><td style="border:1px solid #ddd;padding:8px">8594</td><td style="border:1px solid #ddd;padding:8px">2619</td><td style="border:1px solid #ddd;padding:8px">826</td><td style="border:1px solid #ddd;padding:8px">597597</td><td style="border:1px solid #ddd;padding:8px">501735</td><td style="border:1px solid #ddd;padding:8px">74919</td><td style="border:1px solid #ddd;padding:8px">11297</td><td style="border:1px solid #ddd;padding:8px">5865</td><td style="border:1px solid #ddd;padding:8px">3781</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">523071</td><td style="border:1px solid #ddd;padding:8px">67144</td><td style="border:1px solid #ddd;padding:8px">8531</td><td style="border:1px solid #ddd;padding:8px">2667</td><td style="border:1px solid #ddd;padding:8px">809</td><td style="border:1px solid #ddd;padding:8px">602222</td><td style="border:1px solid #ddd;padding:8px">504311</td><td style="border:1px solid #ddd;padding:8px">75118</td><td style="border:1px solid #ddd;padding:8px">13443</td><td style="border:1px solid #ddd;padding:8px">5660</td><td style="border:1px solid #ddd;padding:8px">3690</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">546539</td><td style="border:1px solid #ddd;padding:8px">67799</td><td style="border:1px solid #ddd;padding:8px">8424</td><td style="border:1px solid #ddd;padding:8px">2562</td><td style="border:1px solid #ddd;padding:8px">778</td><td style="border:1px solid #ddd;padding:8px">626102</td><td style="border:1px solid #ddd;padding:8px">517292</td><td style="border:1px solid #ddd;padding:8px">82862</td><td style="border:1px solid #ddd;padding:8px">16299</td><td style="border:1px solid #ddd;padding:8px">5842</td><td style="border:1px solid #ddd;padding:8px">3807</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">572681</td><td style="border:1px solid #ddd;padding:8px">70030</td><td style="border:1px solid #ddd;padding:8px">8435</td><td style="border:1px solid #ddd;padding:8px">2573</td><td style="border:1px solid #ddd;padding:8px">805</td><td style="border:1px solid #ddd;padding:8px">654524</td><td style="border:1px solid #ddd;padding:8px">534871</td><td style="border:1px solid #ddd;padding:8px">90421</td><td style="border:1px solid #ddd;padding:8px">19138</td><td style="border:1px solid #ddd;padding:8px">5964</td><td style="border:1px solid #ddd;padding:8px">4130</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">596316</td><td style="border:1px solid #ddd;padding:8px">71913</td><td style="border:1px solid #ddd;padding:8px">8595</td><td style="border:1px solid #ddd;padding:8px">2610</td><td style="border:1px solid #ddd;padding:8px">807</td><td style="border:1px solid #ddd;padding:8px">680241</td><td style="border:1px solid #ddd;padding:8px">550988</td><td style="border:1px solid #ddd;padding:8px">97464</td><td style="border:1px solid #ddd;padding:8px">21612</td><td style="border:1px solid #ddd;padding:8px">6077</td><td style="border:1px solid #ddd;padding:8px">4100</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">624027</td><td style="border:1px solid #ddd;padding:8px">75276</td><td style="border:1px solid #ddd;padding:8px">8781</td><td style="border:1px solid #ddd;padding:8px">2554</td><td style="border:1px solid #ddd;padding:8px">804</td><td style="border:1px solid #ddd;padding:8px">711442</td><td style="border:1px solid #ddd;padding:8px">572273</td><td style="border:1px solid #ddd;padding:8px">104579</td><td style="border:1px solid #ddd;padding:8px">24178</td><td style="border:1px solid #ddd;padding:8px">6180</td><td style="border:1px solid #ddd;padding:8px">4232</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">650526</td><td style="border:1px solid #ddd;padding:8px">77357</td><td style="border:1px solid #ddd;padding:8px">8871</td><td style="border:1px solid #ddd;padding:8px">2485</td><td style="border:1px solid #ddd;padding:8px">815</td><td style="border:1px solid #ddd;padding:8px">740054</td><td style="border:1px solid #ddd;padding:8px">591796</td><td style="border:1px solid #ddd;padding:8px">110850</td><td style="border:1px solid #ddd;padding:8px">26724</td><td style="border:1px solid #ddd;padding:8px">6210</td><td style="border:1px solid #ddd;padding:8px">4474</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">676140</td><td style="border:1px solid #ddd;padding:8px">81977</td><td style="border:1px solid #ddd;padding:8px">9467</td><td style="border:1px solid #ddd;padding:8px">2596</td><td style="border:1px solid #ddd;padding:8px">852</td><td style="border:1px solid #ddd;padding:8px">771032</td><td style="border:1px solid #ddd;padding:8px">613297</td><td style="border:1px solid #ddd;padding:8px">117455</td><td style="border:1px solid #ddd;padding:8px">29280</td><td style="border:1px solid #ddd;padding:8px">6275</td><td style="border:1px solid #ddd;padding:8px">4725</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">635571</td><td style="border:1px solid #ddd;padding:8px">85981</td><td style="border:1px solid #ddd;padding:8px">9956</td><td style="border:1px solid #ddd;padding:8px">2629</td><td style="border:1px solid #ddd;padding:8px">906</td><td style="border:1px solid #ddd;padding:8px">735043</td><td style="border:1px solid #ddd;padding:8px">578505</td><td style="border:1px solid #ddd;padding:8px">115392</td><td style="border:1px solid #ddd;padding:8px">30528</td><td style="border:1px solid #ddd;padding:8px">6119</td><td style="border:1px solid #ddd;padding:8px">4499</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">679770</td><td style="border:1px solid #ddd;padding:8px">88804</td><td style="border:1px solid #ddd;padding:8px">9951</td><td style="border:1px solid #ddd;padding:8px">2634</td><td style="border:1px solid #ddd;padding:8px">956</td><td style="border:1px solid #ddd;padding:8px">782115</td><td style="border:1px solid #ddd;padding:8px">612235</td><td style="border:1px solid #ddd;padding:8px">124418</td><td style="border:1px solid #ddd;padding:8px">34393</td><td style="border:1px solid #ddd;padding:8px">6248</td><td style="border:1px solid #ddd;padding:8px">4821</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">704137</td><td style="border:1px solid #ddd;padding:8px">84320</td><td style="border:1px solid #ddd;padding:8px">9612</td><td style="border:1px solid #ddd;padding:8px">2578</td><td style="border:1px solid #ddd;padding:8px">806</td><td style="border:1px solid #ddd;padding:8px">801453</td><td style="border:1px solid #ddd;padding:8px">622578</td><td style="border:1px solid #ddd;padding:8px">130527</td><td style="border:1px solid #ddd;padding:8px">37047</td><td style="border:1px solid #ddd;padding:8px">6309</td><td style="border:1px solid #ddd;padding:8px">4992</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">730291</td><td style="border:1px solid #ddd;padding:8px">85513</td><td style="border:1px solid #ddd;padding:8px">9651</td><td style="border:1px solid #ddd;padding:8px">2555</td><td style="border:1px solid #ddd;padding:8px">811</td><td style="border:1px solid #ddd;padding:8px">828821</td><td style="border:1px solid #ddd;padding:8px">639560</td><td style="border:1px solid #ddd;padding:8px">137486</td><td style="border:1px solid #ddd;padding:8px">40091</td><td style="border:1px solid #ddd;padding:8px">6397</td><td style="border:1px solid #ddd;padding:8px">5287</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">726920</td><td style="border:1px solid #ddd;padding:8px">85571</td><td style="border:1px solid #ddd;padding:8px">9726</td><td style="border:1px solid #ddd;padding:8px">2585</td><td style="border:1px solid #ddd;padding:8px">885</td><td style="border:1px solid #ddd;padding:8px">825687</td><td style="border:1px solid #ddd;padding:8px">625380</td><td style="border:1px solid #ddd;padding:8px">144362</td><td style="border:1px solid #ddd;padding:8px">43917</td><td style="border:1px solid #ddd;padding:8px">6438</td><td style="border:1px solid #ddd;padding:8px">5590</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">721075</td><td style="border:1px solid #ddd;padding:8px">89958</td><td style="border:1px solid #ddd;padding:8px">10030</td><td style="border:1px solid #ddd;padding:8px">2633</td><td style="border:1px solid #ddd;padding:8px">897</td><td style="border:1px solid #ddd;padding:8px">824593</td><td style="border:1px solid #ddd;padding:8px">619973</td><td style="border:1px solid #ddd;padding:8px">146524</td><td style="border:1px solid #ddd;padding:8px">45571</td><td style="border:1px solid #ddd;padding:8px">6420</td><td style="border:1px solid #ddd;padding:8px">6105</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">729240</td><td style="border:1px solid #ddd;padding:8px">94172</td><td style="border:1px solid #ddd;padding:8px">9929</td><td style="border:1px solid #ddd;padding:8px">2558</td><td style="border:1px solid #ddd;padding:8px">909</td><td style="border:1px solid #ddd;padding:8px">836808</td><td style="border:1px solid #ddd;padding:8px">628323</td><td style="border:1px solid #ddd;padding:8px">149072</td><td style="border:1px solid #ddd;padding:8px">46891</td><td style="border:1px solid #ddd;padding:8px">6417</td><td style="border:1px solid #ddd;padding:8px">6105</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+</tbody></table></div><script>document.getElementById("itables_c9758c71_cb0f_4d8d_a004_ae715e458841")?.removeAttribute("hidden");document.getElementById("itables_c9758c71_cb0f_4d8d_a004_ae715e458841_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_cbf2689e_7b92_4475_b124_7fc7fa9c2402:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_c9758c71_cb0f_4d8d_a004_ae715e458841:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1424,6 +524,7 @@ Autres formes
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">
@@ -1435,7 +536,7 @@ Autres formes
 <li><span class="citation" data-cites="ins-repertoire-entreprises-2021">(<a href="#ref-ins-repertoire-entreprises-2021" role="doc-biblioref">INS, répertoire des entreprises (édition 2021)</a>)</span> — Statistiques issues du répertoire national des entreprises, édition 2021 · <a href="https://www.ins.tn/sites/default/files-ftp1/files/publication/pdf/RNE%202021.pdf">consulter la série en ligne ↗</a></li>
 <li><span class="citation" data-cites="ins-repertoire-entreprises-2025">(<a href="#ref-ins-repertoire-entreprises-2025" role="doc-biblioref">INS, répertoire des entreprises (édition 2025)</a>)</span> — Statistiques issues du répertoire national des entreprises, édition 2025 · <a href="https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/RNE%202025.pdf">consulter la série en ligne ↗</a></li>
 <li><em>périmètre</em>&nbsp;: entreprises privées patentées (fichiers de la DGI et de la CNSS, complétés par ceux de l’APII et de la Douane), neuf tranches de salariés de 0 à 200 et plus, et le total&nbsp;; une ligne par année et par tranche&nbsp;; sept éditions de l’INS (2016 à 2025), aucune révision d’une édition à l’autre · <em>unité</em>&nbsp;: nombre d’entreprises</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: SECTEUR PRIVÉ SEULEMENT&nbsp;: les administrations, les associations et les entreprises publiques sont dans le répertoire mais non publiées. Statut administratif et non statistique d’activité&nbsp;: la tranche 0 (aucun salarié), surtout des indépendants, est probablement surestimée de 11&nbsp;% (faux actifs, estimation de 2009). La taille vient des déclarations trimestrielles des employeurs à la CNSS. 2018&nbsp;: la tranche 0 passe de 676&nbsp;140 à 635&nbsp;571 alors que les autres tranches augmentent, sans explication de l’INS. Éditions antérieures à 2016 non lues&nbsp;; éditions 2019, 2020 et 2023 absentes d’ins.tn.</li>
+<li>⚠️ <em>Réserves</em>&nbsp;: SECTEUR PRIVÉ SEULEMENT&nbsp;: les administrations, les associations et les entreprises publiques sont dans le répertoire mais non publiées. Statut administratif et non statistique d’activité&nbsp;: la tranche 0 (aucun salarié), surtout des indépendants, est probablement surestimée de 11&nbsp;% (faux actifs, estimation de 2009). La taille vient des déclarations trimestrielles des employeurs à la CNSS. 2018&nbsp;: la tranche 0 passe de 676&nbsp;140 à 635&nbsp;571 alors que les autres tranches augmentent, sans explication de l’INS. Éditions antérieures à 2016 non reprises&nbsp;; éditions 2019, 2020 et 2023 absentes d’ins.tn.</li>
 </ul>
 <p><strong>Entreprises privées par forme juridique (INS, répertoire national des entreprises), 2001-2024</strong></p>
 <ul>
@@ -1515,1040 +616,117 @@ Comment lire cette figure
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_mt_emp_salaries.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_c40241da_71a6_4376_b7ba_efe9e0e0eac4" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_096e46e3_976f_42da_9290_a68512c1146b" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_c40241da_71a6_4376_b7ba_efe9e0e0eac4_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-1 à 9 salariés
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-10 à 49 salariés
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-50 à 199 salariés
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-200 salariés et plus
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Personne physique
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-SARL
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-SUARL
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Société anonyme
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Autres formes
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-édition de l’INS
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2000
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-124263
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-140977
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-214471
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-277917
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-757628
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-130173
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-354590
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2583
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-249903
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20380
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2001
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-125529
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-143202
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-224671
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-309422
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-802824
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-129410
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-395019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3549
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-255819
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19026
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2002
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-131545
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-152358
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-230360
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-312433
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-826696
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-134792
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-415576
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4364
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-252713
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19252
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2003
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-119649
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-146057
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-225587
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-315442
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-806735
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-117763
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-416958
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5455
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-247850
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18707
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2004
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-122709
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-147394
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-229201
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-329216
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-828520
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-120080
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-431656
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6758
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-250836
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19191
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-124218
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-148545
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-226893
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-330306
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-829962
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-116148
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-436843
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-8352
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-249812
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18806
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-126986
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-149049
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-231140
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-347970
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-855145
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-114833
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-459277
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9907
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-253108
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2007
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-132713
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-155803
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-235037
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-371229
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-894782
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-115857
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-489524
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-13693
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-258426
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17282
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2008
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-137982
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-164027
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-240046
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-401623
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-943678
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-116646
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-516824
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17999
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-271218
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20990
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2009
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-143966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-166999
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-240564
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-408150
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-959679
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-118359
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-525337
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20871
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-274114
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20999
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-148462
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-170822
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-248886
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-423773
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-991943
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-116538
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-558318
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24734
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-270400
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21953
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-144780
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-171877
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-258437
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-408955
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-984049
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-105032
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-557252
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22858
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-274714
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24193
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-147227
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-169416
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-248328
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-403973
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-968944
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-102230
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-534598
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21406
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-285137
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-25574
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2013
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-152773
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-170672
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-247629
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-418286
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-989360
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-102044
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-540893
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-22421
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-295915
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-28088
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-156022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-171953
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-248794
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-422207
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-998976
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-104027
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-552434
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23628
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-292451
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-26437
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2015
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-162216
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-175131
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-242835
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-416807
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-996989
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-102022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-556998
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24891
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-286554
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-26524
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-166401
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-178604
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-235302
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-421626
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1001933
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-101460
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-561005
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-26442
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-288546
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24482
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-182523
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-188507
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-245088
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-444591
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1060709
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-111281
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-598711
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30293
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-296458
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-192321
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-197198
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-249238
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-475074
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1113831
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-116263
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-631335
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-34253
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-307771
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24209
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-194325
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-198307
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-249080
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-502503
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1144215
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-114994
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-652275
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37088
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-315458
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24400
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-196831
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-191700
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-243021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-444576
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1076128
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-109920
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-616375
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-40168
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-285969
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23697
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-197548
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-191452
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-240360
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-457941
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1087301
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-105042
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-623000
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-47831
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-287412
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24016
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-198815
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-193558
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-243983
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-498786
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1135142
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-103325
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-653474
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-52423
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-301734
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24186
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-207683
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-198525
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-247375
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-511988
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1165571
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-107169
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-666006
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-52856
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-309628
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-29912
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-201134
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-196440
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-245146
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-522193
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1164913
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-101551
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-665069
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-52869
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-313966
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-31460
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_c40241da_71a6_4376_b7ba_efe9e0e0eac4")?.removeAttribute("hidden");document.getElementById("itables_c40241da_71a6_4376_b7ba_efe9e0e0eac4_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_096e46e3_976f_42da_9290_a68512c1146b_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>année</th>
+      <th style="border:1px solid #ddd;padding:8px">1 à 9 salariés</th>
+      <th style="border:1px solid #ddd;padding:8px">10 à 49 salariés</th>
+      <th style="border:1px solid #ddd;padding:8px">50 à 199 salariés</th>
+      <th style="border:1px solid #ddd;padding:8px">200 salariés et plus</th>
+      <th style="border:1px solid #ddd;padding:8px">Total</th>
+      <th style="border:1px solid #ddd;padding:8px">Personne physique</th>
+      <th style="border:1px solid #ddd;padding:8px">SARL</th>
+      <th style="border:1px solid #ddd;padding:8px">SUARL</th>
+      <th style="border:1px solid #ddd;padding:8px">Société anonyme</th>
+      <th style="border:1px solid #ddd;padding:8px">Autres formes</th>
+      <th style="border:1px solid #ddd;padding:8px">édition de l'INS</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">124263</td><td style="border:1px solid #ddd;padding:8px">140977</td><td style="border:1px solid #ddd;padding:8px">214471</td><td style="border:1px solid #ddd;padding:8px">277917</td><td style="border:1px solid #ddd;padding:8px">757628</td><td style="border:1px solid #ddd;padding:8px">130173</td><td style="border:1px solid #ddd;padding:8px">354590</td><td style="border:1px solid #ddd;padding:8px">2583</td><td style="border:1px solid #ddd;padding:8px">249903</td><td style="border:1px solid #ddd;padding:8px">20380</td><td style="border:1px solid #ddd;padding:8px">2016</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">125529</td><td style="border:1px solid #ddd;padding:8px">143202</td><td style="border:1px solid #ddd;padding:8px">224671</td><td style="border:1px solid #ddd;padding:8px">309422</td><td style="border:1px solid #ddd;padding:8px">802824</td><td style="border:1px solid #ddd;padding:8px">129410</td><td style="border:1px solid #ddd;padding:8px">395019</td><td style="border:1px solid #ddd;padding:8px">3549</td><td style="border:1px solid #ddd;padding:8px">255819</td><td style="border:1px solid #ddd;padding:8px">19026</td><td style="border:1px solid #ddd;padding:8px">2017</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">131545</td><td style="border:1px solid #ddd;padding:8px">152358</td><td style="border:1px solid #ddd;padding:8px">230360</td><td style="border:1px solid #ddd;padding:8px">312433</td><td style="border:1px solid #ddd;padding:8px">826696</td><td style="border:1px solid #ddd;padding:8px">134792</td><td style="border:1px solid #ddd;padding:8px">415576</td><td style="border:1px solid #ddd;padding:8px">4364</td><td style="border:1px solid #ddd;padding:8px">252713</td><td style="border:1px solid #ddd;padding:8px">19252</td><td style="border:1px solid #ddd;padding:8px">2018</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">119649</td><td style="border:1px solid #ddd;padding:8px">146057</td><td style="border:1px solid #ddd;padding:8px">225587</td><td style="border:1px solid #ddd;padding:8px">315442</td><td style="border:1px solid #ddd;padding:8px">806735</td><td style="border:1px solid #ddd;padding:8px">117763</td><td style="border:1px solid #ddd;padding:8px">416958</td><td style="border:1px solid #ddd;padding:8px">5455</td><td style="border:1px solid #ddd;padding:8px">247850</td><td style="border:1px solid #ddd;padding:8px">18707</td><td style="border:1px solid #ddd;padding:8px">2018</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">122709</td><td style="border:1px solid #ddd;padding:8px">147394</td><td style="border:1px solid #ddd;padding:8px">229201</td><td style="border:1px solid #ddd;padding:8px">329216</td><td style="border:1px solid #ddd;padding:8px">828520</td><td style="border:1px solid #ddd;padding:8px">120080</td><td style="border:1px solid #ddd;padding:8px">431656</td><td style="border:1px solid #ddd;padding:8px">6758</td><td style="border:1px solid #ddd;padding:8px">250836</td><td style="border:1px solid #ddd;padding:8px">19191</td><td style="border:1px solid #ddd;padding:8px">2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">124218</td><td style="border:1px solid #ddd;padding:8px">148545</td><td style="border:1px solid #ddd;padding:8px">226893</td><td style="border:1px solid #ddd;padding:8px">330306</td><td style="border:1px solid #ddd;padding:8px">829962</td><td style="border:1px solid #ddd;padding:8px">116148</td><td style="border:1px solid #ddd;padding:8px">436843</td><td style="border:1px solid #ddd;padding:8px">8352</td><td style="border:1px solid #ddd;padding:8px">249812</td><td style="border:1px solid #ddd;padding:8px">18806</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">126986</td><td style="border:1px solid #ddd;padding:8px">149049</td><td style="border:1px solid #ddd;padding:8px">231140</td><td style="border:1px solid #ddd;padding:8px">347970</td><td style="border:1px solid #ddd;padding:8px">855145</td><td style="border:1px solid #ddd;padding:8px">114833</td><td style="border:1px solid #ddd;padding:8px">459277</td><td style="border:1px solid #ddd;padding:8px">9907</td><td style="border:1px solid #ddd;padding:8px">253108</td><td style="border:1px solid #ddd;padding:8px">18019</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">132713</td><td style="border:1px solid #ddd;padding:8px">155803</td><td style="border:1px solid #ddd;padding:8px">235037</td><td style="border:1px solid #ddd;padding:8px">371229</td><td style="border:1px solid #ddd;padding:8px">894782</td><td style="border:1px solid #ddd;padding:8px">115857</td><td style="border:1px solid #ddd;padding:8px">489524</td><td style="border:1px solid #ddd;padding:8px">13693</td><td style="border:1px solid #ddd;padding:8px">258426</td><td style="border:1px solid #ddd;padding:8px">17282</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">137982</td><td style="border:1px solid #ddd;padding:8px">164027</td><td style="border:1px solid #ddd;padding:8px">240046</td><td style="border:1px solid #ddd;padding:8px">401623</td><td style="border:1px solid #ddd;padding:8px">943678</td><td style="border:1px solid #ddd;padding:8px">116646</td><td style="border:1px solid #ddd;padding:8px">516824</td><td style="border:1px solid #ddd;padding:8px">17999</td><td style="border:1px solid #ddd;padding:8px">271218</td><td style="border:1px solid #ddd;padding:8px">20990</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">143966</td><td style="border:1px solid #ddd;padding:8px">166999</td><td style="border:1px solid #ddd;padding:8px">240564</td><td style="border:1px solid #ddd;padding:8px">408150</td><td style="border:1px solid #ddd;padding:8px">959679</td><td style="border:1px solid #ddd;padding:8px">118359</td><td style="border:1px solid #ddd;padding:8px">525337</td><td style="border:1px solid #ddd;padding:8px">20871</td><td style="border:1px solid #ddd;padding:8px">274114</td><td style="border:1px solid #ddd;padding:8px">20999</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">148462</td><td style="border:1px solid #ddd;padding:8px">170822</td><td style="border:1px solid #ddd;padding:8px">248886</td><td style="border:1px solid #ddd;padding:8px">423773</td><td style="border:1px solid #ddd;padding:8px">991943</td><td style="border:1px solid #ddd;padding:8px">116538</td><td style="border:1px solid #ddd;padding:8px">558318</td><td style="border:1px solid #ddd;padding:8px">24734</td><td style="border:1px solid #ddd;padding:8px">270400</td><td style="border:1px solid #ddd;padding:8px">21953</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">144780</td><td style="border:1px solid #ddd;padding:8px">171877</td><td style="border:1px solid #ddd;padding:8px">258437</td><td style="border:1px solid #ddd;padding:8px">408955</td><td style="border:1px solid #ddd;padding:8px">984049</td><td style="border:1px solid #ddd;padding:8px">105032</td><td style="border:1px solid #ddd;padding:8px">557252</td><td style="border:1px solid #ddd;padding:8px">22858</td><td style="border:1px solid #ddd;padding:8px">274714</td><td style="border:1px solid #ddd;padding:8px">24193</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">147227</td><td style="border:1px solid #ddd;padding:8px">169416</td><td style="border:1px solid #ddd;padding:8px">248328</td><td style="border:1px solid #ddd;padding:8px">403973</td><td style="border:1px solid #ddd;padding:8px">968944</td><td style="border:1px solid #ddd;padding:8px">102230</td><td style="border:1px solid #ddd;padding:8px">534598</td><td style="border:1px solid #ddd;padding:8px">21406</td><td style="border:1px solid #ddd;padding:8px">285137</td><td style="border:1px solid #ddd;padding:8px">25574</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">152773</td><td style="border:1px solid #ddd;padding:8px">170672</td><td style="border:1px solid #ddd;padding:8px">247629</td><td style="border:1px solid #ddd;padding:8px">418286</td><td style="border:1px solid #ddd;padding:8px">989360</td><td style="border:1px solid #ddd;padding:8px">102044</td><td style="border:1px solid #ddd;padding:8px">540893</td><td style="border:1px solid #ddd;padding:8px">22421</td><td style="border:1px solid #ddd;padding:8px">295915</td><td style="border:1px solid #ddd;padding:8px">28088</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">156022</td><td style="border:1px solid #ddd;padding:8px">171953</td><td style="border:1px solid #ddd;padding:8px">248794</td><td style="border:1px solid #ddd;padding:8px">422207</td><td style="border:1px solid #ddd;padding:8px">998976</td><td style="border:1px solid #ddd;padding:8px">104027</td><td style="border:1px solid #ddd;padding:8px">552434</td><td style="border:1px solid #ddd;padding:8px">23628</td><td style="border:1px solid #ddd;padding:8px">292451</td><td style="border:1px solid #ddd;padding:8px">26437</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">162216</td><td style="border:1px solid #ddd;padding:8px">175131</td><td style="border:1px solid #ddd;padding:8px">242835</td><td style="border:1px solid #ddd;padding:8px">416807</td><td style="border:1px solid #ddd;padding:8px">996989</td><td style="border:1px solid #ddd;padding:8px">102022</td><td style="border:1px solid #ddd;padding:8px">556998</td><td style="border:1px solid #ddd;padding:8px">24891</td><td style="border:1px solid #ddd;padding:8px">286554</td><td style="border:1px solid #ddd;padding:8px">26524</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">166401</td><td style="border:1px solid #ddd;padding:8px">178604</td><td style="border:1px solid #ddd;padding:8px">235302</td><td style="border:1px solid #ddd;padding:8px">421626</td><td style="border:1px solid #ddd;padding:8px">1001933</td><td style="border:1px solid #ddd;padding:8px">101460</td><td style="border:1px solid #ddd;padding:8px">561005</td><td style="border:1px solid #ddd;padding:8px">26442</td><td style="border:1px solid #ddd;padding:8px">288546</td><td style="border:1px solid #ddd;padding:8px">24482</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">182523</td><td style="border:1px solid #ddd;padding:8px">188507</td><td style="border:1px solid #ddd;padding:8px">245088</td><td style="border:1px solid #ddd;padding:8px">444591</td><td style="border:1px solid #ddd;padding:8px">1060709</td><td style="border:1px solid #ddd;padding:8px">111281</td><td style="border:1px solid #ddd;padding:8px">598711</td><td style="border:1px solid #ddd;padding:8px">30293</td><td style="border:1px solid #ddd;padding:8px">296458</td><td style="border:1px solid #ddd;padding:8px">23966</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">192321</td><td style="border:1px solid #ddd;padding:8px">197198</td><td style="border:1px solid #ddd;padding:8px">249238</td><td style="border:1px solid #ddd;padding:8px">475074</td><td style="border:1px solid #ddd;padding:8px">1113831</td><td style="border:1px solid #ddd;padding:8px">116263</td><td style="border:1px solid #ddd;padding:8px">631335</td><td style="border:1px solid #ddd;padding:8px">34253</td><td style="border:1px solid #ddd;padding:8px">307771</td><td style="border:1px solid #ddd;padding:8px">24209</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">194325</td><td style="border:1px solid #ddd;padding:8px">198307</td><td style="border:1px solid #ddd;padding:8px">249080</td><td style="border:1px solid #ddd;padding:8px">502503</td><td style="border:1px solid #ddd;padding:8px">1144215</td><td style="border:1px solid #ddd;padding:8px">114994</td><td style="border:1px solid #ddd;padding:8px">652275</td><td style="border:1px solid #ddd;padding:8px">37088</td><td style="border:1px solid #ddd;padding:8px">315458</td><td style="border:1px solid #ddd;padding:8px">24400</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">196831</td><td style="border:1px solid #ddd;padding:8px">191700</td><td style="border:1px solid #ddd;padding:8px">243021</td><td style="border:1px solid #ddd;padding:8px">444576</td><td style="border:1px solid #ddd;padding:8px">1076128</td><td style="border:1px solid #ddd;padding:8px">109920</td><td style="border:1px solid #ddd;padding:8px">616375</td><td style="border:1px solid #ddd;padding:8px">40168</td><td style="border:1px solid #ddd;padding:8px">285969</td><td style="border:1px solid #ddd;padding:8px">23697</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">197548</td><td style="border:1px solid #ddd;padding:8px">191452</td><td style="border:1px solid #ddd;padding:8px">240360</td><td style="border:1px solid #ddd;padding:8px">457941</td><td style="border:1px solid #ddd;padding:8px">1087301</td><td style="border:1px solid #ddd;padding:8px">105042</td><td style="border:1px solid #ddd;padding:8px">623000</td><td style="border:1px solid #ddd;padding:8px">47831</td><td style="border:1px solid #ddd;padding:8px">287412</td><td style="border:1px solid #ddd;padding:8px">24016</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">198815</td><td style="border:1px solid #ddd;padding:8px">193558</td><td style="border:1px solid #ddd;padding:8px">243983</td><td style="border:1px solid #ddd;padding:8px">498786</td><td style="border:1px solid #ddd;padding:8px">1135142</td><td style="border:1px solid #ddd;padding:8px">103325</td><td style="border:1px solid #ddd;padding:8px">653474</td><td style="border:1px solid #ddd;padding:8px">52423</td><td style="border:1px solid #ddd;padding:8px">301734</td><td style="border:1px solid #ddd;padding:8px">24186</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">207683</td><td style="border:1px solid #ddd;padding:8px">198525</td><td style="border:1px solid #ddd;padding:8px">247375</td><td style="border:1px solid #ddd;padding:8px">511988</td><td style="border:1px solid #ddd;padding:8px">1165571</td><td style="border:1px solid #ddd;padding:8px">107169</td><td style="border:1px solid #ddd;padding:8px">666006</td><td style="border:1px solid #ddd;padding:8px">52856</td><td style="border:1px solid #ddd;padding:8px">309628</td><td style="border:1px solid #ddd;padding:8px">29912</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">201134</td><td style="border:1px solid #ddd;padding:8px">196440</td><td style="border:1px solid #ddd;padding:8px">245146</td><td style="border:1px solid #ddd;padding:8px">522193</td><td style="border:1px solid #ddd;padding:8px">1164913</td><td style="border:1px solid #ddd;padding:8px">101551</td><td style="border:1px solid #ddd;padding:8px">665069</td><td style="border:1px solid #ddd;padding:8px">52869</td><td style="border:1px solid #ddd;padding:8px">313966</td><td style="border:1px solid #ddd;padding:8px">31460</td><td style="border:1px solid #ddd;padding:8px">2025</td></tr>
+</tbody></table></div><script>document.getElementById("itables_096e46e3_976f_42da_9290_a68512c1146b")?.removeAttribute("hidden");document.getElementById("itables_096e46e3_976f_42da_9290_a68512c1146b_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_c40241da_71a6_4376_b7ba_efe9e0e0eac4:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_096e46e3_976f_42da_9290_a68512c1146b:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2569,6 +747,7 @@ Autres formes
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
 <div class="figure-sources-detail">
@@ -2580,7 +759,7 @@ Autres formes
 <li><span class="citation" data-cites="ins-repertoire-entreprises-2021">(<a href="#ref-ins-repertoire-entreprises-2021" role="doc-biblioref">INS, répertoire des entreprises (édition 2021)</a>)</span> — Statistiques issues du répertoire national des entreprises, édition 2021 · <a href="https://www.ins.tn/sites/default/files-ftp1/files/publication/pdf/RNE%202021.pdf">consulter la série en ligne ↗</a></li>
 <li><span class="citation" data-cites="ins-repertoire-entreprises-2025">(<a href="#ref-ins-repertoire-entreprises-2025" role="doc-biblioref">INS, répertoire des entreprises (édition 2025)</a>)</span> — Statistiques issues du répertoire national des entreprises, édition 2025 · <a href="https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/RNE%202025.pdf">consulter la série en ligne ↗</a></li>
 <li><em>périmètre</em>&nbsp;: salariés déclarés à la CNSS par les entreprises privées, classés selon la tranche de salariés de leur entreprise (1 à 2 jusqu’à 200 et plus), et le total&nbsp;; le total est la somme des tranches · <em>unité</em>&nbsp;: nombre de salariés</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: SECTEUR PRIVÉ SEULEMENT, EMPLOI FORMEL (déclarations trimestrielles à la CNSS)&nbsp;: ni le public, ni l’informel. Le total imprimé s’écarte de la somme des tranches de quelques unités (cellules arrondies) et varie d’une unité d’une édition à l’autre&nbsp;; la somme est retenue. 2020&nbsp;: recul de 1&nbsp;144&nbsp;215 à 1&nbsp;076&nbsp;128, surtout dans les entreprises de 200 salariés et plus (502 503 à 444&nbsp;576). Éditions antérieures à 2016 non lues.</li>
+<li>⚠️ <em>Réserves</em>&nbsp;: SECTEUR PRIVÉ SEULEMENT, EMPLOI FORMEL (déclarations trimestrielles à la CNSS)&nbsp;: ni le public, ni l’informel. Le total imprimé s’écarte de la somme des tranches de quelques unités (cellules arrondies) et varie d’une unité d’une édition à l’autre&nbsp;; la somme est retenue. 2020&nbsp;: recul de 1&nbsp;144&nbsp;215 à 1&nbsp;076&nbsp;128, surtout dans les entreprises de 200 salariés et plus (502 503 à 444&nbsp;576). Éditions antérieures à 2016 non reprises.</li>
 </ul>
 <p><strong>Emploi salarié formel du secteur privé par forme juridique de l’entreprise (INS, répertoire national des entreprises), 2000-2024</strong></p>
 <ul>

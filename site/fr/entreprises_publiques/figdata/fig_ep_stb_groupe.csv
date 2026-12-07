@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-09
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
 # séries (tunisia_data) : entreprises-publiques-ecart-individuel-groupe
 # sources (citation) : @bvmt-etats-financiers
 # fiches : sources/entreprises-publiques.md
-# méthode/hypothèses : COMPTES DE L'ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE. La base groupe est la PART DU GROUPE (hors intérêts minoritaires). L'AGREGAT est une ADDITION de consolidés publiés, PAS une consolidation : rien n'est éliminé entre les banques (leurs participations réciproques restent comptées) ; le script le recontrôle à la somme (écart > 0,5 MD refusé). Cases vides honnêtes : BTE 2012 sans états consolidés ; STB 2012 et BH 2019 individuels scannés, quelques postes mère non lus ; Tunisair et STAR ne sont lus que sur les exercices vérifiés. Corrections de lecture du 7-8 nov. 2026 incluses (BNA 2016, BTE 2016/2022/2024, signes).
+# méthode/hypothèses : COMPTES DE L'ENTREPRISE, PAS UNE SOURCE BUDGÉTAIRE. La base groupe est la PART DU GROUPE (hors intérêts minoritaires). L'AGREGAT est une ADDITION de consolidés publiés, PAS une consolidation : rien n'est éliminé entre les banques (leurs participations réciproques restent comptées) ; le script le recontrôle à la somme (écart > 0,5 MD refusé). Cases vides honnêtes : BTE 2012 sans états consolidés ; STB 2012 et BH 2019 individuels scannés, quelques postes mère non repris ; Tunisair et STAR ne sont lus que sur les exercices vérifiés. Corrections de lecture du 7-8 nov. 2026 incluses (BNA 2016, BTE 2016/2022/2024, signes).
 # note : Capitaux propres et résultat net de la STB, la mère (états individuels) face à la part du groupe (états consolidés), exercices 2012-2024, en millions de dinars.
 Grandeur,Exercice,Mère (MD),"Groupe, part du groupe (MD)",Écart groupe − mère (MD),Fichier (mère),Page,Fichier (groupe),Page (groupe)
 Capitaux propres,2012,,303.5,,,,2012_consolide.pdf,6.0

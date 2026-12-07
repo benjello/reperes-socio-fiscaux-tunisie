@@ -15,7 +15,7 @@ from figures import grandes_entreprises as ge
 ge.figure(
     "stb_efficience",
     caption=("Coefficient d'exploitation, ROA et ROE de la STB, exercices 2002-2025."),
-    note_lecture=("Ratios calculés des états financiers individuels de la banque, re-lus à l'image : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
+    note_lecture=("Ratios calculés des états financiers individuels de la banque, saisis à la main : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
 )
 ```
 
@@ -235,7 +235,7 @@ from figures import grandes_entreprises as ge
 ge.figure(
     "bh_efficience",
     caption=("Coefficient d'exploitation, ROA et ROE de la Banque de l'habitat, exercices 2003-2024."),
-    note_lecture=("Ratios calculés des états financiers individuels de la banque, re-lus à l'image : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
+    note_lecture=("Ratios calculés des états financiers individuels de la banque, saisis à la main : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
 )
 ```
 
@@ -459,7 +459,7 @@ from figures import grandes_entreprises as ge
 ge.figure(
     "bna_efficience",
     caption=("Coefficient d'exploitation, ROA et ROE de la Banque nationale agricole, exercices 2000-2024."),
-    note_lecture=("Ratios calculés des états financiers individuels de la banque, re-lus à l'image : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
+    note_lecture=("Ratios calculés des états financiers individuels de la banque, saisis à la main : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
 )
 ```
 
@@ -711,7 +711,7 @@ from figures import grandes_entreprises as ge
 ge.figure(
     "bte_efficience",
     caption=("Coefficient d'exploitation, ROA et ROE de la Banque de Tunisie et des Émirats, exercices 2004-2024."),
-    note_lecture=("Ratios calculés des états financiers individuels de la banque, re-lus à l'image : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
+    note_lecture=("Ratios calculés des états financiers individuels de la banque, saisis à la main : coefficient d'exploitation = (frais de personnel + charges générales d'exploitation + dotations aux amortissements) / produit net bancaire ; ROA = résultat après modifications comptables / total des actifs ; ROE = même résultat / capitaux propres, tracé seulement quand ceux-ci sont positifs. Le coefficient d'exploitation concorde au dixième avec les fiches du ministère des Finances sur 2018-2023 ; le ROA et le ROE ne sont tracés que pour les exercices où le bilan a été lu. Provenance par valeur (fichier, page) dans la série."),
 )
 ```
 

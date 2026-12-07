@@ -109,7 +109,7 @@ figtools.register_provenance(
     perimetre=("communes ; ligne « F.C.C.L. » du rapport, vraisemblablement le fonds entier "
                "et non la quote-part des communes ; PIB publié par le même rapport"),
     perimetre_ar="البلديات؛ سطر المال المشترك في التقرير، والأرجح أنّه المال بأكمله",
-    caveats=("Valeurs lues à l'image ; 1990-1991 vraisemblablement estimées par la mission. "
+    caveats=("Valeurs saisies à la main ; 1990-1991 vraisemblablement estimées par la mission. "
              "Série séparée, jamais fusionnée avec les autres."),
     caveats_ar="قيم مقروءة من الصورة؛ سنتا 1990-1991 تقديرات على الأرجح. سلسلة منفصلة.",
     fiche="sources/finances-locales-banque-mondiale.md",
@@ -125,7 +125,7 @@ figtools.register_provenance(
     unite_ar="بملايين الدنانير الجارية؛ النسب %",
     perimetre="communes ; recettes courantes (titre 1), ressources propres et fonds commun",
     perimetre_ar="البلديات؛ المداخيل الاعتيادية والموارد الذاتية والمال المشترك",
-    caveats=("Valeurs lues à l'image ; la ligne de la taxe locative manque au tableau imprimé. "
+    caveats=("Valeurs saisies à la main ; la ligne de la taxe locative manque au tableau imprimé. "
              "Série séparée, jamais fusionnée avec les autres."),
     caveats_ar="قيم مقروءة من الصورة؛ سطر المعلوم على القيمة الكرائية غائب عن الجدول المطبوع.",
     fiche="sources/finances-locales-banque-mondiale.md",

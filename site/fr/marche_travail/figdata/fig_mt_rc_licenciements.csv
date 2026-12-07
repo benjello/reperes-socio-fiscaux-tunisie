@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-10-20
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
 # séries (tunisia_data) : banque-mondiale-2004-licenciements-economiques
 # sources (citation) : @bm-2004-employment-strategy
 # fiches : sources/banque-mondiale-2004-licenciements-economiques.md
-# méthode/hypothèses : SÉRIE DE SALARIÉS TOUCHÉS = LIGNE « Total Layoffs » ; la ligne « Number of Employees » (effectif total des entreprises demanderesses) n'est PAS transcrite et ne se trace jamais comme série de licenciés. Demandes de licenciement et leurs issues, pas des licenciements constatés. Tableau en image : valeurs lues à l'image, recoupées (issues = total, voies = total, parts imprimées). Une ligne du tableau est masquée par une tache noire. Série d'origine de l'inspection du travail non obtenue. Étude extérieure : à ne pas mêler au budgétaire.
+# méthode/hypothèses : SÉRIE DE SALARIÉS TOUCHÉS = LIGNE « Total Layoffs » ; la ligne « Number of Employees » (effectif total des entreprises demanderesses) n'est PAS transcrite et ne se trace jamais comme série de licenciés. Demandes de licenciement et leurs issues, pas des licenciements constatés. Tableau en image : valeurs saisies à la main, recoupées (issues = total, voies = total, parts imprimées). Une ligne du tableau est masquée par une tache noire. Série d'origine de l'inspection du travail non obtenue. Étude extérieure : à ne pas mêler au budgétaire.
 # note : Demandes de licenciement pour motif économique ou technologique : salariés visés selon l'issue de la demande, et part passée par la commission de contrôle, 1998-2001
 Année,Salariés visés par les demandes,Licenciement effectif,Chômage temporaire,Travail à temps partiel,Retraite anticipée,Autres issues,Salariés visés dont la demande passe par la commission (%)
 1998,16882.0,5102.0,7624.0,2350.0,1642.0,164.0,59.5

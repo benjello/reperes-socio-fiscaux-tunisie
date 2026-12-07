@@ -30,6 +30,11 @@ une clé inventée laisse un `[?]`, une ancre orpheline casse le glossaire. Ce q
 
 ## Partir du squelette, n'écrire que la prose
 
+Deux voies, également valables (convention, « La chaîne de travail ») : un chapitre **neuf** part du
+squelette (blocs `_gen/`, marqueurs `PROSE`) ; un chapitre **déjà rédigé** ou porté d'un précis
+(cellules de figure, tableaux instantanés `tables/*.md`) s'enrichit dans sa forme, sans conversion.
+Repère la voie du chapitre avant d'écrire ; ne bascule jamais de l'une à l'autre de toi-même.
+
 - Lis le fichier cible et le plan environnant. Si le chapitre n'existe pas :
   `uv run socle-squelette --plan docs/notes/<x>-plan.yml --sortie site/fr/<volume>/_<x>.qmd`
   (jamais `--forcer` sur un chapitre rédigé). Les blocs engendrés (registre, réformes, état du
@@ -61,6 +66,27 @@ doit exister. Quand elle est résolue, remplace la réserve par la règle sourc�
 
 ## Développer : l'ossature d'une section de dispositif
 
+Le plan d'un chapitre suit la r. 16 : ouverture (objet + texte fondateur cité, encadré « Comment les
+dates sont lues dans ce chapitre » si besoin) ; **« Vue d'ensemble »** (titre de la langue du volume,
+jamais « En bref » dans un chapitre neuf) avec le tableau des ruptures à quatre colonnes — « Date et
+texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît » —, deux à quatre
+points en gras, le poids chiffré et le plan du chapitre en prose avec ses renvois ; mise en place ;
+calcul ; grandes réformes ; état du droit daté ; dispositifs secondaires ; longue période ;
+économie ; comptes ; annexes. Les liants qui font l'armature :
+
+- chaque date de réforme dans la prose est un **lien vers sa ligne de registre** (`#r-<id>`, r. 18a) ;
+  une ancre absente est un `TODO`, pas un lien cassé ;
+- entre deux réformes, un paragraphe « **Entre X et Y**, … » ;
+- le barème d'une réforme vit dans sa section, suivi de « Source : [@cle, art. n] (JO n°, date, p.) » ;
+- une formule va dans un encadré titré : symboles, valeurs datées, « plusieurs de ces valeurs ont
+  changé depuis », renvoi (r. 14a) ;
+- les blocs repliés ferment chaque section (registre « Effet | Portée | Texte et articles | Avant →
+  après ») ;
+- la longue période a une sous-section par famille et par source, **source et période dans le
+  titre**, et dit en clair quand deux séries ne se raccordent pas.
+
+Dans chaque section :
+
 1. **Son objet, dans les premières lignes** (ce que le dispositif est, qui il frappe ou sert).
 2. **Ce qui existait avant** : l'antécédent que le texte fondateur remplace, transforme ou étend —
    **époque coloniale comprise** — avec ce qu'il reprend et ce qu'il écarte.
@@ -78,6 +104,26 @@ doit exister. Quand elle est résolue, remplace la réserve par la règle sourc�
    débattu, non tranché par les données du pays). Dernière ligne : « Littérature arrêtée au <mois
    année> ». Aucun chiffre sans plage, pays et période ; aucune recommandation, même implicite ;
    ni mélange avec le budgétaire ou le droit ; aucun de ces chiffres dans un tableau de paramètres.
+
+## Chiffres : échelles et monnaie (r. 9-11c)
+
+- **Dénominateur** : d'abord la part des dépenses (ou recettes) de l'État à périmètre dit (fiche du
+  dépôt), indépendante des bases du PIB ; puis la part du PIB, par segments de base, jamais
+  rétropolée en silence, avec la phrase type et le renvoi à l'annexe PIB. Numérateur et
+  dénominateur au même stade (prévision, réalisation), ou l'écart dit.
+- **Monnaie constante** : le module du dépôt (indice, année = dernier indice publié) ; unité avec
+  son année ; « valeurs calculées, non observées » en note.
+- Multiples du salaire minimum : seulement quand le droit les emploie. Base 100 : première année
+  commune. Taux effectif : formule en symboles ou résultat d'étude attribué. Par habitant : études
+  citées seulement. Un ratio d'étude sans base de PIB ne se reprend pas.
+- Un chiffre se classe par son origine, pas par qui le publie (r. 10).
+
+## Présentation d'un volume (r. 34)
+
+Si tu rédiges un `index.qmd` : titre « Présentation » ; l'objet en un paragraphe ; la carte des
+dispositifs en tableau ; une figure « Ce que pèse … » ; le plan commenté (une à trois phrases et
+un renvoi par chapitre) ; les conventions de lecture en encadré titré ; les sujets limitrophes en
+tableau à deux colonnes. Le chapitre domicile d'un dispositif porte `.domicile-unique` sur son titre.
 
 ## Style
 
@@ -102,6 +148,12 @@ doit exister. Quand elle est résolue, remplace la réserve par la règle sourc�
   de lecture va en note sous l'objet, pas dans la phrase qui y renvoie. Une colonne, une chose ;
   l'unité entre parenthèses sous le nom de la grandeur (`Médiane<br>(par mois)`) ; une date ne se
   coupe pas (`[16 février 2009]{.insecable}`).
+- **Figures : légende, note, prose** (r. 27a-27e). Légende = grandeur, champ, période, unité.
+  Note de lecture = numérateur et dénominateur, méthode du constant, traits verticaux et codes
+  visuels, zone grisée avant le dispositif, segments de base du PIB. Toute réforme nommée dans la
+  section est marquée sur la figure. La prose dit ce que la figure **établit** (« **Fait.** chiffres
+  (@fig-x) »), jamais « la figure montre ». La cellule ne calcule rien : elle appelle le module
+  `figures/<dispositif>.py` du volume ou un bloc engendré.
 - **Figures : passer par le socle, puis regarder le rendu.** Une série dans le temps se trace avec
   `socle.quarto.figure_serie` (années entières, graduations espacées sur une série longue) ;
   jamais de `set_xticks` sur toutes les années ni d'années en chaînes (axe catégoriel : étiquettes

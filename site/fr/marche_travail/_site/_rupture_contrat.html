@@ -288,6 +288,66 @@ window.Quarto = {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-3" data-socle-href="../index.html#partie-3">III. Les revenus du travail et de l'activité</a></li><li><a href="index.html" data-socle-href="index.html">Le marché du travail</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -1499,232 +1559,94 @@ Comment lire cette figure
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><a href="figdata/fig_mt_rc_contrats_ins.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_c8842b55_2c3f_453d_9155_9f367469c169" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_fed46a9f_bfa2_4376_92ab_e7e1eadf72a3" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_c8842b55_2c3f_453d_9155_9f367469c169_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Période
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Contrat à durée déterminée (milliers)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Contrat à durée indéterminée (milliers)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Pas de contrat (milliers)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Non déclaré (milliers)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total des occupés (milliers)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011 moyenne
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-378.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1327.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1412.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3155.3
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012 moyenne
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-398.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1389.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1443.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3234.4
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011 T2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-394.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1278.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1428.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-38.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3139.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2011 T4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-361.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1376.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1395.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-37.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3170.7
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012 T1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-382.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1383.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1438.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3207.1
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012 T2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-383.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1394.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1449.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3231.6
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012 T3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-417.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1396.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1426.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3242.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2012 T4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-408.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1383.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1460.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3255.8
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_c8842b55_2c3f_453d_9155_9f367469c169")?.removeAttribute("hidden");document.getElementById("itables_c8842b55_2c3f_453d_9155_9f367469c169_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_fed46a9f_bfa2_4376_92ab_e7e1eadf72a3_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Période</th>
+      <th style="border:1px solid #ddd;padding:8px">Contrat à durée déterminée (milliers)</th>
+      <th style="border:1px solid #ddd;padding:8px">Contrat à durée indéterminée (milliers)</th>
+      <th style="border:1px solid #ddd;padding:8px">Pas de contrat (milliers)</th>
+      <th style="border:1px solid #ddd;padding:8px">Non déclaré (milliers)</th>
+      <th style="border:1px solid #ddd;padding:8px">Total des occupés (milliers)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2011 moyenne</td><td style="border:1px solid #ddd;padding:8px">378.1</td><td style="border:1px solid #ddd;padding:8px">1327.2</td><td style="border:1px solid #ddd;padding:8px">1412.1</td><td style="border:1px solid #ddd;padding:8px">37.9</td><td style="border:1px solid #ddd;padding:8px">3155.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012 moyenne</td><td style="border:1px solid #ddd;padding:8px">398.2</td><td style="border:1px solid #ddd;padding:8px">1389.6</td><td style="border:1px solid #ddd;padding:8px">1443.6</td><td style="border:1px solid #ddd;padding:8px">3.0</td><td style="border:1px solid #ddd;padding:8px">3234.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011 T2</td><td style="border:1px solid #ddd;padding:8px">394.6</td><td style="border:1px solid #ddd;padding:8px">1278.3</td><td style="border:1px solid #ddd;padding:8px">1428.3</td><td style="border:1px solid #ddd;padding:8px">38.6</td><td style="border:1px solid #ddd;padding:8px">3139.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2011 T4</td><td style="border:1px solid #ddd;padding:8px">361.6</td><td style="border:1px solid #ddd;padding:8px">1376.1</td><td style="border:1px solid #ddd;padding:8px">1395.8</td><td style="border:1px solid #ddd;padding:8px">37.2</td><td style="border:1px solid #ddd;padding:8px">3170.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012 T1</td><td style="border:1px solid #ddd;padding:8px">382.8</td><td style="border:1px solid #ddd;padding:8px">1383.4</td><td style="border:1px solid #ddd;padding:8px">1438.5</td><td style="border:1px solid #ddd;padding:8px">2.4</td><td style="border:1px solid #ddd;padding:8px">3207.1</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012 T2</td><td style="border:1px solid #ddd;padding:8px">383.6</td><td style="border:1px solid #ddd;padding:8px">1394.6</td><td style="border:1px solid #ddd;padding:8px">1449.0</td><td style="border:1px solid #ddd;padding:8px">4.4</td><td style="border:1px solid #ddd;padding:8px">3231.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012 T3</td><td style="border:1px solid #ddd;padding:8px">417.5</td><td style="border:1px solid #ddd;padding:8px">1396.5</td><td style="border:1px solid #ddd;padding:8px">1426.2</td><td style="border:1px solid #ddd;padding:8px">2.7</td><td style="border:1px solid #ddd;padding:8px">3242.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2012 T4</td><td style="border:1px solid #ddd;padding:8px">408.7</td><td style="border:1px solid #ddd;padding:8px">1383.9</td><td style="border:1px solid #ddd;padding:8px">1460.7</td><td style="border:1px solid #ddd;padding:8px">2.5</td><td style="border:1px solid #ddd;padding:8px">3255.8</td></tr>
+</tbody></table></div><script>document.getElementById("itables_fed46a9f_bfa2_4376_92ab_e7e1eadf72a3")?.removeAttribute("hidden");document.getElementById("itables_fed46a9f_bfa2_4376_92ab_e7e1eadf72a3_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_c8842b55_2c3f_453d_9155_9f367469c169:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_fed46a9f_bfa2_4376_92ab_e7e1eadf72a3:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1747,6 +1669,7 @@ Total des occupés (milliers)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
 <div class="figure-sources-detail">
@@ -1754,7 +1677,7 @@ Total des occupés (milliers)
 <ul>
 <li><span class="citation" data-cites="ins-enquete-emploi-2012">(<a href="#ref-ins-enquete-emploi-2012" role="doc-biblioref">Institut national de la statistique 2013</a>)</span> — Enquête nationale sur l’emploi 2012 · <a href="https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/emploi%202012.pdf">consulter la série en ligne ↗</a></li>
 <li><em>périmètre</em>&nbsp;: tous les occupés, indépendants compris (« Pas de contrat&nbsp;» en contient une grande partie)&nbsp;; moyennes annuelles 2011 et 2012 et trimestres 2011 T2, 2011 T4, 2012 T1 à T4&nbsp;; CDD, CDI, pas de contrat, non déclaré, total · <em>unité</em>&nbsp;: milliers de personnes occupées</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: DÉNOMINATEUR&nbsp;: tous les occupés, pas les salariés&nbsp;; ne pas rapprocher des parts de l’OIT. «&nbsp;Non déclaré&nbsp;» passe de 37-39 milliers (2011) à 2-4 (2012)&nbsp;: saut non expliqué par la source. Pas de 2011 T1 ni T3 dans le tableau. Quarante cases relues à l’image, totaux recoupés avec le tableau 30. Deux années seulement&nbsp;: pas une tendance.</li>
+<li>⚠️ <em>Réserves</em>&nbsp;: DÉNOMINATEUR&nbsp;: tous les occupés, pas les salariés&nbsp;; ne pas rapprocher des parts de l’OIT. «&nbsp;Non déclaré&nbsp;» passe de 37-39 milliers (2011) à 2-4 (2012)&nbsp;: saut non expliqué par la source. Pas de 2011 T1 ni T3 dans le tableau. Quarante cases vérifiées sur la page imprimée, totaux recoupés avec le tableau 30. Deux années seulement&nbsp;: pas une tendance.</li>
 </ul>
 </div>
 </div>
@@ -1798,149 +1721,90 @@ Comment lire cette figure
 <div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
 <p><a href="figdata/fig_mt_rc_temporaires.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_fe24def9_74ae_493b_a8c2_6f35d30538c1" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_1d9ddb86_b08a_4014_a76f_e8b7acbdbdc8" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_fe24def9_74ae_493b_a8c2_6f35d30538c1_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Enquête
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Ensemble
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Hommes
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Femmes
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Rupture signalée par l’OIT
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2010
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Enquête nationale sur la population et l’emploi (INS), 2e trimestre
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-14.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-25.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2014
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Labor Market Panel Survey, 2e trimestre
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-23.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-méthode révisée
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Enquête nationale sur la population et l’emploi (INS), 2e trimestre
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Enquête nationale sur le budget et la consommation des ménages
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-36.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_fe24def9_74ae_493b_a8c2_6f35d30538c1")?.removeAttribute("hidden");document.getElementById("itables_fe24def9_74ae_493b_a8c2_6f35d30538c1_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_1d9ddb86_b08a_4014_a76f_e8b7acbdbdc8_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
+      <th style="border:1px solid #ddd;padding:8px">Enquête</th>
+      <th style="border:1px solid #ddd;padding:8px">Ensemble</th>
+      <th style="border:1px solid #ddd;padding:8px">Hommes</th>
+      <th style="border:1px solid #ddd;padding:8px">Femmes</th>
+      <th style="border:1px solid #ddd;padding:8px">Rupture signalée par l'OIT</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">Enquête nationale sur la population et l'emploi (INS), 2e trimestre</td><td style="border:1px solid #ddd;padding:8px">17.2</td><td style="border:1px solid #ddd;padding:8px">14.1</td><td style="border:1px solid #ddd;padding:8px">25.7</td><td style="border:1px solid #ddd;padding:8px"></td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">Labor Market Panel Survey, 2e trimestre</td><td style="border:1px solid #ddd;padding:8px">23.8</td><td style="border:1px solid #ddd;padding:8px">24.5</td><td style="border:1px solid #ddd;padding:8px">21.5</td><td style="border:1px solid #ddd;padding:8px">méthode révisée</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">Enquête nationale sur la population et l'emploi (INS), 2e trimestre</td><td style="border:1px solid #ddd;padding:8px">20.3</td><td style="border:1px solid #ddd;padding:8px">18.5</td><td style="border:1px solid #ddd;padding:8px">24.3</td><td style="border:1px solid #ddd;padding:8px"></td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">Enquête nationale sur le budget et la consommation des ménages</td><td style="border:1px solid #ddd;padding:8px">24.0</td><td style="border:1px solid #ddd;padding:8px">16.9</td><td style="border:1px solid #ddd;padding:8px">36.4</td><td style="border:1px solid #ddd;padding:8px"></td></tr>
+</tbody></table></div><script>document.getElementById("itables_1d9ddb86_b08a_4014_a76f_e8b7acbdbdc8")?.removeAttribute("hidden");document.getElementById("itables_1d9ddb86_b08a_4014_a76f_e8b7acbdbdc8_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_fe24def9_74ae_493b_a8c2_6f35d30538c1:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_1d9ddb86_b08a_4014_a76f_e8b7acbdbdc8:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1963,6 +1827,7 @@ Enquête nationale sur le budget et la consommation des ménages
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-5-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-3-tab">
 <div class="figure-sources-detail">
@@ -2024,182 +1889,92 @@ Comment lire cette figure
 <div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
 <p><a href="figdata/fig_mt_rc_licenciements.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_87b52927_c7b8_400c_a51f_7b864a42df49" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_1e6be94b_3c77_4a67_a285_c2d24b2eb554" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_87b52927_c7b8_400c_a51f_7b864a42df49_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Salariés visés par les demandes
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Licenciement effectif
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Chômage temporaire
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Travail à temps partiel
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Retraite anticipée
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Autres issues
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Salariés visés dont la demande passe par la commission (%)
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1998
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16882.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5102.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7624.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2350.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1642.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-164.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-59.5
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-1999
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17565.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3807.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7271.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4645.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1333.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-509.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-52.8
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2000
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19983.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2894.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-11592.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4644.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-724.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-129.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-36.9
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2001
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18821.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2618.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-9306.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5820.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-845.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-232.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-33.9
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_87b52927_c7b8_400c_a51f_7b864a42df49")?.removeAttribute("hidden");document.getElementById("itables_87b52927_c7b8_400c_a51f_7b864a42df49_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_1e6be94b_3c77_4a67_a285_c2d24b2eb554_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Année</th>
+      <th style="border:1px solid #ddd;padding:8px">Salariés visés par les demandes</th>
+      <th style="border:1px solid #ddd;padding:8px">Licenciement effectif</th>
+      <th style="border:1px solid #ddd;padding:8px">Chômage temporaire</th>
+      <th style="border:1px solid #ddd;padding:8px">Travail à temps partiel</th>
+      <th style="border:1px solid #ddd;padding:8px">Retraite anticipée</th>
+      <th style="border:1px solid #ddd;padding:8px">Autres issues</th>
+      <th style="border:1px solid #ddd;padding:8px">Salariés visés dont la demande passe par la commission (%)</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">1998</td><td style="border:1px solid #ddd;padding:8px">16882.0</td><td style="border:1px solid #ddd;padding:8px">5102.0</td><td style="border:1px solid #ddd;padding:8px">7624.0</td><td style="border:1px solid #ddd;padding:8px">2350.0</td><td style="border:1px solid #ddd;padding:8px">1642.0</td><td style="border:1px solid #ddd;padding:8px">164.0</td><td style="border:1px solid #ddd;padding:8px">59.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1999</td><td style="border:1px solid #ddd;padding:8px">17565.0</td><td style="border:1px solid #ddd;padding:8px">3807.0</td><td style="border:1px solid #ddd;padding:8px">7271.0</td><td style="border:1px solid #ddd;padding:8px">4645.0</td><td style="border:1px solid #ddd;padding:8px">1333.0</td><td style="border:1px solid #ddd;padding:8px">509.0</td><td style="border:1px solid #ddd;padding:8px">52.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">19983.0</td><td style="border:1px solid #ddd;padding:8px">2894.0</td><td style="border:1px solid #ddd;padding:8px">11592.0</td><td style="border:1px solid #ddd;padding:8px">4644.0</td><td style="border:1px solid #ddd;padding:8px">724.0</td><td style="border:1px solid #ddd;padding:8px">129.0</td><td style="border:1px solid #ddd;padding:8px">36.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">18821.0</td><td style="border:1px solid #ddd;padding:8px">2618.0</td><td style="border:1px solid #ddd;padding:8px">9306.0</td><td style="border:1px solid #ddd;padding:8px">5820.0</td><td style="border:1px solid #ddd;padding:8px">845.0</td><td style="border:1px solid #ddd;padding:8px">232.0</td><td style="border:1px solid #ddd;padding:8px">33.9</td></tr>
+</tbody></table></div><script>document.getElementById("itables_1e6be94b_3c77_4a67_a285_c2d24b2eb554")?.removeAttribute("hidden");document.getElementById("itables_1e6be94b_3c77_4a67_a285_c2d24b2eb554_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_87b52927_c7b8_400c_a51f_7b864a42df49:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_1e6be94b_3c77_4a67_a285_c2d24b2eb554:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -2222,6 +1997,7 @@ Salariés visés dont la demande passe par la commission (%)
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-7-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-3-tab">
 <div class="figure-sources-detail">
@@ -2229,7 +2005,7 @@ Salariés visés dont la demande passe par la commission (%)
 <ul>
 <li><span class="citation" data-cites="bm-2004-employment-strategy">(<a href="#ref-bm-2004-employment-strategy" role="doc-biblioref">Employment strategy (2004)</a>)</span> — Republic of Tunisia. Employment strategy, vol.&nbsp;I: Main report · <a href="https://openknowledge.worldbank.org/handle/10986/15653">consulter la série en ligne ↗</a></li>
 <li><em>périmètre</em>&nbsp;: source extérieure&nbsp;: tableau 30 du rapport 25456-TUN (vol.&nbsp;I, p.&nbsp;60), secteurs privé et public, données de l’inspection du travail selon le rapport&nbsp;; trois voies&nbsp;: devant la commission de contrôle des licenciements, hors commission, total&nbsp;; 1998-2001 · <em>unité</em>&nbsp;: salariés visés par les demandes (« Total Layoffs ») et par issue&nbsp;; entreprises&nbsp;; pourcentages imprimés</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: SÉRIE DE SALARIÉS TOUCHÉS = LIGNE «&nbsp;Total Layoffs&nbsp;»&nbsp;; la ligne «&nbsp;Number of Employees&nbsp;» (effectif total des entreprises demanderesses) n’est PAS transcrite et ne se trace jamais comme série de licenciés. Demandes de licenciement et leurs issues, pas des licenciements constatés. Tableau en image&nbsp;: valeurs lues à l’image, recoupées (issues = total, voies = total, parts imprimées). Une ligne du tableau est masquée par une tache noire. Série d’origine de l’inspection du travail non obtenue. Étude extérieure&nbsp;: à ne pas mêler au budgétaire.</li>
+<li>⚠️ <em>Réserves</em>&nbsp;: SÉRIE DE SALARIÉS TOUCHÉS = LIGNE «&nbsp;Total Layoffs&nbsp;»&nbsp;; la ligne «&nbsp;Number of Employees&nbsp;» (effectif total des entreprises demanderesses) n’est PAS transcrite et ne se trace jamais comme série de licenciés. Demandes de licenciement et leurs issues, pas des licenciements constatés. Tableau en image&nbsp;: valeurs saisies à la main, recoupées (issues = total, voies = total, parts imprimées). Une ligne du tableau est masquée par une tache noire. Série d’origine de l’inspection du travail non obtenue. Étude extérieure&nbsp;: à ne pas mêler au budgétaire.</li>
 </ul>
 </div>
 </div>

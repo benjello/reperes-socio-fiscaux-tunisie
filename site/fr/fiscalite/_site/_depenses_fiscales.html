@@ -284,6 +284,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Tunisie</a></li><li><a href="../index.html#partie-4" data-socle-href="../index.html#partie-4">IV. Impôts, cotisations et prestations</a></li><li><a href="index.html" data-socle-href="index.html">Fiscalité</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_regimes_incitation.html">III. Les dispositifs qui traversent les impôts</a></li><li class="breadcrumb-item"><a href="./_depenses_fiscales.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Les dépenses fiscales</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -468,7 +528,7 @@ Figure&nbsp;13.1&nbsp;— Les dépenses fiscales par exercice et par impôt, rap
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:17:34.283441</dc:date>
+    <dc:date>2026-12-07T09:52:12.153707</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -502,33 +562,33 @@ z
    <g id="line2d_1">
     <path d="M 221.708946 267.579936 
 L 221.708946 7.2 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_2">
     <path d="M 294.777714 267.579936 
 L 294.777714 7.2 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_3">
     <path d="M 367.846481 267.579936 
 L 367.846481 7.2 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_4">
     <path d="M 538.340272 267.579936 
 L 538.340272 7.2 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_5">
       <defs>
-       <path id="m460b1806b6" d="M 0 0 
+       <path id="m0ec9d0a764" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m460b1806b6" x="87.749539" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="87.749539" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -615,7 +675,7 @@ z
     <g id="xtick_2">
      <g id="line2d_6">
       <g>
-       <use href="#m460b1806b6" x="136.462051" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="136.462051" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -672,7 +732,7 @@ z
     <g id="xtick_3">
      <g id="line2d_7">
       <g>
-       <use href="#m460b1806b6" x="185.174563" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="185.174563" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -720,7 +780,7 @@ z
     <g id="xtick_4">
      <g id="line2d_8">
       <g>
-       <use href="#m460b1806b6" x="258.24333" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="258.24333" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -736,7 +796,7 @@ z
     <g id="xtick_5">
      <g id="line2d_9">
       <g>
-       <use href="#m460b1806b6" x="331.312098" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="331.312098" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -752,7 +812,7 @@ z
     <g id="xtick_6">
      <g id="line2d_10">
       <g>
-       <use href="#m460b1806b6" x="404.380865" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="404.380865" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -768,7 +828,7 @@ z
     <g id="xtick_7">
      <g id="line2d_11">
       <g>
-       <use href="#m460b1806b6" x="453.093377" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="453.093377" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -784,7 +844,7 @@ z
     <g id="xtick_8">
      <g id="line2d_12">
       <g>
-       <use href="#m460b1806b6" x="501.805889" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="501.805889" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -800,7 +860,7 @@ z
     <g id="xtick_9">
      <g id="line2d_13">
       <g>
-       <use href="#m460b1806b6" x="574.874656" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="574.874656" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -816,7 +876,7 @@ z
     <g id="xtick_10">
      <g id="line2d_14">
       <g>
-       <use href="#m460b1806b6" x="623.587168" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="623.587168" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -832,7 +892,7 @@ z
     <g id="xtick_11">
      <g id="line2d_15">
       <g>
-       <use href="#m460b1806b6" x="672.299679" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m0ec9d0a764" x="672.299679" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -885,16 +945,16 @@ z
      <g id="line2d_16">
       <path d="M 53.650781 267.579936 
 L 706.398438 267.579936 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_17">
       <defs>
-       <path id="mffad8b1f1e" d="M 0 0 
+       <path id="ma050f46738" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="267.579936" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -908,11 +968,11 @@ L -3.5 0
      <g id="line2d_18">
       <path d="M 53.650781 238.47249 
 L 706.398438 238.47249 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_19">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="238.47249" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="238.47249" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -929,11 +989,11 @@ L 706.398438 238.47249
      <g id="line2d_20">
       <path d="M 53.650781 209.365043 
 L 706.398438 209.365043 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_21">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="209.365043" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="209.365043" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -950,11 +1010,11 @@ L 706.398438 209.365043
      <g id="line2d_22">
       <path d="M 53.650781 180.257596 
 L 706.398438 180.257596 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_23">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="180.257596" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="180.257596" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -971,11 +1031,11 @@ L 706.398438 180.257596
      <g id="line2d_24">
       <path d="M 53.650781 151.15015 
 L 706.398438 151.15015 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_25">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="151.15015" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="151.15015" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -1013,11 +1073,11 @@ z
      <g id="line2d_26">
       <path d="M 53.650781 122.042703 
 L 706.398438 122.042703 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_27">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="122.042703" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="122.042703" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -1061,11 +1121,11 @@ z
      <g id="line2d_28">
       <path d="M 53.650781 92.935256 
 L 706.398438 92.935256 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_29">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="92.935256" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="92.935256" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_18">
@@ -1114,11 +1174,11 @@ z
      <g id="line2d_30">
       <path d="M 53.650781 63.82781 
 L 706.398438 63.82781 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_31">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="63.82781" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="63.82781" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_19">
@@ -1135,11 +1195,11 @@ L 706.398438 63.82781
      <g id="line2d_32">
       <path d="M 53.650781 34.720363 
 L 706.398438 34.720363 
-" clip-path="url(#pe9bd439b48)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p041b610a94)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_33">
       <g>
-       <use href="#mffad8b1f1e" x="53.650781" y="34.720363" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#ma050f46738" x="53.650781" y="34.720363" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_20">
@@ -1498,7 +1558,7 @@ L 105.286044 267.579936
 L 105.286044 225.25538 
 L 70.213035 225.25538 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>exercice 2017, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 326,4 MD</title>
     <path d="M 70.213035 225.25538 
@@ -1506,7 +1566,7 @@ L 105.286044 225.25538
 L 105.286044 186.647641 
 L 70.213035 186.647641 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>exercice 2017, rapport pour 2021 · Droits de douane : 382,3 MD</title>
     <path d="M 70.213035 186.647641 
@@ -1514,7 +1574,7 @@ L 105.286044 186.647641
 L 105.286044 175.519777 
 L 70.213035 175.519777 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>exercice 2017, rapport pour 2021 · Impôt sur les sociétés : 559,8 MD</title>
     <path d="M 70.213035 175.519777 
@@ -1522,7 +1582,7 @@ L 105.286044 175.519777
 L 105.286044 159.226884 
 L 70.213035 159.226884 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>exercice 2017, rapport pour 2021 · Impôt sur le revenu : 65,3 MD</title>
     <path d="M 70.213035 159.226884 
@@ -1530,7 +1590,7 @@ L 105.286044 159.226884
 L 105.286044 157.32544 
 L 70.213035 157.32544 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>exercice 2018, rapport pour 2021 · Droit de consommation : 1 806,4 MD</title>
     <path d="M 118.925547 267.579936 
@@ -1538,7 +1598,7 @@ L 153.998555 267.579936
 L 153.998555 215.000914 
 L 118.925547 215.000914 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>exercice 2018, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 616,8 MD</title>
     <path d="M 118.925547 215.000914 
@@ -1546,7 +1606,7 @@ L 153.998555 215.000914
 L 153.998555 167.939412 
 L 118.925547 167.939412 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>exercice 2018, rapport pour 2021 · Droits de douane : 834,8 MD</title>
     <path d="M 118.925547 167.939412 
@@ -1554,7 +1614,7 @@ L 153.998555 167.939412
 L 153.998555 143.639846 
 L 118.925547 143.639846 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>exercice 2018, rapport pour 2021 · Impôt sur les sociétés : 551,2 MD</title>
     <path d="M 118.925547 143.639846 
@@ -1562,7 +1622,7 @@ L 153.998555 143.639846
 L 153.998555 127.59588 
 L 118.925547 127.59588 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>exercice 2018, rapport pour 2021 · Impôt sur le revenu : 73,5 MD</title>
     <path d="M 118.925547 127.59588 
@@ -1570,7 +1630,7 @@ L 153.998555 127.59588
 L 153.998555 125.456308 
 L 118.925547 125.456308 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-10" class="infobulle"><title>exercice 2019, rapport pour 2021 · Droit de consommation : 2 007,4 MD</title>
     <path d="M 167.638059 267.579936 
@@ -1578,7 +1638,7 @@ L 202.711067 267.579936
 L 202.711067 209.15055 
 L 167.638059 209.15055 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-11" class="infobulle"><title>exercice 2019, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 532,7 MD</title>
     <path d="M 167.638059 209.15055 
@@ -1586,7 +1646,7 @@ L 202.711067 209.15055
 L 202.711067 164.536519 
 L 167.638059 164.536519 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-12" class="infobulle"><title>exercice 2019, rapport pour 2021 · Droits de douane : 815,0 MD</title>
     <path d="M 167.638059 164.536519 
@@ -1594,7 +1654,7 @@ L 202.711067 164.536519
 L 202.711067 140.812669 
 L 167.638059 140.812669 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-13" class="infobulle"><title>exercice 2019, rapport pour 2021 · Impôt sur les sociétés : 350,5 MD</title>
     <path d="M 167.638059 140.812669 
@@ -1602,7 +1662,7 @@ L 202.711067 140.812669
 L 202.711067 130.609345 
 L 167.638059 130.609345 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-14" class="infobulle"><title>exercice 2019, rapport pour 2021 · Impôt sur le revenu : 6,7 MD</title>
     <path d="M 167.638059 130.609345 
@@ -1610,7 +1670,7 @@ L 202.711067 130.609345
 L 202.711067 130.415722 
 L 167.638059 130.415722 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-15" class="infobulle"><title>exercice 2020, rapport pour 2022 · total d'introduction : 4 225 MD, non réparti</title>
     <path d="M 240.706826 267.579936 
@@ -1618,7 +1678,7 @@ L 275.779834 267.579936
 L 275.779834 144.600974 
 L 240.706826 144.600974 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: url(#hefcd353662); stroke: #57606a; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: url(#h19e8f8207f); stroke: #57606a; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-16" class="infobulle"><title>exercice 2021, rapport pour 2023 · total d'introduction : 7 745 MD, non réparti</title>
     <path d="M 313.775594 267.579936 
@@ -1626,7 +1686,7 @@ L 348.848602 267.579936
 L 348.848602 42.142762 
 L 313.775594 42.142762 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: url(#hefcd353662); stroke: #57606a; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: url(#h19e8f8207f); stroke: #57606a; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-17" class="infobulle"><title>exercice 2020, rapport pour 2024 · Droit de consommation : 1 893,5 MD</title>
     <path d="M 386.844361 267.579936 
@@ -1634,7 +1694,7 @@ L 421.917369 267.579936
 L 421.917369 212.465597 
 L 386.844361 212.465597 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-18" class="infobulle"><title>exercice 2020, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 574,3 MD</title>
     <path d="M 386.844361 212.465597 
@@ -1642,7 +1702,7 @@ L 421.917369 212.465597
 L 421.917369 166.640754 
 L 386.844361 166.640754 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-19" class="infobulle"><title>exercice 2020, rapport pour 2024 · Droits de douane : 790,2 MD</title>
     <path d="M 386.844361 166.640754 
@@ -1650,7 +1710,7 @@ L 421.917369 166.640754
 L 421.917369 143.638915 
 L 386.844361 143.638915 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-20" class="infobulle"><title>exercice 2020, rapport pour 2024 · Impôt sur les sociétés : 445,4 MD</title>
     <path d="M 386.844361 143.638915 
@@ -1658,7 +1718,7 @@ L 421.917369 143.638915
 L 421.917369 130.675011 
 L 386.844361 130.675011 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-21" class="infobulle"><title>exercice 2020, rapport pour 2024 · Impôt sur le revenu : 92,1 MD</title>
     <path d="M 386.844361 130.675011 
@@ -1666,7 +1726,7 @@ L 421.917369 130.675011
 L 421.917369 127.994943 
 L 386.844361 127.994943 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-22" class="infobulle"><title>exercice 2021, rapport pour 2024 · Droit de consommation : 2 869,0 MD</title>
     <path d="M 435.556873 267.579936 
@@ -1674,7 +1734,7 @@ L 470.629881 267.579936
 L 470.629881 184.070788 
 L 435.556873 184.070788 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-23" class="infobulle"><title>exercice 2021, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 625,6 MD</title>
     <path d="M 435.556873 184.070788 
@@ -1682,7 +1742,7 @@ L 470.629881 184.070788
 L 470.629881 136.753956 
 L 435.556873 136.753956 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-24" class="infobulle"><title>exercice 2021, rapport pour 2024 · Droits de douane : 937,1 MD</title>
     <path d="M 435.556873 136.753956 
@@ -1690,7 +1750,7 @@ L 470.629881 136.753956
 L 470.629881 109.476116 
 L 435.556873 109.476116 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-25" class="infobulle"><title>exercice 2021, rapport pour 2024 · Impôt sur les sociétés : 325,8 MD</title>
     <path d="M 435.556873 109.476116 
@@ -1698,7 +1758,7 @@ L 470.629881 109.476116
 L 470.629881 99.992561 
 L 435.556873 99.992561 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-26" class="infobulle"><title>exercice 2021, rapport pour 2024 · Impôt sur le revenu : 115,4 MD</title>
     <path d="M 435.556873 99.992561 
@@ -1706,7 +1766,7 @@ L 470.629881 99.992561
 L 470.629881 96.633852 
 L 435.556873 96.633852 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-27" class="infobulle"><title>exercice 2022, rapport pour 2024 · Droit de consommation : 2 587,7 MD</title>
     <path d="M 484.269384 267.579936 
@@ -1714,7 +1774,7 @@ L 519.342393 267.579936
 L 519.342393 192.258829 
 L 484.269384 192.258829 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-28" class="infobulle"><title>exercice 2022, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 933,9 MD</title>
     <path d="M 484.269384 192.258829 
@@ -1722,7 +1782,7 @@ L 519.342393 192.258829
 L 519.342393 135.966949 
 L 484.269384 135.966949 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-29" class="infobulle"><title>exercice 2022, rapport pour 2024 · Droits de douane : 1 411,9 MD</title>
     <path d="M 484.269384 135.966949 
@@ -1730,7 +1790,7 @@ L 519.342393 135.966949
 L 519.342393 94.869534 
 L 484.269384 94.869534 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-30" class="infobulle"><title>exercice 2022, rapport pour 2024 · Impôt sur les sociétés : 367,8 MD</title>
     <path d="M 484.269384 94.869534 
@@ -1738,7 +1798,7 @@ L 519.342393 94.869534
 L 519.342393 84.165037 
 L 484.269384 84.165037 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-31" class="infobulle"><title>exercice 2022, rapport pour 2024 · Impôt sur le revenu : 59,9 MD</title>
     <path d="M 484.269384 84.165037 
@@ -1746,7 +1806,7 @@ L 519.342393 84.165037
 L 519.342393 82.420628 
 L 484.269384 82.420628 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-32" class="infobulle"><title>exercice 2021, rapport pour 2025 · Droit de consommation : 2 869,0 MD</title>
     <path d="M 557.338152 267.579936 
@@ -1754,7 +1814,7 @@ L 592.41116 267.579936
 L 592.41116 184.070788 
 L 557.338152 184.070788 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-33" class="infobulle"><title>exercice 2021, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 625,6 MD</title>
     <path d="M 557.338152 184.070788 
@@ -1762,7 +1822,7 @@ L 592.41116 184.070788
 L 592.41116 136.753956 
 L 557.338152 136.753956 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-34" class="infobulle"><title>exercice 2021, rapport pour 2025 · Droits de douane : 937,1 MD</title>
     <path d="M 557.338152 136.753956 
@@ -1770,7 +1830,7 @@ L 592.41116 136.753956
 L 592.41116 109.476116 
 L 557.338152 109.476116 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-35" class="infobulle"><title>exercice 2021, rapport pour 2025 · Impôt sur les sociétés : 325,8 MD</title>
     <path d="M 557.338152 109.476116 
@@ -1778,7 +1838,7 @@ L 592.41116 109.476116
 L 592.41116 99.992561 
 L 557.338152 99.992561 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-36" class="infobulle"><title>exercice 2021, rapport pour 2025 · Impôt sur le revenu : 115,2 MD</title>
     <path d="M 557.338152 99.992561 
@@ -1786,7 +1846,7 @@ L 592.41116 99.992561
 L 592.41116 96.63816 
 L 557.338152 96.63816 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-37" class="infobulle"><title>exercice 2022, rapport pour 2025 · Droit de consommation : 2 615,3 MD</title>
     <path d="M 606.050663 267.579936 
@@ -1794,7 +1854,7 @@ L 641.123672 267.579936
 L 641.123672 191.454038 
 L 606.050663 191.454038 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-38" class="infobulle"><title>exercice 2022, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 604,4 MD</title>
     <path d="M 606.050663 191.454038 
@@ -1802,7 +1862,7 @@ L 641.123672 191.454038
 L 641.123672 144.75405 
 L 606.050663 144.75405 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-39" class="infobulle"><title>exercice 2022, rapport pour 2025 · Droits de douane : 1 452,6 MD</title>
     <path d="M 606.050663 144.75405 
@@ -1810,7 +1870,7 @@ L 641.123672 144.75405
 L 641.123672 102.473883 
 L 606.050663 102.473883 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-40" class="infobulle"><title>exercice 2022, rapport pour 2025 · Impôt sur les sociétés : 363,1 MD</title>
     <path d="M 606.050663 102.473883 
@@ -1818,7 +1878,7 @@ L 641.123672 102.473883
 L 641.123672 91.905202 
 L 606.050663 91.905202 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-41" class="infobulle"><title>exercice 2022, rapport pour 2025 · Impôt sur le revenu : 134,6 MD</title>
     <path d="M 606.050663 91.905202 
@@ -1826,7 +1886,7 @@ L 641.123672 91.905202
 L 641.123672 87.98699 
 L 606.050663 87.98699 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-42" class="infobulle"><title>exercice 2023, rapport pour 2025 · Droit de consommation : 2 632,8 MD</title>
     <path d="M 654.763175 267.579936 
@@ -1834,7 +1894,7 @@ L 689.836184 267.579936
 L 689.836184 190.945705 
 L 654.763175 190.945705 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-43" class="infobulle"><title>exercice 2023, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 565,9 MD</title>
     <path d="M 654.763175 190.945705 
@@ -1842,7 +1902,7 @@ L 689.836184 190.945705
 L 689.836184 145.366995 
 L 654.763175 145.366995 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-44" class="infobulle"><title>exercice 2023, rapport pour 2025 · Droits de douane : 1 517,4 MD</title>
     <path d="M 654.763175 145.366995 
@@ -1850,7 +1910,7 @@ L 689.836184 145.366995
 L 689.836184 101.200025 
 L 654.763175 101.200025 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-45" class="infobulle"><title>exercice 2023, rapport pour 2025 · Impôt sur les sociétés : 337,7 MD</title>
     <path d="M 654.763175 101.200025 
@@ -1858,7 +1918,7 @@ L 689.836184 101.200025
 L 689.836184 91.369771 
 L 654.763175 91.369771 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-46" class="infobulle"><title>exercice 2023, rapport pour 2025 · Impôt sur le revenu : 111,0 MD</title>
     <path d="M 654.763175 91.369771 
@@ -1866,7 +1926,7 @@ L 689.836184 91.369771
 L 689.836184 88.139775 
 L 654.763175 88.139775 
 z
-" clip-path="url(#pe9bd439b48)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p041b610a94)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="patch_3">
     <path d="M 53.650781 267.579936 
@@ -2763,7 +2823,7 @@ L 350.945703 361.191522
 L 350.945703 355.871522 
 L 335.745703 355.871522 
 z
-" style="fill: url(#hefcd353662); stroke: #57606a; stroke-linejoin: miter"></path>
+" style="fill: url(#h19e8f8207f); stroke: #57606a; stroke-linejoin: miter"></path>
     </g>
     <g id="text_43">
      <!-- total d'introduction du rapport, non réparti par impôt -->
@@ -2839,12 +2899,12 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="pe9bd439b48">
+  <clippath id="p041b610a94">
    <rect x="53.650781" y="7.2" width="652.747656" height="260.379936"></rect>
   </clippath>
  </defs>
  <defs>
-  <pattern id="hefcd353662" patternunits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+  <pattern id="h19e8f8207f" patternunits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="none"></rect>
    <path d="M -36 36 
 L 36 -36 
@@ -2902,7 +2962,7 @@ L 108 36
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:17:34.878024</dc:date>
+    <dc:date>2026-12-07T09:52:12.545511</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -2936,33 +2996,33 @@ z
    <g id="line2d_1">
     <path d="M 213.555402 255.954155 
 L 213.555402 7.2 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_2">
     <path d="M 287.883498 255.954155 
 L 287.883498 7.2 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_3">
     <path d="M 362.211593 255.954155 
 L 362.211593 7.2 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_4">
     <path d="M 535.643817 255.954155 
 L 535.643817 7.2 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_5">
       <defs>
-       <path id="mcc00cd42cf" d="M 0 0 
+       <path id="m4010fc078d" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mcc00cd42cf" x="77.287226" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="77.287226" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -3049,7 +3109,7 @@ z
     <g id="xtick_2">
      <g id="line2d_6">
       <g>
-       <use href="#mcc00cd42cf" x="126.83929" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="126.83929" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -3106,7 +3166,7 @@ z
     <g id="xtick_3">
      <g id="line2d_7">
       <g>
-       <use href="#mcc00cd42cf" x="176.391354" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="176.391354" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -3154,7 +3214,7 @@ z
     <g id="xtick_4">
      <g id="line2d_8">
       <g>
-       <use href="#mcc00cd42cf" x="250.71945" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="250.71945" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -3170,7 +3230,7 @@ z
     <g id="xtick_5">
      <g id="line2d_9">
       <g>
-       <use href="#mcc00cd42cf" x="325.047545" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="325.047545" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -3186,7 +3246,7 @@ z
     <g id="xtick_6">
      <g id="line2d_10">
       <g>
-       <use href="#mcc00cd42cf" x="399.375641" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="399.375641" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -3202,7 +3262,7 @@ z
     <g id="xtick_7">
      <g id="line2d_11">
       <g>
-       <use href="#mcc00cd42cf" x="448.927705" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="448.927705" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -3218,7 +3278,7 @@ z
     <g id="xtick_8">
      <g id="line2d_12">
       <g>
-       <use href="#mcc00cd42cf" x="498.479769" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="498.479769" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -3234,7 +3294,7 @@ z
     <g id="xtick_9">
      <g id="line2d_13">
       <g>
-       <use href="#mcc00cd42cf" x="572.807865" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="572.807865" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -3250,7 +3310,7 @@ z
     <g id="xtick_10">
      <g id="line2d_14">
       <g>
-       <use href="#mcc00cd42cf" x="622.359929" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="622.359929" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -3266,7 +3326,7 @@ z
     <g id="xtick_11">
      <g id="line2d_15">
       <g>
-       <use href="#mcc00cd42cf" x="671.911993" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m4010fc078d" x="671.911993" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -3319,16 +3379,16 @@ z
      <g id="line2d_16">
       <path d="M 42.600781 255.954155 
 L 706.598438 255.954155 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_17">
       <defs>
-       <path id="m70cddb1a05" d="M 0 0 
+       <path id="m1b2df46899" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m70cddb1a05" x="42.600781" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m1b2df46899" x="42.600781" y="255.954155" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -3342,11 +3402,11 @@ L -3.5 0
      <g id="line2d_18">
       <path d="M 42.600781 213.679595 
 L 706.598438 213.679595 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_19">
       <g>
-       <use href="#m70cddb1a05" x="42.600781" y="213.679595" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m1b2df46899" x="42.600781" y="213.679595" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -3387,11 +3447,11 @@ z
      <g id="line2d_20">
       <path d="M 42.600781 171.405036 
 L 706.598438 171.405036 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_21">
       <g>
-       <use href="#m70cddb1a05" x="42.600781" y="171.405036" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m1b2df46899" x="42.600781" y="171.405036" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -3406,11 +3466,11 @@ L 706.598438 171.405036
      <g id="line2d_22">
       <path d="M 42.600781 129.130476 
 L 706.598438 129.130476 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_23">
       <g>
-       <use href="#m70cddb1a05" x="42.600781" y="129.130476" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m1b2df46899" x="42.600781" y="129.130476" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -3425,11 +3485,11 @@ L 706.598438 129.130476
      <g id="line2d_24">
       <path d="M 42.600781 86.855916 
 L 706.598438 86.855916 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_25">
       <g>
-       <use href="#m70cddb1a05" x="42.600781" y="86.855916" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m1b2df46899" x="42.600781" y="86.855916" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -3444,11 +3504,11 @@ L 706.598438 86.855916
      <g id="line2d_26">
       <path d="M 42.600781 44.581357 
 L 706.598438 44.581357 
-" clip-path="url(#p3794616066)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#pedefa59942)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_27">
       <g>
-       <use href="#m70cddb1a05" x="42.600781" y="44.581357" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m1b2df46899" x="42.600781" y="44.581357" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -3934,7 +3994,7 @@ L 95.125969 255.954155
 L 95.125969 197.926079 
 L 59.448483 197.926079 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>exercice 2017, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 326,4 MD, soit 6,26 %</title>
     <path d="M 59.448483 197.926079 
@@ -3942,7 +4002,7 @@ L 95.125969 197.926079
 L 95.125969 144.993857 
 L 59.448483 144.993857 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>exercice 2017, rapport pour 2021 · Droits de douane : 382,3 MD, soit 1,80 %</title>
     <path d="M 59.448483 144.993857 
@@ -3950,7 +4010,7 @@ L 95.125969 144.993857
 L 95.125969 129.737263 
 L 59.448483 129.737263 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>exercice 2017, rapport pour 2021 · Impôt sur les sociétés : 559,8 MD, soit 2,64 %</title>
     <path d="M 59.448483 129.737263 
@@ -3958,7 +4018,7 @@ L 95.125969 129.737263
 L 95.125969 107.399279 
 L 59.448483 107.399279 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>exercice 2017, rapport pour 2021 · Impôt sur le revenu : 65,3 MD, soit 0,31 %</title>
     <path d="M 59.448483 107.399279 
@@ -3966,7 +4026,7 @@ L 95.125969 107.399279
 L 95.125969 104.79235 
 L 59.448483 104.79235 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>exercice 2018, rapport pour 2021 · Droit de consommation : 1 806,4 MD, soit 7,37 %</title>
     <path d="M 109.000547 255.954155 
@@ -3974,7 +4034,7 @@ L 144.678033 255.954155
 L 144.678033 193.624761 
 L 109.000547 193.624761 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>exercice 2018, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 616,8 MD, soit 6,60 %</title>
     <path d="M 109.000547 193.624761 
@@ -3982,7 +4042,7 @@ L 144.678033 193.624761
 L 144.678033 137.836068 
 L 109.000547 137.836068 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>exercice 2018, rapport pour 2021 · Droits de douane : 834,8 MD, soit 3,41 %</title>
     <path d="M 109.000547 137.836068 
@@ -3990,7 +4050,7 @@ L 144.678033 137.836068
 L 144.678033 109.030336 
 L 109.000547 109.030336 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>exercice 2018, rapport pour 2021 · Impôt sur les sociétés : 551,2 MD, soit 2,25 %</title>
     <path d="M 109.000547 109.030336 
@@ -3998,7 +4058,7 @@ L 144.678033 109.030336
 L 144.678033 90.011141 
 L 109.000547 90.011141 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>exercice 2018, rapport pour 2021 · Impôt sur le revenu : 73,5 MD, soit 0,30 %</title>
     <path d="M 109.000547 90.011141 
@@ -4006,7 +4066,7 @@ L 144.678033 90.011141
 L 144.678033 87.474802 
 L 109.000547 87.474802 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-10" class="infobulle"><title>exercice 2019, rapport pour 2021 · Droit de consommation : 2 007,4 MD, soit 6,95 %</title>
     <path d="M 158.552611 255.954155 
@@ -4014,7 +4074,7 @@ L 194.230097 255.954155
 L 194.230097 197.228897 
 L 158.552611 197.228897 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-11" class="infobulle"><title>exercice 2019, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 532,7 MD, soit 5,30 %</title>
     <path d="M 158.552611 197.228897 
@@ -4022,7 +4082,7 @@ L 194.230097 197.228897
 L 194.230097 152.388951 
 L 158.552611 152.388951 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-12" class="infobulle"><title>exercice 2019, rapport pour 2021 · Droits de douane : 815,0 MD, soit 2,82 %</title>
     <path d="M 158.552611 152.388951 
@@ -4030,7 +4090,7 @@ L 194.230097 152.388951
 L 194.230097 128.54497 
 L 158.552611 128.54497 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-13" class="infobulle"><title>exercice 2019, rapport pour 2021 · Impôt sur les sociétés : 350,5 MD, soit 1,21 %</title>
     <path d="M 158.552611 128.54497 
@@ -4038,7 +4098,7 @@ L 194.230097 128.54497
 L 194.230097 118.289978 
 L 158.552611 118.289978 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-14" class="infobulle"><title>exercice 2019, rapport pour 2021 · Impôt sur le revenu : 6,7 MD, soit 0,02 %</title>
     <path d="M 158.552611 118.289978 
@@ -4046,7 +4106,7 @@ L 194.230097 118.289978
 L 194.230097 118.095375 
 L 158.552611 118.095375 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-16" class="infobulle"><title>exercice 2020, rapport pour 2022 · total d'introduction : 4 225 MD, non réparti</title>
     <path d="M 232.880707 255.954155 
@@ -4054,7 +4114,7 @@ L 268.558193 255.954155
 L 268.558193 124.36686 
 L 232.880707 124.36686 
 z
-" clip-path="url(#p3794616066)" style="fill: url(#h9d79154d7d); stroke: #57606a; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: url(#h2a7aa8997f); stroke: #57606a; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-18" class="infobulle"><title>exercice 2021, rapport pour 2023 · total d'introduction : 7 745 MD, non réparti</title>
     <path d="M 307.208802 255.954155 
@@ -4062,7 +4122,7 @@ L 342.886288 255.954155
 L 342.886288 40.582592 
 L 307.208802 40.582592 
 z
-" clip-path="url(#p3794616066)" style="fill: url(#h9d79154d7d); stroke: #57606a; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: url(#h2a7aa8997f); stroke: #57606a; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-20" class="infobulle"><title>exercice 2020, rapport pour 2024 · Droit de consommation : 1 893,5 MD, soit 6,97 %</title>
     <path d="M 381.536898 255.954155 
@@ -4070,7 +4130,7 @@ L 417.214384 255.954155
 L 417.214384 196.9819 
 L 381.536898 196.9819 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-21" class="infobulle"><title>exercice 2020, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 574,3 MD, soit 5,80 %</title>
     <path d="M 381.536898 196.9819 
@@ -4078,7 +4138,7 @@ L 417.214384 196.9819
 L 417.214384 147.94939 
 L 381.536898 147.94939 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-22" class="infobulle"><title>exercice 2020, rapport pour 2024 · Droits de douane : 790,2 MD, soit 2,91 %</title>
     <path d="M 381.536898 147.94939 
@@ -4086,7 +4146,7 @@ L 417.214384 147.94939
 L 417.214384 123.337458 
 L 381.536898 123.337458 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-23" class="infobulle"><title>exercice 2020, rapport pour 2024 · Impôt sur les sociétés : 445,4 MD, soit 1,64 %</title>
     <path d="M 381.536898 123.337458 
@@ -4094,7 +4154,7 @@ L 417.214384 123.337458
 L 417.214384 109.466102 
 L 381.536898 109.466102 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-24" class="infobulle"><title>exercice 2020, rapport pour 2024 · Impôt sur le revenu : 92,1 MD, soit 0,34 %</title>
     <path d="M 381.536898 109.466102 
@@ -4102,7 +4162,7 @@ L 417.214384 109.466102
 L 417.214384 106.598433 
 L 381.536898 106.598433 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-25" class="infobulle"><title>exercice 2021, rapport pour 2024 · Droit de consommation : 2 869,0 MD, soit 9,44 %</title>
     <path d="M 431.088962 255.954155 
@@ -4110,7 +4170,7 @@ L 466.766448 255.954155
 L 466.766448 176.173632 
 L 431.088962 176.173632 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-26" class="infobulle"><title>exercice 2021, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 625,6 MD, soit 5,35 %</title>
     <path d="M 431.088962 176.173632 
@@ -4118,7 +4178,7 @@ L 466.766448 176.173632
 L 466.766448 130.969463 
 L 431.088962 130.969463 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-27" class="infobulle"><title>exercice 2021, rapport pour 2024 · Droits de douane : 937,1 MD, soit 3,08 %</title>
     <path d="M 431.088962 130.969463 
@@ -4126,7 +4186,7 @@ L 466.766448 130.969463
 L 466.766448 104.909559 
 L 431.088962 104.909559 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-28" class="infobulle"><title>exercice 2021, rapport pour 2024 · Impôt sur les sociétés : 325,8 MD, soit 1,07 %</title>
     <path d="M 431.088962 104.909559 
@@ -4134,7 +4194,7 @@ L 466.766448 104.909559
 L 466.766448 95.849438 
 L 431.088962 95.849438 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-29" class="infobulle"><title>exercice 2021, rapport pour 2024 · Impôt sur le revenu : 115,4 MD, soit 0,38 %</title>
     <path d="M 431.088962 95.849438 
@@ -4142,7 +4202,7 @@ L 466.766448 95.849438
 L 466.766448 92.640694 
 L 431.088962 92.640694 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-30" class="infobulle"><title>exercice 2022, rapport pour 2024 · Droit de consommation : 2 587,7 MD, soit 7,30 %</title>
     <path d="M 480.641026 255.954155 
@@ -4150,7 +4210,7 @@ L 516.318512 255.954155
 L 516.318512 194.235987 
 L 480.641026 194.235987 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-31" class="infobulle"><title>exercice 2022, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 933,9 MD, soit 5,46 %</title>
     <path d="M 480.641026 194.235987 
@@ -4158,7 +4218,7 @@ L 516.318512 194.235987
 L 516.318512 148.11038 
 L 480.641026 148.11038 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-32" class="infobulle"><title>exercice 2022, rapport pour 2024 · Droits de douane : 1 411,9 MD, soit 3,98 %</title>
     <path d="M 480.641026 148.11038 
@@ -4166,7 +4226,7 @@ L 516.318512 148.11038
 L 516.318512 114.435129 
 L 480.641026 114.435129 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-33" class="infobulle"><title>exercice 2022, rapport pour 2024 · Impôt sur les sociétés : 367,8 MD, soit 1,04 %</title>
     <path d="M 480.641026 114.435129 
@@ -4174,7 +4234,7 @@ L 516.318512 114.435129
 L 516.318512 105.663857 
 L 480.641026 105.663857 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-34" class="infobulle"><title>exercice 2022, rapport pour 2024 · Impôt sur le revenu : 59,9 MD, soit 0,17 %</title>
     <path d="M 480.641026 105.663857 
@@ -4182,7 +4242,7 @@ L 516.318512 105.663857
 L 516.318512 104.234487 
 L 480.641026 104.234487 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-36" class="infobulle"><title>exercice 2021, rapport pour 2025 · Droit de consommation : 2 869,0 MD, soit 9,44 %</title>
     <path d="M 554.969122 255.954155 
@@ -4190,7 +4250,7 @@ L 590.646608 255.954155
 L 590.646608 176.173632 
 L 554.969122 176.173632 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-37" class="infobulle"><title>exercice 2021, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 625,6 MD, soit 5,35 %</title>
     <path d="M 554.969122 176.173632 
@@ -4198,7 +4258,7 @@ L 590.646608 176.173632
 L 590.646608 130.969463 
 L 554.969122 130.969463 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-38" class="infobulle"><title>exercice 2021, rapport pour 2025 · Droits de douane : 937,1 MD, soit 3,08 %</title>
     <path d="M 554.969122 130.969463 
@@ -4206,7 +4266,7 @@ L 590.646608 130.969463
 L 590.646608 104.909559 
 L 554.969122 104.909559 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-39" class="infobulle"><title>exercice 2021, rapport pour 2025 · Impôt sur les sociétés : 325,8 MD, soit 1,07 %</title>
     <path d="M 554.969122 104.909559 
@@ -4214,7 +4274,7 @@ L 590.646608 104.909559
 L 590.646608 95.849438 
 L 554.969122 95.849438 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-40" class="infobulle"><title>exercice 2021, rapport pour 2025 · Impôt sur le revenu : 115,2 MD, soit 0,38 %</title>
     <path d="M 554.969122 95.849438 
@@ -4222,7 +4282,7 @@ L 590.646608 95.849438
 L 590.646608 92.644809 
 L 554.969122 92.644809 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-41" class="infobulle"><title>exercice 2022, rapport pour 2025 · Droit de consommation : 2 615,3 MD, soit 7,38 %</title>
     <path d="M 604.521186 255.954155 
@@ -4230,7 +4290,7 @@ L 640.198672 255.954155
 L 640.198672 193.57654 
 L 604.521186 193.57654 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-42" class="infobulle"><title>exercice 2022, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 604,4 MD, soit 4,53 %</title>
     <path d="M 604.521186 193.57654 
@@ -4238,7 +4298,7 @@ L 640.198672 193.57654
 L 640.198672 155.310537 
 L 604.521186 155.310537 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-43" class="infobulle"><title>exercice 2022, rapport pour 2025 · Droits de douane : 1 452,6 MD, soit 4,10 %</title>
     <path d="M 604.521186 155.310537 
@@ -4246,7 +4306,7 @@ L 640.198672 155.310537
 L 640.198672 120.666138 
 L 604.521186 120.666138 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-44" class="infobulle"><title>exercice 2022, rapport pour 2025 · Impôt sur les sociétés : 363,1 MD, soit 1,02 %</title>
     <path d="M 604.521186 120.666138 
@@ -4254,7 +4314,7 @@ L 640.198672 120.666138
 L 640.198672 112.006154 
 L 604.521186 112.006154 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-45" class="infobulle"><title>exercice 2022, rapport pour 2025 · Impôt sur le revenu : 134,6 MD, soit 0,38 %</title>
     <path d="M 604.521186 112.006154 
@@ -4262,7 +4322,7 @@ L 640.198672 112.006154
 L 640.198672 108.795568 
 L 604.521186 108.795568 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-46" class="infobulle"><title>exercice 2023, rapport pour 2025 · Droit de consommation : 2 632,8 MD, soit 6,92 %</title>
     <path d="M 654.07325 255.954155 
@@ -4270,7 +4330,7 @@ L 689.750736 255.954155
 L 689.750736 197.432144 
 L 654.07325 197.432144 
 z
-" clip-path="url(#p3794616066)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-47" class="infobulle"><title>exercice 2023, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 565,9 MD, soit 4,12 %</title>
     <path d="M 654.07325 197.432144 
@@ -4278,7 +4338,7 @@ L 689.750736 197.432144
 L 689.750736 162.625795 
 L 654.07325 162.625795 
 z
-" clip-path="url(#p3794616066)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-48" class="infobulle"><title>exercice 2023, rapport pour 2025 · Droits de douane : 1 517,4 MD, soit 3,99 %</title>
     <path d="M 654.07325 162.625795 
@@ -4286,7 +4346,7 @@ L 689.750736 162.625795
 L 689.750736 128.897526 
 L 654.07325 128.897526 
 z
-" clip-path="url(#p3794616066)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-49" class="infobulle"><title>exercice 2023, rapport pour 2025 · Impôt sur les sociétés : 337,7 MD, soit 0,89 %</title>
     <path d="M 654.07325 128.897526 
@@ -4294,7 +4354,7 @@ L 689.750736 128.897526
 L 689.750736 121.390617 
 L 654.07325 121.390617 
 z
-" clip-path="url(#p3794616066)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-50" class="infobulle"><title>exercice 2023, rapport pour 2025 · Impôt sur le revenu : 111,0 MD, soit 0,29 %</title>
     <path d="M 654.07325 121.390617 
@@ -4302,7 +4362,7 @@ L 689.750736 121.390617
 L 689.750736 118.924019 
 L 654.07325 118.924019 
 z
-" clip-path="url(#p3794616066)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#pedefa59942)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="patch_3">
     <path d="M 42.600781 255.954155 
@@ -4969,35 +5029,35 @@ z
    </g>
    <g id="ib-15" class="infobulle"><title>exercice 2019 · ratio imprimé par le rapport pour 2021 : 16,30 %</title>
     <defs>
-     <path id="m0a9df24fc7" d="M -0 3.889087 
+     <path id="md1b0fc6cf4" d="M -0 3.889087 
 L 3.889087 0 
 L 0 -3.889087 
 L -3.889087 -0 
 z
 " style="stroke: #1f2328; stroke-linejoin: miter"></path>
     </defs>
-    <g clip-path="url(#p3794616066)">
-     <use href="#m0a9df24fc7" x="176.391354" y="118.139091" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#pedefa59942)">
+     <use href="#md1b0fc6cf4" x="176.391354" y="118.139091" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-17" class="infobulle"><title>exercice 2020 · ratio imprimé par le rapport pour 2022 : 18,06 %</title>
-    <g clip-path="url(#p3794616066)">
-     <use href="#m0a9df24fc7" x="250.71945" y="103.258445" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#pedefa59942)">
+     <use href="#md1b0fc6cf4" x="250.71945" y="103.258445" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-19" class="infobulle"><title>exercice 2021 · ratio imprimé par le rapport pour 2023 : 25,13 %</title>
-    <g clip-path="url(#p3794616066)">
-     <use href="#m0a9df24fc7" x="325.047545" y="43.482218" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#pedefa59942)">
+     <use href="#md1b0fc6cf4" x="325.047545" y="43.482218" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-35" class="infobulle"><title>exercice 2022 · ratio imprimé par le rapport pour 2024 : 17,94 %</title>
-    <g clip-path="url(#p3794616066)">
-     <use href="#m0a9df24fc7" x="498.479769" y="104.273035" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#pedefa59942)">
+     <use href="#md1b0fc6cf4" x="498.479769" y="104.273035" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-51" class="infobulle"><title>exercice 2023 · ratio imprimé par le rapport pour 2025 : 16,20 %</title>
-    <g clip-path="url(#p3794616066)">
-     <use href="#m0a9df24fc7" x="671.911993" y="118.984582" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#pedefa59942)">
+     <use href="#md1b0fc6cf4" x="671.911993" y="118.984582" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="legend_1">
@@ -5293,7 +5353,7 @@ L 343.414078 335.303475
 L 343.414078 329.983475 
 L 328.214078 329.983475 
 z
-" style="fill: url(#h9d79154d7d); stroke: #57606a; stroke-linejoin: miter"></path>
+" style="fill: url(#h2a7aa8997f); stroke: #57606a; stroke-linejoin: miter"></path>
     </g>
     <g id="text_40">
      <!-- total d'introduction du rapport, non réparti par impôt -->
@@ -5356,7 +5416,7 @@ z
     </g>
     <g id="line2d_28">
      <g>
-      <use href="#m0a9df24fc7" x="335.814078" y="344.348069" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+      <use href="#md1b0fc6cf4" x="335.814078" y="344.348069" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
      </g>
     </g>
     <g id="text_41">
@@ -5458,12 +5518,12 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="p3794616066">
+  <clippath id="pedefa59942">
    <rect x="42.600781" y="7.2" width="663.997656" height="248.754155"></rect>
   </clippath>
  </defs>
  <defs>
-  <pattern id="h9d79154d7d" patternunits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+  <pattern id="h2a7aa8997f" patternunits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="none"></rect>
    <path d="M -36 36 
 L 36 -36 
@@ -5521,7 +5581,7 @@ L 108 36
   <rdf:rdf xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
-    <dc:date>2026-12-05T12:17:35.592996</dc:date>
+    <dc:date>2026-12-07T09:52:13.005343</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:agent>
@@ -5555,33 +5615,33 @@ z
    <g id="line2d_1">
     <path d="M 207.655775 255.553061 
 L 207.655775 18.480547 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_2">
     <path d="M 282.739468 255.553061 
 L 282.739468 18.480547 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_3">
     <path d="M 357.823161 255.553061 
 L 357.823161 18.480547 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="line2d_4">
     <path d="M 533.018444 255.553061 
 L 533.018444 18.480547 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #d0d7de; stroke-width: 0.8; stroke-linecap: square"></path>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_5">
       <defs>
-       <path id="m8a154de592" d="M 0 0 
+       <path id="m5781ea56f0" d="M 0 0 
 L 0 3.5 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#m8a154de592" x="70.002338" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="70.002338" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_1">
@@ -5668,7 +5728,7 @@ z
     <g id="xtick_2">
      <g id="line2d_6">
       <g>
-       <use href="#m8a154de592" x="120.058133" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="120.058133" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_2">
@@ -5725,7 +5785,7 @@ z
     <g id="xtick_3">
      <g id="line2d_7">
       <g>
-       <use href="#m8a154de592" x="170.113928" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="170.113928" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_3">
@@ -5773,7 +5833,7 @@ z
     <g id="xtick_4">
      <g id="line2d_8">
       <g>
-       <use href="#m8a154de592" x="245.197621" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="245.197621" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_4">
@@ -5789,7 +5849,7 @@ z
     <g id="xtick_5">
      <g id="line2d_9">
       <g>
-       <use href="#m8a154de592" x="320.281314" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="320.281314" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_5">
@@ -5805,7 +5865,7 @@ z
     <g id="xtick_6">
      <g id="line2d_10">
       <g>
-       <use href="#m8a154de592" x="395.365007" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="395.365007" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_6">
@@ -5821,7 +5881,7 @@ z
     <g id="xtick_7">
      <g id="line2d_11">
       <g>
-       <use href="#m8a154de592" x="445.420802" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="445.420802" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_7">
@@ -5837,7 +5897,7 @@ z
     <g id="xtick_8">
      <g id="line2d_12">
       <g>
-       <use href="#m8a154de592" x="495.476597" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="495.476597" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_8">
@@ -5853,7 +5913,7 @@ z
     <g id="xtick_9">
      <g id="line2d_13">
       <g>
-       <use href="#m8a154de592" x="570.56029" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="570.56029" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_9">
@@ -5869,7 +5929,7 @@ z
     <g id="xtick_10">
      <g id="line2d_14">
       <g>
-       <use href="#m8a154de592" x="620.616086" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="620.616086" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_10">
@@ -5885,7 +5945,7 @@ z
     <g id="xtick_11">
      <g id="line2d_15">
       <g>
-       <use href="#m8a154de592" x="670.671881" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m5781ea56f0" x="670.671881" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_11">
@@ -5938,16 +5998,16 @@ z
      <g id="line2d_16">
       <path d="M 34.963281 255.553061 
 L 705.710938 255.553061 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_17">
       <defs>
-       <path id="mba53838389" d="M 0 0 
+       <path id="m6c1a9ece43" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"></path>
       </defs>
       <g>
-       <use href="#mba53838389" x="34.963281" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="255.553061" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_12">
@@ -5961,11 +6021,11 @@ L -3.5 0
      <g id="line2d_18">
       <path d="M 34.963281 220.881171 
 L 705.710938 220.881171 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_19">
       <g>
-       <use href="#mba53838389" x="34.963281" y="220.881171" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="220.881171" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_13">
@@ -5979,11 +6039,11 @@ L 705.710938 220.881171
      <g id="line2d_20">
       <path d="M 34.963281 186.209281 
 L 705.710938 186.209281 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_21">
       <g>
-       <use href="#mba53838389" x="34.963281" y="186.209281" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="186.209281" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_14">
@@ -5997,11 +6057,11 @@ L 705.710938 186.209281
      <g id="line2d_22">
       <path d="M 34.963281 151.537392 
 L 705.710938 151.537392 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_23">
       <g>
-       <use href="#mba53838389" x="34.963281" y="151.537392" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="151.537392" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_15">
@@ -6015,11 +6075,11 @@ L 705.710938 151.537392
      <g id="line2d_24">
       <path d="M 34.963281 116.865502 
 L 705.710938 116.865502 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_25">
       <g>
-       <use href="#mba53838389" x="34.963281" y="116.865502" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="116.865502" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_16">
@@ -6054,11 +6114,11 @@ z
      <g id="line2d_26">
       <path d="M 34.963281 82.193612 
 L 705.710938 82.193612 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_27">
       <g>
-       <use href="#mba53838389" x="34.963281" y="82.193612" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="82.193612" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_17">
@@ -6099,11 +6159,11 @@ z
      <g id="line2d_28">
       <path d="M 34.963281 47.521722 
 L 705.710938 47.521722 
-" clip-path="url(#pafd9f28764)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"></path>
      </g>
      <g id="line2d_29">
       <g>
-       <use href="#mba53838389" x="34.963281" y="47.521722" style="stroke: #000000; stroke-width: 0.8"></use>
+       <use href="#m6c1a9ece43" x="34.963281" y="47.521722" style="stroke: #000000; stroke-width: 0.8"></use>
       </g>
      </g>
      <g id="text_18">
@@ -6505,7 +6565,7 @@ L 88.022424 255.553061
 L 88.022424 206.131475 
 L 51.982252 206.131475 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-1" class="infobulle"><title>exercice 2017, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 326,4 MD, soit 1,30 % du PIB</title>
     <path d="M 51.982252 206.131475 
@@ -6513,7 +6573,7 @@ L 88.022424 206.131475
 L 88.022424 161.049946 
 L 51.982252 161.049946 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-2" class="infobulle"><title>exercice 2017, rapport pour 2021 · Droits de douane : 382,3 MD, soit 0,37 % du PIB</title>
     <path d="M 51.982252 161.049946 
@@ -6521,7 +6581,7 @@ L 88.022424 161.049946
 L 88.022424 148.056148 
 L 51.982252 148.056148 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-3" class="infobulle"><title>exercice 2017, rapport pour 2021 · Impôt sur les sociétés : 559,8 MD, soit 0,55 % du PIB</title>
     <path d="M 51.982252 148.056148 
@@ -6529,7 +6589,7 @@ L 88.022424 148.056148
 L 88.022424 129.031244 
 L 51.982252 129.031244 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-4" class="infobulle"><title>exercice 2017, rapport pour 2021 · Impôt sur le revenu : 65,3 MD, soit 0,06 % du PIB</title>
     <path d="M 51.982252 129.031244 
@@ -6537,7 +6597,7 @@ L 88.022424 129.031244
 L 88.022424 126.810964 
 L 51.982252 126.810964 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-5" class="infobulle"><title>exercice 2018, rapport pour 2021 · Droit de consommation : 1 806,4 MD, soit 1,60 % du PIB</title>
     <path d="M 102.038047 255.553061 
@@ -6545,7 +6605,7 @@ L 138.078219 255.553061
 L 138.078219 200.120723 
 L 102.038047 200.120723 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-6" class="infobulle"><title>exercice 2018, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 616,8 MD, soit 1,43 % du PIB</title>
     <path d="M 102.038047 200.120723 
@@ -6553,7 +6613,7 @@ L 138.078219 200.120723
 L 138.078219 150.505325 
 L 102.038047 150.505325 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-7" class="infobulle"><title>exercice 2018, rapport pour 2021 · Droits de douane : 834,8 MD, soit 0,74 % du PIB</title>
     <path d="M 102.038047 150.505325 
@@ -6561,7 +6621,7 @@ L 138.078219 150.505325
 L 138.078219 124.88709 
 L 102.038047 124.88709 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-8" class="infobulle"><title>exercice 2018, rapport pour 2021 · Impôt sur les sociétés : 551,2 MD, soit 0,49 % du PIB</title>
     <path d="M 102.038047 124.88709 
@@ -6569,7 +6629,7 @@ L 138.078219 124.88709
 L 138.078219 107.972463 
 L 102.038047 107.972463 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-9" class="infobulle"><title>exercice 2018, rapport pour 2021 · Impôt sur le revenu : 73,5 MD, soit 0,07 % du PIB</title>
     <path d="M 102.038047 107.972463 
@@ -6577,7 +6637,7 @@ L 138.078219 107.972463
 L 138.078219 105.716782 
 L 102.038047 105.716782 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-10" class="infobulle"><title>exercice 2019, rapport pour 2021 · Droit de consommation : 2 007,4 MD, soit 1,63 % du PIB</title>
     <path d="M 152.093842 255.553061 
@@ -6585,7 +6645,7 @@ L 188.134015 255.553061
 L 188.134015 198.954157 
 L 152.093842 198.954157 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-11" class="infobulle"><title>exercice 2019, rapport pour 2021 · Taxe sur la valeur ajoutée : 1 532,7 MD, soit 1,25 % du PIB</title>
     <path d="M 152.093842 198.954157 
@@ -6593,7 +6653,7 @@ L 188.134015 198.954157
 L 188.134015 155.737798 
 L 152.093842 155.737798 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-12" class="infobulle"><title>exercice 2019, rapport pour 2021 · Droits de douane : 815,0 MD, soit 0,66 % du PIB</title>
     <path d="M 152.093842 155.737798 
@@ -6601,7 +6661,7 @@ L 188.134015 155.737798
 L 188.134015 132.757171 
 L 152.093842 132.757171 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-13" class="infobulle"><title>exercice 2019, rapport pour 2021 · Impôt sur les sociétés : 350,5 MD, soit 0,29 % du PIB</title>
     <path d="M 152.093842 132.757171 
@@ -6609,7 +6669,7 @@ L 188.134015 132.757171
 L 188.134015 122.873497 
 L 152.093842 122.873497 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-14" class="infobulle"><title>exercice 2019, rapport pour 2021 · Impôt sur le revenu : 6,7 MD, soit 0,01 % du PIB</title>
     <path d="M 152.093842 122.873497 
@@ -6617,7 +6677,7 @@ L 188.134015 122.873497
 L 188.134015 122.68594 
 L 152.093842 122.68594 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-16" class="infobulle"><title>exercice 2020, rapport pour 2022 · total d'introduction : 4 225 MD, non réparti</title>
     <path d="M 227.177535 255.553061 
@@ -6625,7 +6685,7 @@ L 263.217708 255.553061
 L 263.217708 132.9705 
 L 227.177535 132.9705 
 z
-" clip-path="url(#pafd9f28764)" style="fill: url(#hb48ffaf8ba); stroke: #57606a; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: url(#hf6cdc4659c); stroke: #57606a; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-18" class="infobulle"><title>exercice 2021, rapport pour 2023 · total d'introduction : 7 745 MD, non réparti</title>
     <path d="M 302.261228 255.553061 
@@ -6633,7 +6693,7 @@ L 338.3014 255.553061
 L 338.3014 51.414094 
 L 302.261228 51.414094 
 z
-" clip-path="url(#pafd9f28764)" style="fill: url(#hb48ffaf8ba); stroke: #57606a; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: url(#hf6cdc4659c); stroke: #57606a; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-20" class="infobulle"><title>exercice 2020, rapport pour 2024 · Droit de consommation : 1 893,5 MD, soit 1,58 % du PIB</title>
     <path d="M 377.344921 255.553061 
@@ -6641,7 +6701,7 @@ L 413.385093 255.553061
 L 413.385093 200.616374 
 L 377.344921 200.616374 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-21" class="infobulle"><title>exercice 2020, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 574,3 MD, soit 1,32 % du PIB</title>
     <path d="M 377.344921 200.616374 
@@ -6649,7 +6709,7 @@ L 413.385093 200.616374
 L 413.385093 154.939239 
 L 377.344921 154.939239 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-22" class="infobulle"><title>exercice 2020, rapport pour 2024 · Droits de douane : 790,2 MD, soit 0,66 % du PIB</title>
     <path d="M 377.344921 154.939239 
@@ -6657,7 +6717,7 @@ L 413.385093 154.939239
 L 413.385093 132.011542 
 L 377.344921 132.011542 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-23" class="infobulle"><title>exercice 2020, rapport pour 2024 · Impôt sur les sociétés : 445,4 MD, soit 0,37 % du PIB</title>
     <path d="M 377.344921 132.011542 
@@ -6665,7 +6725,7 @@ L 413.385093 132.011542
 L 413.385093 119.089425 
 L 377.344921 119.089425 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-24" class="infobulle"><title>exercice 2020, rapport pour 2024 · Impôt sur le revenu : 92,1 MD, soit 0,08 % du PIB</title>
     <path d="M 377.344921 119.089425 
@@ -6673,7 +6733,7 @@ L 413.385093 119.089425
 L 413.385093 116.417996 
 L 377.344921 116.417996 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-25" class="infobulle"><title>exercice 2021, rapport pour 2024 · Droit de consommation : 2 869,0 MD, soit 2,18 % du PIB</title>
     <path d="M 427.400716 255.553061 
@@ -6681,7 +6741,7 @@ L 463.440889 255.553061
 L 463.440889 179.933451 
 L 427.400716 179.933451 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-26" class="infobulle"><title>exercice 2021, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 625,6 MD, soit 1,24 % du PIB</title>
     <path d="M 427.400716 179.933451 
@@ -6689,7 +6749,7 @@ L 463.440889 179.933451
 L 463.440889 137.086883 
 L 427.400716 137.086883 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-27" class="infobulle"><title>exercice 2021, rapport pour 2024 · Droits de douane : 937,1 MD, soit 0,71 % du PIB</title>
     <path d="M 427.400716 137.086883 
@@ -6697,7 +6757,7 @@ L 463.440889 137.086883
 L 463.440889 112.386121 
 L 427.400716 112.386121 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-28" class="infobulle"><title>exercice 2021, rapport pour 2024 · Impôt sur les sociétés : 325,8 MD, soit 0,25 % du PIB</title>
     <path d="M 427.400716 112.386121 
@@ -6705,7 +6765,7 @@ L 463.440889 112.386121
 L 463.440889 103.798526 
 L 427.400716 103.798526 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-29" class="infobulle"><title>exercice 2021, rapport pour 2024 · Impôt sur le revenu : 115,4 MD, soit 0,09 % du PIB</title>
     <path d="M 427.400716 103.798526 
@@ -6713,7 +6773,7 @@ L 463.440889 103.798526
 L 463.440889 100.757132 
 L 427.400716 100.757132 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-30" class="infobulle"><title>exercice 2022, rapport pour 2024 · Droit de consommation : 2 587,7 MD, soit 1,86 % du PIB</title>
     <path d="M 477.456511 255.553061 
@@ -6721,7 +6781,7 @@ L 513.496684 255.553061
 L 513.496684 191.211928 
 L 477.456511 191.211928 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-31" class="infobulle"><title>exercice 2022, rapport pour 2024 · Taxe sur la valeur ajoutée : 1 933,9 MD, soit 1,39 % du PIB</title>
     <path d="M 477.456511 191.211928 
@@ -6729,7 +6789,7 @@ L 513.496684 191.211928
 L 513.496684 143.126025 
 L 477.456511 143.126025 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-32" class="infobulle"><title>exercice 2022, rapport pour 2024 · Droits de douane : 1 411,9 MD, soit 1,01 % du PIB</title>
     <path d="M 477.456511 143.126025 
@@ -6737,7 +6797,7 @@ L 513.496684 143.126025
 L 513.496684 108.019607 
 L 477.456511 108.019607 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-33" class="infobulle"><title>exercice 2022, rapport pour 2024 · Impôt sur les sociétés : 367,8 MD, soit 0,26 % du PIB</title>
     <path d="M 477.456511 108.019607 
@@ -6745,7 +6805,7 @@ L 513.496684 108.019607
 L 513.496684 98.875564 
 L 477.456511 98.875564 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-34" class="infobulle"><title>exercice 2022, rapport pour 2024 · Impôt sur le revenu : 59,9 MD, soit 0,04 % du PIB</title>
     <path d="M 477.456511 98.875564 
@@ -6753,7 +6813,7 @@ L 513.496684 98.875564
 L 513.496684 97.385447 
 L 477.456511 97.385447 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-36" class="infobulle"><title>exercice 2021, rapport pour 2025 · Droit de consommation : 2 869,0 MD, soit 2,18 % du PIB</title>
     <path d="M 552.540204 255.553061 
@@ -6761,7 +6821,7 @@ L 588.580377 255.553061
 L 588.580377 179.933451 
 L 552.540204 179.933451 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-37" class="infobulle"><title>exercice 2021, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 625,6 MD, soit 1,24 % du PIB</title>
     <path d="M 552.540204 179.933451 
@@ -6769,7 +6829,7 @@ L 588.580377 179.933451
 L 588.580377 137.086883 
 L 552.540204 137.086883 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-38" class="infobulle"><title>exercice 2021, rapport pour 2025 · Droits de douane : 937,1 MD, soit 0,71 % du PIB</title>
     <path d="M 552.540204 137.086883 
@@ -6777,7 +6837,7 @@ L 588.580377 137.086883
 L 588.580377 112.386121 
 L 552.540204 112.386121 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-39" class="infobulle"><title>exercice 2021, rapport pour 2025 · Impôt sur les sociétés : 325,8 MD, soit 0,25 % du PIB</title>
     <path d="M 552.540204 112.386121 
@@ -6785,7 +6845,7 @@ L 588.580377 112.386121
 L 588.580377 103.798526 
 L 552.540204 103.798526 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-40" class="infobulle"><title>exercice 2021, rapport pour 2025 · Impôt sur le revenu : 115,2 MD, soit 0,09 % du PIB</title>
     <path d="M 552.540204 103.798526 
@@ -6793,7 +6853,7 @@ L 588.580377 103.798526
 L 588.580377 100.761033 
 L 552.540204 100.761033 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-41" class="infobulle"><title>exercice 2022, rapport pour 2025 · Droit de consommation : 2 615,3 MD, soit 1,88 % du PIB</title>
     <path d="M 602.595999 255.553061 
@@ -6801,7 +6861,7 @@ L 638.636172 255.553061
 L 638.636172 190.524455 
 L 602.595999 190.524455 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-42" class="infobulle"><title>exercice 2022, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 604,4 MD, soit 1,15 % du PIB</title>
     <path d="M 602.595999 190.524455 
@@ -6809,7 +6869,7 @@ L 638.636172 190.524455
 L 638.636172 150.632182 
 L 602.595999 150.632182 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-43" class="infobulle"><title>exercice 2022, rapport pour 2025 · Droits de douane : 1 452,6 MD, soit 1,04 % du PIB</title>
     <path d="M 602.595999 150.632182 
@@ -6817,7 +6877,7 @@ L 638.636172 150.632182
 L 638.636172 114.515428 
 L 602.595999 114.515428 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-44" class="infobulle"><title>exercice 2022, rapport pour 2025 · Impôt sur les sociétés : 363,1 MD, soit 0,26 % du PIB</title>
     <path d="M 602.595999 114.515428 
@@ -6825,7 +6885,7 @@ L 638.636172 114.515428
 L 638.636172 105.487402 
 L 602.595999 105.487402 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-45" class="infobulle"><title>exercice 2022, rapport pour 2025 · Impôt sur le revenu : 134,6 MD, soit 0,10 % du PIB</title>
     <path d="M 602.595999 105.487402 
@@ -6833,7 +6893,7 @@ L 638.636172 105.487402
 L 638.636172 102.14037 
 L 602.595999 102.14037 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-46" class="infobulle"><title>exercice 2023, rapport pour 2025 · Droit de consommation : 2 632,8 MD, soit 1,76 % du PIB</title>
     <path d="M 652.651795 255.553061 
@@ -6841,7 +6901,7 @@ L 688.691967 255.553061
 L 688.691967 194.612991 
 L 652.651795 194.612991 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bc4c00; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-47" class="infobulle"><title>exercice 2023, rapport pour 2025 · Taxe sur la valeur ajoutée : 1 565,9 MD, soit 1,05 % du PIB</title>
     <path d="M 652.651795 194.612991 
@@ -6849,7 +6909,7 @@ L 688.691967 194.612991
 L 688.691967 158.368485 
 L 652.651795 158.368485 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #0969da; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-48" class="infobulle"><title>exercice 2023, rapport pour 2025 · Droits de douane : 1 517,4 MD, soit 1,01 % du PIB</title>
     <path d="M 652.651795 158.368485 
@@ -6857,7 +6917,7 @@ L 688.691967 158.368485
 L 688.691967 123.246606 
 L 652.651795 123.246606 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #1a7f37; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-49" class="infobulle"><title>exercice 2023, rapport pour 2025 · Impôt sur les sociétés : 337,7 MD, soit 0,23 % du PIB</title>
     <path d="M 652.651795 123.246606 
@@ -6865,7 +6925,7 @@ L 688.691967 123.246606
 L 688.691967 115.429519 
 L 652.651795 115.429519 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #8250df; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="ib-50" class="infobulle"><title>exercice 2023, rapport pour 2025 · Impôt sur le revenu : 111,0 MD, soit 0,07 % du PIB</title>
     <path d="M 652.651795 115.429519 
@@ -6873,7 +6933,7 @@ L 688.691967 115.429519
 L 688.691967 112.861005 
 L 652.651795 112.861005 
 z
-" clip-path="url(#pafd9f28764)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
+" clip-path="url(#p42e9a77ad0)" style="fill: #bf8700; stroke: #ffffff; stroke-linejoin: miter"></path>
    </g>
    <g id="patch_3">
     <path d="M 34.963281 255.553061 
@@ -7641,35 +7701,35 @@ z
    </g>
    <g id="ib-15" class="infobulle"><title>exercice 2019 · ratio imprimé par le rapport pour 2021 : 4,14 %</title>
     <defs>
-     <path id="mfc85ce7340" d="M -0 3.889087 
+     <path id="m5b9df67ccb" d="M -0 3.889087 
 L 3.889087 0 
 L 0 -3.889087 
 L -3.889087 -0 
 z
 " style="stroke: #1f2328; stroke-linejoin: miter"></path>
     </defs>
-    <g clip-path="url(#pafd9f28764)">
-     <use href="#mfc85ce7340" x="170.113928" y="112.011437" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#p42e9a77ad0)">
+     <use href="#m5b9df67ccb" x="170.113928" y="112.011437" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-17" class="infobulle"><title>exercice 2020 · ratio imprimé par le rapport pour 2022 : 3,60 %</title>
-    <g clip-path="url(#pafd9f28764)">
-     <use href="#mfc85ce7340" x="245.197621" y="130.734258" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#p42e9a77ad0)">
+     <use href="#m5b9df67ccb" x="245.197621" y="130.734258" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-19" class="infobulle"><title>exercice 2021 · ratio imprimé par le rapport pour 2023 : 5,92 %</title>
-    <g clip-path="url(#pafd9f28764)">
-     <use href="#mfc85ce7340" x="320.281314" y="50.295473" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#p42e9a77ad0)">
+     <use href="#m5b9df67ccb" x="320.281314" y="50.295473" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-35" class="infobulle"><title>exercice 2022 · ratio imprimé par le rapport pour 2024 : 4,40 %</title>
-    <g clip-path="url(#pafd9f28764)">
-     <use href="#mfc85ce7340" x="495.476597" y="102.996746" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#p42e9a77ad0)">
+     <use href="#m5b9df67ccb" x="495.476597" y="102.996746" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="ib-51" class="infobulle"><title>exercice 2023 · ratio imprimé par le rapport pour 2025 : 3,89 %</title>
-    <g clip-path="url(#pafd9f28764)">
-     <use href="#mfc85ce7340" x="670.671881" y="120.67941" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+    <g clip-path="url(#p42e9a77ad0)">
+     <use href="#m5b9df67ccb" x="670.671881" y="120.67941" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
     </g>
    </g>
    <g id="legend_1">
@@ -7958,7 +8018,7 @@ L 339.151578 332.332421
 L 339.151578 327.012421 
 L 323.951578 327.012421 
 z
-" style="fill: url(#hb48ffaf8ba); stroke: #57606a; stroke-linejoin: miter"></path>
+" style="fill: url(#hf6cdc4659c); stroke: #57606a; stroke-linejoin: miter"></path>
     </g>
     <g id="text_42">
      <!-- total d'introduction du rapport, non réparti par impôt -->
@@ -8021,7 +8081,7 @@ z
     </g>
     <g id="line2d_30">
      <g>
-      <use href="#mfc85ce7340" x="331.551578" y="341.377014" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
+      <use href="#m5b9df67ccb" x="331.551578" y="341.377014" style="fill: #ffffff; stroke: #1f2328; stroke-linejoin: miter"></use>
      </g>
     </g>
     <g id="text_43">
@@ -8219,12 +8279,12 @@ z
   </g>
  </g>
  <defs>
-  <clippath id="pafd9f28764">
+  <clippath id="p42e9a77ad0">
    <rect x="34.963281" y="18.480547" width="670.747656" height="237.072514"></rect>
   </clippath>
  </defs>
  <defs>
-  <pattern id="hb48ffaf8ba" patternunits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+  <pattern id="hf6cdc4659c" patternunits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="none"></rect>
    <path d="M -36 36 
 L 36 -36 
@@ -8293,652 +8353,107 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/fig_depenses_fiscales_total.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_f64330a1_388a_436a_a34a_6c9d8a11216b" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_e8f53820_11bc_4e48_91ba_5e6c13b4fcb6" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_f64330a1_388a_436a_a34a_6c9d8a11216b_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Rapport annexé au projet de loi de finances pour
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Exercice
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Périmètre
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Droit de consommation (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Taxe sur la valeur ajoutée (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Droits de douane (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Impôt sur les sociétés (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Impôt sur le revenu (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Recettes fiscales de l’État (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total,&nbsp;% des recettes fiscales (calculé)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-% des ressources fiscales imprimé par le rapport
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-PIB (MD)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Base du PIB
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Total,&nbsp;% du PIB (calculé)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-% du PIB imprimé par le rapport
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2017
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-médicaments et engrais comptés
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1454.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1326.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-382.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-559.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-65.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3787.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-21186.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.88
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-102011.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.71
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2018
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-médicaments et engrais comptés
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1806.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1616.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-834.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-551.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-73.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4882.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-24503.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19.93
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-112985.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.32
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2019
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-médicaments et engrais comptés
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2007.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1532.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-815.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-350.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4712.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-28900.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16.31
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16.30
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-122969.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.83
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.14
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-total d’introduction&nbsp;; périmètre non établi
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4225.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-27147.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-15.56
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18.06
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-119502.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.54
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.60
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-total d’introduction&nbsp;; périmètre non établi
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-7745.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30404.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-25.47
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-25.13
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-131544.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5.89
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5.92
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2020
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-hors médicaments et engrais
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1893.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1574.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-790.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-445.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-92.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4795.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-27147.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.66
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-119502.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.01
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-hors médicaments et engrais
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2869.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1625.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-937.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-325.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-115.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5872.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30404.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19.32
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-131544.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.46
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2024
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-hors médicaments et engrais
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2587.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1933.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1411.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-367.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-59.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6361.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-35449.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.94
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.94
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-139444.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.56
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.40
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2021
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-hors médicaments et engrais
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2869.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1625.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-937.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-325.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-115.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5872.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-30404.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-19.32
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-131544.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.46
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2022
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-hors médicaments et engrais
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2615.3
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1604.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1452.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-363.1
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-134.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6170.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-35449.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-17.41
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-139444.5
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.42
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-NaN
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-2025
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2023
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-hors médicaments et engrais
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-2632.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1565.9
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-1517.4
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-337.7
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-111.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-6164.8
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-38037.2
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16.21
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-16.20
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-149793.6
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-base 2015, non rétropolée
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-4.12
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-3.89
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_f64330a1_388a_436a_a34a_6c9d8a11216b")?.removeAttribute("hidden");document.getElementById("itables_f64330a1_388a_436a_a34a_6c9d8a11216b_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_e8f53820_11bc_4e48_91ba_5e6c13b4fcb6_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Rapport annexé au projet de loi de finances pour</th>
+      <th style="border:1px solid #ddd;padding:8px">Exercice</th>
+      <th style="border:1px solid #ddd;padding:8px">Périmètre</th>
+      <th style="border:1px solid #ddd;padding:8px">Droit de consommation (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taxe sur la valeur ajoutée (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Droits de douane (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Impôt sur les sociétés (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Impôt sur le revenu (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Total (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Recettes fiscales de l'État (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Total, % des recettes fiscales (calculé)</th>
+      <th style="border:1px solid #ddd;padding:8px">% des ressources fiscales imprimé par le rapport</th>
+      <th style="border:1px solid #ddd;padding:8px">PIB (MD)</th>
+      <th style="border:1px solid #ddd;padding:8px">Base du PIB</th>
+      <th style="border:1px solid #ddd;padding:8px">Total, % du PIB (calculé)</th>
+      <th style="border:1px solid #ddd;padding:8px">% du PIB imprimé par le rapport</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">médicaments et engrais comptés</td><td style="border:1px solid #ddd;padding:8px">1454.1</td><td style="border:1px solid #ddd;padding:8px">1326.4</td><td style="border:1px solid #ddd;padding:8px">382.3</td><td style="border:1px solid #ddd;padding:8px">559.8</td><td style="border:1px solid #ddd;padding:8px">65.3</td><td style="border:1px solid #ddd;padding:8px">3787.8</td><td style="border:1px solid #ddd;padding:8px">21186.5</td><td style="border:1px solid #ddd;padding:8px">17.88</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">102011.5</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">3.71</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">médicaments et engrais comptés</td><td style="border:1px solid #ddd;padding:8px">1806.4</td><td style="border:1px solid #ddd;padding:8px">1616.8</td><td style="border:1px solid #ddd;padding:8px">834.8</td><td style="border:1px solid #ddd;padding:8px">551.2</td><td style="border:1px solid #ddd;padding:8px">73.5</td><td style="border:1px solid #ddd;padding:8px">4882.7</td><td style="border:1px solid #ddd;padding:8px">24503.3</td><td style="border:1px solid #ddd;padding:8px">19.93</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">112985.5</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.32</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">médicaments et engrais comptés</td><td style="border:1px solid #ddd;padding:8px">2007.4</td><td style="border:1px solid #ddd;padding:8px">1532.7</td><td style="border:1px solid #ddd;padding:8px">815.0</td><td style="border:1px solid #ddd;padding:8px">350.5</td><td style="border:1px solid #ddd;padding:8px">6.7</td><td style="border:1px solid #ddd;padding:8px">4712.3</td><td style="border:1px solid #ddd;padding:8px">28900.9</td><td style="border:1px solid #ddd;padding:8px">16.31</td><td style="border:1px solid #ddd;padding:8px">16.30</td><td style="border:1px solid #ddd;padding:8px">122969.3</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">3.83</td><td style="border:1px solid #ddd;padding:8px">4.14</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">total d'introduction ; périmètre non établi</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">4225.0</td><td style="border:1px solid #ddd;padding:8px">27147.0</td><td style="border:1px solid #ddd;padding:8px">15.56</td><td style="border:1px solid #ddd;padding:8px">18.06</td><td style="border:1px solid #ddd;padding:8px">119502.1</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">3.54</td><td style="border:1px solid #ddd;padding:8px">3.60</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">total d'introduction ; périmètre non établi</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">7745.0</td><td style="border:1px solid #ddd;padding:8px">30404.8</td><td style="border:1px solid #ddd;padding:8px">25.47</td><td style="border:1px solid #ddd;padding:8px">25.13</td><td style="border:1px solid #ddd;padding:8px">131544.6</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">5.89</td><td style="border:1px solid #ddd;padding:8px">5.92</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">hors médicaments et engrais</td><td style="border:1px solid #ddd;padding:8px">1893.5</td><td style="border:1px solid #ddd;padding:8px">1574.3</td><td style="border:1px solid #ddd;padding:8px">790.2</td><td style="border:1px solid #ddd;padding:8px">445.4</td><td style="border:1px solid #ddd;padding:8px">92.1</td><td style="border:1px solid #ddd;padding:8px">4795.5</td><td style="border:1px solid #ddd;padding:8px">27147.0</td><td style="border:1px solid #ddd;padding:8px">17.66</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">119502.1</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.01</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">hors médicaments et engrais</td><td style="border:1px solid #ddd;padding:8px">2869.0</td><td style="border:1px solid #ddd;padding:8px">1625.6</td><td style="border:1px solid #ddd;padding:8px">937.1</td><td style="border:1px solid #ddd;padding:8px">325.8</td><td style="border:1px solid #ddd;padding:8px">115.4</td><td style="border:1px solid #ddd;padding:8px">5872.9</td><td style="border:1px solid #ddd;padding:8px">30404.8</td><td style="border:1px solid #ddd;padding:8px">19.32</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">131544.6</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.46</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">hors médicaments et engrais</td><td style="border:1px solid #ddd;padding:8px">2587.7</td><td style="border:1px solid #ddd;padding:8px">1933.9</td><td style="border:1px solid #ddd;padding:8px">1411.9</td><td style="border:1px solid #ddd;padding:8px">367.8</td><td style="border:1px solid #ddd;padding:8px">59.9</td><td style="border:1px solid #ddd;padding:8px">6361.2</td><td style="border:1px solid #ddd;padding:8px">35449.4</td><td style="border:1px solid #ddd;padding:8px">17.94</td><td style="border:1px solid #ddd;padding:8px">17.94</td><td style="border:1px solid #ddd;padding:8px">139444.5</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.56</td><td style="border:1px solid #ddd;padding:8px">4.40</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">hors médicaments et engrais</td><td style="border:1px solid #ddd;padding:8px">2869.0</td><td style="border:1px solid #ddd;padding:8px">1625.6</td><td style="border:1px solid #ddd;padding:8px">937.1</td><td style="border:1px solid #ddd;padding:8px">325.8</td><td style="border:1px solid #ddd;padding:8px">115.2</td><td style="border:1px solid #ddd;padding:8px">5872.8</td><td style="border:1px solid #ddd;padding:8px">30404.8</td><td style="border:1px solid #ddd;padding:8px">19.32</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">131544.6</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.46</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">hors médicaments et engrais</td><td style="border:1px solid #ddd;padding:8px">2615.3</td><td style="border:1px solid #ddd;padding:8px">1604.4</td><td style="border:1px solid #ddd;padding:8px">1452.6</td><td style="border:1px solid #ddd;padding:8px">363.1</td><td style="border:1px solid #ddd;padding:8px">134.6</td><td style="border:1px solid #ddd;padding:8px">6170.0</td><td style="border:1px solid #ddd;padding:8px">35449.4</td><td style="border:1px solid #ddd;padding:8px">17.41</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">139444.5</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.42</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">hors médicaments et engrais</td><td style="border:1px solid #ddd;padding:8px">2632.8</td><td style="border:1px solid #ddd;padding:8px">1565.9</td><td style="border:1px solid #ddd;padding:8px">1517.4</td><td style="border:1px solid #ddd;padding:8px">337.7</td><td style="border:1px solid #ddd;padding:8px">111.0</td><td style="border:1px solid #ddd;padding:8px">6164.8</td><td style="border:1px solid #ddd;padding:8px">38037.2</td><td style="border:1px solid #ddd;padding:8px">16.21</td><td style="border:1px solid #ddd;padding:8px">16.20</td><td style="border:1px solid #ddd;padding:8px">149793.6</td><td style="border:1px solid #ddd;padding:8px">base 2015, non rétropolée</td><td style="border:1px solid #ddd;padding:8px">4.12</td><td style="border:1px solid #ddd;padding:8px">3.89</td></tr>
+</tbody></table></div><script>document.getElementById("itables_e8f53820_11bc_4e48_91ba_5e6c13b4fcb6")?.removeAttribute("hidden");document.getElementById("itables_e8f53820_11bc_4e48_91ba_5e6c13b4fcb6_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_f64330a1_388a_436a_a34a_6c9d8a11216b:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_e8f53820_11bc_4e48_91ba_5e6c13b4fcb6:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -8961,6 +8476,7 @@ base 2015, non rétropolée
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">
