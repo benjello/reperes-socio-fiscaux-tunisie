@@ -1,28 +1,77 @@
 {
+ "#resultats": {
+  "_accidents_travail.qmd": "84ba220169a45c41bbaf6211415b387c2bdca82c",
+  "_assiette.qmd": "7bc71a299f61379e5391e33666513504b1ebd75f",
+  "_autres_branches.qmd": "9cebd0cbe1680f604c282135bca731b59bbfa4ed",
+  "_bilan.qmd": "ecbad6f12e9ef51723a7481de90c605228d95d93",
+  "_maladie.qmd": "10897ccc3626d57d870dc8ff8086231f641d1354",
+  "_pensions.qmd": "22a231f558351b7f7f33b7c8f8811511e68f3154",
+  "_regimes.qmd": "86d28e61dc1fe2ea4bb2cb69a55310420e639030",
+  "_taux_global.qmd": "850e6ccc0a070922fb514fea38c6123566de9016",
+  "index.qmd": "b1a68f192dcd52c40199c08761af2a7b6d8655f7"
+ },
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
-  "site/ar/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd"
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_echelles.csv": "c07d92e5c9eea7d4d886ac08b6c5a618998f7429",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_echelles.csv.yml": "fbaf06d5d7cf20eeb09f9a92c76a4959b7cd059e",
+  "site/ar/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
  },
- "_assiette.qmd": {},
- "_autres_branches.qmd": {},
+ "_assiette.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+ },
+ "_autres_branches.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+ },
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/figdata/fig_cotisations_branches_1990_2004.csv": "a2e33112dc7ee11edae4e6d4c47455348e9cc209",
+  "site/ar/cotisations_sociales/figdata/fig_cotisations_branches_1990_2004.csv.yml": "ca0c89d3359ef29c610b3884664d157ed67dc9cb",
+  "site/ar/cotisations_sociales/figdata/fig_cotisations_cnss.csv": "d5636b7ae42fb9b54c89116af0940ee99d852f10",
+  "site/ar/cotisations_sociales/figdata/fig_cotisations_cnss.csv.yml": "059fe9175041be9bd8c277b634e55b6d7dd92e30",
+  "site/ar/cotisations_sociales/figdata/fig_effectifs_par_regime.csv": "bb0e5839c59cb203c5472045e438a19edb10441b",
+  "site/ar/cotisations_sociales/figdata/fig_effectifs_par_regime.csv.yml": "9efad09e723d54c7e44f542cc5c8dfa24968085d",
+  "site/ar/cotisations_sociales/figdata/fig_pensions_vs_cotisations.csv": "877214273bdd8fc1a37cec726db0c0edb68df339",
+  "site/ar/cotisations_sociales/figdata/fig_pensions_vs_cotisations.csv.yml": "a125495cfb5be372b8f086a45d2e05d9724a19fb",
   "site/ar/cotisations_sociales/figures/cotisations_branches_1990_2004.py": "946865ffa81e1ceeec82c6186d1ebf7b0320fe43",
   "site/ar/cotisations_sociales/figures/cotisations_encaissees.py": "4c1f247cbe9852afbc9e7c8dc92aa9ec7d42a58d",
   "site/ar/cotisations_sociales/figures/effectifs_par_regime.py": "ad185e6101a8e63394d5f591546ca8040c8369b1",
-  "site/ar/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a"
+  "site/ar/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
  },
- "_maladie.qmd": {},
- "_pensions.qmd": {},
- "_regimes.qmd": {},
- "_taux_global.qmd": {},
+ "_maladie.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+ },
+ "_pensions.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+ },
+ "_regimes.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+ },
+ "_taux_global.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+ },
  "index.qmd": {
-  "site/ar/cotisations_sociales/_encadre_caisses.qmd": "60f8151a3946d1e8cdd07f5b48330792b987ba3c"
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/_encadre_caisses.qmd": "60f8151a3946d1e8cdd07f5b48330792b987ba3c",
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
  }
 }

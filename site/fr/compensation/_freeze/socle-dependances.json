@@ -1,4 +1,14 @@
 {
+ "#resultats": {
+  "_carburants.qmd": "ac66eaf8850f1c4ef93f55660ea65e9849868100",
+  "_depense.qmd": "dd4ce06fcecf0e31698a2a48b98228aefc219b3f",
+  "_electricite_gaz.qmd": "11df229c1ebe827d6a26081ca59fa45e4d1007cc",
+  "_exterieurs.qmd": "6041fc9a2a001016dc1e44d0e1ab310dffab7b8a",
+  "_incidence.qmd": "e4485359ddd32b8601c10baf7bfab747b344c6fe",
+  "_institution.qmd": "3691910a0fba28e8146042421c0fd359460bd0ac",
+  "_produits_base.qmd": "458f5edef1611e81d12ab67598f8ddeea74805c2",
+  "_transport.qmd": "bfa990ee1b74621fac76a36274bdb81c6ce68a5b"
+ },
  "_carburants.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",

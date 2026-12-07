@@ -1,4 +1,12 @@
 {
+ "#resultats": {
+  "_budgets.qmd": "09395b775ab336de7be4cb0a0fcfbc141cfbe605",
+  "_histoire.qmd": "c3441b6a3376a721ab1643fb364f69f56fd5f6cf",
+  "_impots_activite.qmd": "76738cca61c046976286a3613f3a31164ed06280",
+  "_impots_immeubles.qmd": "0b7e47739de9916aeeba6dd02e3f0f7fb28b7b29",
+  "_taxes_redevances.qmd": "1671cfb4da26689f788a65fc815e2ec0428fd936",
+  "_transferts.qmd": "9ec372065a426a796b8238172f6528d340fc00ab"
+ },
  "_budgets.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",

@@ -1,4 +1,11 @@
 {
+ "#resultats": {
+  "_aides.qmd": "ffa7d9ffce1eb57412c62560c9c70f1544c61a2c",
+  "_depense.qmd": "c297a8328d1b02118a228478797e0041b44061ba",
+  "_histoire.qmd": "e3e5b10dfeb708fbc7d87eced141c42b6d62e14a",
+  "_scolaire.qmd": "fb57f1226c027476be8fbe7b8b5deafc1b003739",
+  "_superieur.qmd": "94593aac488ea07e233d99f4fb4a57bdfaae3ff3"
+ },
  "_aides.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",

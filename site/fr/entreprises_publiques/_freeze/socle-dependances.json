@@ -1,4 +1,25 @@
 {
+ "#resultats": {
+  "_annexe_couverture.qmd": "7dafc695d18b45bc5ed9e175cd74d676cbe9244e",
+  "_annexe_liste.qmd": "a94eb7626513474a8e7828257b37aa30d6a534fe",
+  "_annexe_registre.qmd": "841e5c266b48ac70c17acb69baed514421336c5d",
+  "_autres_entreprises.qmd": "58fff75480fbcc9d7017fc9b753ffd35ad2730d8",
+  "_cessions.qmd": "25313fe26d148875d1e4801126418516b85fe562",
+  "_cotees.qmd": "368726cc90f92354976d127580ba846a4fa271bc",
+  "_eau_communications.qmd": "0d7186241b83b3a048b406a2dde268e19ff9cff9",
+  "_emploi_comptes.qmd": "2a373babe8c34132d611900a2b38c6997a393474",
+  "_etudes.qmd": "ec6211a2cc1eff6ee7eedf6366bdd494d4681894",
+  "_garanties.qmd": "761924162207355c15b3f97c1856034e43bc7fc5",
+  "_grandes_entreprises.qmd": "2040ae4b2ee931deb3759472317dc604d31ad482",
+  "_longue_periode.qmd": "34a20c501d1a57eb53f447f22a76673957e7897f",
+  "_offices.qmd": "1e3b0dbf670b78b12a1d257d5db28a3bc6fd3e71",
+  "_recettes.qmd": "0207983571bc4a1695d2b8c261ddcd602f565363",
+  "_secteur_financier.qmd": "df0023b65e64f8e95ef42169a05be0ed771a3e5e",
+  "_statut.qmd": "dbdfae94ae8f884e431730734a036cca97a20513",
+  "_transferts.qmd": "2c6b05c06d5e6ef6ed79006db2e09044663066d2",
+  "_transports.qmd": "d1ab470713428c3a34d36d8e878e7167187172dc",
+  "index.qmd": "6fcf96c97152209466b1a520604dda1d01e73fa3"
+ },
  "_annexe_couverture.qmd": {
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "site/fr/entreprises_publiques/figures/couverture.py": "956f523fd9b594e1e9480974ed80e8032d8152ff",

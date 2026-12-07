@@ -1,8 +1,19 @@
 {
+ "#resultats": {
+  "_comptes_longue_periode.qmd": "a5dcf8ca12eedb91adeba77dcb91baa99d0ef180"
+ },
  "_comptes_longue_periode.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "3634bcc6f379b2fbf9451f22f0421998b9046378",
+  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
+  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "site/ar/caisses/figdata/fig_cnss_assurances_sociales.csv": "ba8adf3deb0e4a32f872c5edb6c34223f49ba2f9",
+  "site/ar/caisses/figdata/fig_cnss_assurances_sociales.csv.yml": "3b8ea57c33fa7b9767e1339f8e19904fe3e301af",
+  "site/ar/caisses/figdata/fig_cnss_atmp_pst.csv": "d2f635731c28f25707ab0b3354c7c720b1eebe6d",
+  "site/ar/caisses/figdata/fig_cnss_atmp_pst.csv.yml": "3b8ea57c33fa7b9767e1339f8e19904fe3e301af",
+  "site/ar/caisses/figdata/fig_cnss_regimes.csv": "0cd16b35fbafb530b760bf03b3fa84941d83e23f",
+  "site/ar/caisses/figdata/fig_cnss_regimes.csv.yml": "3b8ea57c33fa7b9767e1339f8e19904fe3e301af",
   "site/ar/caisses/figures/cnss_assurances_sociales_1990_2004.py": "5458081ffcec8f452d6fbc36c5a2a15df0199f18",
   "site/ar/caisses/figures/cnss_atmp_pst_1995_2004.py": "5b1234956adf24bf2a3eda5082179426f3f79ec2",
   "site/ar/caisses/figures/cnss_regimes_1990_2004.py": "e1487fb046309868cec30637f10aff1f530c778a"
