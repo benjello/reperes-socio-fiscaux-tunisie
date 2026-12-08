@@ -185,8 +185,7 @@ figtools.figure_tabs(
 
 ### في الحسابات {#sec-cot-rendement-comptes}
 
-<!-- En attente de l'encadré arabe (reconstruire_comptes.py n'engendre que site/fr/encadres-comptes) :
-{{</* include ../encadres-comptes/cotisations-sociales.md */>}} -->
+{{< include ../encadres-comptes/cotisations-sociales.md >}}
 
 ### من المساهمات المقبوضة إلى أرقام الحسابات {#sec-cot-rendement-passage}
 

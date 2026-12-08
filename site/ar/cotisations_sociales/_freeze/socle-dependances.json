@@ -3,7 +3,7 @@
   "_accidents_travail.qmd": "84ba220169a45c41bbaf6211415b387c2bdca82c",
   "_assiette.qmd": "7bc71a299f61379e5391e33666513504b1ebd75f",
   "_autres_branches.qmd": "9cebd0cbe1680f604c282135bca731b59bbfa4ed",
-  "_bilan.qmd": "cf3159781ee1b3822e88bea5968f5837afd635a1",
+  "_bilan.qmd": "8d5a57e1e3575e7c7396477990248c5fe6cc7c59",
   "_maladie.qmd": "10897ccc3626d57d870dc8ff8086231f641d1354",
   "_pensions.qmd": "22a231f558351b7f7f33b7c8f8811511e68f3154",
   "_regimes.qmd": "86d28e61dc1fe2ea4bb2cb69a55310420e639030",
@@ -51,7 +51,8 @@
   "site/ar/cotisations_sociales/figures/cotisations_encaissees.py": "4c1f247cbe9852afbc9e7c8dc92aa9ec7d42a58d",
   "site/ar/cotisations_sociales/figures/effectifs_par_regime.py": "ad185e6101a8e63394d5f591546ca8040c8369b1",
   "site/ar/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a",
-  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
+  "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a",
+  "site/ar/encadres-comptes/cotisations-sociales.md": "962a07c87484451463f54c28af717db498418315"
  },
  "_maladie.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",

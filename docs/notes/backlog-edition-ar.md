@@ -197,15 +197,36 @@ Git laissé prêt, non committé.
   - [x] Pilote M `cotisations_sociales/_bilan` (2026-12-06) : 1 appel (5 463 jetons), code restitué,
     parité 0, relu (6 retouches : الحسابات الوطنية, المؤجرين, المساهمات, accord, « من مشمولات »),
     volume rendu, recette OK ; registre `docs/notes/traduction-registre.csv` créé.
-  - [ ] **Encadrés « Dans les comptes » en arabe** : `reconstruire_comptes.py` n'engendre que
-    `site/fr/encadres-comptes/` (61) ; 26 chapitres FR les incluent. Dans `ar/_bilan`, l'inclusion
-    est en commentaire (section « في الحسابات » vide, signalée par la recette) : engendrer
-    `site/ar/encadres-comptes/` (libellés de `libelles-comptes.csv`) puis rétablir l'inclusion.
+  - [x] **Encadrés « Dans les comptes » en arabe** (2026-12-06, non commité) :
+    `reconstruire_comptes.py` engendre aussi `site/ar/encadres-comptes/` (43 postes, fonction
+    `ecrire_encadres_ar`, libellés de `site/ar/libelles-comptes.csv`, KeyError si clé absente) ;
+    test `TestEncadresArabes` (mêmes nombres que le FR, aucun mot latin) ; inclusion rétablie dans
+    `ar/cotisations_sociales/_bilan`, volume rendu, recette OK, parité 0.
+  - [ ] Phrases des encadrés arabes à relire (terminologue) : « تندرج هذه الآلية ضمن العملية »,
+    « ويقدّر المؤلَّف هذه الآلية بـ… », « لا قطاع رئيسي », « استعمالات القطاعات ».
+  - [ ] Encadrés `passage-*` (18, `scripts/expliquer_residus.py` → `site/fr/encadres-comptes/`) :
+    pas d'édition arabe ; à engendrer quand un chapitre AR les inclura (sections « passage »).
   - [ ] `cotisations_sociales/_accidents_travail` (R, rapport 0,11, 14 ancres manquantes) : renvoi
     `@sec-cot-at-travailleuses-agricoles` de `ar/_bilan` non résolu d'ici là. Aussi en M :
     `_maladie`, `_pensions` (sections « comptes » / « passage »), `_assiette`, `_regimes`.
-  - [ ] Pilote réel suivant : `caisses/_comptes_longue_periode` (R) ;
-    calibrer les prompts ; vérifier que les cellules de code envoyées sont bien masquées.
+  - [x] Pilote R `caisses/_comptes_longue_periode` (non commité) : 1 appel (26 298 jetons, sortie
+    12 433), 43 358 car. FR → 38 571 car. AR. Il y avait 2 divergences de parité (liens `#g-cnss`,
+    `#g-cnam` perdus), corrigées à la main ; parité 0 ; ancres FR toutes présentes ; code des
+    8 cellules identique au FR, chaînes et commentaires mis à part ; volume rendu, recette OK.
+    Relecture du terminologue : environ 50 retouches (القومية → الوطنية, التقني → الفني, الموازنة pour
+    « bilan », fautes de frappe, 2 contresens).
+  - [ ] Calibrer les consignes de `socle-traduire` d'après ce pilote :
+    - le modèle développe un sigle lié au glossaire et perd le lien (`la [CNSS](#g-cnss)` donne
+      « للـ صندوق … ») ;
+    - il emploie الحسابات القومية au lieu de الوطنية, et التقني au lieu de الفني ;
+    - il recopie des termes français entre parenthèses, par exemple « (lois de règlement) ».
+    À verser au socle (`backlog-traduction.md`).
+  - [ ] Glossaire : `charges-techniques` et `resultat-technique` sont provisoires. Il manque produits
+    techniques et solde technique (الرصيد الفني). Bilan = الموازنة n'est attesté par aucune source.
+    Les « emplois » de la CNSS donnent الاستخدامات dans le chapitre, contre الاستعمالات dans la table
+    des comptes : choisir.
+  - [ ] `_comptes_longue_periode` : passe de style à faire sur les notes de lecture longues, puis
+    relecture humaine.
   - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `socle-traduire etat`) après accord.
   - [ ] Contrôle terminologique naïf (sans flexions, 698 écarts sur 41 chapitres) : à affiner.
   - [ ] CI de traduction ou local seulement : à décider.

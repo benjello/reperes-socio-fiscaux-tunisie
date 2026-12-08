@@ -127,3 +127,18 @@ class TestReconstruction(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEncadresArabes(unittest.TestCase):
+    """Encadrés « في الحسابات » de l'édition arabe : un par poste, mêmes nombres que l'encadré français,
+    aucun libellé français (hors balisage)."""
+
+    def test_un_encadre_par_poste_memes_nombres(self):
+        import re
+        nombres = re.compile(r"\d[\d\u202f]*(?:,\d)?")
+        for p in lire("postes-comptables.csv"):
+            fr_ = (RACINE / "site" / "fr" / "encadres-comptes" / f"{p['poste']}.md").read_text(encoding="utf-8")
+            ar = (RACINE / "site" / "ar" / "encadres-comptes" / f"{p['poste']}.md").read_text(encoding="utf-8")
+            self.assertEqual(sorted(nombres.findall(fr_)), sorted(nombres.findall(ar)), p["poste"])
+            sans_balises = re.sub(r"\{[^}]*\}|\([^)]*\.html[^)]*\)|\b[A-Z]\.\d+\w*", "", ar)
+            self.assertNotRegex(sans_balises, r"[A-Za-zÀ-ÿ]{3,}", p["poste"])

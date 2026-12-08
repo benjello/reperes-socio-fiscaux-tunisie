@@ -511,6 +511,66 @@ def calculer(an: int, ed: str, secteurs: list[dict], snapshot: dict):
     return postes, lignes, controles, flux, erreurs
 
 
+ENCADRES_AR = RACINE / "site" / "ar" / "encadres-comptes"
+SUJETS_AR = {"snf": "وتسجّل فيها الشركات غير المالية", "sf": "وتسجّل فيها الشركات المالية",
+             "menages": "وتسجّل فيها الأسر", "rdm": "ويسجّل فيها بقية العالم"}
+
+
+def fin_encadre_ar(p: dict, an: int) -> str:
+    """fin_encadre() en arabe."""
+    if p["montant_reference"]:
+        return f"؛ ويقدّر المؤلَّف هذه الآلية بـ{fr(p['montant_reference'])}."
+    chiffrees = annees_chiffrees(p)
+    if len(chiffrees) == 1:
+        return f"؛ ويقدّر هذا البند سنة {chiffrees[0]}، لا السنة المرجعية {an}."
+    if chiffrees:
+        ans = liste_annees(chiffrees).replace(", ", "، ").replace(" et ", " و")
+        return f"؛ ويقدّر هذا البند السنوات {ans}، لا السنة المرجعية {an}."
+    return "؛ ولا يقدّر المؤلَّف هذه الآلية بالأرقام بعد."
+
+
+def ecrire_encadres_ar(postes: list[dict], qui: list[dict], cible_s13: dict, an: int, ed: str) -> None:
+    """Encadrés « في الحسابات » de l'édition arabe (site/ar/encadres-comptes/), mêmes chiffres que les
+    encadrés français ; libellés d'opérations, de secteurs et de côtés lus dans site/ar/libelles-comptes.csv
+    (scripts/libelles_comptes.py). Une clé absente de la table lève KeyError : aucun libellé français ne passe."""
+    from libelles_comptes import Libelles
+    L = Libelles("libelles-comptes.csv")
+    ENCADRES_AR.mkdir(parents=True, exist_ok=True)
+    for p in postes:
+        profondeur = "../" if (FR / p["volume"]).is_dir() else ""
+        lien = f"{profondeur}compte-apu.html#sec-capu-flux"
+        niveau = "sous-secteur" if p["operation"] == "transferts_entre_administrations" else "secteur"
+        q = [x for x in qui if x["operation"] == p["operation"] and x["niveau"] == niveau]
+        lib = L.operation(p["operation"])
+        verse = "؛ ".join(f"{L.secteur(x['secteur'])} {fr(x['valeur_md'])}" for x in q if x["cote"] == "emplois" and x["valeur_md"])
+        recoit = "؛ ".join(f"{L.secteur(x['secteur'])} {fr(x['valeur_md'])}" for x in q if x["cote"] == "ressources" and x["valeur_md"])
+        if p["code_scn"].startswith("P."):
+            flux = f"استعمالات القطاعات: {verse or recoit}"
+        else:
+            flux = (f"تدفع: {verse or 'لا قطاع رئيسي'}؛ وتقبض: {recoit or 'لا قطاع رئيسي'}")
+        phrase = (f"تندرج هذه الآلية ضمن العملية **{p['code_scn']} «{lib}»** من الحسابات الوطنية. "
+                  f"في سنة {an} (طبعة {ed})، بملايين الدنانير، {flux}.")
+        # comparaison : même règle que phrase_montant()
+        secs = {s for s in (p["secteur_verse"] + ";" + p["secteur_recoit"]).split(";") if s}
+        if secs & SECTEURS_APU:
+            l = cible_s13.get((p["cote"], p["operation"]))
+            if l:
+                phrase += (f" وتسجّل فيها الإدارات العمومية {fr(l['cible_ins_md'])} مليون دينار ({L.cote(p['cote'])})"
+                           + fin_encadre_ar(p, an))
+        else:
+            cote_secs = [s for s in (p["secteur_verse"] if p["cote"] == "emplois" else p["secteur_recoit"]).split(";") if s]
+            if len(cote_secs) == 1 and cote_secs[0] in SUJETS_AR:
+                nom = dict(PRINCIPAUX)[cote_secs[0]]
+                v = [x for x in qui if x["operation"] == p["operation"] and x["secteur"] == nom
+                     and x["cote"] == p["cote"] and x["niveau"] == "secteur"]
+                if v and v[0]["valeur_md"] not in (None, ""):
+                    phrase += (f" {SUJETS_AR[cote_secs[0]]} {fr(v[0]['valeur_md'])} مليون دينار ({L.cote(p['cote'])})"
+                               + fin_encadre_ar(p, an))
+        (ENCADRES_AR / f"{p['poste']}.md").write_text(
+            f"::: {{.callout-tip title=\"في الحسابات\"}}\n{phrase} انظر [الحساب المعاد بناؤه]({lien}).\n:::\n",
+            encoding="utf-8")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--verifier", action="store_true")
@@ -606,6 +666,7 @@ def main(argv=None) -> int:
         (ENCADRES / f"{p['poste']}.md").write_text(
             f"::: {{.callout-tip title=\"Dans les comptes\"}}\n{phrase} Voir [le compte reconstruit]({lien}).\n:::\n",
             encoding="utf-8")
+    ecrire_encadres_ar(postes, qui, cible_s13, an, ed)
     chiffres = sum(1 for p in postes if p["montant_reference"])
     s13 = [l for l in lignes if l["secteur"] == "S13"]
     couverts = sum(1 for l in s13 if l["somme_postes_md"] != "")
