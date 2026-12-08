@@ -24,8 +24,8 @@ source = "fr"
 cible = "ar"
 modele = "gemini-2.5-flash"
 terminologie = ["glossaire.yml", "site/ar/libelles-comptes.csv"]
-# du CSV, les termes des comptes seulement (pas les libellés de colonnes ni les états)
-terminologie_filtre = { domaine = ["compte", "operation", "agregat", "poste", "secteur"] }
+# du CSV, les termes des comptes et les côtés ressources/emplois (pas les libellés de colonnes ni les états)
+terminologie_filtre = { domaine = ["compte", "operation", "agregat", "poste", "secteur", "cote"] }
 registre = "docs/notes/traduction-registre.csv"
 archive = "../precis-socio-fiscal-tunisie"   # historique arabe antérieur à la bascule
 archive_chemin = "precis/{langue}/{volume}/{fichier}"

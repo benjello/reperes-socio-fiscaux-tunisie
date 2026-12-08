@@ -249,7 +249,11 @@ Git laissé prêt, non committé.
     `source_definition`/`source_traduction`. Les formes en ـفني restent non attestées.
   - [x] Règles الوطنية/القومية, الفني/التقني, الموازنة et الاستعمالات ajoutées à
     `docs/traduction-consignes-ar.md` (2026-12-08).
-  - [ ] **« Emplois » CNSS** : choix = **الاستعمالات** (INS, annuaire 2019-2023 p. 277, 287, table des
+  - [x] **« Emplois » CNSS** (fait 2026-12-08, non commité) : domaine `cote` (ressources, emplois)
+    ajouté à `terminologie_filtre` de `socle.toml` ; الاستخدامات → الاستعمالات dans
+    `site/ar/caisses/_comptes_longue_periode.qmd` (28 formes, code des cellules compris), parité 0,
+    rendu refait, plus aucune occurrence dans le HTML. Reste : confirmation du relecteur arabophone.
+    Rappel du choix = **الاستعمالات** (INS, annuaire 2019-2023 p. 277, 287, table des
     comptes ; usage tunisien), contre الاستخدامات (SCN 2008 arabe p. 93, déjà variante de la table).
     Cause de la dérive : `terminologie_filtre` de `socle.toml` n'injecte pas le domaine `colonne`,
     où se trouve la ligne `emplois`. À faire : soit ajouter `colonne` au filtre (ou une ligne
