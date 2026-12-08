@@ -1,6 +1,6 @@
 {
  "#resultats": {
-  "_accidents_travail.qmd": "84ba220169a45c41bbaf6211415b387c2bdca82c",
+  "_accidents_travail.qmd": "0acc3a6990f2e50d8eb4ba8433d0f76ddc021f70",
   "_assiette.qmd": "7bc71a299f61379e5391e33666513504b1ebd75f",
   "_autres_branches.qmd": "9cebd0cbe1680f604c282135bca731b59bbfa4ed",
   "_bilan.qmd": "8d5a57e1e3575e7c7396477990248c5fe6cc7c59",
@@ -12,13 +12,19 @@
  },
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
+  "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/cotisations_sociales/figdata/fig_atmp_echelles.csv": "c07d92e5c9eea7d4d886ac08b6c5a618998f7429",
-  "site/ar/cotisations_sociales/figdata/fig_atmp_echelles.csv.yml": "fbaf06d5d7cf20eeb09f9a92c76a4959b7cd059e",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_declares.csv": "74f758dd968864e670c14b5a091a733afb81ad54",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_declares.csv.yml": "13b4d5aa4493d52643884739cafce468e6afa5e5",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_echelles.csv": "3ca21fda92d3de092adc774f28215165b3b3bca9",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_echelles.csv.yml": "f640933bd5b3b3b518dcf30122cd694e8e6be000",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_frequence.csv": "7dc883a103a173b89ec34d019ec9810df0c5c248",
+  "site/ar/cotisations_sociales/figdata/fig_atmp_frequence.csv.yml": "13b4d5aa4493d52643884739cafce468e6afa5e5",
   "site/ar/cotisations_sociales/figures/atmp_echelles.py": "de6bc25d2291a1e738d1cfcca6f4295ae291efdd",
+  "site/ar/cotisations_sociales/figures/atmp_sinistres.py": "4cbe609a5f491c4a089b67b3a25ac1541d668ce0",
   "site/ar/cotisations_sociales/references.json": "d8f63b38a8668c5a1f06899b7f789973f3d7c87a"
  },
  "_assiette.qmd": {

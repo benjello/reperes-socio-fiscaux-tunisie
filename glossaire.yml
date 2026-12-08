@@ -6997,6 +6997,8 @@ entries:
   - cnam-etats-financiers-2011-2015
   voir_aussi:
   - resultat-technique
+  - produits-techniques
+  - solde-technique
   - cnam
   fr:
     terme: Charges techniques (d'une caisse)
@@ -7007,7 +7009,8 @@ entries:
       une mesure de trésorerie.
 
       '
-    synonymes: []
+    synonymes:
+    - Charges techniques
   ar:
     terme: الأعباء الفنية
     definition: 'أعباء قائمة نتائج صندوق الضمان الاجتماعي بعنوان أنظمة المنافع، خلافا للأعباء الإدارية.
@@ -7016,6 +7019,31 @@ entries:
 
       '
     synonymes: []
+    a_eviter:
+    - الأعباء التقنية
+- id: produits-techniques
+  acronyme: null
+  statut: provisoire
+  references:
+  - cnam-etats-financiers-2011-2015
+  voir_aussi:
+  - charges-techniques
+  - resultat-technique
+  - solde-technique
+  fr:
+    terme: Produits techniques
+    definition: 'Produits du compte de résultat d''une caisse de sécurité sociale au titre de ses régimes
+      de prestations, principalement les cotisations ; ils s''opposent aux charges techniques pour former
+      le résultat technique.
+
+      '
+    synonymes: []
+  ar:
+    terme: المداخيل الفنية
+    definition: ''
+    synonymes: []
+    a_eviter:
+    - المداخيل التقنية
 - id: cheque-formation
   acronyme: null
   statut: valide
@@ -7594,6 +7622,47 @@ entries:
 
       '
     synonymes: []
+- id: bilan
+  acronyme: null
+  statut: provisoire
+  references: []
+  voir_aussi:
+  - resultat-technique
+  fr:
+    terme: Bilan comptable
+    definition: 'État financier qui présente à une date donnée les actifs et les passifs d''une entité.
+      En comptabilité d''entreprise, il forme les états financiers avec l''état de résultat.
+
+      '
+    synonymes: []
+  ar:
+    terme: الموازنة
+    definition: ''
+    synonymes: []
+- id: comptes-nationaux
+  acronyme: null
+  statut: provisoire
+  references:
+  - ins-annuaire
+  - sna2008-ar
+  voir_aussi:
+  - comptes-de-la-sante
+  fr:
+    terme: Comptes nationaux
+    definition: 'Cadre comptable qui décrit, pour l''ensemble de l''économie et par secteur institutionnel,
+      la production, la formation et l''emploi des revenus, l''accumulation et le patrimoine, selon le
+      système de comptabilité nationale (SCN 2008). En Tunisie, l''INS les établit et les publie.
+
+      '
+    synonymes:
+    - Comptes de la nation
+    - Comptabilité nationale
+  ar:
+    terme: الحسابات الوطنية
+    definition: ''
+    synonymes: []
+    a_eviter:
+    - الحسابات القومية
 - id: comptes-de-la-sante
   acronyme: null
   statut: provisoire
@@ -15626,6 +15695,8 @@ entries:
   - cnam-etats-financiers-2011-2015
   voir_aussi:
   - charges-techniques
+  - produits-techniques
+  - solde-technique
   - cnam
   fr:
     terme: Résultat technique
@@ -15644,6 +15715,31 @@ entries:
 
       '
     synonymes: []
+    a_eviter:
+    - النتيجة التقنية
+- id: solde-technique
+  acronyme: null
+  statut: provisoire
+  references:
+  - cnam-etats-financiers-2011-2015
+  voir_aussi:
+  - produits-techniques
+  - charges-techniques
+  - resultat-technique
+  fr:
+    terme: Solde technique
+    definition: 'Différence entre les produits techniques et les charges techniques d''une caisse de sécurité
+      sociale ; il ne tient pas compte des produits des placements ni des charges administratives, et
+      se distingue du résultat de l''exercice, qui les intègre.
+
+      '
+    synonymes: []
+  ar:
+    terme: الرصيد الفني
+    definition: ''
+    synonymes: []
+    a_eviter:
+    - الرصيد التقني
 - id: revenus-commercialisation-carburants
   acronyme: null
   statut: provisoire

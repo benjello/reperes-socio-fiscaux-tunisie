@@ -206,9 +206,23 @@ Git laissé prêt, non committé.
     « ويقدّر المؤلَّف هذه الآلية بـ… », « لا قطاع رئيسي », « استعمالات القطاعات ».
   - [ ] Encadrés `passage-*` (18, `scripts/expliquer_residus.py` → `site/fr/encadres-comptes/`) :
     pas d'édition arabe ; à engendrer quand un chapitre AR les inclura (sections « passage »).
-  - [ ] `cotisations_sociales/_accidents_travail` (R, rapport 0,11, 14 ancres manquantes) : renvoi
-    `@sec-cot-at-travailleuses-agricoles` de `ar/_bilan` non résolu d'ici là. Aussi en M :
-    `_maladie`, `_pensions` (sections « comptes » / « passage »), `_assiette`, `_regimes`.
+  - [x] `cotisations_sociales/_accidents_travail` (R, 2026-12-08, non commité) : 2 appels (le 1er
+    rejeté : jetons de code intervertis, ≈ 32 000 jetons chacun), consignes calibrées du socle ;
+    parité 0, 0 lien perdu, 0 ancre FR manquante, code identique au FR hors chaînes ; titre
+    d'encadré cassé par des guillemets droits dans `title=` corrigé à la main ; notices
+    `decret2002-583`, `decret2008-3707`, `decret2018-747` (recopiées du FR) ajoutées à
+    `site/ar/references.json` et à `AJOUTS_APRES_PRECIS` ; relu par le terminologue ; volume rendu.
+    `@sec-cot-at-travailleuses-agricoles` résolu.
+  - [ ] Renvoi `@tbl-cot-avantages-exclus` (dans `ar/_accidents_travail`) non résolu tant que
+    `ar/_assiette` n'est pas retraduit. Aussi en M : `_maladie`, `_pensions` (sections
+    « comptes » / « passage »), `_assiette`, `_regimes`.
+  - [ ] Recette du site en ÉCHEC sur « tiers non autorisés » (cdnjs, unpkg/itables) pour des pages AR
+    que ce chantier ne touche pas (fiscalite, prestations, retraites) : déjà présent dans les rendus
+    commités (itables dans `_bilan` et `_comptes_longue_periode`). À traiter : liste blanche ou
+    itables en local (2026-12-08).
+  - [ ] Socle : `socle-traduire` corrige les guillemets droits dans les chaînes des cellules, pas dans
+    les attributs Quarto (`title="… "x" …"`) : à ajouter à la restitution (versé au
+    `backlog-traduction.md` du socle le 2026-12-08).
   - [x] Pilote R `caisses/_comptes_longue_periode` (non commité) : 1 appel (26 298 jetons, sortie
     12 433), 43 358 car. FR → 38 571 car. AR. Il y avait 2 divergences de parité (liens `#g-cnss`,
     `#g-cnam` perdus), corrigées à la main ; parité 0 ; ancres FR toutes présentes ; code des
@@ -220,11 +234,31 @@ Git laissé prêt, non committé.
       « للـ صندوق … ») ;
     - il emploie الحسابات القومية au lieu de الوطنية, et التقني au lieu de الفني ;
     - il recopie des termes français entre parenthèses, par exemple « (lois de règlement) ».
-    À verser au socle (`backlog-traduction.md`).
-  - [ ] Glossaire : `charges-techniques` et `resultat-technique` sont provisoires. Il manque produits
-    techniques et solde technique (الرصيد الفني). Bilan = الموازنة n'est attesté par aucune source.
-    Les « emplois » de la CNSS donnent الاستخدامات dans le chapitre, contre الاستعمالات dans la table
-    des comptes : choisir.
+    Versé au socle et corrigé le 2026-12-08 (non commité au socle) : règles du lien de glossaire
+    et des parenthèses dans `consignes.md`, formes proscrites `a_eviter` (YAML, CSV `ar_a_eviter`,
+    colonne « jamais », avertissement), diagnostics parenthèse latine et lien `#g-` perdu.
+    Le `.venv` du dépôt a un socle antérieur : lancer avec `--with-editable ../socle-socio-fiscal`.
+  - [x] Glossaire (2026-12-08) : `charges-techniques` et `resultat-technique` reçoivent des synonymes FR nus
+    et `a_eviter` (الأعباء/النتيجة التقنية) ; créés `produits-techniques` (المداخيل الفنية),
+    `solde-technique` (الرصيد الفني), `comptes-nationaux` (الحسابات الوطنية, `a_eviter`
+    الحسابات القومية ; synonymes FR « comptes de la nation », « comptabilité nationale ») et `bilan`
+    (الموازنة ; terme FR « Bilan comptable », pas « Bilan » nu, qui imposerait الموازنة au sens
+    d'« état des lieux » ; la règle contextuelle est dans les consignes) : tous **provisoires**, définitions arabes vides. `bilan` = الموازنة est attesté
+    (loi n° 96-112 du 30/12/1996, art. 18 ; JORT n° 29 du 10/04/2018, microfinance) mais **sans clé
+    de source** au dépôt : le bibliographe doit verser la loi 96-112 avant de renseigner
+    `source_definition`/`source_traduction`. Les formes en ـفني restent non attestées.
+  - [x] Règles الوطنية/القومية, الفني/التقني, الموازنة et الاستعمالات ajoutées à
+    `docs/traduction-consignes-ar.md` (2026-12-08).
+  - [ ] **« Emplois » CNSS** : choix = **الاستعمالات** (INS, annuaire 2019-2023 p. 277, 287, table des
+    comptes ; usage tunisien), contre الاستخدامات (SCN 2008 arabe p. 93, déjà variante de la table).
+    Cause de la dérive : `terminologie_filtre` de `socle.toml` n'injecte pas le domaine `colonne`,
+    où se trouve la ligne `emplois`. À faire : soit ajouter `colonne` au filtre (ou une ligne
+    domaine `agregat`), soit retraduire ; et remplacer الاستخدامات par الاستعمالات dans
+    `site/ar/caisses/_comptes_longue_periode.qmd` (16 occurrences, légendes de figures et code
+    des cellules compris) — non fait ici. À confirmer par le relecteur arabophone.
+  - [x] Encadrés arabes engendrés relus (2026-12-08) : « تندرج هذه الآلية ضمن العملية », « ويقدّر
+    المؤلَّف هذه الآلية بـ », « لا قطاع رئيسي », « استعمالات القطاعات » corrects et cohérents avec le
+    FR et la table ; aucune modification du script.
   - [ ] `_comptes_longue_periode` : passe de style à faire sur les notes de lecture longues, puis
     relecture humaine.
   - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `socle-traduire etat`) après accord.
@@ -268,3 +302,6 @@ Git laissé prêt, non committé.
 - Workflow de déploiement combiné fr+ar (support socle multi-langue en cours).
 - [x] Push des repères : origin/main = 078c111 (constaté le 2026-12-06 à 16 h 30).
 - Branche locale `sauvegarde-commits-melanges` : à supprimer après accord.
+
+- 2026-12-08 — Décision « cotisation » : **مساهمة/المساهمات** (non اشتراك) pour le volume, tranchée par cohérence avec _bilan, _assiette, _regimes… (≈ 140 occurrences) ; usage mixte au JORT (« مساهمة الأعراف في النظام القانوني », mais اشتراكات aussi). `_accidents_travail` harmonisé et relu (≈ 60 retouches, dont 6 dates fausses du modèle). **Glossaire NON harmonisé** : la retouche du terminologue (اشتراك المضمون, الاشتراك الإضافي, قاعدة الاشتراك → مساهمة…, `a_eviter`, 25 blocs) a été annulée car elle réécrivait des citations de décrets («اشتراكات المضمونين», art. 42) sans lecture des textes arabes ; copie dans /tmp/glossaire-avant-revert.yml (temporaire).
+  - [ ] Trancher « cotisation » au glossaire sur pièces : lire l'édition arabe des décrets n° 95-1166 (art. 10), 89-107 (art. 9), loi n° 2002-104 (art. 4), loi n° 60-30 (art. 42), décret n° 95-538 ; si le JORT dit اشتراك, garder les citations telles quelles et décider du terme courant. Reste aussi اشتراك dans des `tables/*.md` d'autres chapitres. À confirmer : « الصيد بالجرّ » (chalut), « الزراعة البستانية المكشوفة ».

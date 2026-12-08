@@ -38,7 +38,9 @@ def _csl(chemin: Path) -> dict[str, dict]:
 # Notices créées dans les repères après l'archivage du précis (absentes du précis par construction).
 AJOUTS_APRES_PRECIS = {
     "ar": {"sna2008-ar", "imfgfsm2014-ar",  # sources arabes des comptes (termes-comptes-ar.md)
-           "bct-ra-2024"},  # citée par la page arabe compte-apu (résidus)
+           "bct-ra-2024",  # citée par la page arabe compte-apu (résidus)
+           # notices FR du volume cotisations_sociales, citées par ar/_accidents_travail
+           "decret2002-583", "decret2008-3707", "decret2018-747"},
 }
 
 
