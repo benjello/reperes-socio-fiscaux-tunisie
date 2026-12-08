@@ -207,6 +207,9 @@ Pages de contrôle qualité de la reconstruction.
 Décisions (humaines) : (1) pages `dev-qa-*` **rendues hors menu**, avec avertissement ; (2) pas de
 renvois arabes (simples relais, à voir au lot D) ; (3) issues QC sur le dépôt des repères, fermées
 côté précis ; (4) notes `qa-*` portées ; (5) `qa-questions.html` interne (dans `_dev`, régénérée).
+**Révisé le 2026-12-08** (décision humaine) : la page des questions est publiée à `/qa/`
+(`pages.yml` copie `site/fr/_dev/qa-questions.html` vers `_public/qa/index.html`), comme l'était
+`precis-socio-fiscal-tunisie/qa/` ; modèle de ticket `question-comptable.yml` repris du précis.
 
 Fait :
 - 11 scripts `qa_*` portés (chemins `site/fr`, `data/seriescache`, dépôt des repères) ;
