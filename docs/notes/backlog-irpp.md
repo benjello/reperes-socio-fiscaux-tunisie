@@ -29,3 +29,13 @@ l'infrastructure de figures **propre à la Tunisie** (voir ci-dessous) :
 ## À reconstituer (déjà noté par le précis)
 - Tarifs de la CPE antérieurs à 1962 et lois de finances 1967-1979 non dépouillées (JORT/pist.tn).
 - Seuil de la tranche à 0 % rapporté au SMIG (série à construire, `tunisia-data`).
+
+## Figure « IRPP année par année » remontée au socle (2026-12-09)
+- [x] Calcul, vues et tableau dans `socle.bareme_reel` (+ `socle.monnaie_constante`) ;
+  `site/{fr,ar}/fiscalite/figures/baremes_revenu.py` n'en garde que les paramètres ;
+  `scripts/dinars_constants.py`, `scripts/taux_bareme.py` délèguent leur calcul au socle ; monnaie
+  (`rr_*`) posée par `set_ui` dans `scripts/figtools.py`. Sorties identiques (tableau, SVG), sauf le
+  Markdown arabe (taux marginaux à 1 décimale au lieu de 2, défaut corrigé).
+- [x] Socle a86ce9e poussé, verrou mis à jour ; sorties revérifiées avec le socle verrouillé
+  (identiques). La page arabe n'importe pas `baremes_revenu` ; le `_freeze` fr est inchangé, aucun
+  re-rendu requis.

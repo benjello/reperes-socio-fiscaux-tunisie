@@ -55,6 +55,22 @@ set_ui(
                  "en": "Amount in force, annual average (current dinars)"},
     esc_reel={"fr": "Montant en dinars de {base}", "ar": "المبلغ بدينار سنة {base}",
               "en": "Amount in {base} dinars"},
+    # Barème année par année (`socle.bareme_reel`).
+    rr_vue_seuils={"fr": "Seuils en dinars de {base}", "ar": "العتبات بدينار {base}",
+                   "en": "Thresholds in {base} dinars"},
+    rr_revenu_ref={"fr": "Revenu de {r} D de {base}", "ar": "دخل بقيمة {r} د من {base}",
+                   "en": "Income of {r} {base} dinars"},
+    rr_y_seuil={"fr": "Seuil (D)", "ar": "العتبة (د)", "en": "Threshold (D)"},
+    rr_courants={"fr": "dinars courants", "ar": "بالدينار الجاري", "en": "current dinars"},
+    rr_constants={"fr": "dinars de {base}", "ar": "بدينار {base}", "en": "{base} dinars"},
+    rr_c_marg_ref={"fr": "Taux marginal à {r} D de {base}",
+                   "ar": "النسبة الحدية عند {r} د من {base}",
+                   "en": "Marginal rate at {r} {base} dinars"},
+    rr_c_moyen_ref={"fr": "Taux moyen à {r} D de {base}",
+                    "ar": "النسبة المتوسّطة عند {r} د من {base}",
+                    "en": "Average rate at {r} {base} dinars"},
+    rr_u_courants={"fr": "D courants", "ar": "د جارية", "en": "current D"},
+    rr_u_constants={"fr": "D de {base}", "ar": "د {base}", "en": "{base} D"},
 )
 
 

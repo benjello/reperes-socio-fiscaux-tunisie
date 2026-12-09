@@ -6,7 +6,7 @@ qu'émet `openfisca_tables.lignes_tranches` — une ligne par tranche et par dat
 colonnes `<clé>`, `tranche`, `date_effet`, `seuil`, `taux` — par `figtools.series()`,
 c'est-à-dire le snapshot versionné du précis : le build ne lit jamais les paramètres vifs.
 
-LE CALCUL, PUR ET TESTÉ (`tests/test_taux_bareme.py`).
+LE CALCUL, PUR ET TESTÉ, EST CELUI DU SOCLE (`socle.bareme`, testé au socle).
   - Un barème est une liste `[(seuil, taux), …]` triée par seuil croissant ; la tranche i
     couvre l'assiette de `seuil_i` (exclu) à `seuil_{i+1}` (inclus), comme les tableaux
     du précis l'écrivent (« 0 à 5 000 », « 5 000,001 à 10 000 »). À un seuil exact, c'est
@@ -38,8 +38,9 @@ from __future__ import annotations
 from typing import Iterable, Sequence
 
 import figtools
+from socle import bareme as _socle_bareme
 
-Bareme = list[tuple[float, float]]
+Bareme = _socle_bareme.Bareme
 
 _L = {
     "marginal": {"fr": "taux marginal (escalier)", "ar": "النسبة الحدية (درجات)"},
@@ -63,55 +64,13 @@ def _lab(cle: str) -> str:
 # ---------------------------------------------------------------------------- calcul
 
 
-def _verifie(bareme: Bareme) -> None:
-    if not bareme:
-        raise ValueError("barème vide")
-    seuils = [s for s, _t in bareme]
-    if seuils != sorted(seuils) or len(set(seuils)) != len(seuils):
-        raise ValueError(f"seuils non strictement croissants : {seuils}")
-
-
-def taux_marginal(bareme: Bareme, assiette: float) -> float:
-    """Taux de la tranche où tombe `assiette` (tranche inférieure à un seuil exact)."""
-    _verifie(bareme)
-    if assiette < 0:
-        raise ValueError(f"assiette négative : {assiette}")
-    if assiette == 0:
-        return bareme[0][1] if bareme[0][0] == 0 else 0.0
-    taux = 0.0
-    for seuil, t in bareme:
-        if assiette > seuil:
-            taux = t
-        else:
-            break
-    return taux
-
-
-def montant_du(bareme: Bareme, assiette: float) -> float:
-    """Montant dû, barème appliqué par tranche."""
-    _verifie(bareme)
-    if assiette < 0:
-        raise ValueError(f"assiette négative : {assiette}")
-    total = 0.0
-    for i, (seuil, t) in enumerate(bareme):
-        fin = bareme[i + 1][0] if i + 1 < len(bareme) else float("inf")
-        if assiette <= seuil:
-            break
-        total += t * (min(assiette, fin) - seuil)
-    return total
-
-
-def taux_moyen(bareme: Bareme, assiette: float) -> float | None:
-    """Montant dû rapporté à l'assiette ; `None` à une assiette nulle (non défini)."""
-    if assiette == 0:
-        _verifie(bareme)
-        return None
-    return montant_du(bareme, assiette) / assiette
-
-
-def taux_unique(bareme: Bareme) -> bool:
-    """Vrai quand un seul taux vaut sur toute l'assiette : marginal et moyen confondus."""
-    return len({t for _s, t in bareme}) == 1 and bareme[0][0] == 0
+# Calcul pur : celui du socle (`socle.bareme`, mêmes conventions), réexporté sous les noms
+# qu'emploient les modules de figures.
+_verifie = _socle_bareme._verifie
+taux_marginal = _socle_bareme.taux_marginal
+montant_du = _socle_bareme.montant_du
+taux_moyen = _socle_bareme.taux_moyen
+taux_unique = _socle_bareme.taux_unique
 
 
 def bareme_a_la_date(d, cle: str, valeur: str, date: str) -> Bareme:
