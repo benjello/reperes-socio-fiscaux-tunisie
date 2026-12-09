@@ -62,9 +62,26 @@ l'INS ; il n'y a plus d'alerte, pas de décision prise.
 - [ ] Le registre des dénominateurs au PIB (`docs/notes/registre-denominateurs-pib.yml` du précis
       archivé, lu par `socle.denominateurs`) n'a pas été repris ici : le reprendre, avec le pivot et
       le millésime de chaque ratio.
-- [ ] Brancher `socle-pivots --etat` dans la recette (`verifier.sh`) quand la convention sera admise.
+- [x] `socle-pivots --etat` branché dans `socle-verifier-tout` (contrôle `pivots`, socle, 09/12) :
+      « 6 pivot(s) : 6 à jour » ; sauté en CI (dépôt de données absent). `--etat` cherche aussi
+      les valeurs remplacées écrites en dur dans le texte des pages : 0 ici.
+- [ ] **Chiffres de pivot en vigueur écrits en dur dans le texte** (`socle-pivots --etat --textes`,
+      09/12) : 85 occurrences — `site/fr/annexe-pib.qmd` (67 : tableaux PIB par base, BCT, ministère,
+      INS) et `site/fr/annexe-comptes-nation.qmd` (18). Une révision les rendra faux sans que le rendu les corrige : citer le
+      millésime près du tableau, ou les remplacer par une valeur lue dans le cache. À trancher par
+      le chantier des annexes.
 - Pivot `pib-courant-bct` épinglé (`2026-11-24`, relevé du portail statistique de la BCT, série
   `bct-pib-emplois-long`) : cache identique. L'exclusion `bct-pib-emplois-long` est retirée de
   `ignorer` sous `pib-courant-ins` : les valeurs du relais sont désormais légitimes au titre de leur
   propre pivot, contrôle plus fin qu'une exclusion globale ; `--etat` des 4 pivots à 0. Aucune page
   ne lit encore la série.
+- Pivots `population-ins-cnat` (`2026-08-31`, Comptes de la nation 2021-2025) et `depenses-etat-minfin`
+  (`2026-07-31`, classeur « répartition des dépenses » LF2026) épinglés (09/12) ; `--etat` des 6 pivots
+  à 0. La population n'est portée par aucune série du cache (épinglée pour la recherche des valeurs
+  révisées) ; aucun total révisé (11 972,2 ; 11 783,7) n'apparaît dans les pages. Les dépenses de
+  l'État : 4 séries, ~40 figures ; le cache vient encore du classeur du 26-02-2026, identique.
+- [x] Données basculées sur le classeur LF2026 (09/12, sorties identiques octet pour octet) ; plan
+      `socle-pivots --monter depenses-etat-minfin 2026-07-31` : 3 séries `identique`, 3 `forme_seule`,
+      rien à écrire ni à rendre.
+- [ ] Valider `--monter --ecrire --rendre` sur un pivot dont les chiffres bougent, arbre propre
+      (aujourd'hui le chantier de traduction arabe laisse des centaines de fichiers modifiés).
