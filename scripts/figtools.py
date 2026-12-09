@@ -6,7 +6,8 @@ détaillées, escalier) est au socle. Ce fichier ne garde que l'**irréductible 
 - le chemin du cache riche versionné du dépôt (`data/seriescache/`) ;
 - le chemin de la police arabe embarquée (dans `site-ar/fonts/`) ;
 - l'indice des prix de la figure en escalier constant (série tunisienne) ;
-- l'en-tête exact du figdata (identité à l'octet avec les CSV déjà publiés).
+- l'en-tête exact du figdata (identité à l'octet avec les CSV déjà publiés) ;
+- les libellés de monnaie de l'escalier (dinars ; le socle est neutre par défaut).
 
 Les 120+ chunks `import figtools; figtools.figure_tabs(fig, df, *ids, slug=, caption=)` marchent
 sans changement : `from socle.figtools_riche import *` ré-expose les mêmes noms.
@@ -25,6 +26,7 @@ from socle.figtools_riche import (  # noms « privés » utilisés par les chapi
     set_font_ar,
     set_ipc_escalier,
     set_lang_resolver,
+    set_ui,
 )
 
 _RACINE = Path(__file__).resolve().parent.parent
@@ -45,6 +47,15 @@ set_font_ar(Path(__file__).resolve().parent / "fonts" / "NotoNaskhArabic-Regular
 set_ipc_escalier(("ipc-longue-periode", "annee", "indice_base1970"))
 set_entete_figdata("Figure-data du précis socio-fiscal tunisien — généré le {stamp}",
                    "séries (tunisia_data)")
+set_ui(
+    esc_courants={"fr": "Dinars courants", "ar": "بالدينار الجاري", "en": "Current dinars"},
+    esc_constants={"fr": "Dinars de {base}", "ar": "بدينار سنة {base}", "en": "{base} dinars"},
+    esc_moyenne={"fr": "Montant en vigueur, moyenne de l'année (dinars courants)",
+                 "ar": "المبلغ الجاري به العمل، معدّل السنة (بالدينار الجاري)",
+                 "en": "Amount in force, annual average (current dinars)"},
+    esc_reel={"fr": "Montant en dinars de {base}", "ar": "المبلغ بدينار سنة {base}",
+              "en": "Amount in {base} dinars"},
+)
 
 
 # --- gap socle : `abscisse_date` manque à `socle.figtools_riche` ---
