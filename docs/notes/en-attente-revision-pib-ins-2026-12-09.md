@@ -30,7 +30,34 @@ Restent signalées, **à trancher par le chantier caisses** :
       `pib-courant-par-base` (INS, édition en vigueur), soit garder le PIB du ministère et le dire
       dans la figure, puis ajouter ces fichiers à `ignorer` avec la raison.
 
+Contre-essai `socle-pivots --monter pib-courant-ins 2026-08-03` (plan seul, rien d'écrit) :
+séries du cache conformes à l'amont (`cnrps-taux-equilibre` ne diffère que par l'écriture des
+nombres, `223000.0` → `223000` : gardée) ; les 6 lignes ci-dessus restent périmées avec le
+diagnostic « la figure lit `irpp-ratios`, écartée dans `ignorer` ». La montée du PIB de l'INS ne
+les règle donc pas : c'est bien une décision du chantier caisses (ou un pivot « PIB du ministère
+des Finances » à déclarer).
+
+Suite du 09/12 : pivot **`pib-minfin`** déclaré dans `tunisia-data` (millésime `2026-09-01`,
+classeur LF2026) et épinglé ici (`series: [irpp-ratios, masse-salariale-ratios,
+pib-courant-par-base]`). Le socle ne compte plus comme périmée une valeur en vigueur d'un autre
+pivot épinglé dans les fichiers qu'il atteint : `socle-pivots --etat` rend 0 (les 6 lignes
+ci-dessus portent le PIB du ministère, en vigueur pour `pib-minfin`). **Le choix éditorial reste au
+chantier caisses** : garder le PIB du ministère (et le dire dans la figure) ou passer au PIB de
+l'INS ; il n'y a plus d'alerte, pas de décision prise.
+
 ## Autres suites
+
+- [x] Cache rattrapé sur `tunisia-data` le 09/12 (`socle-pivots --monter pib-minfin 2026-09-01
+      --ecrire`) : `irpp-ratios` (colonne `pib_cnat_MDT` : 2012-2014 en base 2015 rétropolée,
+      2023-2024 dernière édition ; 4 colonnes de rupture ajoutées ; `pib_minfin_MDT` inchangé) et
+      `pib-courant-par-base` (provenance seule : classeur LF2026). Volumes rendus (`socle-assembler
+      --volumes`, fr : `.`, caisses, compensation, cotisations_sociales, fiscalite,
+      prestations_sociales, remunerations_publiques, retraites ; ar : caisses, cotisations_sociales,
+      fiscalite, prestations_sociales, retraites ; codes 0). Comparaison des 33 figdata touchés :
+      9 changent, **texte de provenance seul** (« Indicateurs des finances publiques 2025 » →
+      classeur LF2026), aucun chiffre ; aucune figure ne lit `pib_cnat_MDT`. `--etat` et plan
+      `--monter` à 0.
+- Pivot `ipc-base2015-bct` épinglé (`2026-07-07`, Rapport annuel 2025 de la BCT) : cache identique.
 
 - [ ] Le registre des dénominateurs au PIB (`docs/notes/registre-denominateurs-pib.yml` du précis
       archivé, lu par `socle.denominateurs`) n'a pas été repris ici : le reprendre, avec le pivot et

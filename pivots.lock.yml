@@ -12,3 +12,12 @@ pivots:
       - cnat-secteurs-controles   # contrôles par édition, colonne « edition »
       - bct-pib-emplois-long      # relais BCT (PL203150/180) : autre producteur, pivot distinct
       - irpp-ratios               # PIB du ministère des Finances (déficit ÷ déficit en % du PIB) : pivot distinct
+  pib-minfin:
+    # Classeur « indicateurs des fin pub LF2026.xls » (dernier enregistrement 01-09-2026, pas de date imprimée).
+    # PIB déduit : déficit en dinars ÷ déficit en points de PIB.
+    millesime: "2026-09-01"
+    series: [irpp-ratios, masse-salariale-ratios, pib-courant-par-base]
+  ipc-base2015-bct:
+    # Rapport annuel 2025 de la BCT (PDF du 07-07-2026), tableau 2-1 ; série recollée de 8 rapports.
+    millesime: "2026-07-07"
+    series: [bct-ipc-base2015]
