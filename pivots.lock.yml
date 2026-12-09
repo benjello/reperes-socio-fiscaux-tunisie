@@ -10,7 +10,6 @@ pivots:
     ignorer:
       - cnat-pib-nominal          # garde toutes les éditions, colonne « edition »
       - cnat-secteurs-controles   # contrôles par édition, colonne « edition »
-      - bct-pib-emplois-long      # relais BCT (PL203150/180) : autre producteur, pivot distinct
       - irpp-ratios               # PIB du ministère des Finances (déficit ÷ déficit en % du PIB) : pivot distinct
   pib-minfin:
     # Classeur « indicateurs des fin pub LF2026.xls » (dernier enregistrement 01-09-2026, pas de date imprimée).
@@ -21,3 +20,8 @@ pivots:
     # Rapport annuel 2025 de la BCT (PDF du 07-07-2026), tableau 2-1 ; série recollée de 8 rapports.
     millesime: "2026-07-07"
     series: [bct-ipc-base2015]
+  pib-courant-bct:
+    # Portail statistique de la BCT, série rétrospective PL203150 (relais de l'INS, bases accolées sans
+    # rétropolation) ; aucune date imprimée : date du relevé (2026-11-24).
+    millesime: "2026-11-24"
+    series: [bct-pib-emplois-long]

@@ -63,3 +63,8 @@ l'INS ; il n'y a plus d'alerte, pas de décision prise.
       archivé, lu par `socle.denominateurs`) n'a pas été repris ici : le reprendre, avec le pivot et
       le millésime de chaque ratio.
 - [ ] Brancher `socle-pivots --etat` dans la recette (`verifier.sh`) quand la convention sera admise.
+- Pivot `pib-courant-bct` épinglé (`2026-11-24`, relevé du portail statistique de la BCT, série
+  `bct-pib-emplois-long`) : cache identique. L'exclusion `bct-pib-emplois-long` est retirée de
+  `ignorer` sous `pib-courant-ins` : les valeurs du relais sont désormais légitimes au titre de leur
+  propre pivot, contrôle plus fin qu'une exclusion globale ; `--etat` des 4 pivots à 0. Aucune page
+  ne lit encore la série.
