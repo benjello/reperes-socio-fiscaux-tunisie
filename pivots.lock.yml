@@ -1,0 +1,14 @@
+# Millésimes en vigueur des grandeurs pivots (convention : socle-socio-fiscal/docs/conventions/pivots.md).
+# Contrôle : uv run --project ../socle-socio-fiscal socle-pivots --etat
+depot_donnees: ../tunisia-data
+exclure: [local_site]          # rendu local, non suivi
+pivots:
+  pib-courant-ins:
+    # Édition 2021-2025 des Comptes de la nation = page INS statistiques/73 « mise à jour 03-08-2026 ».
+    millesime: "2026-08-03"
+    series: [cnat-pib-nominal, pib-courant-par-base]
+    ignorer:
+      - cnat-pib-nominal          # garde toutes les éditions, colonne « edition »
+      - cnat-secteurs-controles   # contrôles par édition, colonne « edition »
+      - bct-pib-emplois-long      # relais BCT (PL203150/180) : autre producteur, pivot distinct
+      - irpp-ratios               # PIB du ministère des Finances (déficit ÷ déficit en % du PIB) : pivot distinct
