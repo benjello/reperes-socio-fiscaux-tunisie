@@ -26,8 +26,8 @@ format:
 يتحسّن الملخّص بفضل من يعرفون الميدان. **لا توجد حاجة إلى أي مهارة تقنية.**
 
 - إذا تلقّيت رسالة من المؤلّف، **أجب عليها ببساطة**: سيتمّ تسجيل ملاحظتك في المتابعة العامة للمشروع.
-- في كلّ صفحة من صفحات المجلّد، يفتح رابط **"الإبلاغ عن مشكلة"** نموذجًا. يتطلّب هذا النموذج حسابًا مجانيًا على GitHub، الموقع الذي يستضيف المشروع؛ ويمكن الكتابة فيه بالفرنسية أو العربية. تُقترح ثلاثة نماذج: [الإبلاغ عن خطأ](https://github.com/benjello/precis-socio-fiscal-tunisie/issues/new?template=erratum.yml)، [الإبلاغ عن وثيقة أو إرسالها](https://github.com/benjello/precis-socio-fiscal-tunisie/issues/new?template=document.yml)، [إبداء الرأي حول الشكل](https://github.com/benjello/precis-socio-fiscal-tunisie/issues/new?template=forme.yml).
-- يمكن الاطّلاع على جميع الملاحظات المقدّمة على [صفحة المتابعة](https://github.com/benjello/precis-socio-fiscal-tunisie/issues).
+- في كلّ صفحة من صفحات المجلّد، يفتح رابط **"الإبلاغ عن مشكلة"** نموذجًا. يتطلّب هذا النموذج حسابًا مجانيًا على GitHub، الموقع الذي يستضيف المشروع؛ ويمكن الكتابة فيه بالفرنسية أو العربية. تُقترح ثلاثة نماذج: [الإبلاغ عن خطأ](https://github.com/benjello/reperes-socio-fiscaux-tunisie/issues/new?template=erratum.yml)، [الإبلاغ عن وثيقة أو إرسالها](https://github.com/benjello/reperes-socio-fiscaux-tunisie/issues/new?template=document.yml)، [إبداء الرأي حول الشكل](https://github.com/benjello/reperes-socio-fiscaux-tunisie/issues/new?template=forme.yml).
+- يمكن الاطّلاع على جميع الملاحظات المقدّمة على [صفحة المتابعة](https://github.com/benjello/reperes-socio-fiscaux-tunisie/issues).
 
 ## ما الذي نبحث عنه
 
@@ -52,7 +52,7 @@ format:
 
 للاستشهاد بالعمل:
 
-> Mahdi Ben Jelloul, *Précis de la législation socio-fiscale de la Tunisie*, <https://benjello.github.io/precis-socio-fiscal-tunisie/>, تمّ الاطّلاع عليه في [تاريخ].
+> Mahdi Ben Jelloul, *Précis de la législation socio-fiscale de la Tunisie*, <https://benjello.github.io/reperes-socio-fiscaux-tunisie/>, تمّ الاطّلاع عليه في [تاريخ].
 
 ## كيف يتمّ إنتاجه
 

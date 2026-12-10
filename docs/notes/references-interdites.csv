@@ -23,7 +23,6 @@ scripts/etat_traduction_ar.py,precis-socio-fiscal-tunisie,1
 scripts/mesurer_rendu.py,precis-socio-fiscal-tunisie,1
 scripts/qa_tout.py,precis-socio-fiscal-tunisie,1
 site/ar/a-propos.html,precis-socio-fiscal-tunisie,3
-site/ar/a-propos.qmd,precis-socio-fiscal-tunisie,3
 site/ar/agriculture/precis-ar.csl,precis-socio-fiscal-tunisie,1
 site/ar/caisses/precis-ar.csl,precis-socio-fiscal-tunisie,1
 site/ar/compensation/precis-ar.csl,precis-socio-fiscal-tunisie,1
@@ -37,7 +36,6 @@ site/ar/remunerations_publiques/precis-ar.csl,precis-socio-fiscal-tunisie,1
 site/ar/retraites/precis-ar.csl,precis-socio-fiscal-tunisie,1
 site/ar/sante/precis-ar.csl,precis-socio-fiscal-tunisie,1
 site/fr/a-propos.html,precis-socio-fiscal-tunisie,3
-site/fr/a-propos.qmd,precis-socio-fiscal-tunisie,3
 site/fr/agriculture/precis.csl,precis-socio-fiscal-tunisie,1
 site/fr/cadre/precis.csl,precis-socio-fiscal-tunisie,1
 site/fr/caisses/precis.csl,precis-socio-fiscal-tunisie,1
