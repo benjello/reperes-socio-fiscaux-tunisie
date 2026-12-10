@@ -1,0 +1,67 @@
+# Backlog — `socle-verifier-tout` au vert (2026-12-10)
+
+Commande : `uv run socle-verifier-tout` depuis la racine du dépôt (environnement du dépôt). Lancée avec
+`uv run --project ../socle-socio-fiscal …`, l'assemblage échoue faute de `nbformat` dans
+l'environnement du socle : ce n'est pas une panne du dépôt.
+
+## Fait
+
+- [x] **`references_coherentes` : 18 → 0.**
+  - 17 divergences (9 clés arabes : `lf-1978`, `loi68-8`, `lfc-2008`, `lfc-2014`, `loi82-71`,
+    `lfc-2016`, `lfc-2017`, `lfc-2018`, `lfc-2019`) sont héritées du précis, qui les tolérait dans
+    `scripts/references_tolerances.yml` (déclarées le 2026-11-01). Les notices arabes des repères
+    devant rester identiques à celles du précis (`tests/test_identite_precis.py`), le fichier a été
+    repris tel quel à la racine, sous le nom attendu par le socle : `references_tolerances.yml`.
+  - `bct-ra-2024` (ajout des repères, `site/ar/references.json`, hors contrôle d'identité) : la
+    notice racine renvoyait au rapport en français. Elle est alignée sur celle du volume compensation
+    (édition arabe, `RA_2024_ar.pdf`, HTTP 200 le 2026-12-10). Le total 11 479,5 cité par les
+    résidus de `compte-apu` y est relevé p. 83 du PDF arabe.
+- [x] **`jargon_depouillement` : 1 → 0.** `site/fr/retraites/_secteur_prive.qmd` (note de lecture de
+  `fig_rsna_taux_equilibre`) : « pour lesquelles aucune donnée n'a été retrouvée » devient « qu'aucune
+  des deux sources ne couvre ». L'annexe de la Banque mondiale couvre 1980 et 1985-1991 ; la série de
+  la caisse commence en 2000.
+
+## Reports
+
+- [ ] **Édition arabe, même tournure** : `site/ar/retraites/_secteur_prive.qmd` l. 691, « التي لم يتم
+  العثور على بيانات لها ». À reprendre d'après le nouveau français par la session de l'édition arabe :
+  le fichier est en cours chez elle (non commité le 2026-12-10). Le contrôle de jargon ne lit que le
+  français.
+- [x] **9 tolérances arabes levées** (2026-12-10 ; décision du même jour : le précis est archivé,
+  les repères divergent, `tests/test_identite_precis.py` retiré, remplacé par
+  `tests/test_dispositif_irpp.py`). Les 20 notices arabes des 9 clés (`site/ar/**/references.json`)
+  sont unifiées d'après le fascicule arabe : recueil « الرائد الرسمي للجمهورية التونسية », adresse
+  `…A/Ja….pdf`, pagination de l'édition arabe relevée sur le sommaire et les pages du fascicule
+  (`PDFs-legislation-tunisie/PDFs/JORT/<année>/ar/`) : `lf-1978` 3845-3868, `loi68-8` 297-299
+  (titre arabe « قانون عدد 8 لسنة 1968 … يتعلق بتنظيم دائرة المحاسبات », n° 11), `lfc-2008`
+  4653-4665, `lfc-2014` 2183-2232, `loi82-71` 1869, `lfc-2016` 51-64, `lfc-2017` 3931-3940,
+  `lfc-2018` 5180-5188, `lfc-2019` 4540-4548 (tableaux budgétaires compris). Le catalogue JORT
+  donne la même pagination pour les deux langues : il n'est pas fiable pour l'édition arabe.
+  `references_tolerances.yml` supprimé ; `socle-check-references` passe sans tolérance.
+- [ ] **Pour la session de l'édition arabe** : les retouches `RETOUCHES_AR` de l'ancien
+  `test_identite_precis.py` ont disparu avec lui ; plus aucun contrôle de recopie verbatim. Les
+  notes des 9 notices disent que leurs pages citées en texte sont celles de l'édition française.
+- [ ] **Recette, budget de page dépassé** (vu le 2026-12-10, limite 1 800 ko) : `fr/energie/_energie`
+  2 440 ko, `fr/entreprises_publiques/_offices` 2 530, `_secteur_financier` 4 054, `_transports` 3 106,
+  `fr/industrie/_industrie` 2 352. Diagnostic et correctifs (socle, **non commités**, éprouvés dans
+  une copie /tmp/socle-essai) :
+  1. **Style en ligne répété** sur chaque cellule des tableaux interactifs (itables) : 0,8 à 1 Mo
+     par page. Nouvelle étape `styles_itables` de `socle.optimisation` (une règle CSS, rendu
+     identique). Seule, elle fait passer `_energie` à 1 714 ko, `_offices` à 1 675, `_industrie` à 1 628.
+  2. **Sur-citation** : une figure tracée pour une société citait toutes les sources du relevé
+     (toutes sociétés) ; « L'opinion des commissaires aux comptes » de chaque banque citait 267
+     documents (SOTRAPIL, Tunisair…), répétés dans la ligne Source, l'onglet Sources et la
+     bibliographie. `figtools_riche.figure_tabs_md` ne cite plus que les clés de la colonne
+     `source` des données affichées (`sources_restreintes_a`). Avec 1 et 2 : `_secteur_financier`
+     1 904 ko (5 898 → 1 400 citations), `_transports` 1 834 ko.
+  3. **Reste** ≈ 2 à 6 % au-dessus de la limite pour ces deux pages : contenu réel (≈ 0,9 Mo de
+     tableaux de données). Décision humaine (2026-12-10) : les admettre à 2 000 ko par une limite
+     propre à la page. Socle : `[recette] budget_pages` (motif fnmatch → ko) dans `socle.toml`, lu
+     par `socle-recette` (`recette.py`, testé). Repères : `socle.toml` porte les deux pages à 2 000.
+  Socle commité et poussé (a1dda9b), `uv.lock` relevé. Reste à re-rendre les pages à figures sourcées (le `_freeze`
+  ne s'invalide pas sur un changement de module) — attention aux SVG de ces volumes, modifiés par
+  d'autres sessions.
+- [ ] **Golden, contenu modifié** : 11 pages `fr/*/_glossaire.html` et 4 chapitres `fr/fiscalite/`
+  (`_impot_revenu`, `_impot_societes`, `_timbre_enregistrement`, `_tva`). Cela suit les modifications
+  en cours de `glossaire.yml` (+7 014 lignes, non commité) et le barème IRPP (8d61a00). Régénérer
+  le golden une fois ces travaux commités, pas avant.
