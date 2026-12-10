@@ -34,3 +34,10 @@ archive = "../precis-socio-fiscal-tunisie"   # historique arabe antérieur à la
 archive_chemin = "precis/{langue}/{volume}/{fichier}"
 numeros_textes = true                        # numéros de textes tunisiens AA-NNN
 consignes = "docs/traduction-consignes-ar.md"   # ajoutées à celles du socle
+
+# Références interdites (lu par `socle-check-references-interdites`) : le précis est déprécié et
+# archivé (décision du 2026-12-11, tunisia-data/docs/notes/organisation-depots.md). Cliquet : les
+# références connues sont consignées dans le CSV ; toute nouvelle référence fait échouer.
+[references_interdites]
+motifs = ["precis-socio-fiscal-tunisie"]
+etat_connu = "docs/notes/references-interdites.csv"
