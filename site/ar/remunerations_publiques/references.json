@@ -104,8 +104,8 @@
     {
       "id": "loi68-8",
       "type": "legislation",
-      "note": "citation-key: loi68-8",
-      "title": "قانون عدد 68-8 المؤرخ في 8 مارس 1968",
+      "note": "citation-key: loi68-8\nÉdition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française.",
+      "title": "قانون عدد 8 لسنة 1968 مؤرخ في 8 مارس 1968 يتعلق بتنظيم دائرة المحاسبات",
       "URL": "https://www.pist.tn/jort/1968/1968A/Ja01168.pdf",
       "issued": {
         "date-parts": [
@@ -115,7 +115,11 @@
             8
           ]
         ]
-      }
+      },
+      "title-short": "قانون عدد 8 لسنة 1968",
+      "issue": "11",
+      "page": "297-299",
+      "container-title": "الرائد الرسمي للجمهورية التونسية"
     },
     {
       "id": "loi68-12",

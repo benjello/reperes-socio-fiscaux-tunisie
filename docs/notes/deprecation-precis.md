@@ -18,7 +18,9 @@ question de l'humain : les repères sont-ils au niveau du précis, et peut-on d�
   reste donc valable :
   - au moins 98 % des 5-grammes du précis sont retrouvés dans chaque chapitre, en FR comme en AR ;
   - les nombres de titres, tableaux, figures et citations sont égaux ;
-  - `references.json` et `tables/` sont identiques au précis (test `test_identite_precis`).
+  - `references.json` et `tables/` étaient identiques au précis (test `test_identite_precis`,
+    retiré le 2026-12-10 : le précis est archivé et les repères divergent désormais, à commencer par
+    les notices arabes des lois tirées du fascicule arabe).
 - AR : les 12 volumes sont les mêmes que dans le précis (108 pages).
 
 ## 2. Ce qui manque dans les repères

@@ -1306,8 +1306,8 @@
     {
       "id": "loi82-71",
       "type": "legislation",
-      "container-title": "Journal officiel de la République tunisienne",
-      "note": "citation-key: loi82-71\nissue: 55\nevent-date: 1982-08-15\nJORT n° 55, p. 1737 de l'édition française. Fascicule daté « Mardi 17 — Vendredi 20 août 1982 » ; l'index retient le 17. Article unique : ajoute à la loi n° 60-30 un article 65 ter — maintien des allocations familiales et de la majoration pour salaire unique pour le trimestre suivant celui de la cessation d'activité, en cas de perte d'emploi pour une raison non imputable à l'assuré ; pas de reprise d'activité assujettie ; situation constatée par la commission de contrôle des licenciements ou par l'inspection du travail ; taux plafond. Aucune date d'effet énoncée : exécutoire un jour franc après la publication, soit entre le 19 et le 22 août 1982 selon la date retenue pour le fascicule. Lu à l'image (fascicule sans couche texte). Adresses pist.tn des deux éditions vérifiées le 10 octobre 2026 (réponse 206 à une requête partielle). Pagination de l'édition arabe non relevée : aucune page n'est donnée ici.",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
+      "note": "citation-key: loi82-71\nissue: 55\nevent-date: 1982-08-15\nJORT n° 55, p. 1737 de l'édition française. Fascicule daté « Mardi 17 — Vendredi 20 août 1982 » ; l'index retient le 17. Article unique : ajoute à la loi n° 60-30 un article 65 ter — maintien des allocations familiales et de la majoration pour salaire unique pour le trimestre suivant celui de la cessation d'activité, en cas de perte d'emploi pour une raison non imputable à l'assuré ; pas de reprise d'activité assujettie ; situation constatée par la commission de contrôle des licenciements ou par l'inspection du travail ; taux plafond. Aucune date d'effet énoncée : exécutoire un jour franc après la publication, soit entre le 19 et le 22 août 1982 selon la date retenue pour le fascicule. Lu à l'image (fascicule sans couche texte). Adresses pist.tn des deux éditions vérifiées le 10 octobre 2026 (réponse 206 à une requête partielle). Pagination de l'édition arabe non relevée : aucune page n'est donnée ici. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française.",
       "title": "Loi n° 82-71 du 15 août 1982, complétant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale",
       "URL": "https://www.pist.tn/jort/1982/1982A/Ja05582.pdf",
       "issued": {
@@ -1330,7 +1330,8 @@
           ]
         ]
       },
-      "title-short": "Loi n° 82-71 du 15 août 1982"
+      "title-short": "Loi n° 82-71 du 15 août 1982",
+      "page": "1869"
     },
     {
       "id": "loi2002-24",
@@ -3827,10 +3828,10 @@
       "type": "legislation",
       "title": "Loi n° 2008-76 du 15 décembre 2008, portant loi de finances complémentaire pour l'année 2008",
       "title-short": "Loi n° 2008-76 du 15 décembre 2008",
-      "container-title": "Journal officiel de la République tunisienne",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
       "volume": "151",
       "issue": "101",
-      "page": "4165-4177",
+      "page": "4653-4665",
       "issued": {
         "date-parts": [
           [
@@ -3840,15 +3841,15 @@
           ]
         ]
       },
-      "URL": "https://www.pist.tn/jort/2008/2008F/Jo1012008.pdf",
-      "note": "citation-key: lfc-2008\nJORT n° 101 de 2008. Texte français du miroir de l'IORT, lu le 25 octobre 2026 ; transfert de 150 000 000 D des recettes des fonds spéciaux du Trésor aux recettes du titre I, sans désigner les fonds."
+      "URL": "https://www.pist.tn/jort/2008/2008A/Ja1012008.pdf",
+      "note": "citation-key: lfc-2008\nJORT n° 101 de 2008. Texte français du miroir de l'IORT, lu le 25 octobre 2026 ; transfert de 150 000 000 D des recettes des fonds spéciaux du Trésor aux recettes du titre I, sans désigner les fonds. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française."
     },
     {
       "id": "lfc-2014",
       "type": "legislation",
       "title": "Loi n° 2014-54 du 19 août 2014, portant loi de finances complémentaire pour l'année 2014",
       "title-short": "Loi n° 2014-54 du 19 août 2014",
-      "container-title": "Journal officiel de la République tunisienne",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
       "issue": "68",
       "page": "2183-2232",
       "issued": {
@@ -3860,15 +3861,15 @@
           ]
         ]
       },
-      "URL": "https://www.pist.tn/jort/2014/2014F/Jo0682014.pdf",
-      "note": "citation-key: lfc-2014\nJORT n° 68 de 2014. Texte français du miroir de l'IORT, lu le 25 octobre 2026."
+      "URL": "https://www.pist.tn/jort/2014/2014A/Ja0682014.pdf",
+      "note": "citation-key: lfc-2014\nJORT n° 68 de 2014. Texte français du miroir de l'IORT, lu le 25 octobre 2026. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française."
     },
     {
       "id": "lfc-2016",
       "type": "legislation",
       "title": "Loi n° 2017-1 du 3 janvier 2017, portant loi de finances complémentaire pour l'année 2016",
       "title-short": "Loi n° 2017-1 du 3 janvier 2017",
-      "container-title": "Journal officiel de la République tunisienne",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
       "volume": "160",
       "issue": "2",
       "issued": {
@@ -3880,15 +3881,16 @@
           ]
         ]
       },
-      "URL": "https://www.pist.tn/jort/2017/2017F/Jo0022017.pdf",
-      "note": "citation-key: lfc-2016\nJORT n° 2 de 2017. Texte français du miroir de l'IORT, lu le 25 octobre 2026."
+      "URL": "https://www.pist.tn/jort/2017/2017A/Ja0022017.pdf",
+      "note": "citation-key: lfc-2016\nJORT n° 2 de 2017. Texte français du miroir de l'IORT, lu le 25 octobre 2026. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française.",
+      "page": "51-64"
     },
     {
       "id": "lfc-2017",
       "type": "legislation",
       "title": "Loi n° 2017-63 du 16 novembre 2017, portant loi de finances complémentaire pour l'année 2017",
       "title-short": "Loi n° 2017-63 du 16 novembre 2017",
-      "container-title": "Journal officiel de la République tunisienne",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
       "issue": "92",
       "issued": {
         "date-parts": [
@@ -3899,15 +3901,16 @@
           ]
         ]
       },
-      "URL": "https://www.pist.tn/jort/2017/2017F/Jo0922017.pdf",
-      "note": "citation-key: lfc-2017\nJORT n° 92 de 2017. Texte français du miroir de l'IORT, lu le 25 octobre 2026."
+      "URL": "https://www.pist.tn/jort/2017/2017A/Ja0922017.pdf",
+      "note": "citation-key: lfc-2017\nJORT n° 92 de 2017. Texte français du miroir de l'IORT, lu le 25 octobre 2026. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française.",
+      "page": "3931-3940"
     },
     {
       "id": "lfc-2018",
       "type": "legislation",
       "title": "Loi n° 2018-55 du 17 décembre 2018, portant loi de finances complémentaire pour l'année 2018",
       "title-short": "Loi n° 2018-55 du 17 décembre 2018",
-      "container-title": "Journal officiel de la République tunisienne",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
       "issue": "101",
       "issued": {
         "date-parts": [
@@ -3918,16 +3921,18 @@
           ]
         ]
       },
-      "note": "citation-key: lfc-2018\nTexte français du miroir de l'IORT, lu le 25 octobre 2026 ; numéro du JORT non vérifié au fascicule."
+      "note": "citation-key: lfc-2018\nTexte français du miroir de l'IORT, lu le 25 octobre 2026 ; numéro du JORT non vérifié au fascicule. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française.",
+      "page": "5180-5188",
+      "URL": "https://www.pist.tn/jort/2018/2018A/Ja1012018.pdf"
     },
     {
       "id": "lfc-2019",
       "type": "legislation",
       "title": "Loi n° 2019-77 du 12 décembre 2019, portant loi de finances complémentaire pour l'année 2019",
       "title-short": "Loi n° 2019-77 du 12 décembre 2019",
-      "container-title": "Journal officiel de la République tunisienne",
+      "container-title": "الرائد الرسمي للجمهورية التونسية",
       "issue": "100",
-      "page": "4266-4274",
+      "page": "4540-4548",
       "issued": {
         "date-parts": [
           [
@@ -3937,8 +3942,8 @@
           ]
         ]
       },
-      "URL": "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf",
-      "note": "citation-key: lfc-2019\nJORT n° 100 de 2019. Texte français du miroir de l'IORT, lu le 25 octobre 2026."
+      "URL": "https://www.pist.tn/jort/2019/2019A/Ja1002019.pdf",
+      "note": "citation-key: lfc-2019\nJORT n° 100 de 2019. Texte français du miroir de l'IORT, lu le 25 octobre 2026. Édition arabe : recueil, adresse et pagination de la notice d'après le fascicule arabe (sommaire et pages lus le 10 décembre 2026) ; les pages citées dans cette note, le cas échéant, sont celles de l'édition française."
     },
     {
       "id": "lfr-2021",
