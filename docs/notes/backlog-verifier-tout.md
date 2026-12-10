@@ -41,7 +41,7 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
 - [ ] **Pour la session de l'édition arabe** : les retouches `RETOUCHES_AR` de l'ancien
   `test_identite_precis.py` ont disparu avec lui ; plus aucun contrôle de recopie verbatim. Les
   notes des 9 notices disent que leurs pages citées en texte sont celles de l'édition française.
-- [ ] **Recette, budget de page dépassé** (vu le 2026-12-10, limite 1 800 ko) : `fr/energie/_energie`
+- [x] **Recette, budget de page dépassé** (vu le 2026-12-10, limite 1 800 ko) : `fr/energie/_energie`
   2 440 ko, `fr/entreprises_publiques/_offices` 2 530, `_secteur_financier` 4 054, `_transports` 3 106,
   `fr/industrie/_industrie` 2 352. Diagnostic et correctifs (socle, **non commités**, éprouvés dans
   une copie /tmp/socle-essai) :
@@ -61,7 +61,22 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
   Socle commité et poussé (a1dda9b), `uv.lock` relevé. Reste à re-rendre les pages à figures sourcées (le `_freeze`
   ne s'invalide pas sur un changement de module) — attention aux SVG de ces volumes, modifiés par
   d'autres sessions.
-- [ ] **Golden, contenu modifié** : 11 pages `fr/*/_glossaire.html` et 4 chapitres `fr/fiscalite/`
+- [x] **Golden, contenu modifié** : 11 pages `fr/*/_glossaire.html` et 4 chapitres `fr/fiscalite/`
   (`_impot_revenu`, `_impot_societes`, `_timbre_enregistrement`, `_tva`). Cela suit les modifications
   en cours de `glossaire.yml` (+7 014 lignes, non commité) et le barème IRPP (8d61a00). Régénérer
   le golden une fois ces travaux commités, pas avant.
+
+## Clôture (2026-12-10)
+
+- Re-rendu (accord de l'humain) : `_freeze` des 5 pages purgé, puis `socle-assembler --volumes
+  energie,entreprises_publiques,industrie --optimiser`. Poids : `_energie` 1 159 ko, `_offices` 1 388,
+  `_industrie` 1 204, `_secteur_financier` 1 907, `_transports` 1 837. Recette ✓.
+- Golden recapturé (346 pages, format 2), accord de l'humain avant le commit de `glossaire.yml` par
+  les autres sessions : il fige l'état du glossaire non commité au 2026-12-10. La « prose perdue »
+  signalée (`_energie`, `_industrie`, `_secteur_financier`) ne vient que des citations retirées : hors
+  bibliographie, citations et onglets, le texte est identique au mot près à celui du 2026-12-08.
+- `uv run socle-verifier-tout --sans-rendu` : **BILAN OK** (numérotation 6, non bloquant).
+- [ ] Les `_freeze` et SVG re-rendus des volumes energie, entreprises_publiques et industrie restent
+  non commités : ils se mêlent aux modifications en cours d'autres sessions, qui les committeront
+  avec leur travail.
+- [ ] Si `glossaire.yml` change encore avant d'être commité, recapturer le golden.
