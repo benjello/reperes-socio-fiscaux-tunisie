@@ -1,6 +1,6 @@
 ---
 title: "Séries longues des finances publiques et des paiements extérieurs"
-subtitle: "Exécution du budget de l'État, recettes ordinaires et balance des paiements, d'après les lois de règlement et les rapports de la Banque centrale"
+subtitle: "Recettes du budget sous le Protectorat, exécution du budget de l'État, recettes ordinaires et balance des paiements, d'après les documents budgétaires de l'époque, les lois de règlement et les rapports de la Banque centrale"
 lang: fr
 format:
   html:
@@ -25,6 +25,7 @@ crossref:
 
 <!-- BROUILLON (chantier series-longues/finances-et-bdp) — à relire.
      Identifiants STABLES de cette page (ne pas les renommer, ne pas les traduire) :
+     #sec-sl-protectorat, #fig-sl-protectorat, #tbl-sl-raccord,
      #sec-sl-reglement, #fig-sl-reglement, #sec-sl-recettes, #fig-sl-recettes,
      #sec-sl-bdp, #fig-sl-bdp, #tbl-sl-mbp5. -->
 
@@ -32,6 +33,7 @@ crossref:
 #| echo: false
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../scripts")
 from figures import series_longues as sl
+import figtools
 nb = sl.nb
 
 # lois de règlement
@@ -75,9 +77,97 @@ RC_ECART = nb(sl.figtools.series(sl.S_REC_CTL).ecart_mdt.abs().max(), 3)
 
 # recouvrement des deux mesures
 RB = sl.recouvrement_bct_reglement()
+
+# Protectorat
+PR = sl.bornes_protectorat()
+(_pa, PA0, PA1), (_pc, PC0, _), (_pb, PB0, PB1) = PR["presentations"]
+EC = {p: (nb(a), nb(b)) for p, (a, b) in PR["ecarts"].items()}
+CAL = " ; ".join(f"{a} : {c}" for a, c in PR["calendrier"])
+
+def _et(xs):
+    xs = [str(x) for x in xs]
+    return ", ".join(xs[:-1]) + " et " + xs[-1]
+
+COMBLEES = _et(PR["comblees"])
+RR = sl.bornes_raccord()
+TE = sl.timbre_enregistrement()
+TE_HORS = _et(TE["hors"])
 ```
 
-Cette page donne des séries longues tirées des sources publiées avant les comptes de la nation : l'exécution du budget de l'État arrêtée par les lois de règlement, gestions `{python} G0` à `{python} G1` ; les recettes ordinaires de l'État par catégorie, exercices `{python} R["premier_exercice"]` à `{python} R["dernier_exercice"]`, et les principaux soldes de la balance des paiements, `{python} B["premiere_annee"]` à `{python} B["derniere_annee"]`, d'après les rapports annuels de la Banque centrale de Tunisie. Ce sont des tableaux de l'exécution budgétaire et des paiements extérieurs, établis dans la présentation de leur époque, et non des comptes nationaux : elles se lisent à part des comptes reconstruits du recueil, en dinars courants. Chaque série se lit dans ses présentations successives, tracées séparément, et chacune pour elle-même.
+Cette page donne des séries longues tirées des sources publiées avant les comptes de la nation : les recettes fiscales du budget de l'État tunisien sous le Protectorat, exercices `{python} PR["premier"]` à `{python} PR["dernier"]`, d'après les documents budgétaires et statistiques de l'époque ; l'exécution du budget de l'État arrêtée par les lois de règlement, gestions `{python} G0` à `{python} G1` ; les recettes ordinaires de l'État par catégorie, exercices `{python} R["premier_exercice"]` à `{python} R["dernier_exercice"]`, et les principaux soldes de la balance des paiements, `{python} B["premiere_annee"]` à `{python} B["derniere_annee"]`, d'après les rapports annuels de la Banque centrale de Tunisie. Ce sont des tableaux de l'exécution budgétaire et des paiements extérieurs, établis dans la présentation de leur époque, et non des comptes nationaux : elles se lisent à part des comptes reconstruits du recueil, en francs courants avant l'indépendance et en dinars courants ensuite. Chaque série se lit dans ses présentations successives, tracées séparément, et chacune pour elle-même.
+
+## Les recettes fiscales du budget sous le Protectorat {#sec-sl-protectorat}
+
+Pour les exercices `{python} PR["premier"]` à `{python} PR["dernier"]`, les recettes réalisées du budget ordinaire de l'État tunisien se lisent dans les documents publiés par l'administration du Protectorat : le *Rapport au Président de la République sur la situation de la Tunisie*, jusqu'au milieu des années 1920, qui donne en annexe le règlement du budget des recettes [@rapport-situation-tunisie] ; l'édition arabe du *Journal officiel tunisien* pour les budgets et le règlement des années 1924 à 1927 [@jort-ar-budgets-1924-1927] ; les rapports d'activité des services du Protectorat, qui publient le règlement de l'exercice précédent [@rapports-activite-protectorat] ; les documents statistiques de la direction des douanes [@douanes-tunisie-documents-statistiques] ; la *Statistique générale de la Tunisie* [@statistique-generale-tunisie] et, à partir de 1940, l'*Annuaire statistique de la Tunisie* [@annuaire-statistique-tunisie-1940-1956]. Chaque exercice est lu à la page imprimée, donnée dans l'onglet « Données » et dans le tableau replié ci-dessous. Les montants sont en millions de francs courants.
+
+Les recettes fiscales retenues sont celles que le document range sous ce nom, dans trois présentations successives qui ne se raccordent pas :
+
+- **`{python} PA0` à `{python} PA1`** : les recettes fiscales réunissent le chapitre I (impôts directs) et le chapitre II (impôts et revenus indirects, droits de douane compris) ; les monopoles sont au chapitre III ;
+- **`{python} PC0`** : le total général du budget est le même, mais une partie des recettes des chapitres I et II est classée ailleurs ;
+- **`{python} PB0` à `{python} PB1`** : les recettes fiscales sont les chapitres I et II, déduction faite des monopoles.
+
+Le calendrier des exercices change aussi (`{python} CAL`) : un exercice de quinze mois compte plus de recettes qu'une année, un exercice de neuf mois moins, et la figure les trace tels quels. À partir de l'exercice qui suit celui de quinze mois, l'année de la figure désigne l'exercice qui commence cette année-là.
+
+```{python}
+#| label: fig-sl-protectorat
+#| echo: false
+#| output: asis
+figtools.figure_tabs(
+    sl.fig_protectorat(), sl.table_protectorat(), sl.S_PROT,
+    slug="fig_sl_protectorat", colonnes_table=sl.COLONNES_PROTECTORAT,
+    caption=(f"Recettes fiscales publiées du budget de l'État tunisien, exercices {PR['premier']} "
+             f"à {PR['dernier']}, et série de Cogneau, Dupraz et Mesplé-Somps (2021), en millions "
+             "de francs courants"),
+    note_lecture=(
+        "Chaque forme de point correspond à une présentation du budget des recettes ; les traits "
+        "pointillés verticaux marquent les changements de présentation, et les segments ne se "
+        "raccordent pas. Le tireté rouge est la série de Cogneau et al., ramenée en francs courants "
+        "par calcul ; il s'interrompt aux années que la série ne donne pas, marquées par des cercles "
+        "vides : ce sont des estimations calculées, pas des valeurs publiées. Les exercices de quinze "
+        "et de neuf mois sont signalés. Échelle logarithmique : une même pente y traduit un même "
+        "taux de croissance."),
+)
+```
+
+Les recettes fiscales publiées passent de `{python} nb(PR["premier_publie"], 2)`&nbsp;millions de francs pour l'exercice `{python} PR["premier"]` à `{python} nb(PR["dernier_publie"], 0)`&nbsp;millions pour l'exercice `{python} PR["dernier"]`. En francs courants, la figure ne mesure ni le pouvoir d'achat de ces recettes ni le poids de l'impôt dans l'économie.
+
+### La série de Cogneau, Dupraz et Mesplé-Somps
+
+::: {.callout-note}
+## Une série reconstituée, plus étroite que les recettes fiscales publiées
+
+Denis Cogneau, Yannick Dupraz et Sandrine Mesplé-Somps ont reconstitué les recettes publiques des territoires de l'empire colonial français de 1830 à 1962 [@cogneau-dupraz-mesple-somps-2021], et publié leurs données sous licence CC BY-SA 4.0 [@cogneau-dupraz-mesple-somps-2021-donnees]. Ils les expriment en francs de 1937 par habitant ; la figure les ramène en francs courants par calcul, à partir de la population, du déflateur et de la parité de pouvoir d'achat qu'ils donnent. Leur série est la seule à couvrir toute la période d'une même main ; la confronter aux documents publiés, exercice par exercice, permet d'en voir le périmètre.
+
+Sur les `{python} PR["n_comparees"]` exercices où les deux existent, la série s'écarte des recettes fiscales publiées de `{python} EC["A"][0]` à `{python} EC["A"][1]`&nbsp;% dans la présentation de `{python} PA0`-`{python} PA1`, de `{python} EC["C"][0]`&nbsp;% en `{python} PC0` et de `{python} EC["B"][0]` à `{python} EC["B"][1]`&nbsp;% de `{python} PB0` à `{python} PB1`. Le changement de classement se lit dans l'écart : la série, en dessous du publié dans la plupart des exercices de la première présentation, le dépasse en `{python} PC0` et en `{python} PB0`.
+
+Dans la première présentation, la série est en dessous du publié `{python} PR["n_premiere_sous"]` exercices sur `{python} PR["n_premiere"]` : ses recettes fiscales ne comprennent pas le droit de timbre ni les droits d'enregistrement, que le budget range au chapitre II. Sur les `{python} TE["n"]` exercices de `{python} TE["premier"]` à `{python} TE["dernier"]` dont le règlement a été sommé article par article, le timbre et l'enregistrement valent de `{python} nb(TE["te"][0])` à `{python} nb(TE["te"][1])`&nbsp;millions de francs, soit `{python} nb(TE["part_te"][0], 0)` à `{python} nb(TE["part_te"][1], 0)`&nbsp;% des recettes fiscales de la série. Une fois ceux-ci ôtés des chapitres I et II publiés, la série retrouve le reste à `{python} nb(TE["seuil"])`&nbsp;million de francs près `{python} TE["n_proches"]` années sur `{python} TE["n"]`. Des autres (`{python} TE_HORS`), 1922 et 1931 paraissent tenir à des reclassements entre composantes de la série, 1934 à des recettes identifiées que la série compte en plus (notamment droits sur les vins reversés par le Trésor français, droits de criée), 1918 à un chapitre I imprimé qui ne fait pas la somme de ses articles ; 1928 reste inexpliqué.
+
+Les auteurs rangent parmi les monopoles des « *various registration fees* » (droits d'enregistrement divers) [@cogneau-dupraz-mesple-somps-2021]. Leurs monopoles dépassent pourtant le chapitre III et le timbre et l'enregistrement réunis d'un supplément qui va de `{python} nb(TE["supplement"][0])` à `{python} nb(TE["supplement"][1])`&nbsp;millions de francs selon les années, et qu'aucune règle stable ne reproduit : le reclassement du timbre et de l'enregistrement dans les monopoles est plausible, mais il ne se vérifie pas au détail. Les recettes fiscales de la série sont donc plus étroites que les recettes fiscales des documents de l'époque, et toute comparaison avec d'autres pays ou avec les séries postérieures à l'indépendance doit en tenir compte.
+
+La série ne donne pas de recettes fiscales pour `{python} len(PR["comblees"])` exercices : `{python} COMBLEES`. La figure les comble par un calcul signalé (le publié moins le timbre et l'enregistrement, ou le rapport moyen de la série au publié des années voisines), détaillé dans la colonne `estimation` des données ; ce ne sont pas des valeurs des auteurs.
+:::
+
+### Le raccord avec les exercices de la Banque centrale
+
+Après l'indépendance, la série de Cogneau et al. se prolonge jusqu'en `{python} RR["derniere_serie"]`, et les recettes ordinaires réalisées se lisent dans les rapports annuels de la Banque centrale ([section des recettes ordinaires](#sec-sl-recettes)). Les années de la série ne sont pas des exercices : le @tbl-sl-raccord rapproche chaque exercice publié par la Banque, de `{python} RR["premier_ex"]` à `{python} RR["dernier_ex"]`, de l'année *a* et de l'année *a*&nbsp;+&nbsp;1 de la série. Des `{python} RR["n_deux"]` exercices rapprochés des deux années, `{python} RR["proche"].get("a+1", 0)` sont plus proches de l'année *a*&nbsp;+&nbsp;1 ; les autres (`{python} _et(RR["proche_a"])`) le sont de l'année *a*. L'écart va de `{python} nb(RR["plages"]["a+1"][0])` à `{python} nb(RR["plages"]["a+1"][1])`&nbsp;% avec l'année *a*&nbsp;+&nbsp;1 et de `{python} nb(RR["plages"]["a"][0])` à `{python} nb(RR["plages"]["a"][1])`&nbsp;% avec l'année *a*. Rapprochés de l'année *a*&nbsp;+&nbsp;1, les monopoles de la série valent `{python} nb(RR["mono_ratio"][0], 2)` à `{python} nb(RR["mono_ratio"][1], 2)`&nbsp;fois le budget annexe des monopoles publié par la Banque (`{python} nb(RR["mono_ratio_neuf"], 2)` pour l'exercice de neuf mois), jusqu'à l'exercice `{python} RR["mono_dernier"]`, après quoi les monopoles entrent au budget général.
+
+```{python}
+#| label: tbl-sl-raccord
+#| tbl-cap: "Recettes fiscales et monopoles de la série de Cogneau et al. et recettes ordinaires publiées par la Banque centrale, premiers exercices après l'indépendance, en millions de dinars courants"
+#| echo: false
+#| output: asis
+print(sl.md_raccord())
+```
+
+Source : Banque centrale de Tunisie, rapports annuels, édition et page dans la première colonne [@bct-ra-1959; @bct-ra-1960; @bct-ra-1970] ; Cogneau, Dupraz et Mesplé-Somps [-@cogneau-dupraz-mesple-somps-2021-donnees], valeurs ramenées en dinars courants par calcul. L'écart rapporte la série aux impôts directs et indirects de la Banque, sans les autres droits et taxes. L'exercice `{python} RR["neuf_mois"]` ne dure que neuf mois.
+
+::: {.chronologie-repliable titre="Recettes fiscales publiées et série de Cogneau et al., exercice par exercice, avec la page imprimée (millions de francs courants ; en italique, années comblées par calcul)"}
+```{python}
+#| echo: false
+#| output: asis
+print(sl.md_protectorat())
+```
+:::
 
 ## L'exécution du budget de l'État d'après les lois de règlement {#sec-sl-reglement}
 

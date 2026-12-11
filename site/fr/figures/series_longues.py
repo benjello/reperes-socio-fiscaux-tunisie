@@ -37,7 +37,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.ticker import MaxNLocator
+from matplotlib.ticker import FuncFormatter, MaxNLocator
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
@@ -633,3 +633,227 @@ def recouvrement_bct_reglement() -> dict | None:
             "reglement": float(t.loc[a].recouvrements_md), "loi": t.loc[a].loi,
             "bloc": t.loc[a].bloc,
             "ecart": float(tot.loc[a].valeur_mdt) - float(t.loc[a].recouvrements_md)}
+
+
+# =============================================================================
+# 5. Le budget du Protectorat (1893-1955) et la série de Cogneau, Dupraz et Mesplé-Somps
+# =============================================================================
+# Trois séries de tunisia-data (fiche sources/protectorat-finances-publiques.md) :
+#   - `protectorat-recettes-publiees` : recettes fiscales publiées par exercice (documents de
+#     l'époque, page imprimée dans `source`), présentation A/C/B, calendrier, série de Cogneau
+#     et al. en regard (convertie en millions de francs courants par la chaîne) et années
+#     absentes de la série comblées par calcul (`serie_estimee_MF`) ;
+#   - `protectorat-raccord-bct` : exercices de la BCT 1958/59-1969 contre la série ;
+#   - `protectorat-monopoles-cogneau` : timbre et enregistrement (`TE_MF`) et monopoles.
+# La série de Cogneau et al. est sous CC BY-SA 4.0 (licence dans le catalogue).
+S_PROT = "protectorat-recettes-publiees"
+S_PROT_RAC = "protectorat-raccord-bct"
+S_PROT_MON = "protectorat-monopoles-cogneau"
+
+# présentations du budget des recettes, dans l'ordre (caveats de la série)
+LIB_PRES = {"A": "recettes publiées, chapitres I et II (monopoles au chapitre III)",
+            "C": "recettes publiées, classement de transition",
+            "B": "recettes publiées, chapitres I et II moins les monopoles"}
+LIB_PRES_AR = {"A": "المداخيل المنشورة، الفصلان الأول والثاني (الاحتكارات في الفصل الثالث)",
+               "C": "المداخيل المنشورة، تبويب انتقالي",
+               "B": "المداخيل المنشورة، الفصلان الأول والثاني مطروحًا منهما الاحتكارات"}
+_AR.update({
+    "série de Cogneau et al.": "سلسلة كونيو وآخرين",
+    "série de Cogneau et al., années comblées par calcul": "سلسلة كونيو وآخرين، سنوات مكمَّلة بالحساب",
+    "millions de francs courants (échelle logarithmique)": "ملايين الفرنكات الجارية (سلّم لوغاريتمي)",
+    "15 mois": "15 شهرًا",
+})
+
+
+def _declarer_protectorat() -> None:
+    """Réserves publiées sans le renvoi à la fiche de l'entrepôt (chemin interne)."""
+    import re
+    for sid in (S_PROT, S_PROT_RAC, S_PROT_MON):
+        m = dict(figtools.meta(sid))
+        m["caveats"] = re.sub(r"\s*Fiche : \S+\.?\s*$", "", m.get("caveats", ""))
+        m.pop("fiche", None)
+        m.pop("id", None)
+        figtools.register_provenance(sid, **m)
+
+
+_declarer_protectorat()
+
+
+def lib_pres(p: str) -> str:
+    return (LIB_PRES_AR if _ar() else LIB_PRES)[p]
+
+
+def protectorat() -> pd.DataFrame:
+    return figtools.series(S_PROT).sort_values("annee").reset_index(drop=True)
+
+
+def _duree(cal) -> str | None:
+    """« exercice de 15 mois (…) » -> « 15 mois » ; None si l'exercice n'est pas d'une durée
+    particulière."""
+    import re
+    m = re.search(r"de (\d+) mois", str(cal)) if isinstance(cal, str) else None
+    return f"{m.group(1)} mois" if m else None
+
+
+def bornes_protectorat() -> dict:
+    """Bornes, présentations, calendrier, années comblées et écarts, lus dans la série."""
+    d = protectorat()
+    pres = [(p, int(g.annee.min()), int(g.annee.max()))
+            for p, g in d.groupby("presentation", sort=False)]
+    comp = d[d.statut == "comparée"]
+    ecarts = {p: (float(g.ecart_pct.min()), float(g.ecart_pct.max()))
+              for p, g in comp.groupby("presentation", sort=False)}
+    cal = d[d.calendrier.notna()][["annee", "calendrier"]]
+    a = comp[comp.presentation == pres[0][0]]
+    return {
+        "premier": int(d.annee.min()), "dernier": int(d.annee.max()), "n": len(d),
+        "presentations": pres, "ecarts": ecarts, "n_comparees": len(comp),
+        "comblees": [int(v) for v in d[d.serie_estimee_MF.notna()].annee],
+        "n_premiere": len(a), "n_premiere_sous": int((a.ecart_pct < 0).sum()),
+        "calendrier": list(cal.itertuples(index=False, name=None)),
+        "premier_publie": float(d.fiscal_publie_MF.iloc[0]),
+        "dernier_publie": float(d.fiscal_publie_MF.iloc[-1]),
+    }
+
+
+def fig_protectorat():
+    d = protectorat()
+    figtools.apply_lang_font()
+    fig, ax = plt.subplots(figsize=(9, 4.8))
+    marques = {"A": "o", "C": "s", "B": "D"}
+    for p, g in d.groupby("presentation", sort=False):
+        ax.plot(g.annee, g.fiscal_publie_MF, color="#1f4e79", marker=marques.get(p, "o"),
+                ms=3, lw=1.6, label=figtools.fig_text(lib_pres(p)))
+    # série de Cogneau et al. : les années absentes coupent le trait
+    ax.plot(d.annee, d.serie_tax_revenue_MF, color="#c0392b", lw=1.4, ls="--",
+            marker=".", ms=3, label=_f("série de Cogneau et al."))
+    e = d[d.serie_estimee_MF.notna()]
+    ax.plot(e.annee, e.serie_estimee_MF, ls="none", marker="o", ms=5, mfc="white",
+            mec="#c0392b", mew=1.2, label=_f("série de Cogneau et al., années comblées par calcul"))
+    # changements de présentation, entre deux exercices
+    for p in d.presentation.drop_duplicates().iloc[1:]:
+        a = int(d[d.presentation == p].annee.iloc[0])
+        ax.axvline(a - 0.5, color=GRIS, ls=(0, (2, 2)), lw=1, zorder=1)
+    # exercices d'une durée autre que douze mois
+    for _, r in d.iterrows():
+        du = _duree(r.calendrier)
+        if du:
+            haut = int(du.split()[0]) > 12  # plus long qu'une année : au-dessus, plus court : dessous
+            ax.annotate(_f(du), xy=(r.annee, r.fiscal_publie_MF), xytext=(0, 9 if haut else -14),
+                        textcoords="offset points", ha="center", fontsize=7, color=GRIS)
+    ax.set_yscale("log")
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:,.0f}".replace(",", "\u202f")))
+    ax.set_ylabel(_f("millions de francs courants (échelle logarithmique)"))
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+    ax.grid(axis="y", alpha=0.3, which="both")
+    ax.legend(fontsize=7, loc="upper left", frameon=False)
+    for s in ("top", "right"):
+        ax.spines[s].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
+COLONNES_PROTECTORAT = ["annee", "presentation", "calendrier", "fiscal_publie_MF",
+                        "serie_tax_revenue_MF", "ecart_pct", "serie_estimee_MF", "statut",
+                        "source"]
+
+
+def table_protectorat() -> pd.DataFrame:
+    return protectorat()
+
+
+def md_protectorat() -> str:
+    d = protectorat()
+    if _ar():
+        lignes = ["| السنة المالية | طريقة العرض | المداخيل الجبائية المنشورة | سلسلة كونيو وآخرين | "
+                  "الفارق (%) | المصدر |", "|---|---|--:|--:|--:|---|"]
+    else:
+        lignes = ["| Exercice | Présentation | Recettes fiscales publiées | Série de Cogneau et al. | "
+                  "Écart (%) | Source |", "|---|---|--:|--:|--:|---|"]
+    for _, r in d.iterrows():
+        ex = str(r.annee) + (f" ({_l(_duree(r.calendrier))})" if _duree(r.calendrier) else "")
+        if pd.notna(r.serie_tax_revenue_MF):
+            serie = nb(r.serie_tax_revenue_MF, 2)
+        elif pd.notna(r.serie_estimee_MF):
+            serie = f"*{nb(r.serie_estimee_MF, 2)}*"
+        else:
+            serie = ""
+        lignes.append(f"| {ex} | {r.presentation} | {nb(r.fiscal_publie_MF, 2)} | {serie} | "
+                      f"{_cell(r.ecart_pct, 1)} | {r.source} |")
+    return "\n".join(lignes)
+
+
+def raccord_protectorat() -> pd.DataFrame:
+    return figtools.series(S_PROT_RAC)
+
+
+def bornes_raccord() -> dict:
+    """Pour chaque exercice de la BCT, l'alignement (année a ou a+1 de la série) le plus
+    proche ; plages d'écart par alignement."""
+    r = raccord_protectorat()
+    r = r.assign(abs_ecart=r.ecart_pct.abs(), ex=r.exercice_bct.str.split(",").str[0])
+    deux = r[r.groupby("ex").alignement.transform("nunique") == 2]  # comparé aux deux années
+    proche = deux.loc[deux.groupby("ex", sort=False).abs_ecart.idxmin()]
+    plages = {a: (float(g.ecart_pct.min()), float(g.ecart_pct.max()))
+              for a, g in r.groupby("alignement")}
+    # monopoles : alignement principal (a+1), l'exercice de neuf mois à part
+    mono = r[(r.alignement == "a+1")].dropna(subset=["monopoles_ratio"])
+    neuf = mono[mono.ex.str.contains("9 mois")]
+    mono_12 = mono[~mono.ex.str.contains("9 mois")]
+    return {"n_exercices": r.ex.nunique(), "n_deux": deux.ex.nunique(), "plages": plages,
+            "proche": proche.alignement.value_counts().to_dict(),
+            "proche_a": [e.split(" ")[0] for e in proche[proche.alignement == "a"].ex],
+            "neuf_mois": r[r.ex.str.contains("9 mois")].ex.iloc[0].split(" ")[0],
+            "premiere_serie": int(r.annee_serie.min()), "derniere_serie": int(r.annee_serie.max()),
+            "premier_ex": r.exercice_bct.iloc[0].split(",")[0],
+            "dernier_ex": r.exercice_bct.iloc[-1].split(",")[0],
+            "mono_ratio": (float(mono_12.monopoles_ratio.min()), float(mono_12.monopoles_ratio.max())),
+            "mono_ratio_neuf": float(neuf.monopoles_ratio.iloc[0]),
+            "mono_dernier": mono.exercice_bct.iloc[-1].split(",")[0]}
+
+
+def md_raccord() -> str:
+    r = raccord_protectorat()
+    if _ar():
+        lignes = ["| السنة المالية للبنك المركزي (الطبعة، الصفحة) | سنة السلسلة | المحاذاة | "
+                  "الأداءات المباشرة وغير المباشرة (البنك المركزي) | المداخيل الجبائية (السلسلة) | "
+                  "الفارق (%) | الاحتكارات (البنك المركزي، ميزانية ملحقة) | الاحتكارات (السلسلة) |",
+                  "|---|---|---|--:|--:|--:|--:|--:|"]
+    else:
+        lignes = ["| Exercice de la BCT (édition, page) | Année de la série | Alignement | "
+                  "Impôts directs et indirects (BCT) | Recettes fiscales (série) | Écart (%) | "
+                  "Monopoles (BCT, budget annexe) | Monopoles (série) |",
+                  "|---|---|---|--:|--:|--:|--:|--:|"]
+    for _, x in r.iterrows():
+        ex = x.exercice_bct
+        if _ar():
+            ex = ex.replace("mois", "أشهر").replace("RA", "ت.س.").replace("p.", "ص")
+        lignes.append(f"| {ex} | {x.annee_serie} | {x.alignement} | {nb(x.bct_dir_ind_MD, 3)} | "
+                      f"{nb(x.serie_tax_MD, 3)} | {nb(x.ecart_pct, 1)} | "
+                      f"{_cell(x.bct_monopoles_MD, 3)} | {nb(x.serie_monopoles_MD, 3)} |")
+    return "\n".join(lignes)
+
+
+SEUIL_TE_MF = 1.5  # tolérance du rapprochement, en millions de francs (choix de méthode)
+
+
+def timbre_enregistrement() -> dict:
+    """Timbre et enregistrement contre la série (exercices où les règlements sont sommés par
+    article) : part dans les recettes fiscales de la série ; écart de la série aux chapitres I
+    et II publiés, une fois ôtés le timbre et l'enregistrement ; supplément des monopoles de la
+    série sur le chapitre III et le timbre et l'enregistrement. Calculs sur valeurs lues."""
+    m = figtools.series(S_PROT_MON).set_index("annee")
+    p = protectorat().set_index("annee")
+    x = m.join(p[["fiscal_publie_MF", "serie_tax_revenue_MF"]])
+    x["part_te"] = x.TE_MF / x.serie_tax_revenue_MF * 100
+    x["cote_impots"] = x.serie_tax_revenue_MF - (x.fiscal_publie_MF - x.TE_MF)
+    proches = x[x.cote_impots.abs() <= SEUIL_TE_MF]
+    return {"annees": [int(a) for a in x.index], "n": len(x),
+            "premier": int(x.index.min()), "dernier": int(x.index.max()),
+            "te": (float(x.TE_MF.min()), float(x.TE_MF.max())),
+            "part_te": (float(x.part_te.min()), float(x.part_te.max())),
+            "seuil": SEUIL_TE_MF, "n_proches": len(proches),
+            "hors": [int(a) for a in x.index if a not in proches.index],
+            "supplement": (float(x.reste_III_TE_MF.min()), float(x.reste_III_TE_MF.max())),
+            "ratio": (float(x.auteurs_sur_monop.min()), float(x.auteurs_sur_monop.max())),
+            "table": x}

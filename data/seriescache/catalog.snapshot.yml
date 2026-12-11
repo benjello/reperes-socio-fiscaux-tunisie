@@ -9841,3 +9841,145 @@
     annexés non transcrits (pour 1954-1964, « publiés ultérieurement »). Quatre écarts
     d''impression laissés tels quels (fiche). Lecture : 825 montants à l''image, 923
     par OCR confirmé par au moins une identité imprimée.'
+- id: protectorat-recettes-publiees
+  titre: Recettes fiscales publiées de l'État tunisien sous le Protectorat, exercices
+    1893-1955, mises en regard de la série de Cogneau, Dupraz et Mesplé-Somps (2021)
+  sources:
+  - rapport-situation-tunisie
+  - rapports-activite-protectorat
+  - jort-ar-budgets-1924-1927
+  - douanes-tunisie-documents-statistiques
+  - statistique-generale-tunisie
+  - annuaire-statistique-tunisie-1940-1956
+  - cogneau-dupraz-mesple-somps-2021
+  - cogneau-dupraz-mesple-somps-2021-donnees
+  source_ligne: 'Rapport au Président de la République sur la situation de la Tunisie
+    (1892-1925), rapports d''activité des services du Protectorat (1927-1935), Statistique
+    générale de la Tunisie (1925-1939), Annuaire statistique de la Tunisie (1940-1946
+    à 1956), page imprimée dans la colonne source ; série reconstituée : Cogneau,
+    Dupraz et Mesplé-Somps, Journal of Economic History, 2021, données openICPSR 133361
+    (CC BY-SA 4.0)'
+  source_ligne_ar: 'تقرير إلى رئيس الجمهورية حول وضع البلاد التونسية (1892-1925)،
+    تقارير نشاط مصالح الحماية (1927-1935)، الإحصاء العام لتونس (1925-1939)، الحولية
+    الإحصائية لتونس (1940-1956)؛ السلسلة المعاد تكوينها: كونيو ودوبرا وميسبلي-سومب،
+    2021'
+  build: scripts/build_protectorat_recettes.py:main
+  raw:
+  - sources/transcriptions/protectorat
+  - data/raw/cogneau/FrEmpirePubFin.xlsx
+  - data/processed/bct/bct_ra_recettes_ordinaires.csv
+  output: data/processed/protectorat/tunisie-recettes-publiees-1893-1955.csv
+  unite: millions de francs courants (colonnes `*_MF`)
+  perimetre: 'budget ordinaire de l''État tunisien (Protectorat), recettes réalisées.
+    Une ligne par exercice (63, 1893-1955) : recettes fiscales publiées, impôts directs,
+    impôts indirects, chapitre III, monopoles, puis série de Cogneau et al. (tax_revenue
+    et monopoly_revenue, convertis en francs courants), écart en %, présentation (A
+    1893-1945, C 1946, B 1947-1955), calendrier de l''exercice, source à la page imprimée,
+    estimation des années absentes de la série'
+  caveats: 'TROIS PRÉSENTATIONS, PAS UNE SÉRIE HOMOGÈNE : A (1893-1945) recettes fiscales
+    = chapitres I + II, monopoles au chapitre III ; C (1946) environ 186 MF des chapitres
+    I et II classés ailleurs ; B (1947-1955) chapitres I + II moins monopoles. CALENDRIER
+    : 1930 exercice de 15 mois, 1931 avril-mars, 1932 de 9 mois, 1948-49 de 15 mois,
+    puis l''année a désigne l''exercice a-(a+1). Les six années absentes de la série
+    de Cogneau et al. (1926, 1927, 1929, 1930, 1940, 1942) sont comblées par CALCUL
+    dans `serie_estimee_MF` (méthode dans `estimation`). La série de Cogneau et al.
+    exclut le timbre et l''enregistrement des recettes fiscales. Écarts du document
+    signalés, jamais corrigés. Fiche : sources/protectorat-finances-publiques.md.'
+  titre_ar: المداخيل الجبائية المنشورة للدولة التونسية في عهد الحماية، السنوات المالية
+    1893-1955، مقارنة بسلسلة كونيو ودوبرا وميسبلي-سومب (2021)
+  unite_ar: بملايين الفرنكات الجارية
+  perimetre_ar: 'الميزانية الاعتيادية للدولة التونسية، المداخيل المنجزة؛ سطر لكل سنة
+    مالية (63): المداخيل الجبائية المنشورة ومكوّناتها، والسلسلة المعاد تكوينها، والفارق،
+    وطريقة العرض، والمصدر بالصفحة المطبوعة'
+  caveats_ar: ثلاث طرق عرض لا سلسلة متجانسة؛ سنوات مالية غير متساوية المدة (1930 و1932
+    و1948-49)؛ السنوات الست الغائبة عن سلسلة كونيو وآخرين مقدّرة بالحساب؛ لا تُصحَّح
+    أخطاء الوثائق.
+  fiche: sources/protectorat-finances-publiques.md
+  licences:
+  - 'Cogneau, Dupraz et Mesplé-Somps (2021), openICPSR 133361 : CC BY-SA 4.0 (accord
+    de D. Cogneau, courriel du 2026-12-08) ; citer l''article du Journal of Economic
+    History et le dépôt openICPSR ; partage dans les mêmes conditions'
+- id: protectorat-raccord-bct
+  titre: Raccord de la série de Cogneau, Dupraz et Mesplé-Somps (2021) avec les recettes
+    ordinaires publiées par la BCT, exercices 1958/59-1969
+  sources:
+  - bct-ra-1959
+  - bct-ra-1960
+  - bct-ra-1961
+  - bct-ra-1962
+  - bct-ra-1963
+  - bct-ra-1964
+  - bct-ra-1965
+  - bct-ra-1966
+  - bct-ra-1967
+  - bct-ra-1968
+  - bct-ra-1969
+  - bct-ra-1970
+  - cogneau-dupraz-mesple-somps-2021-donnees
+  build: scripts/build_protectorat_recettes.py:main
+  raw:
+  - data/processed/bct/bct_ra_recettes_ordinaires.csv
+  - data/processed/protectorat/cogneau-series-tunisie.csv
+  output: data/processed/protectorat/cogneau-ecarts-tunisie-1958-1970.csv
+  unite: millions de dinars courants ; écart en % ; rapport des monopoles
+  perimetre: 'une ligne par (exercice publié par la BCT, année de la série) : impôts
+    directs + indirects et autres droits et taxes de la BCT (édition et page dans
+    `exercice_bct`), recettes fiscales de la série de Cogneau et al. converties en
+    dinars courants, écart en % ; monopoles (budget annexe de la BCT jusqu''en 1964)
+    contre monopoly_revenue de la série. Chaque exercice est comparé à l''année a
+    et à l''année a+1 de la série (`alignement`)'
+  caveats: 'Les années de la série ne sont pas des exercices : rapproché de l''année
+    a+1 de la série, l''exercice de la BCT s''en écarte de -2,6 à +1,6 % en 1958/59,
+    1959/60 et 1962 à 1965, de -8,4 % en 1961, -5,6 % en 1966, +12,8 et +11,8 % en
+    1967 et 1968 ; rapproché de l''année a, de -27,5 à +9,3 %. Exercice 1960 de neuf
+    mois (+15,7 % contre l''année a+1). Monopoles intégrés au budget général en 1965
+    : plus de comparaison possible ensuite. La série des monopoles vaut 1,39 à 1,96
+    fois le budget annexe publié. Rien n''est corrigé.'
+  titre_ar: ربط سلسلة كونيو ودوبرا وميسبلي-سومب (2021) بالمداخيل الاعتيادية التي ينشرها
+    البنك المركزي التونسي، السنوات المالية 1958/59-1969
+  unite_ar: بملايين الدنانير الجارية؛ الفارق بالنسبة المائوية
+  perimetre_ar: 'سطر لكل سنة مالية منشورة من البنك المركزي وسنة من السلسلة: الأداءات
+    المباشرة وغير المباشرة مقابل المداخيل الجبائية للسلسلة، والفارق'
+  caveats_ar: سنوات السلسلة ليست سنوات مالية؛ سنة 1960 من تسعة أشهر؛ إدماج الاحتكارات
+    في الميزانية العامة سنة 1965. لا يُصحَّح شيء.
+  fiche: sources/protectorat-finances-publiques.md
+  licences:
+  - 'Cogneau, Dupraz et Mesplé-Somps (2021), openICPSR 133361 : CC BY-SA 4.0 (accord
+    de D. Cogneau, courriel du 2026-12-08) ; citer l''article du Journal of Economic
+    History et le dépôt openICPSR ; partage dans les mêmes conditions'
+- id: protectorat-monopoles-cogneau
+  titre: Monopoles de la série de Cogneau, Dupraz et Mesplé-Somps (2021) contre les
+    blocs publiés du budget tunisien (monopoles, PTT, timbre et enregistrement), 1915-1923,
+    1928, 1931-1934
+  sources:
+  - rapport-situation-tunisie
+  - rapports-activite-protectorat
+  - cogneau-dupraz-mesple-somps-2021
+  - cogneau-dupraz-mesple-somps-2021-donnees
+  build: scripts/protectorat/cogneau_tunisie_monopoles.py
+  raw:
+  - sources/transcriptions/protectorat/tunisie_recettes_1915_1923_saisies.csv
+  - sources/transcriptions/protectorat/tunisie_recettes_odyssee_saisies.csv
+  - data/processed/protectorat/cogneau-series-tunisie.csv
+  output: data/processed/protectorat/cogneau-monopoles-tunisie.csv
+  unite: millions de francs courants ; rapports
+  perimetre: 'une ligne par exercice : monopoly_revenue de la série (`auteurs_MF`)
+    et blocs publiés, sommés par article : monopoles stricts, PTT, timbre et enregistrement
+    (`TE_MF`), immatriculation foncière, reste du chapitre III, chapitre IV ; rapport
+    série / monopoles stricts et restes'
+  caveats: 'Teste l''hypothèse de l''annexe JEH (complément p. 41 et 48-49) : les
+    « monopolies » comprendraient PTT et « various registration fees ». Monopoles
+    + PTT + timbre et enregistrement laissent un reste de -2 à +69 MF : hypothèse
+    non vérifiée au détail. Seule régularité : série ≈ 2 × monopoles stricts. Rapport
+    1924 : droits de ports concédés de 1916 corrigés (1 675 113,02 F). Sommes d''articles
+    calculées, valeurs lues dans les saisies.'
+  titre_ar: احتكارات سلسلة كونيو ودوبرا وميسبلي-سومب (2021) مقابل الكتل المنشورة في
+    الميزانية التونسية (الاحتكارات، البريد، الطابع والتسجيل)
+  unite_ar: بملايين الفرنكات الجارية
+  perimetre_ar: 'سطر لكل سنة مالية: احتكارات السلسلة والكتل المنشورة مجموعة بندا ببند'
+  caveats_ar: اختبار لفرضية ملحق المقال؛ الفرضية غير ثابتة في التفصيل.
+  fiche: sources/protectorat-finances-publiques.md
+  licences:
+  - 'Cogneau, Dupraz et Mesplé-Somps (2021), openICPSR 133361 : CC BY-SA 4.0 (accord
+    de D. Cogneau, courriel du 2026-12-08) ; citer l''article du Journal of Economic
+    History et le dépôt openICPSR ; partage dans les mêmes conditions'

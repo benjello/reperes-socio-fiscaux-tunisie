@@ -37,6 +37,20 @@ Les droits d'enregistrement et de timbre de 1993 remplacent deux décrets organi
 
 Le code de 1993 abroge le « décret organique sur l'enregistrement du 19 avril 1912 » et le « décret organique sur le timbre du 20 avril 1912 », chacun « tel que modifié ou complété par les textes subséquents », avec l'article 4 du décret du 5 décembre 1918 « augmentant les droits de timbre de dimension », deux décrets du 28 décembre 1929 portant majoration du timbre des titres de sociétés et des droits d'enregistrement, et des articles de lois de finances de 1973 à 1989 ([loi n° 93-53, art. 8, § II](#r-te-ant-1993)). Le décret de 1912 sur l'enregistrement est présenté avec les droits de mutation (@sec-pi-enregistrement-avant-1969). Le tarif du décret de 1912 sur le timbre n'est pas identifié ici.
 
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import timbre_enregistrement as fig_te
+
+def _nb(v, nd=1):
+    return f"{v:,.{nd}f}".replace(",", "\u202f").replace(".", ",")
+
+TEP = fig_te.protectorat()
+AN_MAX = f"{TEP['an_max']} ({TEP['cal_max']})" if TEP["cal_max"] else str(TEP["an_max"])
+```
+
+**Le poids sous le Protectorat.** Le budget des recettes de l'État tunisien range le droit de timbre et les droits d'enregistrement au chapitre II, avec les impôts et revenus indirects. Sur les `{python} TEP["n"]` exercices de `{python} TEP["premier"]` à `{python} TEP["dernier"]` dont le règlement du budget des recettes a été sommé article par article [@rapport-situation-tunisie; @rapports-activite-protectorat], ils rapportent `{python} _nb(TEP["te_premier"])`&nbsp;millions de francs courants en `{python} TEP["premier"]` et jusqu'à `{python} _nb(TEP["te_max"])`&nbsp;millions en `{python} AN_MAX`, soit de `{python} _nb(TEP["part"][0], 0)`&nbsp;% (`{python} TEP["an_part"][0]`) à `{python} _nb(TEP["part"][1], 0)`&nbsp;% (`{python} TEP["an_part"][1]`) des recettes fiscales publiées, chapitres I et II. Ces recettes, exercice par exercice de `{python} TEP["serie"][0]` à `{python} TEP["serie"][1]`, sont présentées au recueil des séries longues ([« Les recettes fiscales du budget sous le Protectorat »](../series-longues.html#sec-sl-protectorat)) ; la série reconstituée des recettes publiques de l'empire colonial français [@cogneau-dupraz-mesple-somps-2021] ne compte pas le timbre et l'enregistrement dans ses recettes fiscales, ce qu'il faut savoir avant de la comparer aux recettes d'après l'indépendance.
+
 <!-- RECHERCHE r-timbre-decret-1912 : texte et tarif du décret organique sur le timbre du 20 avril 1912, et tarifs du timbre antérieurs au décret n° 65-222 du 5 mai 1965 (voir docs/recherches.yml) -->
 
 **L'enregistrement : un tarif ad valorem relevé par décimes.** En avril 1968, [le décret n° 68-104](#r-te-ant-1968-104) fixe le tarif des droits d'enregistrement sur trois colonnes : le tarif du décret n° 66-31 du 24 janvier 1966, un [demi-décime](#g-demi-decime) institué par la loi de finances pour 1968, et le « tarif nouveau » qui en résulte ; chaque ligne renvoie au « numéro de référence au tarif annexé au décret du 19 avril 1912 ». Le procédé est celui d'une majoration générale : chaque taux augmente d'un vingtième. [La loi de finances pour 1969](#r-te-ant-1969) relève encore ce tarif. En 1969, la cession d'un fonds de commerce est taxée à 18,80 % de sa valeur, la vente de meubles à 8,70 %, les marchés à 2,20 % ; les actes de formation et de prorogation de société supportent un [droit d'apport](#g-droit-apport) de 1,40 % ; les cessions d'actions et de parts, les baux et les quittances, 1,40 % ; le minimum de perception est de 0,140 D, et les droits fixes vont de 0,170 à 1,740 D par acte.
