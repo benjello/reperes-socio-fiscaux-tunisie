@@ -9983,3 +9983,62 @@
   - 'Cogneau, Dupraz et Mesplé-Somps (2021), openICPSR 133361 : CC BY-SA 4.0 (accord
     de D. Cogneau, courriel du 2026-12-08) ; citer l''article du Journal of Economic
     History et le dépôt openICPSR ; partage dans les mêmes conditions'
+- id: protectorat-recettes-articles
+  titre: Recettes réalisées du budget de l'État tunisien sous le Protectorat, par
+    article et par famille d'impôt, exercices 1891-1955-56
+  sources:
+  - rapport-situation-tunisie
+  - rapports-activite-protectorat
+  - jort-ar-budgets-1924-1927
+  - statistique-generale-tunisie
+  - annuaire-statistique-tunisie-1940-1956
+  source_ligne: 'Rapport au Président de la République sur la situation de la Tunisie
+    (1892-1925 : annexes et règlements du budget des recettes), Journal officiel tunisien,
+    édition arabe (règlements 1925 et 1926), rapports d''activité des services du
+    Protectorat (1928-1935), Statistique générale de la Tunisie, Annuaire statistique
+    de la Tunisie (1940-1946 à 1956) ; document et page imprimée dans la colonne source'
+  source_ligne_ar: تقرير إلى رئيس الجمهورية حول وضع البلاد التونسية (1892-1925)، الرائد
+    الرسمي التونسي بالعربية (غلق ميزانيتي 1925 و1926)، تقارير نشاط مصالح الحماية (1928-1935)،
+    الإحصاء العام لتونس، الحولية الإحصائية لتونس (1940-1956)
+  build: scripts/protectorat/tunisie_recettes_articles.py:main
+  raw:
+  - sources/transcriptions/protectorat
+  - scripts/protectorat/tunisie_recettes_familles.csv
+  output: data/processed/protectorat/tunisie-recettes-articles-1891-1955.csv
+  unite: francs courants (`montant_F`) ; `unite_source` = MF quand la saisie est en
+    millions de francs (× 10^6)
+  perimetre: 'budget de l''État tunisien (Protectorat), recettes réalisées (recouvrements),
+    titres I (ressources ordinaires) à III ; une ligne par exercice, titre, chapitre,
+    article et poste (libellé tel que saisi), avec famille et sous-famille d''impôt
+    (personnelle_revenu, fonciers_agricoles, patentes, timbre_enregistrement, douane,
+    consommation, transactions, monopoles, exploitations_domaine, autres, agrege,
+    hors_ordinaire), source à la page et fichier de saisie. Annexes : `-conflits.csv`
+    (même article lu dans un autre document avec un autre montant) et `-controle.csv`
+    (somme des articles contre les totaux imprimés)'
+  caveats: 'UN EXERCICE = UN DOCUMENT, choisi par priorité : règlement définitif >
+    annexe du rapport la plus récente > Annuaire > SGT, parmi les saisies qui couvrent
+    en entier les chapitres I à III (1916 : règlement sans recouvrements ; 1923 :
+    règlement arabe sans sa page 4 ; tous deux pris au rapport 1924 ; 1899 combine
+    les rapports 1902 et 1907). PRÉSENTATIONS ET NOMENCLATURES HÉTÉROGÈNES (ancienne
+    nomenclature 1891-1898, nomenclature de 1902, de 1921, classements des Annuaires
+    1947, 1955 et 1956) : une famille regroupe des articles dont le contenu change.
+    GRANULARITÉ VARIABLE : par article jusqu''en 1934 ; par chapitre en 1924 et 1935
+    (SGT, famille `agrege`) ; par rubrique en 1936-1937 (SGT) et 1939-1944 (Annuaire
+    1940-1946 : taxe personnelle et contribution personnelle confondues, sous-famille
+    `mixte`) ; Annuaires 1947-1956 sans le détail des chapitres III-V (absents de
+    la série, totaux dans le contrôle). LACUNES : fin du chapitre V absente en 1916
+    et 1919-1923 ; période additionnelle de l''exercice 1308 (1891) non retenue ;
+    règlement arabe 1925 dont les articles ne bouclent pas sur les totaux des chapitres
+    II, III et V. CALENDRIER : 1891 = exercice 1308 ; 1930 de 15 mois, 1931 avril-mars,
+    1932 de 9 mois, 1948-49 de 15 mois, puis exercices a-(a+1). Valeurs lues, jamais
+    corrigées : désaccords entre documents dans le fichier des conflits, totaux qui
+    ne bouclent pas dans le contrôle.'
+  titre_ar: المداخيل المنجزة لميزانية الدولة التونسية في عهد الحماية، حسب الفصل وعائلة
+    الأداء، السنوات المالية 1891-1955/56
+  unite_ar: بالفرنكات الجارية
+  perimetre_ar: ميزانية الدولة التونسية، المقابيض المنجزة، العناوين الأول إلى الثالث؛
+    سطر لكل سنة مالية وعنوان وباب وفصل، مع عائلة الأداء والمصدر بالصفحة المطبوعة
+  caveats_ar: وثيقة واحدة لكل سنة مالية حسب ترتيب الأولوية؛ طرق عرض وتسميات غير متجانسة؛
+    درجة تفصيل متفاوتة (حسب الباب في 1924 و1935)؛ سنوات مالية غير متساوية المدة؛ القيم
+    منقولة دون تصحيح.
+  fiche: sources/protectorat-finances-publiques.md

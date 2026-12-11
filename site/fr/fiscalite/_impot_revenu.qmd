@@ -38,7 +38,23 @@ La section se lit en deux temps. Elle décrit d'abord l'état du droit **avant**
 
 ### L'héritage beylical et colonial (avant 1956)
 
-Sous la Régence, la fiscalité reposait sur des impôts affermés et des contributions traditionnelles (la mejba, capitation abolie après la révolte de 1864, puis réintroduite sous d'autres formes). Sous le protectorat, la doctrine française assumée était celle de Maurice Boulard (1901) : « notre mission se résumait dans la perception des impôts existants, l'économie politique enseignant que les meilleurs impôts sont les plus anciens » [@bastier1997]. Ce n'est qu'après la Seconde Guerre mondiale que des outils fiscaux plus modernes tels que les impôts directs sur le revenu ont été développés [@mesple-somps2022], dans le but d'accélérer les investissements publics.
+Sous la Régence, la fiscalité reposait sur des impôts affermés et des contributions traditionnelles, dont la mejba, une capitation. Sous le protectorat, la doctrine française assumée était celle de Maurice Boulard (1901) : « notre mission se résumait dans la perception des impôts existants, l'économie politique enseignant que les meilleurs impôts sont les plus anciens » [@bastier1997].
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import protectorat_poids as fig_pp
+
+def _nb(v, nd=1):
+    return f"{v:,.{nd}f}".replace(",", "\u202f").replace(".", ",")
+
+IRP = fig_pp.revenu()
+```
+
+**Le poids sous le Protectorat.** Le budget des recettes de l'État tunisien inscrit la mejba (*medjba* dans les documents budgétaires) à l'article premier du chapitre I, celui des impôts directs. De `{python} IRP["med_premier"]` à `{python} IRP["med_dernier"]`, elle rapporte de `{python} _nb(IRP["med_min"])` à `{python} _nb(IRP["med_max"])`&nbsp;millions de francs courants par exercice [@rapport-situation-tunisie; @statistique-generale-tunisie]. C'est `{python} _nb(IRP["part_med_premier"], 0)`&nbsp;% des recettes fiscales, monopoles compris, en `{python} IRP["med_premier"]`, et `{python} _nb(IRP["part_med_dernier"], 0)`&nbsp;% en `{python} IRP["med_dernier"]`. À partir de l'exercice `{python} IRP["tp_premier"]`, la taxe personnelle (*El-Istitan*) prend sa place à l'article premier et rapporte `{python} _nb(IRP["tp_montant"])`&nbsp;millions. La mejba ne garde qu'un article résiduel (`{python} _nb(IRP["med_reliquat"])`&nbsp;million la même année).
+
+Les impôts sur le revenu entrent au budget par étapes. La taxe sur le revenu des valeurs mobilières y figure dès l'exercice `{python} IRP["vm_premier"]`, la contribution personnelle d'État dès `{python} IRP["cpe_premier"]` et l'impôt sur les traitements et salaires en `{python} IRP["ts_premier"]` [@rapport-situation-tunisie; @rapports-activite-protectorat; @statistique-generale-tunisie]. Leur produit reste modeste. En `{python} IRP["rev_dernier"]`, la contribution personnelle d'État et les impôts cédulaires rapportent `{python} _nb(IRP["revenu_dernier"], 0)`&nbsp;millions de francs, soit `{python} _nb(IRP["part_rev_dernier"], 0)`&nbsp;% des recettes fiscales, monopoles compris [@annuaire-statistique-tunisie-1940-1956]. La patente rapporte en outre `{python} _nb(IRP["patente_dernier"], 0)`&nbsp;millions. Les impôts directs sur le revenu ne prennent de l'ampleur qu'après la Seconde Guerre mondiale [@mesple-somps2022], dans le but d'accélérer les investissements publics. Ces recettes, exercice par exercice, sont présentées au recueil des séries longues ([«&nbsp;Les recettes fiscales du budget sous le Protectorat&nbsp;»](../series-longues.html#sec-sl-protectorat)).
+
 La référence incontournable sur cette période est @bastier1997.
 
 ### Le système cédulaire et la contribution personnelle d'État après l'indépendance

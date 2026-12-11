@@ -14619,6 +14619,93 @@
       "note": "citation-key: rapport-situation-tunisie\nSérie annuelle ; volumes utilisés : 1892 à 1925 (entrée générique, sans date ; citer l'année du volume et la page imprimée). Titre, auteur (« Ministère des Affaires étrangères », en tête de page de titre) et adresse (« Paris, Imprimerie nationale ») lus le 11 décembre 2026 dans l'OCR archive.org des volumes 1892 (« en 1892 », M DCCC XCIII) et 1901 (« en 1901 », MDCCCCII) ; titre et auteur aussi sur le volume 1894 ; éditeur non vérifié pour les autres années. Pages imprimées utilisées : 1892, annexe K p. 100-101 et annexe N p. 125-126 ; 1893, annexe P p. 116-118 ; 1895, p. 136-137 ; 1896, annexe P p. 164-165 ; 1897, annexe P p. 156-157 ; 1899, annexe P p. 294-295 ; 1902, annexe P p. 354-365 ; 1907, p. 210-227 ; 1910, p. 268-287 ; 1911, p. 227-247 ; règlement de 1913, p. 292-313 ; règlements 1900-1909 et 1914-1918 dans les volumes correspondants ; 1920 (édition de 1921), annexe I p. 270-301 ; 1923, annexe I p. 206-215 ; 1924, annexe I p. 210-227 (p. 228-229 absentes de l'exemplaire) ; 1925, tableau par chapitre. Exemplaires archive.org (scans Google et University of Toronto) : rapportauprside00unkngoog (1892), rapportaupreside00fran (1894), rapportauprside01trgoog (1896), rapportauprside00trgoog (1901-1902), rapportauprside02trgoog (1881-1890) ; pages de notice contrôlées le 11 décembre 2026 (HTTP 200). Copie locale : ~/projets/tunisia-data/data/raw/protectorat/rapports/ (PDF et OCR, capture.txt et SHA256SUMS : URL, date et empreintes ; ignorée par git). Remplacé en 1927 par le « Rapport sur l'activité des services du Protectorat » (voir rapports-activite-protectorat). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
     },
     {
+      "id": "gatt-l559-1956",
+      "type": "report",
+      "title": "Union douanière franco-tunisienne : mémorandum présenté par la délégation française (document L/559)",
+      "author": [
+        {
+          "literal": "Gouvernement français (délégation française)"
+        }
+      ],
+      "container-title": "Accord général sur les tarifs douaniers et le commerce (GATT), Parties contractantes",
+      "number": "L/559",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            10,
+            20
+          ]
+        ]
+      },
+      "page": "2",
+      "URL": "https://docs.wto.org/gattdocs/r/GG/L999/559.PDF",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: gatt-l559-1956\nGATT, doc. L/559, 20 octobre 1956, « Union douanière franco-tunisienne », mémorandum présenté par la délégation française (17 p. ; original français ; distribution limitée). Partie I, A) « Dispositions tarifaires », p. 1-2 : « Les échanges entre la France et la Tunisie étaient antérieurement régis par la loi du 30 mars 1928 qui avait institué une union douanière partielle entre les deux pays » ; les produits tunisiens d'une « liste d'union douanière », « publiée par décret », étaient admis en franchise dans le territoire douanier français ; réciprocité : produits du territoire douanier français admis en franchise s'ils figuraient sur la liste, sinon droits d'une « colonne spéciale » du tarif tunisien. P. 2 : le tarif tunisien « comportait deux colonnes » (« marchandises d'origine et de provenance du territoire douanier français » / « de toute autre origine ») ; « Les droits étaient presqu'exclusivement des droits ad valorem depuis la refonte tarifaire résultant du décret du 30 décembre 1948 ». P. 2 aussi : pour les positions non exemptées, « les marchandises françaises acquittaient généralement un droit de 5 pour cent et les marchandises étrangères un droit de 10 pour cent » (étrangères : « généralement fixés à 10 pour cent (30 pour cent sur les automobiles) » pour les produits exemptés côté français). Lu dans le PDF OCR de l'OMC."
+    },
+    {
+      "id": "best-1950-42-taxe-transactions",
+      "type": "article-journal",
+      "title": "La taxe sur les transactions",
+      "container-title": "Bulletin économique et social de la Tunisie",
+      "issue": "42",
+      "issued": {
+        "date-parts": [
+          [
+            1950
+          ]
+        ]
+      },
+      "page": "13-21",
+      "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1950-042-909.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: best-1950-42-taxe-transactions\nArticle non signé (aucun auteur lisible dans le PDF), 9 pages imprimées 13 à 21 (et non 13-16). P. 13 : « le système antérieur, qui ne comportait qu'une perception sur les importations, était condamné dans le cadre des rapports douaniers internationaux ». P. 14, II : taxe « instituée par le décret du 25 juin 1948 » ; arrêtés du 29 juillet 1948 (effet du 1er août), du 29 septembre 1948 (application générale au 1er octobre) et du 30 octobre 1948 (exportations) ; « codifiés et refondus » par le décret et l'arrêté du Directeur des Finances du 23 mai 1949. P. 16, V : taxe commerciale « d'un taux unique de 1% » ; taxe à la production de 3, 6, 9, 12 et 15 %, « Le taux de droit commun est celui de 6% » ; taxe sur les prestations de service, « taux unique, 2,50% ». Lu dans le PDF Cinumed (OCR)."
+    },
+    {
+      "id": "decret-1956-03-29-budget-annexe-monopoles",
+      "type": "legislation",
+      "title": "Décret du 29 mars 1956 (16 chaabane 1375), portant création d'un budget annexe des Monopoles",
+      "container-title": "Journal officiel tunisien",
+      "issue": "26",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            3,
+            29
+          ]
+        ]
+      },
+      "page": "470-472",
+      "URL": "https://www.pist.tn/jort/1956/1956F/Jo02656.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: decret-1956-03-29-budget-annexe-monopoles\nJOT n° 26 du vendredi 30 mars 1956, p. 470-472 (rubrique « Ministère des Finances », sommaire p. 470). Visas, p. 470 : « Vu le décret du 16 décembre 1890 (1 dioumada I 1308) organisant la Direction des Monopoles du tabac et de la poudre, les deux décrets du 12 juillet 1898 (23 safar 1316) attribuant à cette direction la gestion des monopoles des allumettes et des cartes à jouer et les textes subséquents qui les ont modifiés ou complétés ». Lu par OCR de Jo02656.pdf (corpus local), numérotation hégirienne corrigée de l'OCR (1368 lu pour 1308 ; à confirmer à l'image)."
+    },
+    {
       "id": "rapports-activite-protectorat",
       "type": "report",
       "title": "Rapport sur l'activité des services du Protectorat et prévisions budgétaires",

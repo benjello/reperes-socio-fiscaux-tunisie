@@ -309,3 +309,8 @@ Git laissé prêt, non committé.
 
 - 2026-12-08 — Décision « cotisation » : **مساهمة/المساهمات** (non اشتراك) pour le volume, tranchée par cohérence avec _bilan, _assiette, _regimes… (≈ 140 occurrences) ; usage mixte au JORT (« مساهمة الأعراف في النظام القانوني », mais اشتراكات aussi). `_accidents_travail` harmonisé et relu (≈ 60 retouches, dont 6 dates fausses du modèle). **Glossaire NON harmonisé** : la retouche du terminologue (اشتراك المضمون, الاشتراك الإضافي, قاعدة الاشتراك → مساهمة…, `a_eviter`, 25 blocs) a été annulée car elle réécrivait des citations de décrets («اشتراكات المضمونين», art. 42) sans lecture des textes arabes ; copie dans /tmp/glossaire-avant-revert.yml (temporaire).
   - [ ] Trancher « cotisation » au glossaire sur pièces : lire l'édition arabe des décrets n° 95-1166 (art. 10), 89-107 (art. 9), loi n° 2002-104 (art. 4), loi n° 60-30 (art. 42), décret n° 95-538 ; si le JORT dit اشتراك, garder les citations telles quelles et décider du terme courant. Reste aussi اشتراك dans des `tables/*.md` d'autres chapitres. À confirmer : « الصيد بالجرّ » (chalut), « الزراعة البستانية المكشوفة ».
+
+- Période coloniale (A, suite, 11/12) : quatre paragraphes « poids sous le Protectorat » à porter dans `site/ar/`
+  (douane `#sec-dd-antecedents`, impôt sur le revenu « L'héritage beylical et colonial », TVA « Avant 1955 : la taxe
+  sur les transactions », droits de consommation « Sous le Protectorat : les monopoles ») ; valeurs lues par
+  `site/fr/fiscalite/figures/protectorat_poids.py` ; relecture terminologue (mejba, El-Istitan, taxe sur les transactions).

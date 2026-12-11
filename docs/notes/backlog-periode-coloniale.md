@@ -137,9 +137,50 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   au détail »), non commité (tunisia-data).
 - **Commits** : repères `163504b` (B + A étape 1), tunisia-data `7cd4533` (migration), sources-afrique-ouest
   `55f4392` (retrait).
-- **Prochaine action : A, suite** : `#sec-dd-antecedents`, `_impot_revenu.qmd` (`#sec-ir-antecedents`),
-  `_droits_consommation.qmd` (monopoles ; fichier déjà modifié par un autre chantier, ne pas mêler les diffs),
-  `#sec-tva-origine`, après décision sur la série par article.
+- ~~Prochaine action : A, suite~~ → faite (session du 11/12, horloge système), **non commitée** (voir ci-dessous).
+
+### A, suite (non commitée, en attente de relecture humaine)
+
+- **tunisia-data** : série `protectorat-recettes-articles` (5 579 lignes, 65 exercices 1891 à 1955-56 ; un exercice =
+  un document, priorité règlement > rapport le plus récent > Annuaire > SGT ; 1924 et 1935 au niveau du chapitre).
+  Fichiers : `scripts/protectorat/tunisie_recettes_articles.py`, `scripts/protectorat/tunisie_recettes_familles.csv`
+  (106 motifs ; ajout du motif 85 : prélèvements sur fonds de réserve hors medjba),
+  `data/processed/protectorat/tunisie-recettes-articles-1891-1955{,-conflits,-controle}.csv`,
+  `scripts/build_protectorat_recettes.py`, `catalog.yml`, `sources/protectorat-finances-publiques.md`,
+  `tests/test_protectorat_recettes.py` (21 tests verts ; rejeu : les 18 sorties déjà versionnées inchangées).
+- **Repères** : cache `data/seriescache/protectorat-recettes-articles.csv` + `catalog.snapshot.yml` (ajouts seuls) ;
+  module `site/fr/fiscalite/figures/protectorat_poids.py` (douane, revenu, monopoles, transactions ; dénominateur
+  « recettes fiscales, monopoles compris » = familles fiscales du titre I, hors droits de ports et retenues des
+  débitants) ; paragraphes « Le poids sous le Protectorat » dans `_droits_douane.qmd` (+ régime de l'union d'après
+  GATT L/559), `_impot_revenu.qmd` (« L'héritage beylical et colonial » ; phrase fausse « mejba abolie après 1864,
+  puis réintroduite » retirée), `_tva.qmd` (« Avant 1955 : la taxe sur les transactions », d'après BEST n° 42),
+  `_droits_consommation.qmd` (« Sous le Protectorat : les monopoles », d'après les visas du décret du 29 mars 1956) ;
+  3 références ajoutées à `site/fr/references.json` (`gatt-l559-1956`, `best-1950-42-taxe-transactions`,
+  `decret-1956-03-29-budget-annexe-monopoles`). Aucun nombre en dur. Chiffres relus par un sous-agent (14 valeurs
+  recalculées depuis les saisies : conformes ; pages GATT et BEST, dénominateur et 3 formulations corrigés).
+  `socle-verifier-tout --sans-rendu` : OK ; rendu local des 4 chapitres : OK (`_site/`, `_freeze/` : à ne pas commiter).
+- **Commit** : par chemins explicites. `_droits_consommation.qmd` porte aussi un hunk d'un autre chantier (l. ~340,
+  visas des décrets 91-550/551) : n'indexer que le hunk « Sous le Protectorat » (`git add -p` ou patch partiel).
+- **Reports (A, suite)** :
+  - série : 1916 « Droits de ports concédés » 10 675 113,02 (coquille du rapport 1924 ; 1 675 113,02 au rapport 1920),
+    laissée telle quelle et portée aux conflits ; règlement arabe 1925 : articles qui ne bouclent pas sur les totaux des
+    ch. II, III et V (saisie incomplète probable, à revoir à l'image) ; fin du ch. V absente pour 1916 et 1919-1923 ;
+    conflits détectés par libellé seulement (rapprochement par numéro d'article à faire) ; corrections des autres
+    scripts (1915, 1916) non reprises ; `retenues_debitants` et « Autres impôts directs » (1938-1946) : classement
+    à revoir dans la table des familles (effet sous l'arrondi) ;
+  - juriste (Gallica en 403) : décrets du 29 décembre 1913 (mejba → taxe personnelle) et du 24 décembre 1936
+    (suppression de la taxe personnelle au 1er janvier 1937) connus seulement par `tunisia-data/docs/notes/
+    ebauche-tunisie-protectorat.md` § 6, non relus ; décret du 25 juin 1948 : numéros d'articles divergents (26-33
+    à l'image, 59-62 selon le BEST n° 30) et remplacement de la taxe de formalités non établi (les Annuaires la
+    montrent jusqu'en 1955-56) ; lien entre la taxe sur les transactions et le décret du 29 décembre 1955 (JO arabe
+    1955 n° 104, local, non lu) ; lois françaises des 19 juillet 1890, 19 juillet 1904, 30 mars 1928 (JORF non lu) ;
+    textes de 1884, 1890, 1898, 1923 (patente), 1932 (CPE ; or la CPE figure au budget dès 1928 : texte antérieur à
+    trouver), 1939 (alcools) non lus ; monopole du sel et du thé : texte fondateur introuvable ; décret du
+    24 décembre 1936 (taxe de formalités) non lu ; `docs/recherches.yml` cité par les commentaires RECHERCHE absent ;
+  - documentaliste : dates hégiriennes des visas du décret de 1956 à confirmer à l'image (p. 470) ; URL pist.tn
+    déduite ; PDF GATT et BEST restés dans `/tmp/v` (non rangés dans tunisia-data) ; auteur de l'article du BEST ;
+  - édition arabe : les 4 paragraphes ne sont pas dans `site/ar/` → `backlog-edition-ar.md` ;
+  - foncier (canoun, achour, mradjas) : pas de paragraphe (aucune section d'accueil identifiée).
 
 ## À faire (ordre proposé)
 
