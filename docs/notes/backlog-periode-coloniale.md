@@ -137,9 +137,9 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   au détail »), non commité (tunisia-data).
 - **Commits** : repères `163504b` (B + A étape 1), tunisia-data `7cd4533` (migration), sources-afrique-ouest
   `55f4392` (retrait).
-- ~~Prochaine action : A, suite~~ → faite (session du 11/12, horloge système), **non commitée** (voir ci-dessous).
+- ~~Prochaine action : A, suite~~ → faite (session du 11/12, horloge système), commitée : tunisia-data `60c5ed6`, repères `83cd59b`.
 
-### A, suite (non commitée, en attente de relecture humaine)
+### A, suite (commitée : tunisia-data `60c5ed6`, repères `83cd59b`)
 
 - **tunisia-data** : série `protectorat-recettes-articles` (5 579 lignes, 65 exercices 1891 à 1955-56 ; un exercice =
   un document, priorité règlement > rapport le plus récent > Annuaire > SGT ; 1924 et 1935 au niveau du chapitre).
