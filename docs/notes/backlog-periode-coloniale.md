@@ -131,9 +131,12 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   sur les transactions, union douanière), à établir au JORT par le juriste / documentaliste (aucune source vérifiée
   dans la note Cogneau, qui ne porte que sur les montants). Proposition : construire dans tunisia-data une série
   `protectorat-recettes-articles` (format long : exercice, chapitre, article, famille, montant, source paginée), test
-  figé, puis un paragraphe de poids par section, lu par fonction, comme pour le timbre. **À valider par l'humain.**
+  figé, puis un paragraphe de poids par section, lu par fonction, comme pour le timbre. **Validé par l'humain**
+  (1 : série par article, oui ; 2 : juriste au JORT en parallèle pour l'histoire des textes).
 - ~~Report : docstring de `cogneau_tunisie_monopoles.py` « hypothèse réfutée »~~ → aligné (« plausible, non vérifiée
   au détail »), non commité (tunisia-data).
+- **Commits** : repères `163504b` (B + A étape 1), tunisia-data `7cd4533` (migration), sources-afrique-ouest
+  `55f4392` (retrait).
 - **Prochaine action : A, suite** : `#sec-dd-antecedents`, `_impot_revenu.qmd` (`#sec-ir-antecedents`),
   `_droits_consommation.qmd` (monopoles ; fichier déjà modifié par un autre chantier, ne pas mêler les diffs),
   `#sec-tva-origine`, après décision sur la série par article.
