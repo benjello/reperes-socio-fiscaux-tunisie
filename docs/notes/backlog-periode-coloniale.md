@@ -180,23 +180,49 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   - documentaliste : dates hégiriennes des visas du décret de 1956 à confirmer à l'image (p. 470) ; URL pist.tn
     déduite ; PDF GATT et BEST restés dans `/tmp/v` (non rangés dans tunisia-data) ; auteur de l'article du BEST ;
   - édition arabe : les 4 paragraphes ne sont pas dans `site/ar/` → `backlog-edition-ar.md` ;
-  - foncier (canoun, achour, mradjas) : pas de paragraphe (aucune section d'accueil identifiée).
+  - foncier (canoun, achour, mradjas) : traité depuis, voir « À faire », point 5.
 
-## À faire (ordre proposé)
+## À faire
 
-1. **Décider l'emplacement** (architecte) : antécédents dans les pages de fiscalité (sections « histoire ») et/ou une
-   note du compte des APU reconstruit (point 7 de `backlog-bascule-fiscalite.md`). Les repères couvrent
-   « principalement depuis 1956 » : la période coloniale y entre comme antécédent et raccord de séries.
-2. **Timbre et enregistrement** (`site/fr/fiscalite/_timbre_enregistrement.qmd`) : poids 1915-1934 (2,9 M F en 1915 →
-   73 M F en 1931 ; 11-25 % des impôts en 1911-1934), sources publiées citées à la page.
-3. **Droits de douane** (`_droits_douane.qmd`, RECHERCHE `r-douane-union-douaniere-protectorat`) : droits de sortie,
-   phosphates et minerais, statistique douanière, reversement par le Trésor français des droits sur les vins (1934).
-4. **Impôt sur le revenu / foncier** : medjba supprimée en 1913 (→ taxe personnelle), canoun, achour, mradjas, taxe
-   locative, contribution personnelle d'État, impôt sur les valeurs mobilières, contribution sur les bénéfices de guerre.
-5. **Consommation, monopoles** (tabacs, sels, allumettes, Régie) ; taxe sur les transactions (préhistoire de la TVA).
-6. **Série longue des recettes publiques 1893-1969** (figure + table) : série publiée + BCT ; données Cogneau en
-   complément (niveaux par tête, comparaison des colonies), avec la correction timbre/enregistrement.
-7. Références : verser les sources publiées dans `references.json` (pas de renvoi au précis, déprécié).
+Les points 1 à 7 de l'ancienne liste (emplacement, timbre-enregistrement, douane, impôt sur le revenu, monopoles et
+taxe sur les transactions, série longue 1891-1955, références) sont faits : B et A, commits `163504b`, `83cd59b`
+(repères) et `7cd4533`, `60c5ed6` (tunisia-data). Restent les reports listés plus haut, dont certains attendent une
+décision humaine :
+
+1. **Série** (tunisia-data) : revoir à l'image le règlement arabe de 1925 (ch. II, III et V) et la fin du ch. V
+   (1916, 1919-1923) ; rapprocher les conflits par numéro d'article ; classer `retenues_debitants` et « Autres impôts
+   directs ». La coquille de 1916 (droits de ports) reste dans les conflits sauf décision contraire.
+2. **Juriste** : textes non relus (Gallica en 403 : réessayer ou passer par un autre accès) ; le JO arabe 1955 n° 104
+   est local, à lire en premier.
+3. **Documentaliste** : dates hégiriennes p. 470 ; auteur de l'article du BEST. (PDF GATT et BEST copiés le 11/12 dans
+   `tunisia-data/data/raw/protectorat/` : `gatt-l559-1956.pdf`, `best-1950-42-taxe-transactions.pdf`, hors git.)
+4. **Édition arabe** des 4 paragraphes → `backlog-edition-ar.md`.
+5. **Foncier** — **fait** (option D) : sous-section `#sec-irpp-foncier-protectorat` de `_impot_revenu.qmd` (poids lus
+   par `foncier()` de `protectorat_poids.py` ; lignée des textes jusqu'à la loi de finances pour 1987) ; renvoi depuis
+   `finances_locales/_impots_immeubles.qmd` ; références ajoutées à `site/fr/references.json` :
+   `fornacciari1954-impots-fonciers` (BEST n° 87, avril 1954), `loi-1958-114-impot-olives`,
+   `loi-1962-71-impot-agricole` ; `lf-1987` (déjà dans `caisses/references.json`) fusionnée et alignée dans les deux
+   fichiers (pages « 1611, 1630 »). Lois de 1958, 1962 et 1986 relues par OCR des fascicules pist.tn (image seule).
+   Anomalie alfa 1951-52 levée : 1 483,1 MF imprimé à l'Annuaire 1955 p. 157, et la colonne boucle sur le total du
+   chapitre I (5 703). Reports :
+   - **Série** (tunisia-data) : (a) Annuaire 1955 p. 157, exercice 1950-51 : la somme des articles du chapitre I fait
+     4 546,4 MF, le total imprimé 3 969 (écart 577,4 dans le document ; saisie conforme à l'image) ; (b) SGT 1939 p. 88,
+     exercices 1936-1937 : le poste « Propriété non bâtie (canouns mradjas khodors achours vigne et bétail) » est
+     classé `canoun` au lieu de `mixte` (contourné dans `foncier()` par le libellé) ; (c) 1938, 1945, 1946 (Annuaire
+     1947, classement de 1947) : ni vigne ni maraîchères, alors que l'impôt sur la vigne date du décret du 21 mai 1931
+     (selon la LF 1987, art. 17) et que les postes reparaissent en 1947 — classement à vérifier.
+   - **Juriste** : textes d'avant 1956 connus par le seul BEST (Fornacciari 1954) — décrets du 22 janvier 1894 (ou
+     22 décembre : la loi n° 62-71 écrit « 22 décembre 1894 (15 rejeb 1311) », or 15 rejeb 1311 tombe en janvier),
+     2 et 9 juillet 1894, 3 juillet 1895, 17 novembre 1897, 8 décembre 1901, 28 octobre 1903, 31 décembre 1910,
+     21 décembre 1918, 28 décembre 1926, 30 décembre 1927, 26 décembre 1935, décembre 1940 (19 selon la loi n° 62-71 et
+     le BEST p. 42, 21 selon le BEST p. 40 : le texte écrit « Un décret de décembre 1940 »), 23 mai 1949 (art. 21-25), 25 mai 1950 ; seule
+     l'édition arabe (al-Raïd) est locale, sans OCR. Origine beylicale de l'achour et du canoun non documentée ;
+     texte de la fusion de Djerba (1900) non identifié. Non lus : lois n° 58-45 (tarifs du canoun 1958), décret du
+     4 octobre 1956 (contribution additionnelle au canoun), modifications de l'impôt agricole 1966-1975 (lois n° 66-79,
+     68-41, 70-66, 74-101, 75-83 ; décret n° 69-458), loi n° 84-84 art. 16, LF 1989 (loi n° 88-145) art. 60 ; régime
+     des revenus agricoles de 1987 à 1989 (CPE, contribution de solidarité) ; étendue des pages de la loi n° 86-106.
+   - **Édition arabe** de la sous-section → `backlog-edition-ar.md`.
+   - Glossaire : achour, canoun, mradjas, khodor n'ont pas d'entrée (`glossaire.yml`, tenu par un autre chantier).
 
 ## Garde-fous
 

@@ -4,7 +4,8 @@ Lit la série `protectorat-recettes-articles` (recettes réalisées par article,
 d'impôt ; un exercice = un document : règlement définitif, annexe du rapport au Président de la République,
 rapport d'activité, Statistique générale, Annuaire statistique). Les fonctions servent les paragraphes
 « Le poids sous le Protectorat » des antécédents : droits de douane (`douane`), capitation et impôts sur le
-revenu (`revenu`), monopoles (`monopoles`), taxe sur les transactions (`transactions`).
+revenu (`revenu`), monopoles (`monopoles`), taxe sur les transactions (`transactions`), impôts fonciers et
+agricoles (`foncier`).
 
 Aucun nombre en dur dans les textes : chaque valeur vient d'ici, calculée sur les montants lus.
 
@@ -199,8 +200,71 @@ def transactions() -> dict:
     }
 
 
+def foncier() -> dict:
+    """Impôts fonciers et agricoles (achour, canoun, dîme sur les oliviers, mradjas, khodors, puis taxes
+    sur le bétail et la vigne, impôts sur les céréales et sur l'alfa) : part de la famille dans les recettes
+    fiscales, monopoles compris, par période ; composition au premier exercice ; bornes des articles.
+
+    Écarte les exercices où le document ne donne que la « propriété non bâtie » en un seul poste (SGT
+    1936-1937, Annuaire 1940-1946 pour 1939-1944) : la composition n'y est pas lisible."""
+    d = _articles()
+    cal = _calendrier(d)
+    f = d[d.famille == "fonciers_agricoles"]
+    agreges = set(f[(f.sous_famille == "mixte")
+                    | f.poste.astype(str).str.startswith("Propriété non bâtie")].exercice)
+    t = _tableau(d, "fonciers_agricoles")
+    t = t[~t.index.isin(agreges)].copy()
+    t["total"] = t.drop(columns="fiscal").sum(axis=1)
+    t["part"] = t.total / t.fiscal * 100
+    an = t.index.map(lambda e: int(e[:4]))
+    premier, dernier = t.index[0], t.index[-1]
+    avant = t[an <= 1913]  # jusqu'à la Grande Guerre
+    fin_achour = int(t[t.achour > 0].index[-1][:4])
+    entre = t[(an >= 1919) & (an <= fin_achour)]  # de la paix au dernier achour
+    apres = t[an > fin_achour]
+
+    def bornes(col):
+        s = t[t.get(col, 0) > 0]
+        return s.index[0], s.index[-1]
+
+    ach = avant.achour
+    alfa = t[t.get("alfa", 0) > 0]
+    an_alfa = alfa.alfa.idxmax()
+    cer = t[t.get("cereales", 0) > 0]
+    an_cer = (cer.cereales / cer.total).idxmax()
+    return {
+        "premier": premier, "dernier": _ex(dernier, cal),
+        "part_premier": float(t.part.loc[premier]), "total_premier": float(t.total.loc[premier]),
+        "achour_premier": float(t.achour.loc[premier]), "canoun_premier": float(t.canoun.loc[premier]),
+        "part_achour_premier": float(t.achour.loc[premier] / t.total.loc[premier] * 100),
+        "part_canoun_premier": float(t.canoun.loc[premier] / t.total.loc[premier] * 100),
+        "fin_avant": avant.index[-1], "part_fin_avant": float(avant.part.iloc[-1]),
+        "achour_min": float(ach.min()), "an_achour_min": ach.idxmin(),
+        "achour_max": float(ach.max()), "an_achour_max": ach.idxmax(),
+        "entre_premier": entre.index[0], "entre_dernier": entre.index[-1],
+        "entre_min": float(entre.part.min()), "entre_max": float(entre.part.max()),
+        "apres_premier": apres.index[0],
+        "apres_min": float(apres.part.min()), "apres_max": float(apres.part.max()),
+        "part_dernier": float(t.part.loc[dernier]),
+        "achour_bornes": bornes("achour"), "canoun_bornes": bornes("canoun"),
+        "dime_bornes": bornes("dime_oliviers"), "khodors_bornes": bornes("khodors"),
+        "betail_premier": bornes("betail")[0], "vignes_premier": bornes("vignes")[0],
+        "cereales_premier": bornes("cereales")[0], "alfa_premier": _ex(alfa.index[0], cal),
+        "an_alfa": _ex(an_alfa, cal), "alfa_max": float(alfa.alfa.max()),
+        "part_alfa_famille": float(alfa.alfa.loc[an_alfa] / alfa.total.loc[an_alfa] * 100),
+        "part_alfa_fiscal": float(alfa.alfa.loc[an_alfa] / alfa.fiscal.loc[an_alfa] * 100),
+        "an_cereales": _ex(an_cer, cal), "cereales_max": float(cer.cereales.loc[an_cer]),
+        "part_cereales_famille": float(cer.cereales.loc[an_cer] / cer.total.loc[an_cer] * 100),
+        "djerba_premier": _ordre(f[f.poste.astype(str).str.contains("foncier spécial de Djerba")].exercice)[0],
+        "vl_premier": _ordre(f[f.sous_famille == "valeur_locative"].exercice)[0],
+        "vl_dernier": _ordre(f[f.sous_famille == "valeur_locative"].exercice)[-1],
+        "ecartes": _ordre(agreges),
+        "table": t,
+    }
+
+
 if __name__ == "__main__":
-    for f in (douane, revenu, monopoles, transactions):
+    for f in (douane, revenu, monopoles, transactions, foncier):
         r = f()
         print(f.__name__, {k: (round(v, 1) if isinstance(v, float) else v)
                            for k, v in r.items() if k != "table"})
