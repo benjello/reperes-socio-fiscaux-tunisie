@@ -217,10 +217,19 @@ décision humaine :
      21 décembre 1918, 28 décembre 1926, 30 décembre 1927, 26 décembre 1935, décembre 1940 (19 selon la loi n° 62-71 et
      le BEST p. 42, 21 selon le BEST p. 40 : le texte écrit « Un décret de décembre 1940 »), 23 mai 1949 (art. 21-25), 25 mai 1950 ; seule
      l'édition arabe (al-Raïd) est locale, sans OCR. Origine beylicale de l'achour et du canoun non documentée ;
-     texte de la fusion de Djerba (1900) non identifié. Non lus : lois n° 58-45 (tarifs du canoun 1958), décret du
+     texte de la fusion de Djerba (1900) non identifié. Non lus : décret du
      4 octobre 1956 (contribution additionnelle au canoun), modifications de l'impôt agricole 1966-1975 (lois n° 66-79,
      68-41, 70-66, 74-101, 75-83 ; décret n° 69-458), loi n° 84-84 art. 16, LF 1989 (loi n° 88-145) art. 60 ; régime
      des revenus agricoles de 1987 à 1989 (CPE, contribution de solidarité) ; étendue des pages de la loi n° 86-106.
+     **Avancé** (lu à l'image, al-Raïd 1926 n° 105, p. 2, décret du 23 joumada II 1345 = 28 décembre 1926) : le
+     décret de 1926 vise le canoun « des oliviers et dattiers » du 15 rejeb 1311 = **22 janvier 1894** (la date « 22
+     décembre 1894 » de la loi n° 62-71 française est donc une coquille), le khodor de Djerba du 22 décembre 1845
+     (22 dhou al-hijja 1261 ; la loi n° 62-71 arabe, art. 14, écrit 29 dhou al-hijja, à vérifier), les mradjas du
+     Cap-Bon (1er chaâbane 1286 = 6 novembre 1869) et de Sfax (12 ramadan 1294 = 20 septembre 1877), et le décret du
+     13 juillet 1899 sur le recouvrement des impôts directs. Il crée à compter du 1er janvier 1927 le « canoun des
+     mradjas » sur tout le pays sauf Djerba (mradjas de 1869 et 1877 abrogés, art. 8). La loi n° 58-45 (JORT 1958
+     n° 25, p. 323, OCR) est lue : art. 15 à 17, canoun des oliviers, des dattiers, des arbres fruitiers. PDF du Raïd rangé hors git :
+     `tunisia-data/data/raw/protectorat/raid-1926-105-canoun-mradjas.pdf`.
    - **Édition arabe** de la sous-section → `backlog-edition-ar.md`.
    - Glossaire : achour, canoun, mradjas, khodor n'ont pas d'entrée (`glossaire.yml`, tenu par un autre chantier).
 
