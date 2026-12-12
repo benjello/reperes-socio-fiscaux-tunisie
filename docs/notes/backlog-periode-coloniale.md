@@ -207,8 +207,9 @@ décision humaine :
    confirmés par la récapitulation (p. 7) et par la SGT 1927/1929. Les écarts sont donc dans la publication : ch. II et
    V = erreurs d'addition probables (en 1926 aussi, les restes antérieurs des articles ne bouclent pas : ch. II 1 889 F,
    ch. V ~111 870 F) ; ch. III, +2 471 680,30 = probablement l'art. 58 (frappe des monnaies), imprimé vide (« ») ;
-   montant à chercher dans une version française du règlement 1925 (absente de `PDFs/JORT/1927`). **Reste à faire** :
-   déclarer les trois écarts comme incohérences de la source (fichier d'exceptions de la chaîne). Lectures douteuses
+   montant à chercher dans une version française du règlement 1925 (absente de `PDFs/JORT/1927`). **Fait** (tunisia-data
+   4c85366) : écarts déclarés dans `scripts/protectorat/tunisie_recettes_ecarts_expliques.csv`, statut « écart de la
+   source » au contrôle (43 → 39 écarts en suspens), test figé. Lectures douteuses
    (≤ 100 F) : art. 19 recouvré (6 254 19x,23 ou 293,23), art. 46 total (,05/,15), art. 92 constaté (218/228 743,97),
    art. 85 reste ant. (41 187/41 787,78). Vu ailleurs : un article « 0 » au ch. V de la saisie 1926 (sans doute
    l'art. 70) ; IIe partie 1925, écart −11 013 sur le total (A) ; récapitulation 1925, somme des ch. I-V ≠ total imprimé.
