@@ -14675,7 +14675,25 @@
           ]
         ]
       },
-      "note": "citation-key: best-1950-42-taxe-transactions\nArticle non signé (aucun auteur lisible dans le PDF), 9 pages imprimées 13 à 21 (et non 13-16). P. 13 : « le système antérieur, qui ne comportait qu'une perception sur les importations, était condamné dans le cadre des rapports douaniers internationaux ». P. 14, II : taxe « instituée par le décret du 25 juin 1948 » ; arrêtés du 29 juillet 1948 (effet du 1er août), du 29 septembre 1948 (application générale au 1er octobre) et du 30 octobre 1948 (exportations) ; « codifiés et refondus » par le décret et l'arrêté du Directeur des Finances du 23 mai 1949. P. 16, V : taxe commerciale « d'un taux unique de 1% » ; taxe à la production de 3, 6, 9, 12 et 15 %, « Le taux de droit commun est celui de 6% » ; taxe sur les prestations de service, « taux unique, 2,50% ». Lu dans le PDF Cinumed (OCR)."
+      "note": "citation-key: best-1950-42-taxe-transactions\nArticle non signé (aucun auteur lisible dans le PDF), 9 pages imprimées 13 à 21 (et non 13-16). P. 13 : « le système antérieur, qui ne comportait qu'une perception sur les importations, était condamné dans le cadre des rapports douaniers internationaux ». P. 14, II : taxe « instituée par le décret du 25 juin 1948 » ; arrêtés du 29 juillet 1948 (effet du 1er août), du 29 septembre 1948 (application générale au 1er octobre) et du 30 octobre 1948 (exportations) ; « codifiés et refondus » par le décret et l'arrêté du Directeur des Finances du 23 mai 1949. P. 16, V : taxe commerciale « d'un taux unique de 1% » ; taxe à la production de 3, 6, 9, 12 et 15 %, « Le taux de droit commun est celui de 6% » ; taxe sur les prestations de service, « taux unique, 2,50% ». Lu dans le PDF Cinumed (OCR).\nAuteur non attesté (passe du 12 décembre 2026) : ni signature ni initiales dans le PDF Cinumed 1950-042-909 ; les autres pièces du n° 42 sur Cinumed (907 à 928) ne contiennent ni sommaire ni table annuelle. SUDOC, BnF, WorldCat et Persée non interrogés."
+    },
+    {
+      "id": "decret-1955-12-29-taxe-production",
+      "type": "legislation",
+      "title": "Décret du 29 décembre 1955 (14 joumada I 1375) portant institution d'une taxe à la production, d'une taxe de consommation et d'une taxe sur les prestations de services",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "104",
+      "issued": {
+        "date-parts": [
+          [
+            1955,
+            12,
+            29
+          ]
+        ]
+      },
+      "page": "2576-2580",
+      "note": "citation-key: decret-1955-12-29-taxe-production\nJO arabe n° 104 du 30 décembre 1955, p. 2576-2580 (fascicule iort.tn JournalArabe1041955.pdf, corpus local Ja10455.pdf, p. 2576 = page 90 du PDF). Titre arabe : « يتضمن احداث معلوم عند الانتاج ومعلوم استهلاك ومعلوم على اداء الخدمات » ; titre français cité par la loi n° 84-84, art. 17-18 (JORT 1984 n° 79, p. 2952). Lu à l'image le 12 décembre 2026 : p. 2576, visas (dont les art. 62 à 81 du décret du 25 rejeb 1368 = 23 mai 1949 sur le budget 1949-1950) et art. 2 (taxe à la production de 10 %) ; p. 2580, art. 34 : « ألغيت الفصول من 62 إلى 81 من أمرنا المؤرخ في 25 رجب 1368 (23 ماي 1949) » (abrogation de la taxe sur les transactions), art. 35 : application au 1er janvier 1956. Selon le juriste (non relu ici) : art. 18, taxe de consommation de 5 % ; art. 22, taxe sur les prestations de 2,5 %."
     },
     {
       "id": "decret-1956-03-29-budget-annexe-monopoles",
@@ -14703,7 +14721,7 @@
           ]
         ]
       },
-      "note": "citation-key: decret-1956-03-29-budget-annexe-monopoles\nJOT n° 26 du vendredi 30 mars 1956, p. 470-472 (rubrique « Ministère des Finances », sommaire p. 470). Visas, p. 470 : « Vu le décret du 16 décembre 1890 (1 dioumada I 1308) organisant la Direction des Monopoles du tabac et de la poudre, les deux décrets du 12 juillet 1898 (23 safar 1316) attribuant à cette direction la gestion des monopoles des allumettes et des cartes à jouer et les textes subséquents qui les ont modifiés ou complétés ». Lu par OCR de Jo02656.pdf (corpus local), numérotation hégirienne corrigée de l'OCR (1368 lu pour 1308 ; à confirmer à l'image)."
+      "note": "citation-key: decret-1956-03-29-budget-annexe-monopoles\nJOT n° 26 du vendredi 30 mars 1956, p. 470-472 (rubrique « Ministère des Finances », sommaire p. 470). Visas, p. 470 : « Vu le décret du 16 décembre 1890 (4 djoumada I 1308) organisant la Direction des Monopoles du tabac et de la poudre, les deux décrets du 12 juillet 1898 (23 safar 1316) attribuant à cette direction la gestion des monopoles des allumettes et des cartes à jouer et les textes subséquents qui les ont modifiés ou complétés ». Lu à l'image le 12 décembre 2026 (scan Jo02656.pdf sans couche texte, p. 470 = page 2 du PDF ; identique octet pour octet au fichier de l'URL pist.tn). Le jour (4) et « 23 safar 1316 » se lisent nettement ; le millésime 1308, peu lisible (le scan évoque 1368), est confirmé par la concordance calendaire : 16 décembre 1890 = 4 djoumada I 1308 ; 1368 tomberait en 1949. L'ancienne lecture OCR « 1 dioumada » était fautive."
     },
     {
       "id": "rapports-activite-protectorat",

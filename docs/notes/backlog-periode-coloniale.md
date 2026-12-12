@@ -192,10 +192,53 @@ décision humaine :
 1. **Série** (tunisia-data) : revoir à l'image le règlement arabe de 1925 (ch. II, III et V) et la fin du ch. V
    (1916, 1919-1923) ; rapprocher les conflits par numéro d'article ; classer `retenues_debitants` et « Autres impôts
    directs ». La coquille de 1916 (droits de ports) reste dans les conflits sauf décision contraire.
-2. **Juriste** : textes non relus (Gallica en 403 : réessayer ou passer par un autre accès) ; le JO arabe 1955 n° 104
-   est local, à lire en premier.
-3. **Documentaliste** : dates hégiriennes p. 470 ; auteur de l'article du BEST. (PDF GATT et BEST copiés le 11/12 dans
-   `tunisia-data/data/raw/protectorat/` : `gatt-l559-1956.pdf`, `best-1950-42-taxe-transactions.pdf`, hors git.)
+   **Diagnostic 1925 (12/12)** : PDF = `PDFs-legislation-tunisie/PDFs/JORT/1927/ar/Ja22827.pdf` (n° 28 bis, 26 p. ; et
+   non `Ja02827.pdf`, qui est le n° 28). Chaque ligne saisie est cohérente en interne (reste ant. + constaté = total ;
+   total − réductions = net ; net − recouvré = reste) : l'écart vient de lignes manquantes ou de lignes entières mal
+   lues. Écart total imprimé − somme des articles, par colonne : ch. II, constaté = total = net +1 240 929,92,
+   recouvré +1 242 829,92, reste −1 900 (réductions et reste antérieur 0) ; ch. III, constaté = total = net = recouvré
+   +2 471 680,30 (rien d'autre) ; ch. V, reste antérieur +1 011 010, constaté +19 215,58, net +1 030 215,58,
+   recouvré +919 215,48, reste +111 000,10. Pistes : ch. II, art. 46 et 47 (p. 4 du PDF, bas de tableau) ; ch. III,
+   art. 58 à 65bis (p. 5) ; ch. V, art. 78 (reste antérieur 2 358 862) et ordre des lignes, à comparer avec 1926 qui a
+   d'autres numéros (68, 69, 72bis, 78a-b, 81, 103bis, 108bis). Scan très dégradé (encre traversante) : agrandir par
+   colonne (`pdftoppm -scale-to 2400`, puis découpe PIL).
+   **Relecture 1925 à l'image (12/12, agent extracteur-tableaux)** : tous les articles et les trois totaux des ch. II,
+   III et V (PDF p. 3-7) concordent avec la saisie ; aucune correction, CSV inchangé, test OK (21 passed). Totaux
+   confirmés par la récapitulation (p. 7) et par la SGT 1927/1929. Les écarts sont donc dans la publication : ch. II et
+   V = erreurs d'addition probables (en 1926 aussi, les restes antérieurs des articles ne bouclent pas : ch. II 1 889 F,
+   ch. V ~111 870 F) ; ch. III, +2 471 680,30 = probablement l'art. 58 (frappe des monnaies), imprimé vide (« ») ;
+   montant à chercher dans une version française du règlement 1925 (absente de `PDFs/JORT/1927`). **Reste à faire** :
+   déclarer les trois écarts comme incohérences de la source (fichier d'exceptions de la chaîne). Lectures douteuses
+   (≤ 100 F) : art. 19 recouvré (6 254 19x,23 ou 293,23), art. 46 total (,05/,15), art. 92 constaté (218/228 743,97),
+   art. 85 reste ant. (41 187/41 787,78). Vu ailleurs : un article « 0 » au ch. V de la saisie 1926 (sans doute
+   l'art. 70) ; IIe partie 1925, écart −11 013 sur le total (A) ; récapitulation 1925, somme des ch. I-V ≠ total imprimé.
+2. **Juriste** — passe du 12/12 (agent juriste, vérifié à l'image en session sauf mention) :
+   - **Fait** : décret du 29 décembre 1955 (14 joumada I 1375), JO arabe n° 104, p. 2576-2580 (`Ja10455.pdf`, p. 2576 =
+     PDF 90) : art. 34 (p. 2580) abroge les art. 62 à 81 du décret du 23 mai 1949 (taxe sur les transactions), art. 35 :
+     effet au 1er janvier 1956. Nouvelle entrée `decret-1955-12-29-taxe-production` (`site/fr/references.json`, sans URL :
+     fascicule iort.tn, pas de copie pist.tn) ; phrase ajoutée dans `_tva.qmd` (« Avant 1955 »). Art. 18 (5 %) et 22
+     (2,5 %) lus par le juriste seul.
+   - **Fait** : décret du 25 juin 1948, art. 26 relu à l'image (JO arabe 1948 n° 55, p. 28) : « وفي مقابلة ذلك عوض معلوم
+     الموجبات القمرقية المحدث بالأمر المؤرخ في 24 ديسمبر 1936 بمعلوم اطلق عليه نفس الاسم … حسب القيمة 1 في المائة » : la
+     taxe de formalités de 1936 n'est pas supprimée mais remplacée par un droit **du même nom** (1 % ad valorem, chiffre
+     peu net) ; le même article abolit la taxe de luxe et la taxe à la production (art. 82 à 102 du décret du
+     30 décembre 1947) et d'autres droits. Cela explique sa présence aux Annuaires jusqu'en 1955-56 et sa durée jusqu'en
+     1988 (`_droits_douane.qmd`, l. 39 : précision possible, non portée, fichier d'un autre chantier). Les « art. 59-62 »
+     du BEST n° 30 restent inexpliqués (autres articles du même décret ?).
+   - Décret du 24 décembre 1936 (JO arabe 1936 n° 104, `Ja10436.pdf`) : p. 2, art. 1 supprime la taxe personnelle
+     (الاستيطان) et abroge les décrets des 20 et 29 décembre 1913, 30 décembre 1914, 24 décembre 1921 ; art. 27-28 (p. 5)
+     créent le « أداء الموجبات القمرقية » (juriste seul ; taux non lu).
+   - **Reste** : décret du 29 décembre 1913 (texte ; seul l'avis du 3 janvier 1914 le cite) ; lois françaises du
+     19 juillet 1890, 19 juillet 1904, 30 mars 1928 (JORF non lu ; 1928 = union douanière partielle, cf. GATT L/559) ;
+     textes de 1884, 1890, 1898, 1923, CPE d'avant 1932, 1939 ; Gallica et HathiTrust en 403 (Cloudflare).
+3. **Documentaliste** — **fait** le 12/12 : p. 470 du JOT 1956 n° 26 lue à l'image (vérifiée en session) :
+   « 4 djoumada I 1308 » (et non « 1 dioumada »), « 23 safar 1316 » ; 1308 confirmé par le calendrier ; URL pist.tn
+   identique octet pour octet au scan local. Note de `decret-1956-03-29-budget-annexe-monopoles` corrigée. BEST n° 42 :
+   aucun auteur attesté (note complétée). **Reste** : sommaire du n° 42 et table annuelle 1950 du BEST (BnF, IREMAM),
+   catalogues SUDOC, WorldCat, Persée. Astuce : PDF Cinumed `Best/Pdf/AAAA-NNN-<id>.pdf`, identifiants séquentiels dans
+   un numéro, énumérables (répertoire en 403) → à verser au guide de recherche de tunisia-data. (PDF GATT et BEST
+   copiés le 11/12 dans `tunisia-data/data/raw/protectorat/` : `gatt-l559-1956.pdf`,
+   `best-1950-42-taxe-transactions.pdf`, hors git.)
 4. **Édition arabe** des 4 paragraphes → `backlog-edition-ar.md`.
 5. **Foncier** — **fait** (option D) : sous-section `#sec-irpp-foncier-protectorat` de `_impot_revenu.qmd` (poids lus
    par `foncier()` de `protectorat_poids.py` ; lignée des textes jusqu'à la loi de finances pour 1987) ; renvoi depuis
@@ -217,7 +260,19 @@ décision humaine :
      21 décembre 1918, 28 décembre 1926, 30 décembre 1927, 26 décembre 1935, décembre 1940 (19 selon la loi n° 62-71 et
      le BEST p. 42, 21 selon le BEST p. 40 : le texte écrit « Un décret de décembre 1940 »), 23 mai 1949 (art. 21-25), 25 mai 1950 ; seule
      l'édition arabe (al-Raïd) est locale, sans OCR. Origine beylicale de l'achour et du canoun non documentée ;
-     texte de la fusion de Djerba (1900) non identifié. Non lus : décret du
+     texte de la fusion de Djerba (1900) non identifié. **Passe juriste du 12/12** (juriste seul, non relu à l'image) :
+     décret du 4 octobre 1956 (28 safar 1376), JORT n° 81 du 9 octobre 1956, p. 1359-1360 (`Jo08156.pdf`, PDF 3-4) :
+     contribution additionnelle au canoun des oliviers, 100 F par arbre, perçue par quarts sur 4 ans ; vise les décrets
+     du 22 janvier 1894 (15 rejeb 1311, imprimé « 1391 ») et du 28 octobre 1903 (8 chaabane 1321, canoun à la dîme des
+     huiles). Loi n° 84-84, art. 16 (JORT 1984 n° 79, p. 2952) : impôts sur la vigne, les céréales et les olives
+     ramenés à 3 % ; vise le décret du 21 mai 1931 (art. 1), le décret du 23 mai 1949 (art. 21), la loi n° 58-114
+     (art. 3). Loi n° 88-145, art. 60 (JORT n° 87, p. 1799, `Jo08788.pdf` PDF 15, scan abîmé) : revenus agricoles
+     « réalisés en 19?7 » exonérés de CPE, impôt payé en crédit d'impôt (année à lire). Localisés, non lus : 66-79
+     art. 13 (1966 n° 55 p. 1788) ; 68-41 art. 10-11 (n° 55 p. 1366-1367) ; décret 69-458 (n° 57 p. 1518) ; 70-66
+     art. 11-23 (n° 58 p. 1456-1457) ; 74-101 art. 22 (n° 80 p. 2915) ; 75-83 art. 10 (n° 87 p. 2853) ; 86-106 art. 17
+     (n° 78 p. 1611). Décembre 1940 : sommaires des JO arabes n° 153, 155-157 sans résultat ; restent n° 152, 154 et
+     janvier 1941. Restent aussi : 23 mai 1949 art. 22-25, 25 mai 1950, Djerba 1900, khodor 22 ou 29 dhou al-hijja.
+     Rien de tout cela n'est encore porté au site. Avant la passe, non lus : décret du
      4 octobre 1956 (contribution additionnelle au canoun), modifications de l'impôt agricole 1966-1975 (lois n° 66-79,
      68-41, 70-66, 74-101, 75-83 ; décret n° 69-458), loi n° 84-84 art. 16, LF 1989 (loi n° 88-145) art. 60 ; régime
      des revenus agricoles de 1987 à 1989 (CPE, contribution de solidarité) ; étendue des pages de la loi n° 86-106.
