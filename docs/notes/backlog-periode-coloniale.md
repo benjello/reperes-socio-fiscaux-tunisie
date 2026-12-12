@@ -213,6 +213,37 @@ décision humaine :
    (≤ 100 F) : art. 19 recouvré (6 254 19x,23 ou 293,23), art. 46 total (,05/,15), art. 92 constaté (218/228 743,97),
    art. 85 reste ant. (41 187/41 787,78). Vu ailleurs : un article « 0 » au ch. V de la saisie 1926 (sans doute
    l'art. 70) ; IIe partie 1925, écart −11 013 sur le total (A) ; récapitulation 1925, somme des ch. I-V ≠ total imprimé.
+   **Suite du 12/12 (tunisia-data, non commité à l'écriture ; 2 agents extracteur-tableaux, sondages à l'image en
+   session)** : 39 → 19 écarts de contrôle.
+   - **Fin du ch. V comblée** : 1916, 1919-1922 par le rapport 1923 (Gallica `bpt6k64763178` vue 204, p. 214-215 ;
+     7 lignes, dont 1922 « Prélèvement sur le fonds des excédents disponibles » 6 800 000 et 1919 « Recouvrement…
+     prêts de semences » 1 028 373,27) ; 1923 par le règlement arabe de 1923 (art. 113, recouvré 575 789,21 ; 0,50 F de
+     défaut d'addition au rapport 1924, sous la tolérance). 1919, 1920, 1922, 1923 bouclent. Les p. 228-229 du rapport
+     1924 manquent à la numérisation Gallica.
+   - **Écarts déclarés « écart de la source »** (`scripts/protectorat/tunisie_recettes_ecarts_expliques.csv`, valeurs
+     laissées telles qu'imprimées) : 1903 I (art. 4, f 2.539.483,56 pour 2.639.483,56), 1903 III (total imprimé +540),
+     1904 III (art. 101, f 227.966,26 pour 527.966,26), 1914 II (art. 103, f 1.162.000 pour 1.662.000 : **vérifié à
+     l'image en session**), 1915 I (art. 1, 3.914.371,22 pour 3.944.371,22), 1921 (remplacement militaire 927 620,20,
+     même chiffre aux rapports 1922, 1923, 1924, contre « A reporter » : écart +599 950,20), 1916 (coquille des ports,
+     +9 000 000). **Douteux** : 1905 I (−243 456,03, ch. III incomplet, déduit du rapport 1907) et 1905 II
+     (−98 936,44, ligne omise non localisée) : à confirmer sur une autre copie.
+   - Saisie 1926 : l'« article 0 » du ch. V (cotisations temporaires indigènes) est imprimé sans numéro (guillemet «,
+     relu à l'image, PDF p. 5, entre les art. 67 et 68) : numéro vidé dans la saisie ; net nul, sans effet.
+   - Test `tests/test_protectorat_recettes.py` : statuts 1914, 1919-1923 et nombre d'écarts (19) figés ; docstring et
+     table `CHOIX` de `tunisie_recettes_articles.py` mises à jour. Reste à corriger hors de ce chantier : la docstring
+     de `cogneau_tunisie_1915_1923.py` dit encore 1923 « aucune autre source ».
+   - **Restent 19 écarts** : 1892 I +5 494 ; 1895 I +600 ; 1896 I +810 ; 1900 III −0,50 ; 1906 III +0,20 ; 1909 I −100 ;
+     1910 (I/I −0,10, I/II −100 000, I/III +1, I/V +94 950, II +8 000) ; 1925 II −11 013 ; 1929 I/V et I −38 777,92 ;
+     1934 I/II et I +100 000 ; 1934 III +59 976 350,75 (total imprimé partiel ?) ; 1950-51 I/I et I +577,4/577,6 MF.
+   - **Accès aux images** : `gallica.bnf.fr` renvoie 403 (Cloudflare) ; passer par l'API officielle
+     `uv run --script ../sources-afrique-ouest/scripts/gallica_openapi.py image <ark> <vue> …` (openapi.bnf.fr ; voir
+     `tunisia-data/docs/chaines/tunisie-reglements.md`). Cache rendu durable le 12/12 : `~/.cache/gallica/` (325 Mo,
+     ALTO + images de ~55 documents ; `/tmp/gallica` n'en est plus qu'un lien). Pistes non suivies : Google Books `s8URAAAAYAAJ` (année non vérifiée),
+     miroir MEAE `bibliotheque-numerique.diplomatie.gouv.fr`.
+   - **Décisions humaines** : `retenues_debitants` (retenues sur les remises des débitants, affectées à la Société de
+     prévoyance des fonctionnaires et à la caisse de secours) laissé en `monopoles` (alternative : `autres`, car c'est
+     une cotisation à affectation sociale) ; « Autres impots directs » (Annuaire 1947, 0,4 à 10,9 MF) laissé en
+     `autres/autres_directs`, faute de détail. Effet sous l'arrondi dans les deux cas.
 2. **Juriste** — passe du 12/12 (agent juriste, vérifié à l'image en session sauf mention) :
    - **Fait** : décret du 29 décembre 1955 (14 joumada I 1375), JO arabe n° 104, p. 2576-2580 (`Ja10455.pdf`, p. 2576 =
      PDF 90) : art. 34 (p. 2580) abroge les art. 62 à 81 du décret du 23 mai 1949 (taxe sur les transactions), art. 35 :
